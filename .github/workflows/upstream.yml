@@ -28,6 +28,9 @@ jobs:
       # Exit 0: no difference. 1: differences. Anything else: the check was not made, and
       # the job fails here, before the issue is touched.
       - id: check
+        env:
+          # pipeline/upstream.py reads the Story Compendium through gh, which exits 4 without a token.
+          GH_TOKEN: ${{ github.token }}
         run: |
           set +e
           python3 -I pipeline/upstream.py > report.txt 2>&1

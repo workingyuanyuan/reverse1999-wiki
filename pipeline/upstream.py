@@ -181,9 +181,17 @@ def story_notes():
 	sha = head(pin['repo'])
 	if sha == pin['commit']:
 		return []
-	out = subprocess.run(['gh', 'api', f'repos/{pin["repo"]}/compare/{pin["commit"]}...{sha}', '--jq', '.files[].filename'],
-		capture_output=True, text=True, timeout=120, check=True).stdout.split('\n')
-	changed = [f for f in out if f.startswith('readable/story_reader_linked/')]
+	# The trees of the reading folder at both commits, not the compare API: compare lists at most 300
+	# files, and a release changes more. gh needs GH_TOKEN in CI (.github/workflows/upstream.yml).
+	def blobs(commit):
+		out = subprocess.run(['gh', 'api', f'repos/{pin["repo"]}/git/trees/{commit}:readable/story_reader_linked?recursive=1'],
+			capture_output=True, text=True, timeout=120, check=True).stdout
+		tree = json.loads(out)
+		if tree['truncated']:
+			raise RuntimeError(f'the tree of {pin["repo"]} at {commit[:7]} is truncated')
+		return {t['path']: t['sha'] for t in tree['tree'] if t['type'] == 'blob'}
+	old, new = blobs(pin['commit']), blobs(sha)
+	changed = [f for f in old.keys() | new.keys() if old.get(f) != new.get(f)]
 	if not changed:
 		return []
 	return [f'note story: the Story Compendium has commit {sha[:7]} after {pin["commit"][:7]}, {len(changed)} reading file(s) changed']
