@@ -40,16 +40,19 @@ export const onRequest = defineRouteMiddleware((context) => {
 	// pages (670) the Afflatus group of their arcanist; every other group keeps only its first
 	// link, which the header's section links use. The whole sidebar (about 60 KB of HTML) on each
 	// of them would take the site past the size GitHub Pages serves.
-	// Pages of the community section keep only the Community group whole, and every other page
-	// keeps only its first link (the section index): its 85 guide links in every page's sidebar
-	// would push the answer, scope and caveat past the first 5,000 characters of the HTML.
+	// Pages of the community section keep the Community group whole, and every other group as its
+	// index pages: the group's own links and the first link of each of its groups (the Arcanists
+	// group: its six Afflatus pages). Every other page keeps only the Community group's first link
+	// (the section index): its 85 guide links in every page's sidebar would push the answer, scope
+	// and caveat past the first 5,000 characters of the HTML.
 	const pid = pageId(route.entry.id);
 	const community = (g: SidebarEntry) => JSON.stringify(g).includes('/community/');
+	const inCommunity = /^community(\/|$)/.test(bareId(pid));
 	const keep = isStoryText(pid)
 		? (g: SidebarEntry) => JSON.stringify(g).includes('/story/')
 		: isProfile(pid)
 			? (g: SidebarEntry) => JSON.stringify(g).includes(`/${bareId(pid).replace(/\/profile$/, '')}/"`)
-			: /^community(\/|$)/.test(bareId(pid))
+			: inCommunity
 				? community
 				: (g: SidebarEntry) => !community(g);
 	if (keep) {
@@ -66,7 +69,10 @@ export const onRequest = defineRouteMiddleware((context) => {
 		const trim = (entries: SidebarEntry[]): SidebarEntry[] =>
 			entries.map((g) => {
 				if (g.type !== 'group') return g;
-				if (!keep(g)) return { ...g, entries: first(g.entries) };
+				if (!keep(g)) {
+					const entries = inCommunity ? g.entries.flatMap((e) => (e.type === 'link' ? [e] : first(e.entries))) : first(g.entries);
+					return { ...g, entries };
+				}
 				return g.entries.some((e) => e.type === 'group') ? { ...g, entries: trim(g.entries) } : g;
 			});
 		route.sidebar = trim(route.sidebar as SidebarEntry[]) as typeof route.sidebar;
