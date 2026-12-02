@@ -40,12 +40,18 @@ export const onRequest = defineRouteMiddleware((context) => {
 	// pages (670) the Afflatus group of their arcanist; every other group keeps only its first
 	// link, which the header's section links use. The whole sidebar (about 60 KB of HTML) on each
 	// of them would take the site past the size GitHub Pages serves.
+	// Pages of the community section keep only the Community group whole, and every other page
+	// keeps only its first link (the section index): its 85 guide links in every page's sidebar
+	// would push the answer, scope and caveat past the first 5,000 characters of the HTML.
 	const pid = pageId(route.entry.id);
+	const community = (g: SidebarEntry) => JSON.stringify(g).includes('/community/');
 	const keep = isStoryText(pid)
 		? (g: SidebarEntry) => JSON.stringify(g).includes('/story/')
 		: isProfile(pid)
 			? (g: SidebarEntry) => JSON.stringify(g).includes(`/${bareId(pid).replace(/\/profile$/, '')}/"`)
-			: null;
+			: /^community(\/|$)/.test(bareId(pid))
+				? community
+				: (g: SidebarEntry) => !community(g);
 	if (keep) {
 		const first = (entries: SidebarEntry[]): SidebarEntry[] => {
 			for (const e of entries) {

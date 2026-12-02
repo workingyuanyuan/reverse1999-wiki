@@ -22,6 +22,9 @@ python3 -I pipeline/check_profile.py [slug ...]  # profile pages, kits, Psychube
 python3 -I pipeline/check_pairs.py               # every Psychube-arcanist link has its link back, in every language
 python3 -I pipeline/story.py fetch | write       # the Compendium at the pinned commit -> cache/story/repo; every story page in five languages
 python3 -I pipeline/fetch_art.py [--psychubes] [slug ...]   # art from Fandom -> public/art/, records/art*.json
+python3 -I pipeline/build_community.py [--check <claims.json>]   # community/ (en, zh-tw, ja, ko) from records/community/; --check validates one claims file, writes nothing (then to-zh-cn)
+pnpm scout search 重返未来1999 评测 --since 2026-11-25   # newest guide videos on Bilibili; * = already a source
+pnpm scout read <BV id> [--out DIR]   # a guide's description, tags, pinned comment with its pictures, the creator's replies (BILIBILI_COOKIES = cookie file); nothing it writes is committed
 uv run --with opencc-python-reimplemented python3 -I pipeline/names_voc.py   # mainland names that differ from converted Taiwan names
 ```
 
@@ -30,6 +33,11 @@ The page scripts write every language but `zh-cn`; `to-zh-cn.py` writes that one
 ## Terms
 
 - Official terms per language: `cache/glossary.json`. Insight 洞悉 / 洞察 / 통찰, Portrait 塑造 / 塑造 / 형상, Euphoria 狂想 / 狂想 / 광상, Inheritance 傳承 / 伝承 / 계승, Incantation 咒語 / スペル / 주문, Ultimate 至終的儀式 / アルティメット / 최종 술식, Moxie 激情 / モキシー / 열정, Genesis DMG 本源創傷 / ジェネシスダメージ / 고정 피해, Precognition 先覺 / 予察 / 선각, Epiphany 閃念 / 瞬想 / 발상 (in Traditional Chinese 啟示 is Eureka, a team mechanic).
+
+## Community section
+
+- `records/community/`: `sources.json` (one record per guide video; `mirror` the creator's YouTube upload, read and linked first where there is one) and `claims.json` (one record per piece of advice, with the second of the video it rests on, or the creator's comment); the `_about` of each gives the fields and how a source's version is set. `build_community.py` resolves every arcanist and Psychube name in a claim against the records or stops, and writes one page per arcanist (`community/<slug>`), each showing only its newest version's guides, one index of guide pages per Afflatus (`community/<afflatus>`, which the home page links: one list of every guide passes the first 5,000 characters) and the section index. A Psychube or Portrait gain table holds at most 12 rows, so that a readability-style extractor keeps the article. In the sidebar the guide pages appear only on the section's own pages (`src/routeData.ts`). Claims carry en, zh-tw, ja and ko; `to-zh-cn.py` writes the zh-cn pages. Transcripts, frames and pictures of a guide stay out of the repository (`../COMMUNITY.md`).
+- Terms in claims are the official strings of each language. A term the global client lacks (洞知, a mainland-only mechanic) stays in Simplified Chinese in the English, Japanese and Korean sentences and is converted in Traditional Chinese, as in the edition notes (agent, 2026-12-01): no translation is made up for a game term.
 
 ## Look: values and checks
 

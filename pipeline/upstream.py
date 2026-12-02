@@ -19,6 +19,7 @@ and compares, page by page, the facts each page rests on:
   systems/combat     the Field Manual tips, the stat names and the Moxie cost of every Ultimate
   systems/resonance  levels, grid, main Idea, materials, Resonance Patterns and their costs by rarity,
                      and each arcanist's set (pipeline/write_systems.py resonance_data)
+  community/         a new arcanist in the mainland client: its version's guides are looked for
   story/             the Story Compendium's commit (records/story.json): a newer commit that changes the
                      reading text is a note
 
@@ -212,6 +213,10 @@ def main():
 				lines.append(f'index: {slug} ({new["mainland-only"].get(slug) or old["mainland-only"][slug]}) {what}')
 			for slug in sorted(set(new['arcanists']) - set(old['arcanists']) - set(new['mainland-only'])):
 				lines.append(f'note: new arcanist {slug} in both clients')
+			# The community section holds a guide per arcanist (../COMMUNITY.md): a new arcanist on the
+			# mainland client is a new game version, whose guides are looked for.
+			for slug in sorted(set(new['arcanists']) - set(old['arcanists'])):
+				lines.append(f'community: new arcanist {slug}; look for guides of the new version (community/, ../COMMUNITY.md)')
 			for part in diff_parts(old['summoning'], new['summoning']):
 				lines.append(f'systems/summoning: {part} changed')
 			for slug in diff_parts(old['psychubes'], new['psychubes']):

@@ -1,0 +1,49 @@
+---
+title: "灵灵感角色攻略"
+description: "Bilibili、YouTube 上 7 部攻略影片对 7 名灵灵感角色的建议。"
+aliases:
+  - "Spirit arcanist guides"
+  - "霊本源キャラクター攻略"
+  - "영혼 영감 캐릭터 공략"
+  - "靈靈感角色攻略"
+appliesTo: "1.0 至 3.0 版，国服；春风满马的 7 份攻略（Bilibili、YouTube，2023-06-12 至 2025-07-17 发布，2026-12-02 读取）"
+lastVerified: 2026-12-02
+caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
+sources:
+  - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili，春风满马，2023-06-12）"
+    url: https://www.bilibili.com/video/BV1Yh4y1R7aN/
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春风满马，2024-02-22）"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
+  - title: "【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣（Bilibili，春风满马，2024-07-18）"
+    url: https://www.bilibili.com/video/BV1Fr421M7Fo/
+  - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-08-08）"
+    url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "【重返未来1999】独特牌权机制！数羊羔角色机制评测｜机制解读＆配队＆心相＆共鸣（Bilibili，春风满马，2024-08-09）"
+    url: https://www.bilibili.com/video/BV1SE421w7HM/
+  - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）"
+    url: https://www.bilibili.com/video/BV1zFE1zRE5m/
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（YouTube，春风满马，2025-07-18）"
+    url: https://www.youtube.com/watch?v=NhZJ3YVnBA0
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-07-17）"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
+---
+
+- [未锈铠攻略](/zh-cn/community/a-knight/)
+- [伊索尔德攻略](/zh-cn/community/isolde/)
+- [环状水星攻略](/zh-cn/community/mercuria/)
+- [蓝手帕攻略](/zh-cn/community/tuesday/)
+- [数羊羔攻略](/zh-cn/community/barbara/)
+- [诺谛卡攻略](/zh-cn/community/nautika/)
+- [卡戎攻略](/zh-cn/community/charon/)
+
+## 来源
+
+| 创作者 | 攻略 | 发布日期 | 服务器 | 游戏版本 | 角色 |
+| --- | --- | --- | --- | --- | --- |
+| 春风满马 | [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV1Yh4y1R7aN/) | 2023-06-12 | 国服 | 1.0 版 | [未锈铠](/zh-cn/community/a-knight/) |
+| 春风满马 | [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现](https://www.bilibili.com/video/BV15v421C7AR/) | 2024-02-22 | 国服 | 1.7 版 | [伊索尔德](/zh-cn/community/isolde/) |
+| 春风满马 | [【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣](https://www.bilibili.com/video/BV1Fr421M7Fo/) | 2024-07-18 | 国服 | 2.0 版 | [环状水星](/zh-cn/community/mercuria/) |
+| 春风满马 | [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣](https://www.bilibili.com/video/BV1BE421w7Z4/) | 2024-08-08 | 国服 | 2.1 版 | [蓝手帕](/zh-cn/community/tuesday/) |
+| 春风满马 | [【重返未来1999】独特牌权机制！数羊羔角色机制评测｜机制解读＆配队＆心相＆共鸣](https://www.bilibili.com/video/BV1SE421w7HM/) | 2024-08-09 | 国服 | 2.1 版 | [数羊羔](/zh-cn/community/barbara/) |
+| 春风满马 | [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣](https://www.bilibili.com/video/BV1zFE1zRE5m/) | 2025-05-15 | 国服 | 2.8 版 | [诺谛卡](/zh-cn/community/nautika/) |
+| 春风满马 | [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV15AgcziEnV/)（[YouTube](https://www.youtube.com/watch?v=NhZJ3YVnBA0)） | 2025-07-17 | 国服 | 3.0 版 | [卡戎](/zh-cn/community/charon/) |

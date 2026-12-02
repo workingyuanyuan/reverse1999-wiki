@@ -9,7 +9,9 @@
 //   - the kit of an arcanist page and the effect of a Psychube page: the sections from the first
 //     heading to the names table (pipeline/kit_text.py, pipeline/psychube.py), tables left out,
 //     since the Insight materials table is ours;
-//   - the effect column of the Statuses page (pipeline/write_systems.py).
+//   - the effect column of the Statuses page (pipeline/write_systems.py);
+//   - the video-title column of the community index and of its Afflatus indexes: each guide's own
+//     title, as its creator published it (pipeline/build_community.py).
 //   The strings are read from the built page, as the ledger reads it: tags dropped, entities
 //   decoded, and the text of a link to one of the site's pages replaced by the mark the ledger
 //   puts there.
@@ -81,6 +83,9 @@ export default {
 				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
 			}
 			return out;
+		}
+		if (/^community\/((star|mineral|beast|plant|spirit|intellect)\/)?$/.test(bare)) {
+			return [...content(path).matchAll(/<tr>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/g)].map((m) => text(m[1]));
 		}
 		if (bare === 'systems/statuses/') {
 			return [...content(path).matchAll(/<tr>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/g)].map((m) => text(m[1]));

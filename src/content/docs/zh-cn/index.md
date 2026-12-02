@@ -78,6 +78,17 @@ sources:
 - [轶事](/zh-cn/story/anecdotes/)
 - [其他剧情](/zh-cn/story/other/)
 
+## 社群攻略
+
+Bilibili、YouTube 创作者按角色给出的心相、共鸣、配队与出牌建议：[社群攻略](/zh-cn/community/)。
+
+- [星灵感角色攻略](/zh-cn/community/star/)
+- [岩灵感角色攻略](/zh-cn/community/mineral/)
+- [兽灵感角色攻略](/zh-cn/community/beast/)
+- [木灵感角色攻略](/zh-cn/community/plant/)
+- [灵灵感角色攻略](/zh-cn/community/spirit/)
+- [智灵感角色攻略](/zh-cn/community/intellect/)
+
 ## 征集
 
 6 星基础概率为 1.5%；连续 60 次征集未获得 6 星后概率开始提升，第 70 次内必得 6 星。只有限时角色征集会把保底次数继承至下一个；限定、联动与多数活动征集结束时清零：[征集与保底](/zh-cn/systems/summoning/)。

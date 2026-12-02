@@ -1,0 +1,103 @@
+---
+title: "岩灵感角色攻略"
+description: "Bilibili、YouTube 上 19 部攻略影片对 19 名岩灵感角色的建议。"
+aliases:
+  - "Mineral arcanist guides"
+  - "岩本源キャラクター攻略"
+  - "암석 영감 캐릭터 공략"
+  - "岩靈感角色攻略"
+appliesTo: "1.1 至 3.9 版，国服；春风满马的 19 份攻略（Bilibili、YouTube，2023-07-06 至 2026-08-13 发布，2026-12-02 读取）"
+lastVerified: 2026-12-02
+caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
+sources:
+  - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春风满马，2023-09-02）"
+    url: https://www.bilibili.com/video/BV1EG411o74j/
+  - title: "【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析（Bilibili，春风满马，2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/
+  - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-07-06）"
+    url: https://www.bilibili.com/video/BV1jF411R7xq/
+  - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣（Bilibili，春风满马，2023-09-28）"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/
+  - title: "【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2024-01-11）"
+    url: https://www.bilibili.com/video/BV1FQ4y1L7d6/
+  - title: "【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣（Bilibili，春风满马，2024-05-17）"
+    url: https://www.bilibili.com/video/BV15b421B7Nc/
+  - title: "【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造（Bilibili，春风满马，2024-11-22）"
+    url: https://www.bilibili.com/video/BV16GBvYKEv4/
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-26）"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
+  - title: "【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春风满马，2025-02-27）"
+    url: https://www.bilibili.com/video/BV1Ab9cYHEC6/
+  - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili，春风满马，2025-04-12）"
+    url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
+  - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放（Bilibili，春风满马，2025-08-28）"
+    url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（YouTube，春风满马，2025-09-20）"
+    url: https://www.youtube.com/watch?v=BPRxPmTAfX8
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-09-19）"
+    url: https://www.bilibili.com/video/BV1eKWgzaEdC/
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（YouTube，春风满马，2025-06-27）"
+    url: https://www.youtube.com/watch?v=CJhReycKVE0
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
+  - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春风满马，2026-07-02）"
+    url: https://www.bilibili.com/video/BV1C6Tr6rEvt/
+  - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
+  - title: "【重返未来1999】蓄“忆”轰拳！无名者0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-05-21）"
+    url: https://www.bilibili.com/video/BV1yzL46sEcP/
+  - title: "【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（YouTube，春风满马，2026-08-12）"
+    url: https://www.youtube.com/watch?v=DK6YJma_iKM
+  - title: "【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春风满马，2026-07-23）"
+    url: https://www.bilibili.com/video/BV13xgD69E6p/
+  - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（YouTube，春风满马，2026-08-14）"
+    url: https://www.youtube.com/watch?v=c-VXLiZrp0c
+  - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春风满马，2026-08-13）"
+    url: https://www.bilibili.com/video/BV1Tign6vEXN/
+---
+
+- [温妮弗雷德攻略](/zh-cn/community/eternity/)
+- [新巴别塔攻略](/zh-cn/community/ms-newbabel/)
+- [皮克勒斯攻略](/zh-cn/community/pickles/)
+- [伽菈波那攻略](/zh-cn/community/kaalaa-baunaa/)
+- [曲娘攻略](/zh-cn/community/jiu-niangzi/)
+- [塞梅尔维斯攻略](/zh-cn/community/semmelweis/)
+- [宽檐帽攻略](/zh-cn/community/brimley/)
+- [图图石子攻略](/zh-cn/community/fatutu/)
+- [虚构集攻略](/zh-cn/community/recoleta/)
+- [命名日攻略](/zh-cn/community/name-day/)
+- [卡珊德拉攻略](/zh-cn/community/kassandra/)
+- [野树莓攻略](/zh-cn/community/rubuska/)
+- [玛丽安娜攻略](/zh-cn/community/sentinel/)
+- [奠基石攻略](/zh-cn/community/cornerstone/)
+- [珐琅眼攻略](/zh-cn/community/coppelia/)
+- [回声谣攻略](/zh-cn/community/everecho/)
+- [无名者攻略](/zh-cn/community/ms-stranger/)
+- [双生舞伶攻略](/zh-cn/community/the-twins/)
+- [赫多涅攻略](/zh-cn/community/hedone/)
+
+## 来源
+
+| 创作者 | 攻略 | 发布日期 | 服务器 | 游戏版本 | 角色 |
+| --- | --- | --- | --- | --- | --- |
+| 春风满马 | [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学](https://www.bilibili.com/video/BV1EG411o74j/) | 2023-09-02 | 国服 | 1.2 版 | [温妮弗雷德](/zh-cn/community/eternity/) |
+| 春风满马 | [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析](https://www.bilibili.com/video/BV168411k738/) | 2023-10-10 | 国服 | 1.3 版 | [新巴别塔](/zh-cn/community/ms-newbabel/) |
+| 春风满马 | [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学](https://www.bilibili.com/video/BV1jF411R7xq/) | 2023-07-06 | 国服 | 1.1 版 | [皮克勒斯](/zh-cn/community/pickles/) |
+| 春风满马 | [【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV1BF41117Vk/) | 2023-09-28 | 国服 | 1.3 版 | [伽菈波那](/zh-cn/community/kaalaa-baunaa/) |
+| 春风满马 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | 国服 | 1.6 版 | [曲娘](/zh-cn/community/jiu-niangzi/) |
+| 春风满马 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | 国服 | 1.9 版 | [塞梅尔维斯](/zh-cn/community/semmelweis/) |
+| 春风满马 | [【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造](https://www.bilibili.com/video/BV16GBvYKEv4/) | 2024-11-22 | 国服 | 2.3 版 | [宽檐帽](/zh-cn/community/brimley/) |
+| 春风满马 | [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 ／ 技能解析 出牌思路 配队组合 心相共鸣](https://www.bilibili.com/video/BV1PhCqY8EwV/) | 2024-12-26 | 国服 | 2.4 版 | [图图石子](/zh-cn/community/fatutu/) |
+| 春风满马 | [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣](https://www.bilibili.com/video/BV1Ab9cYHEC6/) | 2025-02-27 | 国服 | 2.6 版 | [虚构集](/zh-cn/community/recoleta/) |
+| 春风满马 | [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣](https://www.bilibili.com/video/BV1dwdoYPEJ2/) | 2025-04-12 | 国服 | 2.7 版 | [命名日](/zh-cn/community/name-day/) |
+| 春风满马 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | 国服 | S01 版 | [卡珊德拉](/zh-cn/community/kassandra/) |
+| 春风满马 | [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1eKWgzaEdC/)（[YouTube](https://www.youtube.com/watch?v=BPRxPmTAfX8)） | 2025-09-19 | 国服 | 3.1 版 | [野树莓](/zh-cn/community/rubuska/) |
+| 春风满马 | [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1uEKdzgEHx/)（[YouTube](https://www.youtube.com/watch?v=CJhReycKVE0)） | 2025-06-26 | 国服 | 3.0 版 | [玛丽安娜](/zh-cn/community/sentinel/) |
+| 春风满马 | [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1C6Tr6rEvt/) | 2026-07-02 | 国服 | 3.8 版 | [奠基石](/zh-cn/community/cornerstone/) |
+| 春风满马 | [【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1yA9hBFEXp/) | 2026-04-30 | 国服 | 3.7 版 | [珐琅眼](/zh-cn/community/coppelia/) |
+| 春风满马 | [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 出牌要点](https://www.bilibili.com/video/BV1Y6Ev6qE1r/) | 2026-06-11 | 国服 | 3.8 版 | [回声谣](/zh-cn/community/everecho/) |
+| 春风满马 | [【重返未来1999】蓄“忆”轰拳！无名者0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1yzL46sEcP/) | 2026-05-21 | 国服 | 3.7 版 | [无名者](/zh-cn/community/ms-stranger/) |
+| 春风满马 | [【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV13xgD69E6p/)（[YouTube](https://www.youtube.com/watch?v=DK6YJma_iKM)） | 2026-07-23 | 国服 | S02 版 | [双生舞伶](/zh-cn/community/the-twins/) |
+| 春风满马 | [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1Tign6vEXN/)（[YouTube](https://www.youtube.com/watch?v=c-VXLiZrp0c)） | 2026-08-13 | 国服 | 3.9 版 | [赫多涅](/zh-cn/community/hedone/) |

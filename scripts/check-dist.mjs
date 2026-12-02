@@ -21,7 +21,8 @@
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
 // 11. The header links the first page of each sidebar section (none while the site has one); the page notes link the Markdown twin, llms.txt and index.json; no text in <main>
-//     is about the site or the page; every footnote links a listed source (scripts/check-page-text.mjs).
+//     is about the site or the page; every footnote links a listed source; under community/ every
+//     judgment names its source (scripts/check-page-text.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -34,13 +35,13 @@ import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPa
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
-import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes } from './check-page-text.mjs';
+import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['afflatus/star', 'psychubes/critical', 'systems/summoning', 'story/main'];
+const SECTIONS = ['afflatus/star', 'psychubes/critical', 'systems/summoning', 'story/main', 'community'];
 const failures = [];
 const fail = (page, message) => failures.push(`${page}: ${message}`);
 
@@ -387,6 +388,8 @@ for (const [k, { id, data }] of pages.entries()) {
 	});
 	checkOpening(doc, id, fail);
 	checkFootnotes(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
+	// The community section (../COMMUNITY.md): every judgment links its source or names one its h2 section linked.
+	if (/^community(\/|$)/.test(bareId(id))) checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 	// Chapter and stage pages of the story quote the game's text, in which characters speak of pages.
 	// So do the kit of an arcanist page and the effect of a Psychube page (a passive named 翻閱此頁).
 	if (!isGameText(id)) checkSelfReference(withoutGameText(doc, id), id, fail);

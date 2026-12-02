@@ -7,7 +7,7 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { arcanistSidebar, psychubeSidebar, storySidebar } from './src/lib/sidebar.mjs';
+import { arcanistSidebar, psychubeSidebar, storySidebar, communitySidebar } from './src/lib/sidebar.mjs';
 
 export default defineConfig({
 	site: ORIGIN,
@@ -49,6 +49,11 @@ export default defineConfig({
 					label: 'Story',
 					translations: { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
 					items: storySidebar(),
+				},
+				{
+					label: 'Community guides',
+					translations: { 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					items: communitySidebar(),
 				},
 			],
 			// The heading serif, self-hosted (SIL OFL 1.1): split by Unicode range, so a page

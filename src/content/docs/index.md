@@ -78,6 +78,17 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 - [Anecdotes](/story/anecdotes/)
 - [Other stories](/story/other/)
 
+## Community guides
+
+Bilibili and YouTube creators' advice by arcanist on Psychubes, Resonance, teams and card play: [Community guides](/community/).
+
+- [Star arcanist guides](/community/star/)
+- [Mineral arcanist guides](/community/mineral/)
+- [Beast arcanist guides](/community/beast/)
+- [Plant arcanist guides](/community/plant/)
+- [Spirit arcanist guides](/community/spirit/)
+- [Intellect arcanist guides](/community/intellect/)
+
 ## Summoning
 
 A 6-star has a 1.5% base rate; the rate rises after 60 summons without one and a 6-star is certain by the 70th. Only Time-limited Banners carry the count over to the next one; limited, collaboration and most event banners clear it when they end: [Summoning and pity](/systems/summoning/).

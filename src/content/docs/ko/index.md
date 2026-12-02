@@ -78,6 +78,17 @@ sources:
 - [일화](/ko/story/anecdotes/)
 - [기타 스토리](/ko/story/other/)
 
+## 커뮤니티 공략
+
+Bilibili·YouTube 제작자가 캐릭터별로 정리한 의지, 공명, 파티, 카드 운용 조언: [커뮤니티 공략](/ko/community/).
+
+- [천체 영감 캐릭터 공략](/ko/community/star/)
+- [암석 영감 캐릭터 공략](/ko/community/mineral/)
+- [야수 영감 캐릭터 공략](/ko/community/beast/)
+- [나무 영감 캐릭터 공략](/ko/community/plant/)
+- [영혼 영감 캐릭터 공략](/ko/community/spirit/)
+- [지능 영감 캐릭터 공략](/ko/community/intellect/)
+
 ## 모집
 
 6성의 기본 확률은 1.5%다. 60회 연속으로 6성이 나오지 않으면 확률이 오르고, 70회 안에 6성이 확정된다. 횟수를 다음 모집으로 이월하는 것은 한정 캐릭터 모집뿐이며, 한정 모집, 콜라보 모집, 대부분의 이벤트 모집은 종료 시 초기화된다: [모집과 천장](/ko/systems/summoning/).

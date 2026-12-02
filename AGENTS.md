@@ -2,7 +2,7 @@
 
 An unofficial wiki for the game Reverse: 1999 (重返未來：1999 / 重返未来：1999; developer and global publisher Bluepoch 深藍互動), at `https://yuanaruru.com/reverse1999-wiki/`. The rules in `../AGENTS.md` apply; this file holds what is specific to this site.
 
-Read before the work: `SOURCES.md` before fetching a source or reading the game tables (what each allows, the data codes, where each kind of fact is read and how it was checked); `pipeline/README.md` before running a pipeline script (commands, and the official terms per language for writers); `upstream/README.md` when `pnpm upstream` reports a difference; `../COMMUNITY.md` when a version lands. The state of the work goes in `reviews/work-log.md`; the questions people ask and the agent test set in `tests/agent-eval/questions.md`.
+Read before the work: `SOURCES.md` before fetching a source or reading the game tables (what each allows, the data codes, where each kind of fact is read and how it was checked); `pipeline/README.md` before running a pipeline script (commands, and the official terms per language for writers); `upstream/README.md` when `pnpm upstream` reports a difference; `../COMMUNITY.md` before working on `community/` and when a version lands. The state of the work goes in `reviews/work-log.md`; the questions people ask and the agent test set in `tests/agent-eval/questions.md`.
 
 ## Decisions
 
@@ -24,6 +24,7 @@ By the owner unless marked `agent`; the owner may change an agent's default.
 - Recommended Psychubes (2026-11-23): each arcanist's profile table lists, in the game's order, the Psychubes that `character_recommend.json` recommends (no recommendation, no row), the same record as the Recommended row of the Psychube pages; `check_pairs.py` fails when either side lacks the link back.
 - Agent's defaults (2026-11-22): the arcanist index is split by Afflatus and the Psychube index by the stat it adds, because one index passes 5,000 characters; answers across entries come first (summoning carry-over by banner type, with counter, featured guarantee and destination banner as separate columns; Psychube to arcanist and back by trigger condition; Euphoria; a five-language name table; what differs between services); no tier lists on fact pages.
 - Edition differences (agent, 2026-11-24): each page shows one edition of the game's text, so where the editions differ on a value or condition, the last section (`## Edition differences`, from `records/edition-notes.json`) says so in our own words, and lists Epiphanies out on the mainland only. Where the two clients disagree on a value or a target, the page gives the mainland reading and says in one clause what the global client has.
+- Community section 社群攻略 (owner, 2026-12-01): the character evaluations (角色评测) of 春风满马's Bilibili collection, one per arcanist; previews, version and pull advice stay out. Where the creator uploaded the video to YouTube, that copy is read and linked first. `build_community.py` writes `community/` from `records/community/` (`pipeline/README.md`).
 - No answer line on profile pages and story stages (`hidesAnswer` in `src/lib/site.mjs`).
 - Home page key visual: "The Storm Is Coming", the rain scene of the Taiwan official site; the other official sites show only the current version's art.
 - The owner confirms every change before it goes live.
@@ -44,7 +45,7 @@ The other pipeline scripts (fetch, records, page writers, art) are in `pipeline/
 
 ## Content rules
 
-- Never edit `src/content/docs/zh-cn/`, the story pages or the profile pages by hand.
+- Never edit `src/content/docs/zh-cn/`, the story pages, the profile pages or `community/` by hand.
 - Arcanist pages: profile table (rarity, Afflatus, damage type, tags, Resonance set and patterns, recommended Psychubes, mainland and global release), then the kit in the game's own text (Incantations by rank, Ultimate, Inheritance by Insight with the materials table, Portrait, Euphoria, the statuses the kit names), a five-language names table, and the edition differences. Only labels and headings are ours. zh-cn pages take the mainland client's text, cut to the entries the global client has.
 - Psychube pages and the statuses page are written by `psychube.py` and `write_systems.py`; what each holds is in `pipeline/README.md`. On the statuses page the column of arcanists does not claim they apply the status.
 - A fact that neither the tables nor a second source states is left off the page: level costs, the values of Resonance Ideas, which arcanists show Reasoning instead of Resonance, that Spirit and Intellect each have the advantage over the other. `SOURCES.md` lists these with what was read.

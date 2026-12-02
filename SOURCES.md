@@ -23,6 +23,8 @@ What each source allows, how it is read, what was found in it, and where each ki
 | `uttu.merui.net` | five languages | JavaScript app | `Content-Signal: search=yes,ai-train=no,use=reference`; disallows ClaudeBot | archive site with mainland-only content |
 | `reverse1999.wikiru.jp` | ja | plain fetch | `robots.txt` allows all | volunteer wiki |
 | `github.com/UnderLotus/r1999-roster` | | GitHub | MIT | roster tool; its README names its data sources (the two data repositories above, Huiji, Fandom, wikiru, UTTU) |
+| `www.bilibili.com/video/<BV>` (`robots.txt` read 2026-12-01) | zh-CN | `robots.txt` disallows no `/video/` page for any crawler and has no `Content-Signal`; no licence. `pnpm scout read` takes a video's description, tags, pinned comment with its pictures and the creator's replies through the web API; videos without a YouTube upload were downloaded to read their subtitles and frames locally, and no copy is kept | | guides of named players for the community section |
+| `www.youtube.com/watch?v=<id>` (`robots.txt` read 2026-12-01) | zh-CN | `robots.txt` disallows `/api/`, `/get_video`, `/timedtext_video`, `/youtubei/` and other paths, but not `/watch`, and has no `Content-Signal`; no licence. A bounded list of named videos (the creator's uploads of the Bilibili guides) is read through the Gemini API without download | | the copy of a guide that the claims are read from |
 
 Not found yet: the NGA board for the game; a fan-content guideline of Bluepoch in English or Chinese (a Japanese one is linked from the global `/jp/` news, JavaScript-only).
 
@@ -61,3 +63,9 @@ Not found yet: the NGA board for the game; a fan-content guideline of Bluepoch i
 ## Build size
 
 - Short sidebar on profile pages (agent's default, 2026-11-24): a profile page shows its arcanist's Afflatus group whole and only the first link of every other group, as story pages do (`src/routeData.ts`). With the whole sidebar the 670 profile pages took the build to 946 MB, 54 MB under the 1 GB GitHub Pages serves.
+
+## The community section (2026-12-01)
+
+- Sources: the character evaluations (角色评测) in the Bilibili collection 合集·重返未来：1999 of 春风满马 (274 videos on 2026-12-01; 84 evaluations, one per arcanist), `records/community/sources.json`. Left out: previews (前瞻), rerun and pull advice (复刻, 抽取建议), the Euphoria round-ups of a version (狂想增幅解析), version and event guides, story analyses, and a second guide on an arcanist that already has one (the Euphoria evaluation of 37, 2026-09-24). Where the creator uploaded the same video to YouTube (19 of 84, from 2025-06; Kassandra's YouTube upload has another narration, so her guide is read from Bilibili), the claims are read from that copy (its burned-in subtitles and the text on screen, through the Gemini API); the others from the Bilibili video (local OCR of one frame per second, local speech recognition as a second reading, the frames themselves for every team or figure).
+- Version: the version number among the Bilibili tags (公测 for 1.0); where the tags name none, the version whose mainland period on Fandom's page of that version (`Version 1.1` to `Version 3.8`, `Version S01`, `Version S02`, read 2026-12-01) holds the publication time. Server: the mainland China server (`cn`), since the creator publishes on Bilibili under the mainland creator programme (tag 重返未来1999创作者激励计划 on most videos) and the game on screen is the mainland edition.
+

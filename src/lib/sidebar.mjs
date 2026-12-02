@@ -62,3 +62,19 @@ export function psychubeSidebar() {
 export function storySidebar() {
 	return ['main', 'events', 'characters', 'characters-2', 'anecdotes', 'other'].map((x) => ({ slug: `story/${x}` }));
 }
+
+// The Community guides group: the section index, then one collapsed group per Afflatus, its
+// guide index first, then its guide pages in the arcanist list's order, as
+// pipeline/build_community.py writes them to src/community-guides.json.
+export function communitySidebar() {
+	const byAfflatus = JSON.parse(readFileSync(new URL('../community-guides.json', import.meta.url), 'utf8'));
+	return [
+		{ slug: 'community' },
+		...AFFLATUS.filter(([name]) => byAfflatus[name]).map(([name, translations]) => ({
+			label: name,
+			translations,
+			collapsed: true,
+			items: [{ slug: `community/${name.toLowerCase()}` }, ...byAfflatus[name].map((s) => ({ slug: `community/${s}` }))],
+		})),
+	];
+}

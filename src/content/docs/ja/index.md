@@ -78,6 +78,17 @@ sources:
 - [エピソード](/ja/story/anecdotes/)
 - [その他のストーリー](/ja/story/other/)
 
+## コミュニティ攻略
+
+Bilibili・YouTube の投稿者によるキャラクター別の心相、共鳴、編成、カードの使い方の助言：[コミュニティ攻略](/ja/community/)。
+
+- [星本源キャラクター攻略](/ja/community/star/)
+- [岩本源キャラクター攻略](/ja/community/mineral/)
+- [獣本源キャラクター攻略](/ja/community/beast/)
+- [木本源キャラクター攻略](/ja/community/plant/)
+- [霊本源キャラクター攻略](/ja/community/spirit/)
+- [知本源キャラクター攻略](/ja/community/intellect/)
+
 ## 召喚
 
 ★6の基礎確率は 1.5%。60回連続で★6が出ないと確率が上がり、70回目までに★6が確定する。回数を次へ引き継ぐのは期間限定キャラ召喚のみで、限定召喚、コラボ召喚、多くのイベント召喚は終了時にリセットされる：[召喚と天井](/ja/systems/summoning/)。
