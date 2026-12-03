@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Loggerhead、版 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
+  - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣（Bilibili、春风满马、2025-01-17）"
+    url: https://www.bilibili.com/video/BV1mswnePEKB/
 ---
 
 ![ロガーヘッドの全身立ち絵](/art/characters/loggerhead.webp)
@@ -101,3 +103,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Loggerhead | 空脑袋 | 空腦袋 | ロガーヘッド | 로거헤드 |
+
+## 仕様の詳細
+
+- バージョン 2.5 では、[ロペラ](/ja/arcanists/lopera/)が付与する燃焼は1スタックごとにロガーヘッドに頭脳明晰を1スタックもたらす。[^1]
+- バージョン 2.5 では、[イゾルデ](/ja/arcanists/isolde/)の予熱を持つキャラが範囲攻撃を行うと、ロガーヘッドは頭脳明晰を一度に複数スタック獲得し、敵3体を攻撃すれば3スタックになる。[^1]
+- バージョン 2.5 では、[イゾルデ](/ja/arcanists/isolde/)の追加行動は自らスペルを発動する行動ではないが、ロガーヘッドに頭脳明晰をもたらし、[ロペラ](/ja/arcanists/lopera/)の追加行動ももたらすが、この2人以外のキャラの追加行動は敵に状態異常を付与しても頭脳明晰をもたらさない。[^1]
+- バージョン 2.5 では、[チューズデー](/ja/arcanists/tuesday/)と[ヴィロー](/ja/arcanists/willow/)のパッシブ効果が敵に追加で付与する中毒ではロガーヘッドは頭脳明晰を獲得せず、[ヴィロー](/ja/arcanists/willow/)がスペルを使って敵の中毒を魔の毒に変えた場合も獲得しない。[^1]
+- バージョン 2.5 では、[チューズデー](/ja/arcanists/tuesday/)の恐怖の喜びは3体の対象の間を跳ねてロガーヘッドに頭脳明晰を3スタックもたらし、狂想を解放した[サザビー](/ja/arcanists/sotheby/)はランク1のスペルを1枚使うごとに2～3スタック、[ロペラ](/ja/arcanists/lopera/)の燃焼バレットは行動回数を消費せずに毎ターン3スタック、敵3体を相手にした[イゾルデ](/ja/arcanists/isolde/)は単独で毎ターン3スタックをもたらす。[^1]
+
+[^1]: [【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣（Bilibili、春风满马、2025-01-17）](https://www.bilibili.com/video/BV1mswnePEKB/)

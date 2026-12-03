@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Moldir、版 86547"
     url: https://reverse1999.fandom.com/wiki/Moldir?oldid=86547
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
+  - title: "春风满马による「【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣」へのコメント（Bilibili、2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552
 ---
 
 ![モルダーの全身立ち絵](/art/characters/moldir.webp)
@@ -143,3 +147,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Moldir | 莫莉德尔 | 莫莉德爾 | モルダー | 몰디르 |
+
+## 仕様の詳細
+
+- バージョン 2.8 では、戦備はスタックごとに持続ターンを個別に数える。[^1]
+- バージョン 2.8 では、ターン開始時、洞察 1 がモルダーの戦備スタック数を判定して効果を付与してから、戦備の持続ターンが減る。[^1]
+- バージョン 2.8 では、モルダーの戦備がすでに50スタックのとき、新たに獲得した戦備は残りターン数の少ない戦備と入れ替わる。[^1]
+- バージョン 2.8 では、[レコレータ](/ja/arcanists/recoleta/)がMP 10でアルティメットを1回発動すると、モルダーは合計15スタックの戦備を得られ、その内訳はそのアルティメットによる10スタックと虚構の物語集のカードによる5スタックである。[^2]
+
+[^1]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [春风满马による「【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣」へのコメント（Bilibili、2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552)

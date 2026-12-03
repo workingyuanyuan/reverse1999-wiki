@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ms. NewBabel，修訂版 85029"
     url: https://reverse1999.fandom.com/wiki/Ms._NewBabel?oldid=85029
+  - title: "【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析（Bilibili，春風滿馬，2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/
+  - title: "春風滿馬在〈【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析〉下的留言（Bilibili，2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/#reply189538422992
+  - title: "春風滿馬在〈【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析〉下的留言（Bilibili，2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/#reply190417769648
 ---
 
 ![新巴別塔全身立繪](/art/characters/ms-newbabel.webp)
@@ -111,3 +117,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Ms. NewBabel | 新巴别塔 | 新巴別塔 | ニューバベル | 뉴바벨 |
+
+## 機制細節
+
+- 1.3 版中，舊觀念的兩部分傷害各自計算：現實創傷部分會受技能增傷、全傷害提升等增傷效果加成，本源創傷部分則只隨[新巴別塔](/zh-tw/arcanists/ms-newbabel/)的現實防禦變化，不受戰場環境與角色的其他因素影響。[^1]
+- 1.3 版中，術法威力只作用於獠牙夥伴反擊的現實創傷部分；反擊中的本源創傷部分與術法威力無關，只有提高[新巴別塔](/zh-tw/arcanists/ms-newbabel/)的現實防禦才會增加。[^2]
+- 1.3 版中，[新巴別塔](/zh-tw/arcanists/ms-newbabel/)受到分成多段造成傷害的攻擊時，經由洞悉 1・卓識遠見只賦予1層護主本能，因為這種多段攻擊實際上只算一段。[^3]
+
+[^1]: [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析（Bilibili，春風滿馬，2023-10-10）](https://www.bilibili.com/video/BV168411k738/)
+[^2]: [春風滿馬在〈【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析〉下的留言（Bilibili，2023-10-10）](https://www.bilibili.com/video/BV168411k738/#reply189538422992)
+[^3]: [春風滿馬在〈【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析〉下的留言（Bilibili，2023-10-10）](https://www.bilibili.com/video/BV168411k738/#reply190417769648)

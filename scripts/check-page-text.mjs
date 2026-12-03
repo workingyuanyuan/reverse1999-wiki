@@ -110,7 +110,8 @@ export function checkFootnotes(doc, id, fail, sources) {
 	for (const [noteId, li] of notes) {
 		for (const a of li.querySelectorAll('a[href]:not([data-footnote-backref])')) {
 			const href = a.getAttribute('href');
-			const docUrl = href.replace(/#.*$/, '').replace(/([?&])t=[^&]*&?/, '$1').replace(/[?&]$/, '');
+			// A creator's comment (#reply<rpid>) is a document of its own beside the video it sits under.
+			const docUrl = href.replace(/#(?!reply\d+$).*$/, '').replace(/([?&])t=[^&]*&?/, '$1').replace(/[?&]$/, '');
 			const other = noteOf.get(docUrl);
 			if (other && other !== noteId) fail(id, `footnotes ${other.replace(/^user-content-fn-/, '')} and ${noteId.replace(/^user-content-fn-/, '')} link the same source; cite one note: ${docUrl}`);
 			noteOf.set(docUrl, other ?? noteId);

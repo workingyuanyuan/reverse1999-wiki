@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Name Day, revision 87550"
     url: https://reverse1999.fandom.com/wiki/Name_Day?oldid=87550
+  - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)"
+    url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
 ---
 
 ![Name Day, full-length art](/art/characters/name-day.webp)
@@ -97,3 +99,11 @@ Mass buff. Grants Ultimate DMG +50% to all allies for 3 rounds. Grants \[Enname\
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Name Day | 命名日 | 命名日 | ネイムデー | 네임데이 |
+
+## Mechanics in detail
+
+- In version 2.7, the action that triggers Name Day's Insight 1 includes casts he makes passively: when [Recoleta](/arcanists/recoleta/)'s Flood of Fiction makes him cast his Ultimate, Insight 1 also triggers.[^1]
+- In version 2.7, Name Day's Insight 3 also counts [Hissabeth](/arcanists/hissabeth/)'s Hiss! and [Recoleta](/arcanists/recoleta/)'s Precast Incantation Flood of Fiction as Ultimates: when the ally in front of him casts either, he gains 1 Moxie.[^1]
+- In version 2.7, the recasts of [Noire](/arcanists/noire/)'s Ultimate count for Name Day's Insight 3: one casting of her Ultimate reliably gives him 2 Moxie, and with some chance 3.[^1]
+
+[^1]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)](https://www.bilibili.com/video/BV1dwdoYPEJ2/)

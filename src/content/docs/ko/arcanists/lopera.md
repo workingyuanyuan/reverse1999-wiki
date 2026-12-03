@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lopera, 판 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
+  - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)"
+    url: https://www.bilibili.com/video/BV1ER2TYGEP3/
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![로페라 전신 일러스트](/art/characters/lopera.webp)
@@ -113,3 +117,18 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Lopera | 洛佩拉 | 洛佩拉 | ロペラ | 로페라 |
+
+## 세부 메커니즘
+
+- 2.2 버전에서 도가니 화약고의 치명타율 +40%는 술진 효과이므로, 치명타율을 높이는 다른 어떤 효과와도 서로 덮어쓰지 않는다.[^1]
+- 2.2 버전에서 도가니 화약고의 초과 치명타율 전환은 [갈기 모래](/ko/arcanists/shamane/), [윈드송](/ko/arcanists/windsong/)의 같은 종류의 전환과 중첩되지만, [레굴루스](/ko/arcanists/regulus/), [이글](/ko/arcanists/eagle/)의 같은 종류의 전환과는 중첩되지 않는다.[^1]
+- 2.2 버전에서 도가니 화약고의 전환 계수를 올리는 탄환 유형은 공격하는 캐릭터 자신이 가진 탄환만 세며, 다른 아군의 탄환은 세지 않고, 탄환이 하나도 없는 캐릭터의 공격에는 전환이 일어나지 않는다.[^1]
+- 2.2 버전에서 불스 아이는 1회마다 연소 탄환을 1스택 소모하며, [37](/ko/arcanists/37/)의 효과에서도 추가 행동으로 취급된다.[^1]
+- 2.2 버전에서 불스 아이는 기본적으로 그 시점에 연소 스택이 가장 많은 적을 공격한다.[^1]
+- 2.2 버전에서 급소 타격은 불스 아이 시전 시점의 로페라 치명타 피해를 사용하므로, 그 전에 [빌라](/ko/arcanists/vila/), [머큐리아](/ko/arcanists/mercuria/), [로렐라이](/ko/arcanists/lorelei/) 등에게서 받은 치명타 피해 증가는 아군 전체가 받는 수치를 높이지만, [투스 페어리](/ko/arcanists/tooth-fairy/), [아르고스](/ko/arcanists/argus/) 등의 적 치명타 방어 감소는 계산에 들어가지 않고 로페라 본인에게 직접 주어진 치명타 피해 증가만 들어간다.[^1]
+- 2.2 버전에서 도가니 화약고 지속 중에는 로페라에게 연소 탄환이 1개뿐이어도 이중 카드가 모든 아군에게 탄환을 분배한다.[^1]
+- 2.2 버전에서 로페라가 쓰러지면 도가니 화약고는 사라진다.[^1]
+- 2.4 버전에서 [로페라](/ko/arcanists/lopera/)의 탄환은 즉흥 주문을 강화하지 못한다.[^2]
+
+[^1]: [【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)](https://www.bilibili.com/video/BV1ER2TYGEP3/)
+[^2]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

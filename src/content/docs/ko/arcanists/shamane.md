@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Shamane, 판 85056"
     url: https://reverse1999.fandom.com/wiki/Shamane?oldid=85056
+  - title: "【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-07)"
+    url: https://www.bilibili.com/video/BV1Wh4y1P7vH/
 ---
 
 ![갈기 모래 전신 일러스트](/art/characters/shamane.webp)
@@ -108,6 +110,14 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Shamane | 鬃毛沙砾 | 鬃毛沙礫 | シャーマィン | 갈기 모래 |
+
+## 세부 메커니즘
+
+- 1.3 버전에서 영혼의 매개체 하나만으로 고대의 지혜가 세는 속성 감소 3종을 목표에게 걸 수 있다.[^1]
+- 1.3 버전에서 [투스 페어리](/ko/arcanists/tooth-fairy/)의 유치 수집가가 거는 치명타 저항률 감소와 치명타 방어 감소는 고대의 지혜에서 속성 감소 2종으로 계산된다.[^1]
+- 1.3 버전에서 [투스 페어리](/ko/arcanists/tooth-fairy/)의 유치 수집가나 의식 혼란으로 낮춘 목표의 치명타 저항률은 인류의 의지가 치명타 피해로 전환하는 초과 치명타율에 포함된다.[^1]
+
+[^1]: [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-07)](https://www.bilibili.com/video/BV1Wh4y1P7vH/)
 
 ## 판본 차이
 

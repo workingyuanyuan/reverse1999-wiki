@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Moldir, 판 86547"
     url: https://reverse1999.fandom.com/wiki/Moldir?oldid=86547
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
+  - title: "春风满马가 「【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣」에 남긴 댓글(Bilibili, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552
 ---
 
 ![몰디르 전신 일러스트](/art/characters/moldir.webp)
@@ -143,3 +147,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Moldir | 莫莉德尔 | 莫莉德爾 | モルダー | 몰디르 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 전투 태세는 스택마다 지속 턴을 따로 계산한다.[^1]
+- 2.8 버전에서 턴 시작 시 통찰 1이 몰디르의 전투 태세 스택 수를 판정해 효과를 부여한 뒤에 전투 태세의 지속 턴이 줄어든다.[^1]
+- 2.8 버전에서 몰디르의 전투 태세가 이미 50스택일 때 새로 얻은 전투 태세는 남은 턴 수가 더 적은 전투 태세를 대체한다.[^1]
+- 2.8 버전에서 [레콜레타](/ko/arcanists/recoleta/)가 열정 10일 때 최종 술식을 1회 시전하면 몰디르는 전투 태세를 합계 15스택 얻을 수 있으며, 그 최종 술식으로 10스택, 허상의 이야기책 카드로 5스택이다.[^2]
+
+[^1]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [春风满马가 「【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣」에 남긴 댓글(Bilibili, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552)

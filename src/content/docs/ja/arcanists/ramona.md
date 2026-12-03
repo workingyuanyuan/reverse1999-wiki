@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Ramona、版 93271"
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-26）"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![ラモナの全身立ち絵](/art/characters/ramona.webp)
@@ -128,3 +130,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Ramona | 拉莫纳 | 拉莫納 | ラモナ | 라모나 |
+
+## 仕様の詳細
+
+- バージョン 3.5 では、魂の溶剤が1ターン存在するごとに得る発動時のダメージ25%アップは独立した乗算枠に入り、複数ターン分のアップは乗算ではなく互いに加算される。[^1]
+- バージョン 3.5 では、魂の溶剤の持続ターン数終了時に追加で与えるジェネシスダメージは、存在ターン数による発動時のダメージアップを受けない。塑造 0 では最大でも発動者の攻撃力×1050%の固定倍率である。[^1]
+
+[^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-26）](https://www.bilibili.com/video/BV13AXHBLEpW/)

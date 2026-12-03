@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Druvis III，修订版 84982"
     url: https://reverse1999.fandom.com/wiki/Druvis_III?oldid=84982
+  - title: "春风满马在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048
+  - title: "春风满马在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880
 ---
 
 ![槲寄生全身立绘](/art/characters/druvis-iii.webp)
@@ -121,3 +125,11 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Druvis III | 槲寄生 | 槲寄生 | ドルーヴィスⅢ | 드루비스 |
+
+## 机制细节
+
+- 1.1 版中，洞悉 3 给予的生生不息可以被驱散，且因洞悉 3 最多只触发 1 次，被驱散后在该场战斗中不会再恢复。[^1]
+- 1.1 版中，[槲寄生](/zh-cn/arcanists/druvis-iii/)的攻击附带石化时，先造成伤害，最后才使目标陷入石化。[^2]
+
+[^1]: [春风满马在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）](https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048)
+[^2]: [春风满马在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）](https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880)

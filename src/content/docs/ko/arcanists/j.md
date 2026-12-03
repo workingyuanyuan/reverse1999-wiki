@@ -18,6 +18,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), J, 판 94458"
     url: https://reverse1999.fandom.com/wiki/J?oldid=94458
+  - title: "【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)"
+    url: https://www.bilibili.com/video/BV14n4y1X7DE/
 ---
 
 ![J 전신 일러스트](/art/characters/j.webp)
@@ -126,6 +128,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | J | J | J | J | J |
+
+## 세부 메커니즘
+
+- 2.0 버전에서 적의 공격이 열처리의 보호막에 맞으면, 그 공격으로 보호막이 깨지더라도 [J](/ko/arcanists/j/)의 템퍼링 반격이 발동한다.[^1]
+- 2.0 버전에서 적의 광역 공격 1회가 여러 아군의 열처리 보호막에 동시에 맞으면, [J](/ko/arcanists/j/)는 맞은 아군 1명당 템퍼링을 1회씩 사용하며(2명이면 2회, 3명이면 3회, 4명이면 4회), 각 템퍼링은 추가 행동으로 간주된다.[^1]
+
+[^1]: [【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)](https://www.bilibili.com/video/BV14n4y1X7DE/)
 
 ## 판본 차이
 

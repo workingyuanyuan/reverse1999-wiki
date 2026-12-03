@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Charon, 판 84968"
     url: https://reverse1999.fandom.com/wiki/Charon?oldid=84968
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
 ---
 
 ![카론 전신 일러스트](/art/characters/charon.webp)
@@ -134,3 +136,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Charon | 卡戎 | 卡戎 | カローン | 카론 |
+
+## 세부 메커니즘
+
+- 3.0 버전에서 죽음의 공포가 주는 안정 고정 피해는 적의 남은 HP에 따라 정해진다. 10,000 미만이면 9,999, 10,000 초과 100,000 미만이면 99,999, 100,000 초과 1,000,000 미만이면 999,999이며, 고정 피해를 늘리거나 줄이는 효과는 이 값을 바꾸지 않는다.[^1]
+- 3.0 버전에서 갈기의 게시판 보스는 HP 바 한 줄이 100,000이므로 죽음의 공포의 20% 기준선은 20,000이다. 안정 고정 피해 중 그 HP 바의 남은 HP를 넘는 부분은 공유된 다음 HP 바로 이어진다.[^1]
+
+[^1]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)](https://www.bilibili.com/video/BV15AgcziEnV/)

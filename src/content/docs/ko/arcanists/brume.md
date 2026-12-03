@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Brume, 판 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![브룸 전신 일러스트](/art/characters/brume.webp)
@@ -160,3 +164,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Brume | 灰调蓝 | 灰調藍 | グレイッシュブルー | 브룸 |
+
+## 세부 메커니즘
+
+- 3.2 버전에서 적의 위장 해제가 최대 스택에 도달한 뒤 새로 부여한 스택은 남은 턴이 가장 적은 기존 스택을 대체한다.[^1]
+- 3.2 버전에서 결정체 압전, 보석 차징 중 소모한 열전 효과, 서지 증폭으로 풍경의 대가에 더해지는 추가 정신 피해는 그 200% 배율에 합산되고, 결정체 압전과 초과 소모한 열전 효과로 종점 결산에 더해지는 추가 정신 피해는 그 600% 배율에 합산된다.[^1]
+- 3.6 버전에서 턴 종료 시 [브룸](/ko/arcanists/brume/)의 선각이 전력 15를 전기장 폭주에 먼저 주입한 뒤에 보석 차징 음송이 풍경의 대가를 시전한다. 따라서 [이니그마](/ko/arcanists/enigma/)의 통찰 3으로 전력 상한이 50으로 오르고 그녀가 전력 50을 보유한 경우, 전기장 폭주 Lv.3 상태에서 이 공격들이 [이니그마](/ko/arcanists/enigma/)의 서지 증폭에서 받는 것은 전력 35에 해당하는 마법 위력, 즉 28%이며, 공격하는 동안 그녀의 전력은 조금밖에 늘지 않는다.[^2]
+
+[^1]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)](https://www.bilibili.com/video/BV18FyFBbEzr/)
+[^2]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

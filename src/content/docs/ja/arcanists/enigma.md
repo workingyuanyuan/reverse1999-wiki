@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Enigma、版 92535"
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-04-09）"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![エニグマの全身立ち絵](/art/characters/enigma.webp)
@@ -135,3 +137,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Enigma | 哑谜 | 啞謎 | エニグマ | 이니그마 |
+
+## 仕様の詳細
+
+- バージョン 3.6 では、味方が範囲攻撃を受けた時、バリアは一人ずつ順に判定され、その順は立ち位置に関係し、前に立つキャラほど先にバリアを消費することが多い。バリアが尽きると、後に判定されるキャラはHPでダメージを受ける。[^1]
+
+[^1]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-04-09）](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kakania, revision 85003"
     url: https://reverse1999.fandom.com/wiki/Kakania?oldid=85003
+  - title: "【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)"
+    url: https://www.bilibili.com/video/BV1RD421u7c3/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![Kakania, full-length art](/art/characters/kakania.webp)
@@ -102,3 +108,19 @@ When being healed, deals (Current \[Empathy\] x100%) Genesis DMG to all enemies.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Kakania | 卡卡尼亚 | 卡卡尼亞 | カカニア | 카카니아 |
+
+## Mechanics in detail
+
+- In version 1.9, if the target of Id, Ego, and Superego dies before the end of the round, the Static Genesis DMG based on the damage recorded on it is lost.[^1]
+- In version 1.9, the Genesis DMG of Insight 3 is triggered only by HP that an Insight or a card restores directly, such as the automatic healing from the Insights of [Tooth Fairy](/arcanists/tooth-fairy/), [Vila](/arcanists/vila/) and Kakania herself and most healers' healing cards.[^1]
+- In version 1.9, healing that comes through a buff does not trigger the Genesis DMG of Insight 3: the healing card of [Sotheby](/arcanists/sotheby/) restores HP indirectly through the Cure buff and does not trigger it.[^1]
+- In version 1.9, the DMG Heal and Leech Rate of [Druvis III](/arcanists/druvis-iii/)'s Circle of Life do not trigger the Genesis DMG of Insight 3 either.[^1]
+- In version 1.9, when the healing card of [Vila](/arcanists/vila/) or [Yenisei](/arcanists/yenisei/) heals Kakania in several hits, each hit triggers the Genesis DMG of Insight 3 on all enemies once.[^1]
+- In version 1.9, the Genesis DMG that Insight 3 deals when Kakania is healed is not an Extra Action.[^1]
+- In version 2.3, the damage recording that Id, Ego, and Superego starts lasts until the end of the enemy round, so it also records the damage the target takes when Poison and [Willow](/arcanists/willow/)'s Hag's Bane resolve.[^2]
+- In version 2.4, when [Fatutu](/arcanists/fatutu/) and Kakania are both on the field, Shared Shells, Shared Fate overrides the damage that Kakania's Insight 1 takes on for other allies, so the two do not take damage for allies at the same time.[^3]
+- In version 2.4, the healing from [Fatutu](/arcanists/fatutu/)'s Insight 1 when she retrieves Spirit Shell does not trigger the Genesis DMG of Kakania's Insight 3, although the description of Insight 3 says it is dealt when she is healed.[^3]
+
+[^1]: [【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)](https://www.bilibili.com/video/BV1RD421u7c3/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^3]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)

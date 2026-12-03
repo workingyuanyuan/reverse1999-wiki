@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Noire，修订版 85037"
     url: https://reverse1999.fandom.com/wiki/Noire?oldid=85037
+  - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春风满马，2025-02-06）"
+    url: https://www.bilibili.com/video/BV1nBNEetExA/
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
 
 ![菲林士多全身立绘](/art/characters/noire.webp)
@@ -117,3 +121,17 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Noire | 菲林士多 | 菲林士多 | ノワール | 누아르 |
+
+## 机制细节
+
+- 2.5 版中，戏剧性时刻的穿透率加成按燃烧的每一层与每一个中毒分别计算，精神创伤加成则按种数计算：塑造 0 时，目标带有 3 层燃烧与 2 个中毒，受到 650% 精神创伤，穿透率提升 15%。[^1]
+- 2.5 版中，聚光灯本身也算一种状态异常。[^1]
+- 2.5 版中，场上同一时间只有一个聚光灯。[^1]
+- 2.5 版中，聚光灯给予的状态完全随机抽取，不会先让僵硬、中毒、燃烧各出现一次再重复。[^1]
+- 2.5 版中，[菲林士多](/zh-cn/arcanists/noire/)在回合开始时经由洞悉 3 达到 5 点激情时，至终的仪式卡牌不会立刻进入手牌，因为手牌已满。[^1]
+- 2.5 版中，聚光灯只在转移到新目标时触发洞悉 3（激情与鬼才灵感），因此面对单一首领时，剪切视线无法为她增加激情。[^1]
+- 2.5 版中，戏剧性时刻的每一次重复释放都算作额外行动，第一次释放则不算。[^1]
+- 2.8 版中，[菲林士多](/zh-cn/arcanists/noire/)连续施放至终的仪式时，只会真正消耗一次激情，因此重复施放不会再为[莫莉德尔](/zh-cn/arcanists/moldir/)带来战备。[^2]
+
+[^1]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春风满马，2025-02-06）](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/)

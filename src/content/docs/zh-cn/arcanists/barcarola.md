@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Barcarola，修订版 84957"
     url: https://reverse1999.fandom.com/wiki/Barcarola?oldid=84957
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-12）"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![芭卡洛儿全身立绘](/art/characters/barcarola.webp)
@@ -98,3 +100,10 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Barcarola | 芭卡洛儿 | 芭卡洛兒 | バルカローラ | 바르카롤라 |
+
+## 机制细节
+
+- 2.4 版中，单独施放海风交响诗不会触发即兴咒语。[^1]
+- 2.4 版中，处于四重奏的角色即使攻击牌并非主动打出，例如[露西](/zh-cn/arcanists/lucy/)的追击或[纸信圈儿](/zh-cn/arcanists/flutterpage/)的白鸟的问候，也会为本回合的即兴咒语额外计入 1 点启示。[^1]
+
+[^1]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-12）](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

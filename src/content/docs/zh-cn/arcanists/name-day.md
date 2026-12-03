@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Name Day，修订版 87550"
     url: https://reverse1999.fandom.com/wiki/Name_Day?oldid=87550
+  - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili，春风满马，2025-04-12）"
+    url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
 ---
 
 ![命名日全身立绘](/art/characters/name-day.webp)
@@ -97,3 +99,11 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Name Day | 命名日 | 命名日 | ネイムデー | 네임데이 |
+
+## 机制细节
+
+- 2.7 版中，触发命名日洞悉 1 的行动也包括他被动的出牌：[虚构集](/zh-cn/arcanists/recoleta/)的虚构故事集让他释放至终的仪式时，同样会触发洞悉 1。[^1]
+- 2.7 版中，命名日的洞悉 3 也把[冷周六](/zh-cn/arcanists/hissabeth/)的嘶嘶！与[虚构集](/zh-cn/arcanists/recoleta/)的预备咒语虚构故事集算作至终的仪式：他前方的队友施放其中任一张时，他获得 1 点激情。[^1]
+- 2.7 版中，[菲林士多](/zh-cn/arcanists/noire/)至终的仪式的连发也算入命名日的洞悉 3：她施放一次至终的仪式，稳定让他获得 2 点激情，也有一定概率获得 3 点。[^1]
+
+[^1]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili，春风满马，2025-04-12）](https://www.bilibili.com/video/BV1dwdoYPEJ2/)

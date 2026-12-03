@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Buddy Fairchild, revision 84963"
     url: https://reverse1999.fandom.com/wiki/Buddy_Fairchild?oldid=84963
+  - title: "【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣 (Bilibili, 春风满马, 2025-05-20)"
+    url: https://www.bilibili.com/video/BV1X9JbzqE7P/
 ---
 
 ![Buddy Fairchild, full-length art](/art/characters/buddy-fairchild.webp)
@@ -95,3 +97,12 @@ Mass attack. Consume all stacks of \[Buddy Badge\] to deal 300% Reality DMG to a
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Buddy Fairchild | 嚼嚼松果 | 嚼嚼松果 | もぐナッツ | 버디 페어차일드 |
+
+## Mechanics in detail
+
+- In version 2.8, Buddy Badge is a Special status and cannot be dispelled.[^1]
+- In version 2.8, the incantations that can be played in a round are the ones received at the end of the previous round, so when Insight 3 gives [Buddy Fairchild](/arcanists/buddy-fairchild/) his last point of Moxie at the start of a round, he does not get his Ultimate in that round.[^1]
+- In version 2.8, Insight 1 also grants Buddy Badge stacks when [Hissabeth](/arcanists/hissabeth/) plays Hiss!, which counts as an Ultimate.[^1]
+- In version 2.8, Insight 1 also grants Buddy Badge stacks for Ultimates cast in Depths of Myth by the allied characters of 250M and 300M and by a 背后灵.[^1]
+
+[^1]: [【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣 (Bilibili, 春风满马, 2025-05-20)](https://www.bilibili.com/video/BV1X9JbzqE7P/)

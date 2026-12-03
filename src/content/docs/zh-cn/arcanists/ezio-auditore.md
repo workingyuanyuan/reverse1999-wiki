@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ezio Auditore，修订版 84988"
     url: https://reverse1999.fandom.com/wiki/Ezio_Auditore?oldid=84988
+  - title: "【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-08-07）"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/
 ---
 
 ![艾吉奥·奥迪托雷全身立绘](/art/characters/ezio-auditore.webp)
@@ -128,6 +130,15 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Ezio Auditore | 艾吉奥·奥迪托雷 | 埃齊歐·奧迪托雷 | エツィオ | 에지오 아디토레 |
+
+## 机制细节
+
+- S01 版中，[艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/)在洞悉3满级时的暴击技巧为1106，而敌人的暴击技巧大多约在200到300之间。[^1]
+- S01 版中，刺杀的最终造成伤害提升自成一个独立乘区，与迷思海及Roguelike 模式中的最终伤害加成分开计算，因此不会被那些加成稀释。[^1]
+- S01 版中，刺杀只按完整的100点计算暴击技巧差距：差距不足100时不提升伤害，差距101与差距199都同样只提升5%最终造成伤害。[^1]
+- S01 版中，一次反制击杀反击携带白袍焦点的目标，可使同步率提升10%：反击的刺杀和[艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/)两个咒语触发的刺杀一样提升5%，白袍焦点再额外提升5%。[^1]
+
+[^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-08-07）](https://www.bilibili.com/video/BV1qrtvzJEp8/)
 
 ## 版本差异
 

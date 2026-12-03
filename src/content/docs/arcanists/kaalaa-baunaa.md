@@ -22,6 +22,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kaalaa Baunaa, revision 85001"
     url: https://reverse1999.fandom.com/wiki/Kaalaa_Baunaa?oldid=85001
+  - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/
+  - title: "春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736
+  - title: "春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144
+  - title: "春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712
 ---
 
 ![Kaalaa Baunaa, full-length art](/art/characters/kaalaa-baunaa.webp)
@@ -143,3 +151,15 @@ After casting Ultimate, gains 1 effect based on the largest number of \[Planet\]
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Kaalaa Baunaa | 伽菈波那 | 伽菈波那 | カーラ・ボナー | 갈라보나 |
+
+## Mechanics in detail
+
+- In version 1.3, once her Planets are at the limit, each new Planet pushes out the one she gained earliest, and the Planet pushed out counts as removed.[^1]
+- In version 1.3, when her Ultimate removed one Full Moon, one Saturn and one Mars, Starbending Ⅲ gave the Full Moon's effect.[^2]
+- In version 1.3, the Mars Divination that her Ultimate gains by removing Mars applies to the Ultimate's own hit and stacks with Mars Divination she already has: at Portrait 0, removing three Mars with one Mars Divination already on her gave that hit 48% Leech Rate, and at Portrait 1, four Mars with one Mars Divination gave 60%.[^3]
+- In version 1.3, the Divination effects her Ultimate uses up do not reach the follow-up attack that Starbending Ⅲ casts after it; that follow-up gets only the standing bonuses of Planets.[^4]
+
+[^1]: [【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/)
+[^2]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736)
+[^3]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144)
+[^4]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712)

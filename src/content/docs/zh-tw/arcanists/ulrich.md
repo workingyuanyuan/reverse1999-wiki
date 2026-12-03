@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ulrich，修訂版 85071"
     url: https://reverse1999.fandom.com/wiki/Ulrich?oldid=85071
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-05-19）"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
 ---
 
 ![烏爾里希全身立繪](/art/characters/ulrich.webp)
@@ -119,6 +121,16 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Ulrich | 乌尔里希 | 烏爾里希 | ウルリッヒ | 울리히 |
+
+## 機制細節
+
+- 2.8 版中，超算分析在回合結束時的攻擊屬於儀式傷害，所有提升至終的儀式傷害的增益都對它生效，例如狂想[梅蘭妮](/zh-tw/arcanists/melania/)的既定計劃、[洛佩拉](/zh-tw/arcanists/lopera/)給的儀式子彈。[^1]
+- 2.8 版中，峰電位會得到頻率分析給予的儀式威力加成，但禮儀：儀式威力的層數對它無效。[^1]
+- 2.8 版中，金鑰不屬於任何增益類型，而是分析狀態內部的計數，本身不單獨顯示；點開分析的圖示才看得到其中有幾組。[^1]
+- 2.8 版中，烏爾里希進入某種分析狀態之前無法獲得該狀態的金鑰：要等他的狀態欄已有該分析的圖示，獲得的金鑰才會計入。[^1]
+- 2.8 版中，金鑰本身沒有持續時間，但會隨所屬分析狀態結束而消失，無法保留，下一次分析狀態開始後要重新累積。[^1]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-05-19）](https://www.bilibili.com/video/BV1yNE9zWEF4/)
 
 ## 版本差異
 

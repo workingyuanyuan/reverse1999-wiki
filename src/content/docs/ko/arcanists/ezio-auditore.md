@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ezio Auditore, 판 84988"
     url: https://reverse1999.fandom.com/wiki/Ezio_Auditore?oldid=84988
+  - title: "【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/
 ---
 
 ![에지오 아디토레 전신 일러스트](/art/characters/ezio-auditore.webp)
@@ -128,6 +130,15 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Ezio Auditore | 艾吉奥·奥迪托雷 | 埃齊歐·奧迪托雷 | エツィオ | 에지오 아디토레 |
+
+## 세부 메커니즘
+
+- S01 버전에서 [에지오 아디토레](/ko/arcanists/ezio-auditore/)의 치명타 기술은 통찰 3 최대 레벨에서 1106이며, 적의 치명타 기술은 대부분 200~300 정도다.[^1]
+- S01 버전에서 암살의 최종 피해 증가는 생각의 바다와 로그라이크 모드의 최종 피해 보너스와 별개인 독립된 곱연산 구간이므로, 그 보너스들에 의해 희석되지 않는다.[^1]
+- S01 버전에서 암살은 치명타 기술 차이를 100 단위로만 계산하여, 차이가 100 미만이면 증가가 없고 차이가 101이든 199이든 최종 피해 증가는 똑같이 5%다.[^1]
+- S01 버전에서 카운터 처치로 포착된 시선 상태의 적을 1회 반격하면 동기화율이 10% 오를 수 있다. 반격의 암살이 [에지오 아디토레](/ko/arcanists/ezio-auditore/)의 두 주문으로 발동한 암살과 마찬가지로 5%를 주고, 포착된 시선이 5%를 더 준다.[^1]
+
+[^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)](https://www.bilibili.com/video/BV1qrtvzJEp8/)
 
 ## 판본 차이
 

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Everecho, 판 102002"
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![에버에코 전신 일러스트](/art/characters/everecho.webp)
@@ -127,3 +129,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Everecho | 回声谣 | 回聲謠 | エバーエコー | 에버에코 |
+
+## 세부 메커니즘
+
+- 3.8 버전에서 [에버에코](/ko/arcanists/everecho/)의 교감 에너지 덱은 빛의 생명력 3장과 혼돈 교감 에너지Ⅱ 2장으로 이루어져 있어 모두 혼돈 교감 에너지를 주며, 이는 어느 영감의 마도구 주문이든 쓸 수 있다.[^1]
+- 3.8 버전에서 [에버에코](/ko/arcanists/everecho/)의 두 주문은 모두 교감 에너지를 소모하지 않는다.[^1]
+- 3.8 버전에서 [에버에코](/ko/arcanists/everecho/)는 지난날의 염원을 1회 시전할 때마다 조율 수치 5를, 내일의 희망을 1회 시전할 때마다 10을 얻는다.[^1]
+- 3.8 버전에서 마도구는 행동 대기열 마지막에야 작동하므로, 내일의 희망의 제어 해제는 그 턴에 제어를 받은 마도구가 아닌 아군에게 제때 닿지 않는다. 주문을 앞쪽에 놓는 [리아논](/ko/arcanists/rhiannon/)이 그 예다.[^1]
+
+[^1]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

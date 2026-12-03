@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Lorelei、版 85015"
     url: https://reverse1999.fandom.com/wiki/Lorelei?oldid=85015
+  - title: "【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣（Bilibili、春风满马、2024-06-01）"
+    url: https://www.bilibili.com/video/BV1Uw4m1i7Pf/
 ---
 
 ![ローレライの全身立ち絵](/art/characters/lorelei.webp)
@@ -108,3 +110,11 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Lorelei | 罗蕾莱 | 羅蕾萊 | ローレライ | 로렐라이 |
+
+## 仕様の詳細
+
+- バージョン 1.9 では、各キャラのアルティメットのカードもスペルに数えられ、洞察 1・気ままな頌歌はスペル枠のほかのスペルと同じくそれも数える。[^1]
+- バージョン 1.9 では、オーシャンコールのクリティカルダメージ上昇は味方にかかるため、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)と[イゾルデ](/ja/arcanists/isolde/)が敵のクリティカル防御力を下げるデバフを上書きせず、それらと重なって効く。[^1]
+- バージョン 1.9 では、流るる歌のボーナスはキャラ本来のスペルとアルティメットに加え、名士カードや造物で得た指定タイプのスペルも数える。[^1]
+
+[^1]: [【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣（Bilibili、春风满马、2024-06-01）](https://www.bilibili.com/video/BV1Uw4m1i7Pf/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Marcus, 판 85444"
     url: https://reverse1999.fandom.com/wiki/Marcus?oldid=85444
+  - title: "春风满马가 「【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2024-03-21)"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176
+  - title: "【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-03-21)"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/
 ---
 
 ![마커스 전신 일러스트](/art/characters/marcus.webp)
@@ -128,3 +132,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Marcus | 马库斯 | 馬庫斯 | マーカス | 마커스 |
+
+## 세부 메커니즘
+
+- 1.7 버전에서 주석은 먼저 보스(정보 패널에 왕관 표시가 있는 적)에게 붙고, 보스가 여럿이면 그중 무작위로 하나, 보스가 없으면 기본 공격력이 가장 높은 일반 적에게 붙는다.[^1]
+- 1.7 버전에서 주석은 상태 이상에 해당하므로, [밤의 모독자](/ko/psychubes/blasphemer-of-night/)가 대상에게 요구하는 2개 이상의 상태 이상 중 하나로 계산된다.[^2]
+- 1.7 버전에서 턴 시작 시 사전준비·마커스의 예비 주문-정독 수업은 페이지 열람의 단계 증가보다 먼저 생성되므로, 그 카드도 같은 턴에 단계가 증가할 수 있다.[^2]
+
+[^1]: [春风满马가 「【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2024-03-21)](https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176)
+[^2]: [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-03-21)](https://www.bilibili.com/video/BV1nF4m1F7pd/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Narcissus，修訂版 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
+  - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春風滿馬，2026-09-03）"
+    url: https://www.bilibili.com/video/BV1srtX6AE1b/
 ---
 
 ![納西瑟斯全身立繪](/art/characters/narcissus.webp)
@@ -132,3 +134,11 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Narcissus | 纳西索斯 | 納西瑟斯 | ナルキッソス | 나르키소스 |
+
+## 機制細節
+
+- 3.9 版中，先覺的暴擊率與暴擊創傷提升只作用於被視為至終的儀式的攻擊，例如[無名者](/zh-tw/arcanists/ms-stranger/)那張特殊牌、納西瑟斯在無酒精暢飲期間經由未解的神諭釋放的拳頭與掌蹼、狂想[葛天](/zh-tw/arcanists/getian/)至終的儀式後的追擊；狂想[百夫長](/zh-tw/arcanists/centurion/)、狂想[露西](/zh-tw/arcanists/lucy/)、狂想[未鏽鎧](/zh-tw/arcanists/a-knight/)受儀式威力加成的咒語則拿不到，因為它們仍屬於咒語的攻擊。[^1]
+- 3.9 版中，漣漪的免疫傷害除了一般的直接傷害，也適用於中毒、污染、流血等持續造成的本源創傷。[^1]
+- 3.9 版中，傷害達到漣漪值時漣漪給予的 30% 減傷是獨立的乘區，與洞悉 3 的受創減免+30% 分開計算，不相加。[^1]
+
+[^1]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春風滿馬，2026-09-03）](https://www.bilibili.com/video/BV1srtX6AE1b/)

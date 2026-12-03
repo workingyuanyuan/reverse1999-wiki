@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Shamane，修訂版 85056"
     url: https://reverse1999.fandom.com/wiki/Shamane?oldid=85056
+  - title: "【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣（Bilibili，春風滿馬，2023-09-07）"
+    url: https://www.bilibili.com/video/BV1Wh4y1P7vH/
 ---
 
 ![鬃毛沙礫全身立繪](/art/characters/shamane.webp)
@@ -108,6 +110,14 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Shamane | 鬃毛沙砾 | 鬃毛沙礫 | シャーマィン | 갈기 모래 |
+
+## 機制細節
+
+- 1.3 版中，通靈之媒單獨就能讓目標身上有三種屬性削弱，供古老的智慧計算。[^1]
+- 1.3 版中，[牙仙](/zh-tw/arcanists/tooth-fairy/)的乳牙收藏家降低的抗暴率與暴擊防禦，對古老的智慧算作兩種屬性削弱。[^1]
+- 1.3 版中，降低目標的抗暴率（如[牙仙](/zh-tw/arcanists/tooth-fairy/)的乳牙收藏家與明昧）會計入萬物之靈的旨意轉化為暴擊創傷的溢出暴擊率。[^1]
+
+[^1]: [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣（Bilibili，春風滿馬，2023-09-07）](https://www.bilibili.com/video/BV1Wh4y1P7vH/)
 
 ## 版本差異
 

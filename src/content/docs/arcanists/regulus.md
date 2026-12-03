@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Regulus, revision 101958"
     url: https://reverse1999.fandom.com/wiki/Regulus?oldid=101958
+  - title: "【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-07)"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![Regulus, full-length art](/art/characters/regulus.webp)
@@ -142,3 +146,11 @@ Moxie is replaced with Harmonization.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Regulus | 星锑 | 星銻 | レグルス | 레굴루스 |
+
+## Mechanics in detail
+
+- In version 1.2, Restless Heart converts Critical Rate above 100% into Critical DMG at exactly 1:1. In version 1.2, with 61.20% Critical Rate and 177.30% Critical DMG (Insight 2 included), the same attack dealt 2,147 without a critical hit, 3,650 with one, and 3,889 with one under Restless Heart.[^1]
+- In version 3.8, the Energy deck of [Regulus](/arcanists/regulus/) holds only one Star Energy II and one Carbonation Explosion, so neither can be played twice in the same round.[^2]
+
+[^1]: [【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-07)](https://www.bilibili.com/video/BV1Dp4y137pw/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Argus, 판 84951"
     url: https://reverse1999.fandom.com/wiki/Argus?oldid=84951
+  - title: "【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)"
+    url: https://www.bilibili.com/video/BV1Rw4m1k7eL/
 ---
 
 ![아르고스 전신 일러스트](/art/characters/argus.webp)
@@ -119,3 +121,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Argus | 阿尔古斯 | 阿爾古斯 | アルゴス | 아르고스 |
+
+## 세부 메커니즘
+
+- 2.1 버전에서 꿰뚫어보기가 걸린 대상에는 조준선과 비슷한 아이콘이 표시되고, 그 오른쪽에 숫자가 두 개 있다. 오른쪽 위는 꿰뚫어보기의 지속 턴수, 오른쪽 아래는 꿰뚫어보기의 스택 수다.[^1]
+- 2.1 버전에서 꿰뚫어보기를 1스택 올리는 무단계 공격은 일반적으로 각 캐릭터의 최종 술식과, [37](/ko/arcanists/37/)의 추가 산식, [이졸데](/ko/arcanists/isolde/)의 간주곡, [J](/ko/arcanists/j/)의 템퍼링 같은 추가 공격이다.[^1]
+
+[^1]: [【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)](https://www.bilibili.com/video/BV1Rw4m1k7eL/)

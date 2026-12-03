@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ms. NewBabel, revision 85029"
     url: https://reverse1999.fandom.com/wiki/Ms._NewBabel?oldid=85029
+  - title: "【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 春风满马, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/
+  - title: "春风满马's comment under 【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/#reply189538422992
+  - title: "春风满马's comment under 【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/#reply190417769648
 ---
 
 ![Ms. NewBabel, full-length art](/art/characters/ms-newbabel.webp)
@@ -111,3 +117,13 @@ Self counter. Enters \[Taunt\] and \[Fanged Partner\] statuses and gains Control
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Ms. NewBabel | 新巴别塔 | 新巴別塔 | ニューバベル | 뉴바벨 |
+
+## Mechanics in detail
+
+- In version 1.3, the two parts of Old Idea's damage scale differently: the Reality DMG part gains from DMG bonuses such as skill DMG bonuses and DMG Dealt increases, while the Genesis DMG part depends on [Ms. NewBabel](/arcanists/ms-newbabel/)'s Reality DEF alone and on no other factor of the battle environment or the character.[^1]
+- In version 1.3, Incantation Might raises only the Reality DMG part of the Riposte that Fanged Partner gives; its Genesis DMG part does not scale with Incantation Might and grows only when [Ms. NewBabel](/arcanists/ms-newbabel/)'s Reality DEF does.[^2]
+- In version 1.3, an attack on [Ms. NewBabel](/arcanists/ms-newbabel/) that deals its damage in several hits gives only 1 stack of Guarding Instinct through Insight 1 · Visionary, since such a multi-hit attack counts as a single hit.[^3]
+
+[^1]: [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 春风满马, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/)
+[^2]: [春风满马's comment under 【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/#reply189538422992)
+[^3]: [春风满马's comment under 【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/#reply190417769648)

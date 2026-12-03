@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Pickles, revision 85042"
     url: https://reverse1999.fandom.com/wiki/Pickles?oldid=85042
+  - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-07-06)"
+    url: https://www.bilibili.com/video/BV1jF411R7xq/
 ---
 
 ![Pickles, full-length art](/art/characters/pickles.webp)
@@ -110,3 +112,9 @@ If the adjacent ally in front is of the Mineral afflatus, after any ally takes a
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Pickles | 皮克勒斯 | 皮克勒斯 | ピクルス | 피클즈 |
+
+## Mechanics in detail
+
+- In version 1.1, Clarified Topic has no stack cap; its stacks keep building up.[^1]
+
+[^1]: [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-07-06)](https://www.bilibili.com/video/BV1jF411R7xq/)

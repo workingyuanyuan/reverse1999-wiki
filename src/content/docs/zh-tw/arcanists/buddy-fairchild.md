@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Buddy Fairchild，修訂版 84963"
     url: https://reverse1999.fandom.com/wiki/Buddy_Fairchild?oldid=84963
+  - title: "【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣（Bilibili，春風滿馬，2025-05-20）"
+    url: https://www.bilibili.com/video/BV1X9JbzqE7P/
 ---
 
 ![嚼嚼松果全身立繪](/art/characters/buddy-fairchild.webp)
@@ -95,3 +97,12 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Buddy Fairchild | 嚼嚼松果 | 嚼嚼松果 | もぐナッツ | 버디 페어차일드 |
+
+## 機制細節
+
+- 2.8 版中，友誼徽標是特殊狀態，不能驅散。[^1]
+- 2.8 版中，一回合能打出的咒語是上一回合結束時獲得的，因此即使[嚼嚼松果](/zh-tw/arcanists/buddy-fairchild/)在回合開始時由洞悉 3 獲得最後 1 點激情，該回合也不會獲得至終的儀式。[^1]
+- 2.8 版中，[冷週六](/zh-tw/arcanists/hissabeth/)打出視為儀式的嘶嘶！時，洞悉 1 同樣會給予友誼徽標層數。[^1]
+- 2.8 版中，迷思海 250M 與 300M 的友軍角色以及背後靈釋放至終的儀式時，洞悉 1 同樣會給予友誼徽標層數。[^1]
+
+[^1]: [【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣（Bilibili，春風滿馬，2025-05-20）](https://www.bilibili.com/video/BV1X9JbzqE7P/)

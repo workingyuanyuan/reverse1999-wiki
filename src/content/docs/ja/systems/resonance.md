@@ -25,6 +25,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI、十四行诗、版 26647（共鳴と変調の素材）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
+  - title: "春风满马による「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2023-12-22）"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-04-25）"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 ## 共鳴の仕組み
 
@@ -138,3 +142,11 @@ sources:
 | Overindulgence | 餍足 | 饜足 | 満足 | 포식 |
 | Quiescence | 沉静 | 沉靜 | 沈静 | 고요 |
 | Prudentiality | 节制 | 節制 | 節制 | 절제 |
+
+## 仕様の詳細
+
+- バージョン 1.5 では、[エズラ](/ja/arcanists/ezra/)の共鳴は察知として表示される。これは彼が人間であるためで、不具合ではない。[^1]
+- バージョン 1.8 では、共鳴の思念にスペル威力を持つものはない。[^2]
+
+[^1]: [春风满马による「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2023-12-22）](https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720)
+[^2]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-04-25）](https://www.bilibili.com/video/BV1qm411y73g/)

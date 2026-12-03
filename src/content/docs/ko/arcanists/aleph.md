@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Aleph, 판 84946"
     url: https://reverse1999.fandom.com/wiki/Aleph?oldid=84946
+  - title: "春风满马가 「【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣」에 남긴 댓글(Bilibili, 2025-03-20)"
+    url: https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168
 ---
 
 ![알레프 전신 일러스트](/art/characters/aleph.webp)
@@ -102,3 +104,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Aleph | 阿莱夫 | 阿萊夫 | エル・アレフ | 알레프 |
+
+## 세부 메커니즘
+
+- 2.6 버전에서 알레프가 전지전능한 사상을 사용한 다음 턴에도, 과잉 기억증의 설명에는 음송 시 행동 불가라고 되어 있고 화면에도 무효로 표시되지만 그의 주문은 평소처럼 사용할 수 있다.[^1]
+
+[^1]: [春风满马가 「【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣」에 남긴 댓글(Bilibili, 2025-03-20)](https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168)

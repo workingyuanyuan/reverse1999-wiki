@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、A Knight、版 84944"
     url: https://reverse1999.fandom.com/wiki/A_Knight?oldid=84944
+  - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili、春风满马、2023-06-12）"
+    url: https://www.bilibili.com/video/BV1Yh4y1R7aN/
 ---
 
 ![ナイトの全身立ち絵](/art/characters/a-knight.webp)
@@ -113,3 +115,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | A Knight | 未锈铠 | 未鏽鎧 | ナイト | A 나이트 |
+
+## 仕様の詳細
+
+- バージョン 1.0 では、敵のHPが20%減少するごとに、慈悲の与ダメージ10%アップはダメージボーナスに加算されて激昂の50%と同じ項に入り、慈悲Ⅲの貫通率10%は対象の防御力を10%少なく計算してから攻撃力から差し引かせ、アルティメット威力またはスペル威力は別の乗数になる。[^1]
+
+[^1]: [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili、春风满马、2023-06-12）](https://www.bilibili.com/video/BV1Yh4y1R7aN/)

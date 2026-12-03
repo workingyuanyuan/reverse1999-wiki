@@ -21,6 +21,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春風滿馬在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174582521664
+  - title: "【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境（Bilibili，春風滿馬，2023-07-11）"
+    url: https://www.bilibili.com/video/BV158411D7Qf/
+  - title: "春風滿馬在〈【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-17）"
+    url: https://www.bilibili.com/video/BV19N411q7LB/#reply182997817984
 ---
 
 ![夜色褻瀆者心相插圖](/art/psychubes/blasphemer-of-night.webp)
@@ -56,3 +62,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Blasphemer of Night | 夜色亵渎者 | 夜色褻瀆者 | 夜を冒涜する者 | 밤의 모독자 |
+
+## 機制細節
+
+- 1.1 版中，目標身上的石化不計入永無安寧要求的2個狀態異常。[^1]
+- 1.1 版中，[挖掘藝術](/zh-tw/arcanists/diggers/)施加的虛弱與[五色月](/zh-tw/arcanists/satsuki/)施加的僵硬同在一名敵人身上時，即滿足永無安寧要求的2個狀態異常，且該敵人處於控制期間兩者都不會被消耗，因此條件會一直成立。[^2]
+- 1.2 版中，永無安寧要求的2個狀態異常不必是不同種類：同一名神秘學家施加的2層中毒即符合條件。[^3]
+
+[^1]: [春風滿馬在〈【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境〉下的留言（Bilibili，2023-07-11）](https://www.bilibili.com/video/BV158411D7Qf/#reply174582521664)
+[^2]: [【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境（Bilibili，春風滿馬，2023-07-11）](https://www.bilibili.com/video/BV158411D7Qf/)
+[^3]: [春風滿馬在〈【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-17）](https://www.bilibili.com/video/BV19N411q7LB/#reply182997817984)

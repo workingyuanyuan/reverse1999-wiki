@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Cheng Heguang、版 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
+  - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-02-12）"
+    url: https://www.bilibili.com/video/BV1rvceznErn/
 ---
 
 ![程和光の全身立ち絵](/art/characters/cheng-heguang.webp)
@@ -121,3 +123,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Cheng Heguang | 程和光 | 程和光 | 程和光 | 정화광 |
+
+## 仕様の詳細
+
+- バージョン 3.4 では、歩月登雲がターン開始時にランダムな敵へ追加で放つ断金は、勠力同心の力場によるターンごとの断金発動回数の上限に数えられない。[^1]
+- バージョン 3.4 では、彼のアルティメットが付与する各状態はほとんどのバフと同じくターン開始時に残りターン数が減るため、塑造 0 で狂想の[梁月](/ja/arcanists/liang-yue/)によりそれらを永続させられても、途切れずにつなぐことはできない。それらが切れてアルティメットを再び発動する必要があるターンには、歩月登雲のスペル獲得上限-2 がそのターンの開始時にすでに終わっており、そのターンに出すカードに影響する。[^1]
+
+[^1]: [【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-02-12）](https://www.bilibili.com/video/BV1rvceznErn/)

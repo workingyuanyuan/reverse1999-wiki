@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), An-an Lee, 판 84949"
     url: https://reverse1999.fandom.com/wiki/An-an_Lee?oldid=84949
+  - title: "春风满马가 「【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-21)"
+    url: https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816
 ---
 
 ![안안 리 전신 일러스트](/art/characters/an-an-lee.webp)
@@ -135,6 +137,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | An-an Lee | 泥鯭的士 | 泥鯭的士 | リー・アンアン | 안안 리 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 통찰 3은 휴식 시간의 피해 감면과 퇴마 시간의 피해 보너스·방어 무시율을 10%에서 15%로 올리며 25%가 되지 않는데, 통찰 3의 설명 「피해 감면 15% 증가」는 15%가 더해지는 것처럼 읽힌다.[^1]
+
+[^1]: [春风满马가 「【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-21)](https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816)
 
 ## 판본 차이
 

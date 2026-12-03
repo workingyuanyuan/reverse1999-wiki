@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Tuesday、版 85069"
     url: https://reverse1999.fandom.com/wiki/Tuesday?oldid=85069
+  - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-08-08）"
+    url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili、春风满马、2024-10-31）"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
 ---
 
 ![チューズデーの全身立ち絵](/art/characters/tuesday.webp)
@@ -120,3 +124,14 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Tuesday | 蓝手帕 | 藍手帕 | チューズデー | 튜즈데이 |
+
+## 仕様の詳細
+
+- バージョン 2.1 では、洞察 1 の与えるジェネシスダメージ15%アップは独立したダメージ乗算枠であり、他の神秘学家によるダメージアップ効果とは加算されず、上書きもされない。[^1]
+- バージョン 2.1 では、ルームサービスによるMPの補充は味方ターン終了時、カードが配られる前に行われるため、補充でMPが5になったキャラはその配布でアルティメットのカードを受け取り、2ターン続けてアルティメットを発動できる。[^1]
+- バージョン 2.1 では、ルームサービスで補充されたMPはMPの獲得として扱われ、[測定可能な心](/ja/psychubes/the-carat-of-a-heart/)などの効果を発動できる。[^1]
+- バージョン 2.1 では、同じ共鳴レベルで比べると、亢奮は平穏より[チューズデー](/ja/arcanists/tuesday/)の攻撃力を少なくとも約10%多く上げる。[^1]
+- バージョン 2.3 では、震えるおくるみは[チューズデー](/ja/arcanists/tuesday/)自身を含む味方全員の行動で発動し、それによって付与される中毒は、発動のきっかけとなった行動をしたキャラの能力値で計算される。[^2]
+
+[^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-08-08）](https://www.bilibili.com/video/BV1BE421w7Z4/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili、春风满马、2024-10-31）](https://www.bilibili.com/video/BV1cGSEYHEYB/)

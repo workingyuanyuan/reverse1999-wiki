@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Druvis III, revision 84982"
     url: https://reverse1999.fandom.com/wiki/Druvis_III?oldid=84982
+  - title: "春风满马's comment under 【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048
+  - title: "春风满马's comment under 【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880
 ---
 
 ![Druvis III, full-length art](/art/characters/druvis-iii.webp)
@@ -121,3 +125,11 @@ When \[Firebud\] explodes, for every stack, all allies gain DMG Bonus +6% for 2 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Druvis III | 槲寄生 | 槲寄生 | ドルーヴィスⅢ | 드루비스 |
+
+## Mechanics in detail
+
+- In version 1.1, the Circle of Life that Insight 3 grants can be dispelled, and once dispelled it does not come back in that battle, since Insight 3 triggers only once.[^1]
+- In version 1.1, when an attack of [Druvis III](/arcanists/druvis-iii/) inflicts Petrify, its damage lands first and Petrify is applied last.[^2]
+
+[^1]: [春风满马's comment under 【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048)
+[^2]: [春风满马's comment under 【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880)

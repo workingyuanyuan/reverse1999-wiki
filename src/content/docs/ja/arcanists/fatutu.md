@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Fatutu、版 84990"
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili、春风满马、2024-12-26）"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![トゥトゥイの全身立ち絵](/art/characters/fatutu.webp)
@@ -110,3 +112,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Fatutu | 图图石子 | 圖圖石子 | トゥトゥイ | 파투투 |
+
+## 仕様の詳細
+
+- バージョン 2.4 では、シェルチェーンで分担するダメージは攻撃を受けたキャラの防御で計算され、4 等分されて味方 1 人ずつに割り振られる。そのため塑造 0 では、単体攻撃の対象が受けるのはその 25% で、4 人全員に当たる攻撃ではそれぞれが全量を受ける。[^1]
+
+[^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili、春风满马、2024-12-26）](https://www.bilibili.com/video/BV1PhCqY8EwV/)

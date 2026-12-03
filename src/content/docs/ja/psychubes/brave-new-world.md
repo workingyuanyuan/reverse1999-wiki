@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春风满马による「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」へのコメント（Bilibili、2023-08-07）"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
 
 ![美しい新世界の心相イラスト](/art/psychubes/brave-new-world.webp)
@@ -56,3 +58,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Brave New World | 美丽新世界 | 美麗新世界 | 美しい新世界 | 멋진 신세계 |
+
+## 仕様の詳細
+
+- バージョン 1.2 では、[美しい新世界](/ja/psychubes/brave-new-world/)の威力アップはターン終了で消えず、アルティメット後の次の通常スペルを次のターンに発動しても適用される。[^1]
+
+[^1]: [春风满马による「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」へのコメント（Bilibili、2023-08-07）](https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816)

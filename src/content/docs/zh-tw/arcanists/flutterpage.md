@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Flutterpage，修訂版 84991"
     url: https://reverse1999.fandom.com/wiki/Flutterpage?oldid=84991
+  - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）"
+    url: https://www.bilibili.com/video/BV1gkUUYJEuY/
+  - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放（Bilibili，春風滿馬，2025-08-28）"
+    url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
 ---
 
 ![紙信圈兒全身立繪](/art/characters/flutterpage.webp)
@@ -151,3 +155,15 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Flutterpage | 纸信圈儿 | 紙信圈兒 | パタパタペーパー | 플러터 페이지 |
+
+## 機制細節
+
+- 2.3 版中，紙信圈兒的風速力場為己方攻擊附加的現實創傷不算額外行動，與觸發它的攻擊合算一次行動，但另算一段傷害，因此對每段傷害只承受 1 點的敵人（如星銻船長關卡中的擴音機、幽靈新娘關卡中的玩偶新郎），一張攻擊咒語可造成 2 點傷害，[37](/zh-tw/arcanists/37/)同時在場時對玩偶新郎可造成 3 點。[^1]
+- 2.3 版中，紙信圈兒的風速力場附加的現實創傷只按紙信圈兒自身的面板與增益計算，觸發它的隊友身上的增益不生效；紙信圈兒身上的層數型增益（如數維的感知、明辨）會使它提升，且不消耗層數。[^1]
+- 2.3 版中，打出特殊咒語（如[維拉](/zh-tw/arcanists/vila/)的鼓舞之歌、[數羊羔](/zh-tw/arcanists/barbara/)的跳綿羊）或在 Roguelike 玩法中使用藥水，也算「我會飛」所說的己方角色行動，會使紙信圈兒獲得風速。[^1]
+- 2.3 版中，紙信圈兒在洞悉 3 時的靈光上限為 8 點。[^1]
+- 2.3 版中，長不大的夢想在回合結束時釋放的白鳥的問候會使紙信圈兒獲得 1 層風速。[^1]
+- S01 版中，[卡珊卓](/zh-tw/arcanists/kassandra/)的阿提密斯之路力場提供的暴擊率與暴擊創傷，會計入告別大地依角色自身暴擊率與暴擊創傷計算的造成傷害與本源創傷提升。[^2]
+
+[^1]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^2]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放（Bilibili，春風滿馬，2025-08-28）](https://www.bilibili.com/video/BV1JoeXzXEJ5/)

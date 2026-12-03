@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Eternity, 판 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
+  - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
+    url: https://www.bilibili.com/video/BV1EG411o74j/
 ---
 
 ![이터니티 전신 일러스트](/art/characters/eternity.webp)
@@ -130,6 +132,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Eternity | 温妮弗雷德 | 溫妮弗雷德 | エターニティ | 이터니티 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 통찰 3은 장생의 피 1스택당 주는 피해 증가와 피해 회복 증가를 통찰 1의 3%에 5%를 더하는 것이 아니라 각각 5%로 바꾼다.[^1]
+
+[^1]: [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)](https://www.bilibili.com/video/BV1EG411o74j/)
 
 ## 판본 차이
 

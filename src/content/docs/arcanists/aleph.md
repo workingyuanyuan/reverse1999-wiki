@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Aleph, revision 84946"
     url: https://reverse1999.fandom.com/wiki/Aleph?oldid=84946
+  - title: "春风满马's comment under 【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-03-20)"
+    url: https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168
 ---
 
 ![Aleph, full-length art](/art/characters/aleph.webp)
@@ -112,3 +114,9 @@ Whenever an ally in the \[Clarification\] status actively casts and attacks with
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Aleph | 阿莱夫 | 阿萊夫 | エル・アレフ | 알레프 |
+
+## Mechanics in detail
+
+- In version 2.6, in the round after Aleph casts Reflections of Omniscience, his incantations can be played as usual, although the text of Hyperthymesia says he cannot act while channeling and the interface shows those incantations as invalid.[^1]
+
+[^1]: [春风满马's comment under 【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-03-20)](https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ms. NewBabel, 판 85029"
     url: https://reverse1999.fandom.com/wiki/Ms._NewBabel?oldid=85029
+  - title: "【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 春风满马, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/
+  - title: "春风满马가 「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」에 남긴 댓글(Bilibili, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/#reply189538422992
+  - title: "春风满马가 「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」에 남긴 댓글(Bilibili, 2023-10-10)"
+    url: https://www.bilibili.com/video/BV168411k738/#reply190417769648
 ---
 
 ![뉴바벨 전신 일러스트](/art/characters/ms-newbabel.webp)
@@ -147,3 +153,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Ms. NewBabel | 新巴别塔 | 新巴別塔 | ニューバベル | 뉴바벨 |
+
+## 세부 메커니즘
+
+- 1.3 버전에서 오랜 관념의 두 부분 피해는 따로 계산된다. 현실 피해 부분은 스킬 피해 증가, 주는 피해 증가 같은 피해 증가 효과를 받지만, 고정 피해 부분은 [뉴바벨](/ko/arcanists/ms-newbabel/)의 현실 방어로만 정해지고 전투 환경이나 캐릭터의 다른 요소에 영향을 받지 않는다.[^1]
+- 1.3 버전에서 마법 위력은 팽 파트너 반격의 현실 피해 부분에만 적용된다. 반격의 고정 피해 부분은 마법 위력과 무관하며, [뉴바벨](/ko/arcanists/ms-newbabel/)의 현실 방어를 올려야만 늘어난다.[^2]
+- 1.3 버전에서 [뉴바벨](/ko/arcanists/ms-newbabel/)이 피해를 여러 번에 나눠 주는 공격을 받아도 통찰 1 · 뛰어난 안목과 견해로 보호 본능을 1스택만 부여한다. 이런 다단 공격은 실제로는 한 번의 타격으로 취급된다.[^3]
+
+[^1]: [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析 (Bilibili, 春风满马, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/)
+[^2]: [春风满马가 「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」에 남긴 댓글(Bilibili, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/#reply189538422992)
+[^3]: [春风满马가 「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」에 남긴 댓글(Bilibili, 2023-10-10)](https://www.bilibili.com/video/BV168411k738/#reply190417769648)

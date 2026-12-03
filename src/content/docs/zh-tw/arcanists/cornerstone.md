@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Cornerstone，修訂版 101523"
     url: https://reverse1999.fandom.com/wiki/Cornerstone?oldid=101523
+  - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春風滿馬，2026-07-02）"
+    url: https://www.bilibili.com/video/BV1C6Tr6rEvt/
 ---
 
 ![奠基石全身立繪](/art/characters/cornerstone.webp)
@@ -144,3 +146,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Cornerstone | 奠基石 | 奠基石 | コーナーストーン | 코너스톤 |
+
+## 機制細節
+
+- 3.8 版中，其餘友方的反擊若是咒語，試錯記錄為這次反擊附加的現實創傷也會套用奠基石的反擊創傷加成與術法威力；若是至終的儀式，則套用奠基石的反擊創傷加成與儀式威力。[^1]
+
+[^1]: [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春風滿馬，2026-07-02）](https://www.bilibili.com/video/BV1C6Tr6rEvt/)

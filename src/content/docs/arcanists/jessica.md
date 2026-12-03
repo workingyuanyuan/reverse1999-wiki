@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Jessica, revision 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![Jessica, full-length art](/art/characters/jessica.webp)
@@ -123,3 +125,9 @@ Attacking an enemy in the \[Petrify\] status does not remove the \[Petrify\] sta
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Jessica | 洁西卡 | 潔西卡 | ジェシカ | 제시카 |
+
+## Mechanics in detail
+
+- In version 1.2, with Insight 3, Gaze From the Forest puts 2 Poison stacks on an enemy that had no Poison: the Insight 3 Poison applies as well as the Ultimate's own.[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/)

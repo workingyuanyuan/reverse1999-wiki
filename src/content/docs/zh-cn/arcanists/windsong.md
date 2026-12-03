@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Windsong，修订版 85077"
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-04-25）"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 
 ![北方哨歌全身立绘](/art/characters/windsong.webp)
@@ -115,3 +117,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Windsong | 北方哨歌 | 北方哨歌 | スヴィスティ | 윈드송 |
+
+## 机制细节
+
+- 1.8 版中，己方几乎任何对敌方造成伤害或为己方回复生命的行动，触发暴击时都会让她获得尺度，每次行动 1 层。[^1]
+- 1.8 版中，[37](/zh-cn/arcanists/37/)或[爱兹拉](/zh-cn/arcanists/ezra/)造成的可暴击本源创伤每命中一次，会让她获得 2 层尺度，而融合主义的说明是咒语每次暴击获得 1 层。[^1]
+- 1.8 版中，[红弩箭](/zh-cn/arcanists/lilya/)与[曲娘](/zh-cn/arcanists/jiu-niangzi/)的追击、[新巴别塔](/zh-cn/arcanists/ms-newbabel/)的反击都不算咒语，却同样会让她获得尺度，而融合主义的说明只计咒语。[^1]
+- 1.8 版中，更漫长的漫长释放故此证明没有次数上限，在本轮敌人全数倒下时停止，即使还有下一轮敌人也不再继续；此时手上剩下的预备咒语故此证明会消失，不是预备咒语的故此证明则留在手中。[^1]
+
+[^1]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-04-25）](https://www.bilibili.com/video/BV1qm411y73g/)

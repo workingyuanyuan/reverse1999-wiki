@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Pickles，修订版 85042"
     url: https://reverse1999.fandom.com/wiki/Pickles?oldid=85042
+  - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-07-06）"
+    url: https://www.bilibili.com/video/BV1jF411R7xq/
 ---
 
 ![皮克勒斯全身立绘](/art/characters/pickles.webp)
@@ -110,3 +112,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Pickles | 皮克勒斯 | 皮克勒斯 | ピクルス | 피클즈 |
+
+## 机制细节
+
+- 1.1 版中，命题的澄清没有层数上限，可以一直累积。[^1]
+
+[^1]: [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-07-06）](https://www.bilibili.com/video/BV1jF411R7xq/)

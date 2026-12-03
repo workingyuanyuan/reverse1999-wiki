@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Charon, revision 84968"
     url: https://reverse1999.fandom.com/wiki/Charon?oldid=84968
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
 ---
 
 ![Charon, full-length art](/art/characters/charon.webp)
@@ -134,3 +136,10 @@ Gains Moxie +2. For every other Spirit or Intellect ally present, gains an extra
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Charon | 卡戎 | 卡戎 | カローン | 카론 |
+
+## Mechanics in detail
+
+- In version 3.0, the Static Genesis DMG of Fear of Death depends on the enemy's remaining HP: 9,999 when it is below 10,000, 99,999 when it is above 10,000 and below 100,000, and 999,999 when it is above 100,000 and below 1,000,000; effects that raise or lower Genesis DMG do not change it.[^1]
+- In version 3.0, each HP bar of a Mane's Bulletin boss holds 100,000 HP, so the 20% line of Fear of Death lies at 20,000 HP; the part of the Static Genesis DMG beyond what is left of the bar carries on into the boss's further shared HP bars.[^1]
+
+[^1]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)](https://www.bilibili.com/video/BV15AgcziEnV/)

@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Liang Yue，修订版 85011"
     url: https://reverse1999.fandom.com/wiki/Liang_Yue?oldid=85011
+  - title: "【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣（Bilibili，春风满马，2025-01-16）"
+    url: https://www.bilibili.com/video/BV1HAwVeKEAG/
 ---
 
 ![梁月全身立绘](/art/characters/liang-yue.webp)
@@ -213,3 +215,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Liang Yue | 梁月 | 梁月 | 梁月 | 양월 |
+
+## 机制细节
+
+- 2.5 版中，【强梁既出】期间从咒语区最左侧 3 张打出的咒语，其回合数 +1 只作用于以回合计时的状态，以层数计的状态不受影响。[^1]
+- 2.5 版中，【强梁既出】期间从咒语区最左侧 3 张打出的至终的仪式，其赋予的回合制状态同样 +1 回合；出牌时触发洞悉所赋予的状态则不会延长。[^1]
+- 2.5 版中，梁月施放至终的仪式的那一回合，【强梁既出】的区域加成尚未生效，该回合之后打出的咒语都拿不到加成；只有搭配[天使娜娜](/zh-cn/arcanists/anjo-nala/)、让至终的仪式在队伍出牌前就施放，区域加成才会涵盖那一回合。[^1]
+- 2.5 版中，【除厄·壹】【除厄·贰】【除厄·叁】是三个彼此独立的状态增益，同一名角色可以同时持有而互不取代；该角色触发时，身上的每一种除厄都会各自结算，梁月便为每一种各施放一次【驱祟在外】。[^1]
+
+[^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣（Bilibili，春风满马，2025-01-16）](https://www.bilibili.com/video/BV1HAwVeKEAG/)

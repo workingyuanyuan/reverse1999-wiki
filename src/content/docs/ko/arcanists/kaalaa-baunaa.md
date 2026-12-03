@@ -22,6 +22,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kaalaa Baunaa, 판 85001"
     url: https://reverse1999.fandom.com/wiki/Kaalaa_Baunaa?oldid=85001
+  - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/
+  - title: "春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736
+  - title: "春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144
+  - title: "春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712
 ---
 
 ![갈라보나 전신 일러스트](/art/characters/kaalaa-baunaa.webp)
@@ -143,3 +151,15 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Kaalaa Baunaa | 伽菈波那 | 伽菈波那 | カーラ・ボナー | 갈라보나 |
+
+## 세부 메커니즘
+
+- 1.3 버전에서 행성이 최대치에 도달한 상태에서는 새 행성을 얻을 때마다 가장 먼저 얻은 행성이 밀려나며, 밀려난 행성은 제거된 것으로 취급된다.[^1]
+- 1.3 버전에서 최종 술식으로 만월, 토성, 화성을 하나씩 제거했을 때 별자리 이동학Ⅲ은 만월의 효과를 주었다.[^2]
+- 1.3 버전에서 최종 술식이 화성을 제거해 얻는 화성 점술은 그 최종 술식 자신의 공격에 적용되고 이미 지닌 화성 점술과 중첩되어, 형상 0에서 화성 점술 1스택을 지닌 채 화성 3개를 제거하면 그 공격의 흡혈률은 48%, 형상 1에서 화성 4개와 화성 점술 1스택이면 60%였다.[^3]
+- 1.3 버전에서 최종 술식이 소모한 점술 효과는 그 뒤 별자리 이동학Ⅲ이 발동하는 추격에는 적용되지 않으며, 그 추격은 행성의 상시 효과만 받는다.[^4]
+
+[^1]: [【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/)
+[^2]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736)
+[^3]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144)
+[^4]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712)

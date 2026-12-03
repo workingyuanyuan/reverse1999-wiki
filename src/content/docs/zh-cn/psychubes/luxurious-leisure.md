@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配（Bilibili，春风满马，2023-06-20）"
+    url: https://www.bilibili.com/video/BV11N411r7SH/
 ---
 
 ![大娱乐至上心相插图](/art/psychubes/luxurious-leisure.webp)
@@ -56,3 +58,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Luxurious Leisure | 大娱乐至上 | 大娛樂至上 | 娯楽至上 | 오락 지상주의 |
+
+## 机制细节
+
+- 1.1 版中，[大娱乐至上](/zh-cn/psychubes/luxurious-leisure/)在记忆者释放单体至终的仪式后叠加的造成伤害提升，与仪式威力属于不同乘区。[^1]
+
+[^1]: [【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配（Bilibili，春风满马，2023-06-20）](https://www.bilibili.com/video/BV11N411r7SH/)

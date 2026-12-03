@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ezio Auditore, revision 84988"
     url: https://reverse1999.fandom.com/wiki/Ezio_Auditore?oldid=84988
+  - title: "【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/
 ---
 
 ![Ezio Auditore, full-length art](/art/characters/ezio-auditore.webp)
@@ -128,6 +130,15 @@ When any ally triggers \[Assassination\], gain 1 stack of \[Apprentice Assassin\
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Ezio Auditore | 艾吉奥·奥迪托雷 | 埃齊歐·奧迪托雷 | エツィオ | 에지오 아디토레 |
+
+## Mechanics in detail
+
+- In version S01, [Ezio Auditore](/arcanists/ezio-auditore/) has 1,106 Critical Technique at Insight 3 and max level, while most enemies have around 200 to 300 Critical Technique.[^1]
+- In version S01, the Final DMG Dealt bonus of Assassination is a multiplier of its own, separate from the final DMG bonuses of Depths of Myth and the roguelike mode, so those bonuses do not dilute it.[^1]
+- In version S01, Assassination counts the Critical Technique gap only in full steps of 100: a gap below 100 adds nothing, and a gap of 101 and a gap of 199 both give the same 5% Final DMG Dealt.[^1]
+- In version S01, one Counter Kill riposte against an enemy with Eyes Caught can raise Synchronization by 10%: the riposte's Assassination gives 5%, like an Assassination triggered by either of [Ezio Auditore](/arcanists/ezio-auditore/)'s two incantations, and Eyes Caught adds another 5%.[^1]
+
+[^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)](https://www.bilibili.com/video/BV1qrtvzJEp8/)
 
 ## Edition differences
 

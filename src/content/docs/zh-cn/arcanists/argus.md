@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Argus，修订版 84951"
     url: https://reverse1999.fandom.com/wiki/Argus?oldid=84951
+  - title: "【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣（Bilibili，春风满马，2024-08-29）"
+    url: https://www.bilibili.com/video/BV1Rw4m1k7eL/
 ---
 
 ![阿尔古斯全身立绘](/art/characters/argus.webp)
@@ -119,3 +121,10 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Argus | 阿尔古斯 | 阿爾古斯 | アルゴス | 아르고스 |
+
+## 机制细节
+
+- 2.1 版中，带有勘破的目标身上会出现一个近似准星的图示，右侧有两个数字：右上方是勘破的持续回合数，右下方是勘破已叠加的层数。[^1]
+- 2.1 版中，能使勘破提高1层的无阶次攻击，一般是指各角色的至终的仪式，以及[37](/zh-cn/arcanists/37/)的补充算式、[伊索尔德](/zh-cn/arcanists/isolde/)的间奏曲、[J](/zh-cn/arcanists/j/)的高温回火这类额外攻击。[^1]
+
+[^1]: [【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣（Bilibili，春风满马，2024-08-29）](https://www.bilibili.com/video/BV1Rw4m1k7eL/)

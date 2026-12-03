@@ -20,6 +20,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
 ---
 
 ![세 번째 신뢰 의지 일러스트](/art/psychubes/the-third-commitment.webp)
@@ -54,3 +60,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | The Third Commitment | 第三次信任 | 第三次信任 | 三度目の信頼 | 세 번째 신뢰 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 광상 [에즈라](/ko/arcanists/ezra/)에게 [세 번째 신뢰](/ko/psychubes/the-third-commitment/)를 장착하면, 그가 팀의 가장 왼쪽 자리에 서 있을 때만 전기장 폭주가 그가 설치한 술진으로 간주된다.[^1]
+- 3.0 버전에서 팀에 전력 캐릭터가 여럿 있으면 필드의 전기장 폭주는 기본적으로 가장 앞에 선 전력 캐릭터가 설치한 것으로 간주된다. 따라서 [세 번째 신뢰](/ko/psychubes/the-third-commitment/) 장착 전력 캐릭터는 다른 전력 캐릭터보다 앞에 서야 술진의 추가 효과가 적용된다.[^2]
+- 3.2 버전에서 [브룸](/ko/arcanists/brume/)에게 [세 번째 신뢰](/ko/psychubes/the-third-commitment/) 장착 시 팀에 다른 전력 캐릭터가 있으면, 필드의 전기장 폭주는 [브룸](/ko/arcanists/brume/)의 위치가 그들보다 앞일 때만 [브룸](/ko/arcanists/brume/)에 의해 설치된 술진으로 간주된다.[^3]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)](https://www.bilibili.com/video/BV1yNE9zWEF4/)
+[^2]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)](https://www.bilibili.com/video/BV15AgcziEnV/)
+[^3]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)](https://www.bilibili.com/video/BV18FyFBbEzr/)

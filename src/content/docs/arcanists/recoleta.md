@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Recoleta, revision 92845"
     url: https://reverse1999.fandom.com/wiki/Recoleta?oldid=92845
+  - title: "【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)"
+    url: https://www.bilibili.com/video/BV1Ab9cYHEC6/
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
 
 ![Recoleta, full-length art](/art/characters/recoleta.webp)
@@ -123,6 +127,18 @@ New Effect: Ultimates cast via \[Flood of Fiction\] grant double the number of \
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Recoleta | 虚构集 | 虛構集 | レコレータ | 레콜레타 |
+
+## Mechanics in detail
+
+- In version 2.6, when several allies are tied for the highest Moxie, Flood of Fiction picks one of them at random.[^1]
+- In version 2.6, an Ultimate cast through Flood of Fiction gives priority to a boss when it chooses its main target.[^1]
+- In version 2.6, without Euphoria, Flood of Fiction can pick [Recoleta](/arcanists/recoleta/) herself as the ally with the highest Moxie; the text of her Euphoria Epiphany 1, level 1 changes the target to the ally with the highest Moxie other than her.[^1]
+- In version 2.6, when Flood of Fiction picks an ally who cannot act because of a Control status or a Channel effect, that ally casts no Ultimate.[^1]
+- In version 2.6, when Maze of Visceral Realism spends at least 5 extra Moxie, the doubling applies to all Ultimate Might on the attack: besides the bonus from the extra Moxie, it covers Ultimate Might from teammates' buffs and other sources.[^1]
+- In version 2.8, the Moxie that [Recoleta](/arcanists/recoleta/)'s Ultimate hands out to other allies goes first to allies in earlier team positions.[^2]
+
+[^1]: [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)](https://www.bilibili.com/video/BV1Ab9cYHEC6/)
+[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
 
 ## Edition differences
 

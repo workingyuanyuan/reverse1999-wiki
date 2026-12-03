@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kiperina, 판 85007"
     url: https://reverse1999.fandom.com/wiki/Kiperina?oldid=85007
+  - title: "【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)"
+    url: https://www.bilibili.com/video/BV1BLLYzLEML/
 ---
 
 ![키페리나 전신 일러스트](/art/characters/kiperina.webp)
@@ -108,3 +110,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Kiperina | 库珀花环 | 庫珀花環 | カイパリーナ | 키페리나 |
+
+## 세부 메커니즘
+
+- 2.7 버전에서 오로라 관이 1스택 이상일 때 모든 아군에게 부여되는 피해 보너스 10%는 속성 증가로 분류되며, 같은 이름의 버프에 의해 덮어씌워진다.[^1]
+- 2.7 버전에서 오로라 관이 8스택 이상일 때 각 일반 주문에 부여되는 계시 1포인트는 턴 시작 시 무작위 계시 배분이 끝난 뒤에 더해지므로, 일반 주문 1장의 계시가 상한인 5포인트를 넘을 수 있다.[^1]
+
+[^1]: [【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)](https://www.bilibili.com/video/BV1BLLYzLEML/)

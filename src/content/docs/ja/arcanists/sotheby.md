@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Sotheby、版 85059"
     url: https://reverse1999.fandom.com/wiki/Sotheby?oldid=85059
+  - title: "【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板（Bilibili、春风满马、2023-05-31）"
+    url: https://www.bilibili.com/video/BV1to4y1K77P/
 ---
 
 ![サザビーの全身立ち絵](/art/characters/sotheby.webp)
@@ -110,3 +112,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Sotheby | 苏芙比 | 蘇芙比 | サザビー | 소더비 |
+
+## 仕様の詳細
+
+- バージョン 1.0 では、[サザビー](/ja/arcanists/sotheby/)の中毒によるジェネシスダメージは彼女の攻撃力だけで増え、与えるダメージを上げる効果は一切乗らない。味方による与ダメージアップのバフも、本源の相性が有利なときの追加ダメージも含まれる。[^1]
+- バージョン 1.0 では、[サザビー](/ja/arcanists/sotheby/)の三倍使用量！による中毒は1回ごとに別の状態異常として数えられ、1つの状態のスタックにはまとまらない。そのため彼女の中毒を2回受けた敵は状態異常を2個持ち、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)の状態異常2個以上という条件を満たす。[^1]
+
+[^1]: [【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板（Bilibili、春风满马、2023-05-31）](https://www.bilibili.com/video/BV1to4y1K77P/)

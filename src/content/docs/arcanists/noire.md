@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Noire, revision 85037"
     url: https://reverse1999.fandom.com/wiki/Noire?oldid=85037
+  - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
+    url: https://www.bilibili.com/video/BV1nBNEetExA/
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
 
 ![Noire, full-length art](/art/characters/noire.webp)
@@ -117,3 +121,17 @@ When recast 3 or more times in a single round, deals an additional (original bas
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Noire | 菲林士多 | 菲林士多 | ノワール | 누아르 |
+
+## Mechanics in detail
+
+- In version 2.5, the Penetration Rate bonus of Climactic Moment counts every stack of Burn and every separate Poison, while the Mental DMG bonus counts kinds: at Portrait 0, a target with 3 stacks of Burn and 2 Poisons takes 650% Mental DMG at +15% Penetration Rate.[^1]
+- In version 2.5, Spotlight itself counts as a Neg Status.[^1]
+- In version 2.5, only one Spotlight is on the field at any one time.[^1]
+- In version 2.5, the status that Spotlight gives is drawn wholly at random: it does not give each of Rigidity, Poison and Burn once before repeating one.[^1]
+- In version 2.5, when [Noire](/arcanists/noire/) reaches 5 Moxie through Insight 3 at the start of a round, her Ultimate card is not dealt into the hand at once, because the hand is already full.[^1]
+- In version 2.5, Spotlight triggers Insight 3 (Moxie and Genius Idea) only when it moves to a new target, so against a lone boss Experimental Montage gains her no Moxie.[^1]
+- In version 2.5, each recast of Climactic Moment counts as an Extra Action, while the first cast does not.[^1]
+- In version 2.8, when [Noire](/arcanists/noire/) casts her Ultimate several times in a row, Moxie is truly consumed only once, so the repeated casts bring [Moldir](/arcanists/moldir/) no further Readiness.[^2]
+
+[^1]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)

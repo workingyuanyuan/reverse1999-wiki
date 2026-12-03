@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Sotheby, revision 85059"
     url: https://reverse1999.fandom.com/wiki/Sotheby?oldid=85059
+  - title: "【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板 (Bilibili, 春风满马, 2023-05-31)"
+    url: https://www.bilibili.com/video/BV1to4y1K77P/
 ---
 
 ![Sotheby, full-length art](/art/characters/sotheby.webp)
@@ -110,3 +112,10 @@ Mass attack. Deals 350% Reality DMG to all enemies and all active \[Poison\] and
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Sotheby | 苏芙比 | 蘇芙比 | サザビー | 소더비 |
+
+## Mechanics in detail
+
+- In version 1.0, the Genesis DMG of [Sotheby](/arcanists/sotheby/)'s Poison grows with her ATK only and gains from no damage increase, including allies' buffs that raise damage dealt and the extra damage from Afflatus advantage.[^1]
+- In version 1.0, each Poison from [Sotheby](/arcanists/sotheby/)'s Triple the Dose! counts as a separate Neg Status instead of adding a stack to one, so an enemy that has taken her Poison twice carries two Neg Statuses and meets the at-least-2-Neg-Statuses condition of [Blasphemer of Night](/psychubes/blasphemer-of-night/).[^1]
+
+[^1]: [【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板 (Bilibili, 春风满马, 2023-05-31)](https://www.bilibili.com/video/BV1to4y1K77P/)

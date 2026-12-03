@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Enigma, 판 92535"
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![이니그마 전신 일러스트](/art/characters/enigma.webp)
@@ -123,3 +125,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Enigma | 哑谜 | 啞謎 | エニグマ | 이니그마 |
+
+## 세부 메커니즘
+
+- 3.6 버전에서 아군이 광역 공격을 받을 때 바스티온은 캐릭터마다 차례로 판정되며, 그 순서는 위치와 관련이 있어 앞쪽에 선 캐릭터가 먼저 바스티온을 소모하는 경우가 많다. 바스티온이 다 떨어지면 뒤 순서의 캐릭터는 HP로 피해를 받는다.[^1]
+
+[^1]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

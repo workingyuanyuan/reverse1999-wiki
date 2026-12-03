@@ -18,6 +18,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), J, revision 94458"
     url: https://reverse1999.fandom.com/wiki/J?oldid=94458
+  - title: "【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)"
+    url: https://www.bilibili.com/video/BV14n4y1X7DE/
 ---
 
 ![J, full-length art](/art/characters/j.webp)
@@ -126,6 +128,13 @@ At 30 stacks of \[Burn\] or above, grants Riposte DMG Bonus +1% per stack of \[B
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | J | J | J | J | J |
+
+## Mechanics in detail
+
+- In version 2.0, an enemy attack that hits a Shield from Heat Treating sets off [J](/arcanists/j/)'s Tempering riposte even when the attack breaks that Shield.[^1]
+- In version 2.0, when one enemy mass attack hits the Heat Treating Shields of several allies, [J](/arcanists/j/) ripostes with Tempering once per ally hit (twice for 2, three times for 3, four times for 4), and each Tempering counts as an Extra Action.[^1]
+
+[^1]: [【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)](https://www.bilibili.com/video/BV14n4y1X7DE/)
 
 ## Edition differences
 

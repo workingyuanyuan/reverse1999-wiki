@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Brimley, revision 84962"
     url: https://reverse1999.fandom.com/wiki/Brimley?oldid=84962
+  - title: "【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造 (Bilibili, 春风满马, 2024-11-22)"
+    url: https://www.bilibili.com/video/BV16GBvYKEv4/
 ---
 
 ![Brimley, full-length art](/art/characters/brimley.webp)
@@ -98,3 +100,13 @@ Mass DMG. Deals 300% Mental DMG to all enemies; after attacking, inflict Reality
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Brimley | 宽檐帽 | 寬簷帽 | つば広ハット | 슬라우치 햇 |
+
+## Mechanics in detail
+
+- In version 2.3, Horsemanship has no stack limit and no duration, its stacks stay when Riding Double ends, and casting Keep Up the Pace! sets off the Riding Double holder's extra action at 3 or more stacks, while the skill's description says the stacks must equal 3.[^1]
+- In version 2.3, if the Riding Double holder is under a Control status when Keep Up the Pace! sets off its extra action, the extra action does not take place and Horsemanship is not spent.[^1]
+- In version 2.3, the incantation that the Riding Double holder casts through Keep Up the Pace! counts as an extra action for every effect tied to extra actions, and like every extra action it gains no Moxie.[^1]
+- In version 2.3, the actions that Insight 3 counts for its Moxie carry over between rounds: when the Riding Double holder acts fewer than 3 times in a round, those actions count toward the next round, and when it acts 3 to 5 times, [Brimley](/arcanists/brimley/) regains Moxie as usual and the surplus actions carry over to the next round.[^1]
+- In version 2.3, the incantation that the Riding Double holder casts after Giddy Up, Mate! also counts as an extra action.[^1]
+
+[^1]: [【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造 (Bilibili, 春风满马, 2024-11-22)](https://www.bilibili.com/video/BV16GBvYKEv4/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Enigma, revision 92535"
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![Enigma, full-length art](/art/characters/enigma.webp)
@@ -123,3 +125,9 @@ At the start of the round, if this unit is holding a \[Bastion\], grants DMG Tak
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Enigma | 哑谜 | 啞謎 | エニグマ | 이니그마 |
+
+## Mechanics in detail
+
+- In version 3.6, when the team takes a mass attack, Bastion is drawn on by the allies one after another, in an order that depends on where they stand, and allies standing further forward tend to draw on it first; once it runs out, the allies still to come take the damage to their HP.[^1]
+
+[^1]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

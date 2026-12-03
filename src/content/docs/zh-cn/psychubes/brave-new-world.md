@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春风满马在〈【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-07）"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
 
 ![美丽新世界心相插图](/art/psychubes/brave-new-world.webp)
@@ -56,3 +58,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Brave New World | 美丽新世界 | 美麗新世界 | 美しい新世界 | 멋진 신세계 |
+
+## 机制细节
+
+- 1.2 版中，[美丽新世界](/zh-cn/psychubes/brave-new-world/)的术法威力加成不会在回合结束时失效：至终的仪式后的下一个普通咒语即使到下一回合才释放，仍会获得加成。[^1]
+
+[^1]: [春风满马在〈【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-07）](https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816)

@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
   - title: "Mainland official site: version 4.1, updated 2026-11-05"
     url: https://re.bluepoch.com/
+  - title: "【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)"
+    url: https://www.bilibili.com/video/BV117JC6EEAr/
 ---
 
 ![Drake, full-length art](/art/characters/drake.webp)
@@ -52,3 +54,11 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Drake | 德雷克 | 德雷克 (not yet official) | not yet official | not yet official |
+
+## Mechanics in detail
+
+- In version 4.0, since only one 蝰蛇之火 can exist at a time, the Lingering Glow from the Burn it adds falls as the number of enemies grows, while the number of enemies reduces neither the 100 Lingering Glow of Insight 3 for breaking 灵感耐受度, which goes straight into the counter, nor the 4 per Burn converted at the start of a round under 叛逆之行.[^1]
+- In version 4.0, the 真实意志 that 所向唯真 grants takes its value from [Drake](/arcanists/drake/)'s own stats at the moment he casts the card; it does not update in real time or periodically as his stats change, and casting the card again only adds to its duration without updating the value.[^1]
+- In version 4.0, [Drake](/arcanists/drake/)'s own cards count as a Lingering Glow arcanist's active actions for his Insight 1 passive: casting his Ultimate gives him 35 进度值 (20 from the Ultimate, 15 from the passive), and each incantation he casts outside 叛逆之心 gives him 2 Moxie in total.[^1]
+
+[^1]: [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)](https://www.bilibili.com/video/BV117JC6EEAr/)

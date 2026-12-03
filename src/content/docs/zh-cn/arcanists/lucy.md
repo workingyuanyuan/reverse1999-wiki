@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lucy，修订版 90493"
     url: https://reverse1999.fandom.com/wiki/Lucy?oldid=90493
+  - title: "【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-05-16）"
+    url: https://www.bilibili.com/video/BV1vx4y1p7FD/
 ---
 
 ![露西全身立绘](/art/characters/lucy.webp)
@@ -120,3 +122,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Lucy | 露西 | 露西 | ルーシー | 루시 |
+
+## 机制细节
+
+- 1.9 版中，队友超出上限的激情或灵光不会触发洞悉 1，露西自己超出上限的激情也一样，这部分不给电能。[^1]
+- 1.9 版中，洞悉 3 不只在我方角色出手击杀敌方时触发：敌方受我方被动伤害（如[气球派对](/zh-cn/arcanists/balloon-party/)的反伤、中毒、燃烧、反震）而退场，或依自身机制退场，同样会触发。[^1]
+- 1.9 版中，露西每次行动先获得激情、后消耗电能，这点激情经洞悉 1 给她 2 层电能，因此质量加速与电荷制导在 8 层电能时打出即可得到消耗电能的效果。[^1]
+- 1.9 版中，露西每回合最多获得 1 个技术革命，下回合开始时也只能升华 1 次；即使一回合内获得 40、60 甚至 80 层电能，也只得到 1 个技术革命。[^1]
+
+[^1]: [【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-05-16）](https://www.bilibili.com/video/BV1vx4y1p7FD/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Kiperina、版 85007"
     url: https://reverse1999.fandom.com/wiki/Kiperina?oldid=85007
+  - title: "【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣（Bilibili、春风满马、2025-04-24）"
+    url: https://www.bilibili.com/video/BV1BLLYzLEML/
 ---
 
 ![カイパリーナの全身立ち絵](/art/characters/kiperina.webp)
@@ -108,3 +110,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Kiperina | 库珀花环 | 庫珀花環 | カイパリーナ | 키페리나 |
+
+## 仕様の詳細
+
+- バージョン 2.7 では、極光環が1スタック以上のときに味方全員へ付与されるダメージボーナス10%はステータス上昇に分類され、同名のバフによって上書きされる。[^1]
+- バージョン 2.7 では、極光環が8スタック以上のときに各通常スペルへ付与される啓示1点は、ターン開始時のランダムな啓示配分が済んだ後に加わるため、1枚の通常スペルの啓示が上限の5点を超えることがある。[^1]
+
+[^1]: [【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣（Bilibili、春风满马、2025-04-24）](https://www.bilibili.com/video/BV1BLLYzLEML/)

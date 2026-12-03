@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ramona, 판 93271"
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![라모나 전신 일러스트](/art/characters/ramona.webp)
@@ -128,3 +130,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Ramona | 拉莫纳 | 拉莫納 | ラモナ | 라모나 |
+
+## 세부 메커니즘
+
+- 3.5 버전에서 영혼 클리너가 1턴 존재할 때마다 얻는 결산 피해 25% 증가는 독립된 곱연산 구간에 들어가며, 여러 턴의 증가는 곱해지지 않고 서로 합산된다.[^1]
+- 3.5 버전에서 영혼 클리너가 지속 시간 종료 시 주는 추가 고정 피해는 존재한 턴 수에 따른 결산 피해 증가를 받지 않는다. 형상 0에서는 최대 사용자 공격×1050%의 고정 배율이다.[^1]
+
+[^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)](https://www.bilibili.com/video/BV13AXHBLEpW/)

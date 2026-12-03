@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Avgust，修訂版 84952"
     url: https://reverse1999.fandom.com/wiki/Avgust?oldid=84952
+  - title: "春風滿馬在〈【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测〉下的留言（Bilibili，2024-04-12）"
+    url: https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248
 ---
 
 ![阿夫西維全身立繪](/art/characters/avgust.webp)
@@ -98,3 +100,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Avgust | 阿夫西维 | 阿夫西維 | アヴグスト | 아브구스트 |
+
+## 機制細節
+
+- 1.8 版中，阿夫西維洞悉 1 給予前方友方的造成傷害提升，不會因他退場而消失。[^1]
+
+[^1]: [春風滿馬在〈【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测〉下的留言（Bilibili，2024-04-12）](https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248)

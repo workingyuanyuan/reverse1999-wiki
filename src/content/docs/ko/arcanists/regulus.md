@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Regulus, 판 101958"
     url: https://reverse1999.fandom.com/wiki/Regulus?oldid=101958
+  - title: "【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-07)"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![레굴루스 전신 일러스트](/art/characters/regulus.webp)
@@ -152,3 +156,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Regulus | 星锑 | 星銻 | レグルス | 레굴루스 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 설레는 마음은 100%를 넘는 치명타율을 정확히 1:1 비율로 치명타 피해로 전환한다. 1.2 버전에서 치명타율 61.20%, 치명타 피해 177.30%(통찰 2 포함)일 때 같은 공격의 피해는 치명타가 없으면 2,147, 치명타면 3,650, 설레는 마음 상태에서 치명타면 3,889였다.[^1]
+- 3.8 버전에서 [레굴루스](/ko/arcanists/regulus/)의 교감 에너지 덱에는 천체 교감 에너지Ⅱ와 탄산 방출이 1장씩만 있으므로, 둘 다 같은 턴에 2장을 낼 수 없다.[^2]
+
+[^1]: [【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-07)](https://www.bilibili.com/video/BV1Dp4y137pw/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

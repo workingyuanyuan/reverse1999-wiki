@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ezra, revision 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
+  - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/
 ---
 
 ![Ezra, full-length art](/art/characters/ezra.webp)
@@ -146,6 +148,15 @@ At the start of the round, if \[Bloodtithe\] is at 15 or higher, consume 1 point
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Ezra | 爱兹拉 | 愛茲拉 | エズラ | 에즈라 |
+
+## Mechanics in detail
+
+- In version 1.5, stacks of Vulnerability and of Discernment add up, but more stacks do not raise the effect: Vulnerability stays at DMG Taken Reduction -25% and Discernment at Critical DMG +40%, and only the number of stacks grows.[^1]
+- In version 1.5, [Ezra](/arcanists/ezra/) holds at most 5 Eureka; Eureka gained beyond 5 is lost.[^1]
+- In version 1.5, the extra Genesis DMG of Protection to the Body is not follow-up damage, so it does not interact with [37](/arcanists/37/)'s Eureka mechanic.[^1]
+- In version 1.5, the Shield granted by Stimulus to the Mind is not reduced by Healing Taken Down effects, and its Shields do not stack.[^1]
+
+[^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
 
 ## Edition differences
 

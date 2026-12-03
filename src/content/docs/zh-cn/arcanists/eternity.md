@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Eternity，修订版 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
+  - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春风满马，2023-09-02）"
+    url: https://www.bilibili.com/video/BV1EG411o74j/
 ---
 
 ![温妮弗雷德全身立绘](/art/characters/eternity.webp)
@@ -126,6 +128,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Eternity | 温妮弗雷德 | 溫妮弗雷德 | エターニティ | 이터니티 |
+
+## 机制细节
+
+- 1.2 版中，洞悉 3 把洞悉 1 每层长生之血的造成伤害与受创回复各 3% 改为各 5%，而不是在 3% 之上再加 5%。[^1]
+
+[^1]: [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春风满马，2023-09-02）](https://www.bilibili.com/video/BV1EG411o74j/)
 
 ## 版本差异
 

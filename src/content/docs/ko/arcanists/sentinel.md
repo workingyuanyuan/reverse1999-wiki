@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Sentinel, 판 91285"
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![센티널 전신 일러스트](/art/characters/sentinel.webp)
@@ -116,3 +118,15 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Sentinel | 玛丽安娜 | 瑪麗安娜 | センティネル | 센티널 |
+
+## 세부 메커니즘
+
+- 3.0 버전에서 공포의 탄환의 스택 수에는 상한이 없다.[^1]
+- 3.0 버전에서 공포의 탄환이 더하는 피해는 금색 숫자로 표시되어 보유자 자신의 피해와 구분된다.[^1]
+- 3.0 버전에서 공포의 탄환이 더하는 피해는 [플러터 페이지](/ko/arcanists/flutterpage/)가 더하는 피해와 마찬가지로 추가 피해이며, 둘은 같은 공격에서 중첩된다.[^1]
+- 3.0 버전에서 받는 피해가 1로 고정된 적에게는, 공포의 탄환을 보유한 캐릭터의 공격 한 번이 HP를 1 더 깎는다.[^1]
+- 3.0 버전에서 광역 공격으로 공포의 탄환이 발동하면, 그 공격을 받은 모든 대상에게 추가 피해가 들어간다.[^1]
+- 3.0 버전에서 공포의 탄환의 피해 수치는 발동시킨 캐릭터의 능력치(버프 포함)로 계산되며, 보유자가 공격 시 얻는 버프도 모두 적용된다.[^1]
+- 3.0 버전에서 [J](/ko/arcanists/j/)의 반격은 한 번마다 그가 보유한 공포의 탄환을 발동시킨다.[^1]
+
+[^1]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)

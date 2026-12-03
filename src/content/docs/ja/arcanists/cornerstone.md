@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Cornerstone、版 101523"
     url: https://reverse1999.fandom.com/wiki/Cornerstone?oldid=101523
+  - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili、春风满马、2026-07-02）"
+    url: https://www.bilibili.com/video/BV1C6Tr6rEvt/
 ---
 
 ![コーナーストーンの全身立ち絵](/art/characters/cornerstone.webp)
@@ -144,3 +146,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Cornerstone | 奠基石 | 奠基石 | コーナーストーン | 코너스톤 |
+
+## 仕様の詳細
+
+- バージョン 3.8 では、ほかの味方の反撃がスペルである場合、試行記録がその反撃に追加するリアルダメージにもコーナーストーンの反撃ダメージボーナスとスペル威力が適用され、アルティメットである場合はコーナーストーンの反撃ダメージボーナスとアルティメット威力が適用される。[^1]
+
+[^1]: [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili、春风满马、2026-07-02）](https://www.bilibili.com/video/BV1C6Tr6rEvt/)

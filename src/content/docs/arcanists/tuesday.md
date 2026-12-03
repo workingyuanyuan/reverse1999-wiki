@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Tuesday, revision 85069"
     url: https://reverse1999.fandom.com/wiki/Tuesday?oldid=85069
+  - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)"
+    url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
 ---
 
 ![Tuesday, full-length art](/art/characters/tuesday.webp)
@@ -120,3 +124,14 @@ Tuesday now gains Moxie +1 after casting **Please, Come On In**.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Tuesday | 蓝手帕 | 藍手帕 | チューズデー | 튜즈데이 |
+
+## Mechanics in detail
+
+- In version 2.1, the Genesis DMG Dealt +15% from Insight 1 is a separate damage multiplier: it is neither added to nor overwritten by DMG increases from other arcanists.[^1]
+- In version 2.1, Room Service refills Moxie at the end of the allied round, before the next cards are dealt: if the refill brings an arcanist to 5 Moxie, that arcanist is dealt an Ultimate card at once and can cast Ultimates in two consecutive rounds.[^1]
+- In version 2.1, Moxie refilled by Room Service counts as Moxie gained, so it can trigger effects such as [The Carat of a Heart](/psychubes/the-carat-of-a-heart/).[^1]
+- In version 2.1, at the same Resonance level, the Hyper pattern gives [Tuesday](/arcanists/tuesday/) at least about 10% more ATK than Placidity.[^1]
+- In version 2.3, Fear's Cradle triggers on the actions of every ally, [Tuesday](/arcanists/tuesday/) included, and the Poison it inflicts is calculated from the stats of the arcanist whose action triggered it.[^2]
+
+[^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)](https://www.bilibili.com/video/BV1BE421w7Z4/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)

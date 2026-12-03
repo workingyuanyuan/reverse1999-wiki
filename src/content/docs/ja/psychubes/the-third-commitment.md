@@ -20,6 +20,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2025-05-19）"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-07-17）"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-11-20）"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
 ---
 
 ![三度目の信頼の心相イラスト](/art/psychubes/the-third-commitment.webp)
@@ -54,3 +60,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | The Third Commitment | 第三次信任 | 第三次信任 | 三度目の信頼 | 세 번째 신뢰 |
+
+## 仕様の詳細
+
+- バージョン 2.8 では、狂想の[エズラ](/ja/arcanists/ezra/)が[三度目の信頼](/ja/psychubes/the-third-commitment/)を装備している場合、泳動電場が彼の配置した陣法とみなされるのは、彼がチームの一番左の位置にいるときだけである。[^1]
+- バージョン 3.0 では、編成に電力キャラが複数いる場合、場の泳動電場は既定で最も前にいる電力キャラが配置したものとみなされる。そのため[三度目の信頼](/ja/psychubes/the-third-commitment/)を装備した電力キャラは、ほかの電力キャラより前に立たないと陣法の追加効果が発動しない。[^2]
+- バージョン 3.2 では、[グレイッシュブルー](/ja/arcanists/brume/)が[三度目の信頼](/ja/psychubes/the-third-commitment/)を装備し、チームにほかの電力キャラがいる場合、場の泳動電場が[グレイッシュブルー](/ja/arcanists/brume/)の配置した陣法とみなされるのは、[グレイッシュブルー](/ja/arcanists/brume/)がそれらより前の位置にいるときだけである。[^3]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2025-05-19）](https://www.bilibili.com/video/BV1yNE9zWEF4/)
+[^2]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-07-17）](https://www.bilibili.com/video/BV15AgcziEnV/)
+[^3]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-11-20）](https://www.bilibili.com/video/BV18FyFBbEzr/)

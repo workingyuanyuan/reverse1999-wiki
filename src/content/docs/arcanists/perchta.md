@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Perchta?oldid=108771
   - title: "Mainland official site: version 4.1, updated 2026-11-05"
     url: https://re.bluepoch.com/
+  - title: "【重返未来1999】超越盾辅的一击线！佩施塔0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1DL446cEmx/
 ---
 
 ![Perchta, full-length art](/art/characters/perchta.webp)
@@ -51,3 +53,10 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Perchta | 佩施塔 | 佩施塔 (not yet official) | not yet official | not yet official |
+
+## Mechanics in detail
+
+- In version 4.1, while 七友人守护 is present, 七友人 does not get its emergency heal partway through resolving an attack's damage, so it takes 70% of every hit however large, and whether an ally falls to one attack depends only on whether the ally's own HP covers the 30% the ally takes: at full HP, an arcanist with just over 10,000 Max HP falls only to a hit of more than about 33,000.[^1]
+- In version 4.1, the 弱点洞穿 phase ends only once no skill can still be cast, and [Huntsworn Lilya](/arcanists/huntsworn-lilya/)'s finishing attack comes after it, so when the last attack of [37](/arcanists/37/) with Euphoria triggers a zero-cost action of [Perchta](/arcanists/perchta/), [Perchta](/arcanists/perchta/)'s attack has to be played before the finishing attack, and the large Genesis DMG gain from [37](/arcanists/37/) goes to [Perchta](/arcanists/perchta/)'s attack instead of the finishing attack.[^1]
+
+[^1]: [【重返未来1999】超越盾辅的一击线！佩施塔0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-11-05)](https://www.bilibili.com/video/BV1DL446cEmx/)

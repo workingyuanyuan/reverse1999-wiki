@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lopera, revision 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
+  - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)"
+    url: https://www.bilibili.com/video/BV1ER2TYGEP3/
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![Lopera, full-length art](/art/characters/lopera.webp)
@@ -113,3 +117,18 @@ Self buff. Creates array \[Crucible Arsenal\] for 3 rounds.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Lopera | 洛佩拉 | 洛佩拉 | ロペラ | 로페라 |
+
+## Mechanics in detail
+
+- In version 2.2, the Critical Rate +40% of Crucible Arsenal, as an Array effect, neither overwrites nor is overwritten by any other effect that raises Critical Rate.[^1]
+- In version 2.2, the excess Critical Rate conversion of Crucible Arsenal stacks with the similar conversions of [Shamane](/arcanists/shamane/) and [Windsong](/arcanists/windsong/), but not with those of [Regulus](/arcanists/regulus/) or [Eagle](/arcanists/eagle/).[^1]
+- In version 2.2, the Bullet types that raise the conversion rate of Crucible Arsenal are counted on the attacking arcanist alone; Bullets on other allies do not count, and an attacker holding no Bullet gets no conversion.[^1]
+- In version 2.2, each Bull's Eye spends 1 Flaming Bullet, and Bull's Eye counts as an extra action, for the effects of [37](/arcanists/37/) as well.[^1]
+- In version 2.2, Bull's Eye by default targets the enemy with the most Burn stacks at that moment.[^1]
+- In version 2.2, Right on Target uses Lopera's Critical DMG at the moment of Bull's Eye, so Critical DMG increases she receives before it, such as from [Vila](/arcanists/vila/), [Mercuria](/arcanists/mercuria/) or [Lorelei](/arcanists/lorelei/), raise what it gives the team, while Critical DEF reductions on the enemy, such as from [Tooth Fairy](/arcanists/tooth-fairy/) or [Argus](/arcanists/argus/), are not counted: only Critical DMG increases given to Lopera herself count.[^1]
+- In version 2.2, while Crucible Arsenal lasts, Double Backups still gives Bullets to every ally even when Lopera holds only 1 Flaming Bullet.[^1]
+- In version 2.2, Crucible Arsenal disappears if Lopera is defeated.[^1]
+- In version 2.4, [Lopera](/arcanists/lopera/)'s Bullets do not boost Impromptu Incantation.[^2]
+
+[^1]: [【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)](https://www.bilibili.com/video/BV1ER2TYGEP3/)
+[^2]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

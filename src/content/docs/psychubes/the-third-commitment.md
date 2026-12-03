@@ -20,6 +20,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
 ---
 
 ![The Third Commitment, Psychube art](/art/psychubes/the-third-commitment.webp)
@@ -54,3 +60,13 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | The Third Commitment | 第三次信任 | 第三次信任 | 三度目の信頼 | 세 번째 신뢰 |
+
+## Mechanics in detail
+
+- In version 2.8, when [Ezra](/arcanists/ezra/) with Euphoria carries [The Third Commitment](/psychubes/the-third-commitment/), the Pulsing Field counts as the Array he deployed only if he stands in the leftmost slot of the team.[^1]
+- In version 3.0, with several Dynamo arcanists in the team, the Pulsing Field on the field counts by default as deployed by the frontmost of them, so a Dynamo arcanist carrying [The Third Commitment](/psychubes/the-third-commitment/) adds its Array effect only when standing in front of the other Dynamo arcanists.[^2]
+- In version 3.2, when [Brume](/arcanists/brume/) carries [The Third Commitment](/psychubes/the-third-commitment/) and the team has other Dynamo arcanists, the Pulsing Field on the field counts as the Array deployed by [Brume](/arcanists/brume/) only if [Brume](/arcanists/brume/) stands ahead of them in position.[^3]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)](https://www.bilibili.com/video/BV1yNE9zWEF4/)
+[^2]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)](https://www.bilibili.com/video/BV15AgcziEnV/)
+[^3]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)](https://www.bilibili.com/video/BV18FyFBbEzr/)

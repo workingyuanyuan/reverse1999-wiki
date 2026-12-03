@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Coppélia，修訂版 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春風滿馬，2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![琺瑯眼全身立繪](/art/characters/coppelia.webp)
@@ -107,3 +111,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Coppélia | 珐琅眼 | 琺瑯眼 | コッペリア | 코펠리아 |
+
+## 機制細節
+
+- 3.7 版中，[琺瑯眼](/zh-tw/arcanists/coppelia/)的交感能量牌共有 3 張岩交感能量Ⅰ、1 張岩交感能量Ⅱ與 1 張音程跳進。[^1]
+- 3.7 版中，指法深造消耗的 2 點岩交感能量在造成創傷前就已扣除，因此第一次釋放就已計入這 2 級術具耗能，倍率為 720% 而非 480%。[^1]
+- 3.8 版中，[琺瑯眼](/zh-tw/arcanists/coppelia/)與[星銻](/zh-tw/arcanists/regulus/)同一回合施放至終的儀式時，[琺瑯眼](/zh-tw/arcanists/coppelia/)常因自身耗能高而先把岩交感能量用完，再轉用混沌交感能量。[^2]
+- 3.8 版中，[琺瑯眼](/zh-tw/arcanists/coppelia/)給的術具調諧Ⅰ讓[星銻](/zh-tw/arcanists/regulus/)的耗能降到 0 時，即使沒有任何混沌或星交感能量，[星銻](/zh-tw/arcanists/regulus/)仍會施放咒語，當場用掉 1 層術具調諧Ⅰ。[^2]
+
+[^1]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春風滿馬，2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

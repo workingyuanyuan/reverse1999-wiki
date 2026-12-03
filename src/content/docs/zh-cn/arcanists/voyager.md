@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Voyager，修订版 89733"
     url: https://reverse1999.fandom.com/wiki/Voyager?oldid=89733
+  - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-06-27）"
+    url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
 ---
 
 ![远旅全身立绘](/art/characters/voyager.webp)
@@ -116,3 +118,11 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Voyager | 远旅 | 遠旅 | ボイジャー | 보이저 |
+
+## 机制细节
+
+- 1.1 版中，远旅在第三次行动时进入叠奏组曲，血条上方的沙漏随之变成箭头，而叠奏组曲第一次使敌方陷入缄默是在她第四次行动之后。[^1]
+- 1.1 版中，只有远旅打出的卡牌会计入叠奏组曲所需的3次行动，合成她的卡牌不算。[^1]
+- 1.1 版中，没有被触发用完的远星的守望层数会留在角色身上，不会白白失去。[^1]
+
+[^1]: [【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-06-27）](https://www.bilibili.com/video/BV1KM4y1J7zQ/)

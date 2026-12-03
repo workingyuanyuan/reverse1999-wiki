@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Recoleta, 판 92845"
     url: https://reverse1999.fandom.com/wiki/Recoleta?oldid=92845
+  - title: "【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)"
+    url: https://www.bilibili.com/video/BV1Ab9cYHEC6/
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
 
 ![레콜레타 전신 일러스트](/art/characters/recoleta.webp)
@@ -123,6 +127,18 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Recoleta | 虚构集 | 虛構集 | レコレータ | 레콜레타 |
+
+## 세부 메커니즘
+
+- 2.6 버전에서 열정이 가장 높은 아군이 여럿이면 허상의 이야기책은 그중 1명을 무작위로 고른다.[^1]
+- 2.6 버전에서 허상의 이야기책으로 시전한 최종 술식은 보스를 우선하여 주 목표로 삼는다.[^1]
+- 2.6 버전에서 광상이 없으면 허상의 이야기책은 열정이 가장 높은 아군으로 [레콜레타](/ko/arcanists/recoleta/) 자신을 고를 수 있으며, 광상 발상 1 · 레벨 1의 텍스트는 목표를 그녀를 제외한 열정이 가장 높은 아군으로 바꾼다.[^1]
+- 2.6 버전에서 허상의 이야기책이 제어나 음송 효과로 행동할 수 없는 아군을 고르면 그 아군은 최종 술식을 시전하지 않는다.[^1]
+- 2.6 버전에서 내장사실주의의 미로가 추가로 열정을 5 이상 소모하면 2배가 되는 것은 이번 공격의 최종 술식 위력 전체로, 추가 열정으로 얻은 증가분 외에 아군 버프 등 다른 경로로 얻은 최종 술식 위력도 포함된다.[^1]
+- 2.8 버전에서 [레콜레타](/ko/arcanists/recoleta/)의 최종 술식이 다른 아군에게 나눠 주는 열정은 편성에서 앞자리에 있는 아군에게 먼저 간다.[^2]
+
+[^1]: [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)](https://www.bilibili.com/video/BV1Ab9cYHEC6/)
+[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
 
 ## 판본 차이
 

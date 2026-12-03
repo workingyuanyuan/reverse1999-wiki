@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), The Twins, revision 109164"
     url: https://reverse1999.fandom.com/wiki/The_Twins?oldid=109164
+  - title: "【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-23)"
+    url: https://www.bilibili.com/video/BV13xgD69E6p/
 ---
 
 ![The Twins, full-length art](/art/characters/the-twins.webp)
@@ -137,3 +139,17 @@ After \[Balancé Across the Stars\] reduces an enemy's Afflatus Guard to 0, gain
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | The Twins | 双生舞伶 | 雙生舞伶 | 双子 | 쌍둥이 |
+
+## Mechanics in detail
+
+- In version S02, [The Twins](/arcanists/the-twins/) always count as both Mineral and Star for buffs that name an Afflatus, whichever incantation set is selected, so buffs for Mineral arcanists and buffs for Star arcanists both apply to them without further condition.[^1]
+- In version S02, a single buff whose scope covers both Mineral and Star applies to [The Twins](/arcanists/the-twins/) only once, such as the Mane's Bulletin buff that raises the ATK, Reality DEF, Mental DEF and Max HP of Star and Mineral arcanists by 20%, while separately written Mineral and Star conditions are all met: a Focused Flashback stage effect that raises all allies' ATK by 10% if the arcanist in slot 4 is Mineral and raises the hand limit by 1 if it is Star gives both effects when [The Twins](/arcanists/the-twins/) are in slot 4.[^1]
+- In version S02, the incantations inside each of the Mineral and Star incantation sets of [The Twins](/arcanists/the-twins/) cannot be reordered by dragging, and single incantations cannot be swapped to combine Mineral and Star incantations in one set.[^1]
+- In version S02, Polymeric Ray settles its Mineral Energy count, with the Energy it consumes itself, and sets its multiplier before it deals damage.[^1]
+- In version S02, Chaotic Energy spent in place of Mineral Energy counts toward the Mineral Energy count of Polymeric Ray.[^1]
+- In version S02, the Mineral Energy count of Polymeric Ray takes an incantation's original cost, not the cost actually paid: when a cost reduction lets [Coppélia](/arcanists/coppelia/) cast Tuning Technique, which costs 2 Mineral Energy, for 1, the count still rises by 2.[^1]
+- In version S02, Balancé Across the Stars, in much the same way as Polymeric Ray, settles its count of attacks before it attacks.[^1]
+- In version S02, the base values are as follows: Atomic Fusion and Extreme Overclocking each cost no Energy and grant Harmonization +8, Polymeric Ray costs 3 Mineral Energy and grants Harmonization +8, Balancé Across the Stars costs 1 Star Energy and grants Harmonization +5, and Technological Breakthrough spends 100 Harmonization.[^1]
+- In version S02, the extra Harmonization of Insight 3 (+1 per Energy consumed) also comes from Technological Breakthrough: cast with 12 Energy, it gives Harmonization +12.[^1]
+
+[^1]: [【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-23)](https://www.bilibili.com/video/BV13xgD69E6p/)

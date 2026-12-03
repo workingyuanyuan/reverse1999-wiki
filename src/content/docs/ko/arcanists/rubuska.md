@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rubuska, 판 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
+    url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
 
 ![루부스카 전신 일러스트](/art/characters/rubuska.webp)
@@ -127,6 +129,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Rubuska | 野树莓 | 野樹莓 | ルブシカ | 루부스카 |
+
+## 세부 메커니즘
+
+- 3.1 버전에서 루부스카가 제어 상태여도 아군이 공격받은 후 모든 아군의 HP를 회복하는 통찰 3 효과는 발동한다.[^1]
+
+[^1]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
 
 ## 판본 차이
 

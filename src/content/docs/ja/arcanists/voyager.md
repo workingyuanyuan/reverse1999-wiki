@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Voyager、版 89733"
     url: https://reverse1999.fandom.com/wiki/Voyager?oldid=89733
+  - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili、春风满马、2023-06-27）"
+    url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
 ---
 
 ![ボイジャーの全身立ち絵](/art/characters/voyager.webp)
@@ -116,3 +118,11 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Voyager | 远旅 | 遠旅 | ボイジャー | 보이저 |
+
+## 仕様の詳細
+
+- バージョン 1.1 では、ボイジャーは3回目の行動で合奏組曲状態になってHPバー上の砂時計が矢印に変わり、合奏組曲が初めて沈黙を付与するのは4回目の行動の後である。[^1]
+- バージョン 1.1 では、合奏組曲に必要な3回の行動に数えられるのはボイジャーが実際に使ったカードだけで、彼女のカードを合成しても数えられない。[^1]
+- バージョン 1.1 では、使い切られなかった遠星の加護のスタックはキャラに残り、失われることはない。[^1]
+
+[^1]: [【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili、春风满马、2023-06-27）](https://www.bilibili.com/video/BV1KM4y1J7zQ/)

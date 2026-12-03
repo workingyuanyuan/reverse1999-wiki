@@ -21,6 +21,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Jiu Niangzi, revision 96733"
     url: https://reverse1999.fandom.com/wiki/Jiu_Niangzi?oldid=96733
+  - title: "春风满马's comment under 【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2024-01-11)"
+    url: https://www.bilibili.com/video/BV1FQ4y1L7d6/#reply202739615408
+  - title: "【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-01-11)"
+    url: https://www.bilibili.com/video/BV1FQ4y1L7d6/
+  - title: "【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 春风满马, 2024-04-12)"
+    url: https://www.bilibili.com/video/BV1dD421n7ro/
 ---
 
 ![Jiu Niangzi, full-length art](/art/characters/jiu-niangzi.webp)
@@ -116,3 +122,20 @@ After another ally actively takes an action, Jiu Niangzi consumes a random numbe
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Jiu Niangzi | 曲娘 | 曲娘 | 曲娘 | 곡랑 |
+
+## Mechanics in detail
+
+- In version 1.6, for the Liquor that Contemplation grants at the end of the round, the same buff on two allies counts as one type even at different values: Penetration Rate +15% on one ally and +20% on another is one type.[^1]
+- In version 1.6, the follow-up attack that Bottoms Up makes by consuming Liquor counts as an extra action.[^2]
+- In version 1.6, the Bottoms Up that Tipsy casts at round start is itself an extra action, and its Liquor follow-up is a second one, so one Baijiu Ladle brings two extra actions.[^2]
+- In version 1.6, the Bottoms Up that Tipsy casts at round start comes last among the start-of-round effects, after all start-of-round buffs have been applied and buffs that have run out are removed: buffs and debuffs that last only 1 round, such as the DMG Taken +20% from [Medicine Pocket](/arcanists/medicine-pocket/)'s Inherent Habit and [Tooth Fairy](/arcanists/tooth-fairy/)'s Confusion, do not apply to it, while effects that start with the round, such as [Tooth Fairy](/arcanists/tooth-fairy/)'s Baby Tooth debuff, [6](/arcanists/6/)'s start-of-round buffs and the new buffs Jiu Niangzi gives herself, do.[^2]
+- In version 1.6, the end of the round at which Contemplation grants Liquor is the point when your side has finished acting, before the enemies act, so once the condition is met the Liquor is granted right after your actions.[^1]
+- In version 1.6, Cheers also applies to the Bottoms Up that Tipsy casts at round start, so that attack can consume 4 Liquor.[^2]
+- In version 1.6, neither Silence nor Disarm stops Baijiu Ladle, which is a Channel incantation.[^2]
+- In version 1.6, Disarm does stop the Bottoms Up that Tipsy casts at round start: under Disarm it is not cast.[^1]
+- In version 1.6, the Planets that [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/) holds do not count toward the Liquor that Contemplation grants; once a Planet is pushed out and a buff shows on [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/), that buff does count.[^2]
+- In version 1.8, a buff that a teammate grants only at the end of the round counts toward the Liquor that Jiu Niangzi gains from Insight 1 at the end of the round only when that teammate stands to her left.[^3]
+
+[^1]: [春风满马's comment under 【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2024-01-11)](https://www.bilibili.com/video/BV1FQ4y1L7d6/#reply202739615408)
+[^2]: [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-01-11)](https://www.bilibili.com/video/BV1FQ4y1L7d6/)
+[^3]: [【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 春风满马, 2024-04-12)](https://www.bilibili.com/video/BV1dD421n7ro/)

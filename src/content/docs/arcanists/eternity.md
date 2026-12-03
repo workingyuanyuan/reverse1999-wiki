@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Eternity, revision 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
+  - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
+    url: https://www.bilibili.com/video/BV1EG411o74j/
 ---
 
 ![Eternity, full-length art](/art/characters/eternity.webp)
@@ -120,6 +122,12 @@ Mass attack. Deals 300% Reality DMG to all enemies. This attack enjoys Leech Rat
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Eternity | 温妮弗雷德 | 溫妮弗雷德 | エターニティ | 이터니티 |
+
+## Mechanics in detail
+
+- In version 1.2, Insight 3 replaces the 3% DMG Dealt and 3% DMG Heal per stack of Blood of Longevity from Insight 1 with 5% each, rather than adding 5% to them.[^1]
+
+[^1]: [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)](https://www.bilibili.com/video/BV1EG411o74j/)
 
 ## Edition differences
 

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Coppélia, 판 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![코펠리아 전신 일러스트](/art/characters/coppelia.webp)
@@ -107,3 +111,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Coppélia | 珐琅眼 | 琺瑯眼 | コッペリア | 코펠리아 |
+
+## 세부 메커니즘
+
+- 3.7 버전에서 [코펠리아](/ko/arcanists/coppelia/)의 교감 에너지 카드는 암석 교감 에너지Ⅰ 3장, 암석 교감 에너지Ⅱ 1장, 음정 도약 1장이다.[^1]
+- 3.7 버전에서 운지법 심화가 소모하는 암석 교감 에너지 2는 피해를 주기 전에 소모되므로, 첫 시전에도 이미 마도구 소모 에너지에 반영되어 배율이 480%가 아니라 720%가 된다.[^1]
+- 3.8 버전에서 [코펠리아](/ko/arcanists/coppelia/)와 [레굴루스](/ko/arcanists/regulus/)가 같은 턴에 최종 술식을 시전하면, [코펠리아](/ko/arcanists/coppelia/)는 높은 소모량 탓에 암석 교감 에너지를 먼저 다 쓰고 나서 혼돈 교감 에너지를 쓰는 경우가 많다.[^2]
+- 3.8 버전에서 [코펠리아](/ko/arcanists/coppelia/)가 준 마도구 조율Ⅰ로 [레굴루스](/ko/arcanists/regulus/)의 소모 에너지가 0이 되면, 혼돈 교감 에너지나 천체 교감 에너지가 전혀 없어도 [레굴루스](/ko/arcanists/regulus/)는 주문을 시전하며 그 자리에서 마도구 조율Ⅰ 1스택을 써 버린다.[^2]
+
+[^1]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

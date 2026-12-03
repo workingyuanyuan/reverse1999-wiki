@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), A Knight, revision 84944"
     url: https://reverse1999.fandom.com/wiki/A_Knight?oldid=84944
+  - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)"
+    url: https://www.bilibili.com/video/BV1Yh4y1R7aN/
 ---
 
 ![A Knight, full-length art](/art/characters/a-knight.webp)
@@ -113,3 +115,9 @@ At the start of the round, if A Knight has at least 2 stacks of \[Virtues\], con
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | A Knight | 未锈铠 | 未鏽鎧 | ナイト | A 나이트 |
+
+## Mechanics in detail
+
+- In version 1.0, for each 20% of HP the enemy has lost, Mercy's 10% damage increase adds to DMG Bonus, in the same term as Rousing Morale's 50%, and Mercy III's 10% Penetration Rate takes 10% off the enemy's DEF before that DEF is subtracted from ATK; Ultimate Might or Incantation Might is a separate multiplier.[^1]
+
+[^1]: [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)](https://www.bilibili.com/video/BV1Yh4y1R7aN/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Nautika，修订版 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
+  - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）"
+    url: https://www.bilibili.com/video/BV1zFE1zRE5m/
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![诺谛卡全身立绘](/art/characters/nautika.webp)
@@ -170,6 +174,16 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Nautika | 诺谛卡 | 諾諦卡 | ノーティカ | 노티카 |
+
+## 机制细节
+
+- 2.8 版中，诺谛卡的至终的仪式神圣之尤伊克经由吟诵发动攻击，这次攻击算作额外行动，仍会受到仪式威力加成。[^1]
+- 2.8 版中，被千万道伤痕的长矛击杀的敌人不会再被后续长矛选中，其退场或复活效果也不会立即触发；长矛不会被闪避，既不触发分摊伤害，也不触发[纸信圈儿](/zh-cn/arcanists/flutterpage/)力场的附加伤害。[^1]
+- 2.8 版中，千万道伤痕的所有长矛只算作一次攻击，因此无法多次触发额外行动类的效果，而子弹、明辨这类按次数计算的增益也只为全部长矛消耗一次。[^1]
+- 3.0 版中，诺谛卡的至终的仪式不会触发附加伤害，因此她身上的惊惧子弹不会为它附加伤害。[^2]
+
+[^1]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）](https://www.bilibili.com/video/BV1zFE1zRE5m/)
+[^2]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 
 ## 版本差异
 

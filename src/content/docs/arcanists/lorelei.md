@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lorelei, revision 85015"
     url: https://reverse1999.fandom.com/wiki/Lorelei?oldid=85015
+  - title: "【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-06-01)"
+    url: https://www.bilibili.com/video/BV1Uw4m1i7Pf/
 ---
 
 ![Lorelei, full-length art](/art/characters/lorelei.webp)
@@ -108,3 +110,11 @@ Debuff incantation: all enemies suffer DMG Dealt -15%
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Lorelei | 罗蕾莱 | 羅蕾萊 | ローレライ | 로렐라이 |
+
+## Mechanics in detail
+
+- In version 1.9, an arcanist's Ultimate card is an incantation too, and Melody of Hearts (Insight 1) counts it along with the other incantations in the Spelldock.[^1]
+- In version 1.9, the Critical DMG increase of The Call of the Sea is a buff on allies, so it does not overwrite the debuffs with which [Tooth Fairy](/arcanists/tooth-fairy/) and [Isolde](/arcanists/isolde/) lower enemies' Critical DEF, and it stacks with them.[^1]
+- In version 1.9, A Drifting Song counts the arcanists' own incantations and Ultimates, and also incantations of the listed types gained from FAME Cards or Artefacts.[^1]
+
+[^1]: [【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-06-01)](https://www.bilibili.com/video/BV1Uw4m1i7Pf/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Coppélia, revision 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![Coppélia, full-length art](/art/characters/coppelia.webp)
@@ -107,3 +111,13 @@ Replaces Moxie with Harmonization. At the start of the round, Coppélia gains Ha
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Coppélia | 珐琅眼 | 琺瑯眼 | コッペリア | 코펠리아 |
+
+## Mechanics in detail
+
+- In version 3.7, the Energy cards of [Coppélia](/arcanists/coppelia/) are 3 Mineral Energy I, 1 Mineral Energy II and 1 Skip Motion.[^1]
+- In version 3.7, the 2 Mineral Energy that Tuning Technique costs are spent before it deals damage, so its first cast already counts them as Energy Accumulation and deals 720% instead of 480%.[^1]
+- In version 3.8, in a round where [Coppélia](/arcanists/coppelia/) and [Regulus](/arcanists/regulus/) both cast their Ultimates, the high Energy costs of [Coppélia](/arcanists/coppelia/) often make her use up the Mineral Energy first and only then the Chaotic Energy.[^2]
+- In version 3.8, when Conduit Calibration I from [Coppélia](/arcanists/coppelia/) brings the Energy cost of [Regulus](/arcanists/regulus/) down to 0, [Regulus](/arcanists/regulus/) casts her incantation even with no Chaotic or Star Energy, and that cast uses up a stack of it at once.[^2]
+
+[^1]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

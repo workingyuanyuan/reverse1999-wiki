@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Jessica, 판 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![제시카 전신 일러스트](/art/characters/jessica.webp)
@@ -171,3 +173,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Jessica | 洁西卡 | 潔西卡 | ジェシカ | 제시카 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 통찰 3이 있으면 깊은 숲속의 응시는 중독이 없는 적에게 중독 2스택을 부여한다. 통찰 3의 중독과 최종 술식 자체의 중독이 모두 적용된다.[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/)

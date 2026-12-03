@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Aleph，修订版 84946"
     url: https://reverse1999.fandom.com/wiki/Aleph?oldid=84946
+  - title: "春风满马在〈【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣〉下的留言（Bilibili，2025-03-20）"
+    url: https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168
 ---
 
 ![阿莱夫全身立绘](/art/characters/aleph.webp)
@@ -102,3 +104,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Aleph | 阿莱夫 | 阿萊夫 | エル・アレフ | 알레프 |
+
+## 机制细节
+
+- 2.6 版中，阿莱夫施放全知全能的映射后的下一回合，他的咒语仍可照常打出，虽然超忆症的说明写着吟诵时无法行动，界面也将这些咒语显示为无效。[^1]
+
+[^1]: [春风满马在〈【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣〉下的留言（Bilibili，2025-03-20）](https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168)

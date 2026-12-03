@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，A Knight，修订版 84944"
     url: https://reverse1999.fandom.com/wiki/A_Knight?oldid=84944
+  - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili，春风满马，2023-06-12）"
+    url: https://www.bilibili.com/video/BV1Yh4y1R7aN/
 ---
 
 ![未锈铠全身立绘](/art/characters/a-knight.webp)
@@ -113,3 +115,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | A Knight | 未锈铠 | 未鏽鎧 | ナイト | A 나이트 |
+
+## 机制细节
+
+- 1.0 版中，敌方每损失 20% 生命，怜悯的 10% 伤害提升会加进创伤加成，与激昂的 50% 同在一项相加；怜悯Ⅲ的 10% 穿透率则先让目标的防御少计 10%，再以攻击减去该防御；仪式威力或术法威力另成一个乘数。[^1]
+
+[^1]: [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili，春风满马，2023-06-12）](https://www.bilibili.com/video/BV1Yh4y1R7aN/)

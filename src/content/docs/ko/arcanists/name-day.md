@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Name Day, 판 87550"
     url: https://reverse1999.fandom.com/wiki/Name_Day?oldid=87550
+  - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)"
+    url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
 ---
 
 ![네임데이 전신 일러스트](/art/characters/name-day.webp)
@@ -97,3 +99,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Name Day | 命名日 | 命名日 | ネイムデー | 네임데이 |
+
+## 세부 메커니즘
+
+- 2.7 버전에서 네임데이의 통찰 1을 발동시키는 행동에는 수동적인 시전도 포함되어, [레콜레타](/ko/arcanists/recoleta/)의 허상의 이야기책으로 그가 최종 술식을 시전할 때도 통찰 1이 발동한다.[^1]
+- 2.7 버전에서 네임데이의 통찰 3은 [히사베스](/ko/arcanists/hissabeth/)의 쉬익!과 [레콜레타](/ko/arcanists/recoleta/)의 예비 주문 허상의 이야기책도 최종 술식으로 취급하여, 그의 전방 아군이 둘 중 하나를 시전하면 열정을 1 얻는다.[^1]
+- 2.7 버전에서 [누아르](/ko/arcanists/noire/)의 최종 술식 재시전도 네임데이의 통찰 3에 포함되어, 그녀의 최종 술식 한 번으로 그는 안정적으로 열정 2를 얻고 일정 확률로 3을 얻는다.[^1]
+
+[^1]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)](https://www.bilibili.com/video/BV1dwdoYPEJ2/)

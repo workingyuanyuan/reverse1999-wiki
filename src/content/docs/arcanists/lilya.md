@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lilya, revision 85416"
     url: https://reverse1999.fandom.com/wiki/Lilya?oldid=85416
+  - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)"
+    url: https://www.bilibili.com/video/BV1WX4y1n7ZY/
 ---
 
 ![Lilya, full-length art](/art/characters/lilya.webp)
@@ -116,3 +118,9 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Lilya | 红弩箭 | 紅弩箭 | リーリャ | 릴리아 |
+
+## Mechanics in detail
+
+- In version 1.1, the effects of [Lilya](/arcanists/lilya/)'s Insight passives, Vehicle Control I to III, do not show in her stats panel.[^1]
+
+[^1]: [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)](https://www.bilibili.com/video/BV1WX4y1n7ZY/)

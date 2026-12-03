@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Aleph、版 84946"
     url: https://reverse1999.fandom.com/wiki/Aleph?oldid=84946
+  - title: "春风满马による「【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣」へのコメント（Bilibili、2025-03-20）"
+    url: https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168
 ---
 
 ![エル・アレフの全身立ち絵](/art/characters/aleph.webp)
@@ -102,3 +104,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Aleph | 阿莱夫 | 阿萊夫 | エル・アレフ | 알레프 |
+
+## 仕様の詳細
+
+- バージョン 2.6 では、エル・アレフが全知全能の投影を使った次のターンも、超記憶症候群の説明文にはチャネル中は行動不可とあり画面上でも無効と表示されるが、彼のスペルは通常どおり使用できる。[^1]
+
+[^1]: [春风满马による「【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣」へのコメント（Bilibili、2025-03-20）](https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168)

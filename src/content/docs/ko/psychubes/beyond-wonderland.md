@@ -20,6 +20,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-27)"
+    url: https://www.bilibili.com/video/BV1ch4y157hN/
 ---
 
 ![원더랜드 너머 의지 일러스트](/art/psychubes/beyond-wonderland.webp)
@@ -55,3 +57,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Beyond Wonderland | 在仙境之外 | 在仙境之外 | おとぎの国の外 | 원더랜드 너머 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 [원더랜드 너머](/ko/psychubes/beyond-wonderland/)의 HP 16%는 기억자의 기본 HP에 대한 비율이다.[^1]
+
+[^1]: [【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-27)](https://www.bilibili.com/video/BV1ch4y157hN/)

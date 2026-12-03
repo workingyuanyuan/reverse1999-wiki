@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ulrich, revision 85071"
     url: https://reverse1999.fandom.com/wiki/Ulrich?oldid=85071
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
 ---
 
 ![Ulrich, full-length art](/art/characters/ulrich.webp)
@@ -119,6 +121,16 @@ Ultimate does not take up the allied Incantation Draw Limit.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Ulrich | 乌尔里希 | 烏爾里希 | ウルリッヒ | 울리히 |
+
+## Mechanics in detail
+
+- In version 2.8, the end-of-round attack of Hyper Analysis counts as Ultimate DMG, so every buff that raises Ultimate damage applies to it, such as the Fixed Plan of [Melania](/arcanists/melania/) with Euphoria and the Ritual Bullet from [Lopera](/arcanists/lopera/).[^1]
+- In version 2.8, Surge Spike benefits from the Ultimate Might that Frequency Analysis grants, but not from the stacks of Ceremonious: Ultimate Might.[^1]
+- In version 2.8, a Decryption Key is not a buff of any type but a counter inside an Analysis status, with no display of its own; the number held shows when the Analysis icon is opened.[^1]
+- In version 2.8, Ulrich cannot gain the Decryption Keys of an Analysis before he enters it: Keys gained count toward an Analysis only once its icon is in his status bar.[^1]
+- In version 2.8, Decryption Keys have no duration of their own but disappear when their Analysis ends, so they cannot be kept and are built up again from the next Analysis.[^1]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)](https://www.bilibili.com/video/BV1yNE9zWEF4/)
 
 ## Edition differences
 

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lilya, 판 85416"
     url: https://reverse1999.fandom.com/wiki/Lilya?oldid=85416
+  - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)"
+    url: https://www.bilibili.com/video/BV1WX4y1n7ZY/
 ---
 
 ![릴리아 전신 일러스트](/art/characters/lilya.webp)
@@ -144,3 +146,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Lilya | 红弩箭 | 紅弩箭 | リーリャ | 릴리아 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 [릴리아](/ko/arcanists/lilya/)의 통찰 효과(차량 통제Ⅰ~Ⅲ)는 속성 화면에 표시되지 않는다.[^1]
+
+[^1]: [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)](https://www.bilibili.com/video/BV1WX4y1n7ZY/)

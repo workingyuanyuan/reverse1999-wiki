@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Isolde, 판 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![이졸데 전신 일러스트](/art/characters/isolde.webp)
@@ -131,6 +133,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Isolde | 伊索尔德 | 伊索爾德 | イゾルデ | 이졸데 |
+
+## 세부 메커니즘
+
+- 1.7 버전에서 열기는 그 자체로 효과가 없이 스택 수만 세며, 버프 상태가 아닌 특수 분류에 속하므로 [곡랑](/ko/arcanists/jiu-niangzi/)과 [6](/ko/arcanists/6/)의 통찰 1이 세는 상태에 포함되지 않고 이 버전까지 있는 해제 스킬로도 해제되지 않는다.[^1]
+- 1.7 버전에서 간주곡이 연소 1스택당 추가로 주는 10%의 현실 피해는 스킬 배율에 들어가고, 최종 술식으로 초과된 연소에서 얻는 마법 위력은 별도의 곱셈 항으로 이와 곱해진다.[^1]
+
+[^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)](https://www.bilibili.com/video/BV15v421C7AR/)
 
 ## 판본 차이
 

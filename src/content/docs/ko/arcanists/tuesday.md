@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Tuesday, 판 85069"
     url: https://reverse1999.fandom.com/wiki/Tuesday?oldid=85069
+  - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)"
+    url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
 ---
 
 ![튜즈데이 전신 일러스트](/art/characters/tuesday.webp)
@@ -120,3 +124,14 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Tuesday | 蓝手帕 | 藍手帕 | チューズデー | 튜즈데이 |
+
+## 세부 메커니즘
+
+- 2.1 버전에서 통찰 1의 고정 피해 15% 증가는 독립된 피해 배율 구간으로, 다른 마도학자의 피해 증가 효과와 합산되지 않고 덮어써지지도 않는다.[^1]
+- 2.1 버전에서 룸서비스의 열정 보충은 아군 턴 종료 시, 카드가 배분되기 전에 이루어지므로, 보충으로 열정이 5가 된 캐릭터는 그 배분에서 최종 술식 카드를 받아 2턴 연속으로 최종 술식을 시전할 수 있다.[^1]
+- 2.1 버전에서 룸서비스로 보충된 열정은 열정 획득으로 취급되어 [헤아릴 수 있는 마음](/ko/psychubes/the-carat-of-a-heart/) 등의 효과를 발동시킬 수 있다.[^1]
+- 2.1 버전에서 같은 공명 레벨이라면 광분은 평화보다 [튜즈데이](/ko/arcanists/tuesday/)의 공격을 적어도 약 10% 더 올려 준다.[^1]
+- 2.3 버전에서 공포의 포대기는 [튜즈데이](/ko/arcanists/tuesday/) 자신을 포함한 모든 아군의 행동으로 발동하며, 이로 부여되는 중독은 그 행동을 한 캐릭터의 능력치를 기준으로 계산된다.[^2]
+
+[^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)](https://www.bilibili.com/video/BV1BE421w7Z4/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)

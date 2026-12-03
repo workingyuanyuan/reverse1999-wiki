@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Fatutu，修訂版 84990"
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-26）"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![圖圖石子全身立繪](/art/characters/fatutu.webp)
@@ -110,3 +112,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Fatutu | 图图石子 | 圖圖石子 | トゥトゥイ | 파투투 |
+
+## 機制細節
+
+- 2.4 版中，同一串貝殼分攤的傷害依被攻擊者的防禦計算，再均分成 4 份分給每名隊友；因此在塑造 0 時，單體攻擊的目標只承受其中 25%，而攻擊命中全部 4 人時，每人仍承受全部傷害。[^1]
+
+[^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-26）](https://www.bilibili.com/video/BV1PhCqY8EwV/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Hissabeth, revision 94459"
     url: https://reverse1999.fandom.com/wiki/Hissabeth?oldid=94459
+  - title: "【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-04-10)"
+    url: https://www.bilibili.com/video/BV1wtd3YSEWh/
+  - title: "春风满马's comment under 【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-04-10)"
+    url: https://www.bilibili.com/video/BV1wtd3YSEWh/#reply260015245184
 ---
 
 ![Hissabeth, full-length art](/art/characters/hissabeth.webp)
@@ -124,3 +128,17 @@ Mass Attack. Deals 500% Mental DMG to all enemies; on hitting a target, the Gene
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Hissabeth | 冷周六 | 冷週六 | サーベス | 히사베스 |
+
+## Mechanics in detail
+
+- In version 2.7, Hiss! cards have ranks and merge, but a Hiss! merge gives no Moxie, and Hiss! cannot be dragged to merge on purpose: they merge only on their own.[^1]
+- In version 2.7, the rank of Hiss! counts for the rank checks in the kits of [Mercuria](/arcanists/mercuria/) and [Argus](/arcanists/argus/), and for the rank-based extra damage of [Vila](/arcanists/vila/)'s Song of Passion.[^1]
+- In version 2.7, buffs and debuffs that directly raise or lower an incantation's rank do not change the rank of Hiss!.[^1]
+- In version 2.7, when an enemy holding Serpentine Scales dies and no other enemy is left to take them, all its remaining Scales turn back into Snake's Den.[^1]
+- In version 2.7, when the round-end damage of Serpentine Scales kills an enemy, that enemy's Scales pass at once to another enemy (in the case shown, a kill on the right passed them to the enemy on its left), which then takes Serpentine Scales damage again in the same round end.[^1]
+- In version 2.7, the round-end chain, in which the Scales of an enemy killed by Serpentine Scales damage pass at once to another enemy and deal damage again, happens only in rounds without [Hissabeth](/arcanists/hissabeth/)'s Ultimate; in a round with it, the Scales return to the hand as Hiss! once their damage is dealt and do not pass on.[^2]
+- In version 2.7, in a round of [Hissabeth](/arcanists/hissabeth/)'s Ultimate, once eight stacks of Serpentine Scales have dealt their damage, the eight rank-1 Hiss! that come back to the hand merge on their own into two rank-3 Hiss!.[^1]
+- In version 2.7, the bullet effects of [Lopera](/arcanists/lopera/), Ritual Bullet included, add nothing to Serpentine Scales damage.[^1]
+
+[^1]: [【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-04-10)](https://www.bilibili.com/video/BV1wtd3YSEWh/)
+[^2]: [春风满马's comment under 【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-04-10)](https://www.bilibili.com/video/BV1wtd3YSEWh/#reply260015245184)

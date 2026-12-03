@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Hedone, revision 108711"
     url: https://reverse1999.fandom.com/wiki/Hedone?oldid=108711
+  - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)"
+    url: https://www.bilibili.com/video/BV1Tign6vEXN/
 ---
 
 ![Hedone, full-length art](/art/characters/hedone.webp)
@@ -130,3 +132,12 @@ Whenever an ally activates a Conduit, for each Energy consumed by the Conduit, H
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Hedone | 赫多涅 | 赫多涅 | ヘドネ | 헤도네 |
+
+## Mechanics in detail
+
+- In version 3.9, the basic Energy that Flame Undying smelts means standard cards such as Star Energy I, Mineral Energy I and Chaotic Energy; it does not smelt special Energy cards, such as those from [Coppélia](/arcanists/coppelia/), [The Twins](/arcanists/the-twins/) or [Everecho](/arcanists/everecho/), even when the Spelldock holds no basic Energy.[^1]
+- In version 3.9, smelting by Flame Undying discards the card: it goes to the discard pile like a played card rather than leaving the battle, comes back when the discard pile is shuffled back into the Energy deck, and can then be smelted again.[^1]
+- In version 3.9, Flame Undying can smelt past its stop at 4 Energy: when it already stores 2 Energy and the Spelldock holds exactly one 1-Energy card, the rest higher, it smelts that card and then one more, going beyond 4, for example to 5 with a 2-Energy card.[^1]
+- In version 3.9, Flame Undying smelts after the hand is refilled at the end of the round, so cards drawn in that refill can be smelted, and the slots that smelting empties are filled at the refill at the start of the next round.[^1]
+
+[^1]: [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)](https://www.bilibili.com/video/BV1Tign6vEXN/)

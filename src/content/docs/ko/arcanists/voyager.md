@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Voyager, 판 89733"
     url: https://reverse1999.fandom.com/wiki/Voyager?oldid=89733
+  - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
+    url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
 ---
 
 ![보이저 전신 일러스트](/art/characters/voyager.webp)
@@ -134,3 +136,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Voyager | 远旅 | 遠旅 | ボイジャー | 보이저 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 보이저는 세 번째 행동 때 코러스 앙상블 상태가 되어 HP 바 위의 모래시계가 화살표로 바뀌고, 코러스 앙상블이 처음 침묵을 부여하는 것은 네 번째 행동 뒤이다.[^1]
+- 1.1 버전에서 코러스 앙상블에 필요한 3회 행동에는 보이저가 실제로 사용한 카드만 계산되며, 그녀의 카드를 합성하는 것은 계산되지 않는다.[^1]
+- 1.1 버전에서 다 소모되지 않은 별의 파수꾼 스택은 캐릭터에게 남아 있으며 사라지지 않는다.[^1]
+
+[^1]: [【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)](https://www.bilibili.com/video/BV1KM4y1J7zQ/)

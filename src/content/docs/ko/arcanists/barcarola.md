@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Barcarola, 판 84957"
     url: https://reverse1999.fandom.com/wiki/Barcarola?oldid=84957
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![바르카롤라 전신 일러스트](/art/characters/barcarola.webp)
@@ -98,3 +100,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Barcarola | 芭卡洛儿 | 芭卡洛兒 | バルカローラ | 바르카롤라 |
+
+## 세부 메커니즘
+
+- 2.4 버전에서 해풍 교향곡만 단독으로 사용하면 즉흥 주문이 발동하지 않는다.[^1]
+- 2.4 버전에서 사중주 상태의 캐릭터는 [루시](/ko/arcanists/lucy/)의 추격이나 [플러터 페이지](/ko/arcanists/flutterpage/)의 백조의 인사처럼 직접 낸 것이 아닌 공격 카드로도 해당 턴 즉흥 주문에 계시 1포인트를 추가로 부여한다.[^1]
+
+[^1]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

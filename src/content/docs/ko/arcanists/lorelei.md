@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lorelei, 판 85015"
     url: https://reverse1999.fandom.com/wiki/Lorelei?oldid=85015
+  - title: "【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-06-01)"
+    url: https://www.bilibili.com/video/BV1Uw4m1i7Pf/
 ---
 
 ![로렐라이 전신 일러스트](/art/characters/lorelei.webp)
@@ -108,3 +110,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Lorelei | 罗蕾莱 | 羅蕾萊 | ローレライ | 로렐라이 |
+
+## 세부 메커니즘
+
+- 1.9 버전에서 각 캐릭터의 최종 술식 카드도 주문에 해당하며, 통찰 1 · 마음의 찬가는 주문 구역의 다른 주문과 함께 이를 센다.[^1]
+- 1.9 버전에서 바다 너머의 통화의 치명타 피해 증가는 아군에게 걸리므로 [투스 페어리](/ko/arcanists/tooth-fairy/)와 [이졸데](/ko/arcanists/isolde/)가 적의 치명타 방어를 낮추는 디버프를 덮어쓰지 않고 그와 중첩된다.[^1]
+- 1.9 버전에서 흘러가는 노래의 보너스는 캐릭터 본래의 주문과 최종 술식뿐 아니라 유명인 카드나 피조물로 얻은 지정 유형의 주문도 센다.[^1]
+
+[^1]: [【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-06-01)](https://www.bilibili.com/video/BV1Uw4m1i7Pf/)

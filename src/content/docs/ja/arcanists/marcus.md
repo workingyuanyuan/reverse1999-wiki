@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Marcus、版 85444"
     url: https://reverse1999.fandom.com/wiki/Marcus?oldid=85444
+  - title: "春风满马による「【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2024-03-21）"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176
+  - title: "【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2024-03-21）"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/
 ---
 
 ![マーカスの全身立ち絵](/art/characters/marcus.webp)
@@ -136,3 +140,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Marcus | 马库斯 | 馬庫斯 | マーカス | 마커스 |
+
+## 仕様の詳細
+
+- バージョン 1.7 では、注釈はまずボス（敵情報で王冠マークの付いた敵）に付き、ボスが複数いればその中からランダムに1体、ボスがいなければ基礎攻撃力が最も高い雑魚敵に付く。[^1]
+- バージョン 1.7 では、注釈は状態異常に含まれるため、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)が対象に求める2つ以上の状態異常の1つに数えられる。[^2]
+- バージョン 1.7 では、ターン開始時、準備・マーカスによる予備スペル・精読レッスンはページめくりのランクアップより先に生成されるため、そのカードも同じターンのうちにランクアップの対象になる。[^2]
+
+[^1]: [春风满马による「【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2024-03-21）](https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176)
+[^2]: [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2024-03-21）](https://www.bilibili.com/video/BV1nF4m1F7pd/)

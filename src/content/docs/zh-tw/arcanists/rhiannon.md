@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Rhiannon，修訂版 93343"
     url: https://reverse1999.fandom.com/wiki/Rhiannon?oldid=93343
+  - title: "【重返未来1999】百灵百验全能辅！小瑞安侬0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）"
+    url: https://www.bilibili.com/video/BV1HT9hBtESH/
 ---
 
 ![小瑞安儂全身立繪](/art/characters/rhiannon.webp)
@@ -124,3 +126,15 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Rhiannon | 小瑞安侬 | 小瑞安儂 | リアンノン | 리아논 |
+
+## 機制細節
+
+- 3.7 版中，超凡五感的額外回合不會推進回合數，因此不會讓關卡超出回合上限。[^1]
+- 3.7 版中，在超凡五感的額外回合裡，中毒、湧動電場以及大部分增益、減益效果的持續時間照常結算。[^1]
+- 3.7 版中，[小瑞安儂](/zh-tw/arcanists/rhiannon/)在超凡五感的額外回合裡仍能照常累積使役通感的能量。[^1]
+- 3.7 版中，使役通感的能量只有兩個來源：洞悉 3 在進入戰鬥時注入的 70%，以及[小瑞安儂](/zh-tw/arcanists/rhiannon/)每次消耗默契同調時注入的 8%；默契同調又只來自洞悉 0 每回合開始時給的 2 層，因此塑造 0 時每回合最多增加 16%。[^1]
+- 3.7 版中，加護讓囫圇圇咒的倍率翻倍（1 階為 400%），並在攻擊後使敵方全體暴擊防禦降低 15%，[小瑞安儂](/zh-tw/arcanists/rhiannon/)每有 1 層靈犀再降低 3%（最多再降低 15%），敵方受擊時重新計算，持續 3 回合。[^1]
+- 3.7 版中，加護讓悄冥冥術陣額外使己方全體創傷加成提升 15%，[小瑞安儂](/zh-tw/arcanists/rhiannon/)每有 1 層靈犀再提升 3%（最多再提升 15%），己方攻擊時重新計算，持續 3 回合。[^1]
+- 3.7 版中，至終的儀式賦予的加護仍在時，[小瑞安儂](/zh-tw/arcanists/rhiannon/)的下一次至終的儀式也不消耗行動點；須在該加護消失前、也就是 3 回合內施放。[^1]
+
+[^1]: [【重返未来1999】百灵百验全能辅！小瑞安侬0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）](https://www.bilibili.com/video/BV1HT9hBtESH/)

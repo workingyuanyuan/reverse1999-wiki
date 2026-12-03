@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Eternity、版 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
+  - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-09-02）"
+    url: https://www.bilibili.com/video/BV1EG411o74j/
 ---
 
 ![エターニティの全身立ち絵](/art/characters/eternity.webp)
@@ -120,6 +122,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Eternity | 温妮弗雷德 | 溫妮弗雷德 | エターニティ | 이터니티 |
+
+## 仕様の詳細
+
+- バージョン 1.2 では、洞察 3 によりエルダーブラッド1スタックあたりの与ダメージアップと再生率アップは、洞察 1 の 3% に 5% が加わるのではなく、それぞれ 5% に置き換わる。[^1]
+
+[^1]: [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-09-02）](https://www.bilibili.com/video/BV1EG411o74j/)
 
 ## 版による違い
 

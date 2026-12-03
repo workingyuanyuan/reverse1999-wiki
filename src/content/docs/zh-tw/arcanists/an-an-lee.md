@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，An-an Lee，修訂版 84949"
     url: https://reverse1999.fandom.com/wiki/An-an_Lee?oldid=84949
+  - title: "春風滿馬在〈【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-21）"
+    url: https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816
 ---
 
 ![泥鯭的士全身立繪](/art/characters/an-an-lee.webp)
@@ -131,6 +133,12 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | An-an Lee | 泥鯭的士 | 泥鯭的士 | リー・アンアン | 안안 리 |
+
+## 機制細節
+
+- 1.2 版中，洞悉 3 把休息時間的受創減免與捉鬼時間的創傷加成、穿透率由 10% 提高到 15%，而不是 25%，雖然洞悉 3 的描述「受創減免提升15%」讀起來像是再加 15%。[^1]
+
+[^1]: [春風滿馬在〈【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-21）](https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816)
 
 ## 版本差異
 

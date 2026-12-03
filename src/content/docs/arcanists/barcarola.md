@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Barcarola, revision 84957"
     url: https://reverse1999.fandom.com/wiki/Barcarola?oldid=84957
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![Barcarola, full-length art](/art/characters/barcarola.webp)
@@ -114,3 +116,10 @@ After each attack instance of \[Impromptu Incantation\] within the same round, \
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Barcarola | 芭卡洛儿 | 芭卡洛兒 | バルカローラ | 바르카롤라 |
+
+## Mechanics in detail
+
+- In version 2.4, casting Sea Breeze Serenade on its own does not trigger Impromptu Incantation.[^1]
+- In version 2.4, an arcanist in Quartet adds the extra point of Inspiration to the round's Impromptu Incantation even for an attack card that is not played from the hand, such as [Lucy](/arcanists/lucy/)'s Follow-up Attack or [Flutterpage](/arcanists/flutterpage/)'s Regards from the Sky.[^1]
+
+[^1]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Shamane, revision 85056"
     url: https://reverse1999.fandom.com/wiki/Shamane?oldid=85056
+  - title: "【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-07)"
+    url: https://www.bilibili.com/video/BV1Wh4y1P7vH/
 ---
 
 ![Shamane, full-length art](/art/characters/shamane.webp)
@@ -108,6 +110,14 @@ Mass attack. Deals 250% Reality DMG to all enemies. This attack enjoys Critical 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Shamane | 鬃毛沙砾 | 鬃毛沙礫 | シャーマィン | 갈기 모래 |
+
+## Mechanics in detail
+
+- In version 1.3, Spirit Medium on its own puts three kinds of Stats Down on the target for Inheritance of Wisdom.[^1]
+- In version 1.3, the Critical Resist Rate and Critical DEF reductions from [Tooth Fairy](/arcanists/tooth-fairy/)'s Baby Tooth Collector count as two kinds of Stats Down for Inheritance of Wisdom.[^1]
+- In version 1.3, lowering the target's Critical Resist Rate, as [Tooth Fairy](/arcanists/tooth-fairy/)'s Baby Tooth Collector and Confusion do, counts toward the excess Critical Rate that Edict of Atman converts into Critical DMG.[^1]
+
+[^1]: [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-07)](https://www.bilibili.com/video/BV1Wh4y1P7vH/)
 
 ## Edition differences
 

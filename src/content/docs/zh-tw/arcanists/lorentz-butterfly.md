@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lorentz Butterfly，修訂版 100694"
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
+  - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-05）"
+    url: https://www.bilibili.com/video/BV1R6PzzAE9k/
 ---
 
 ![洛倫茲蝴蝶全身立繪](/art/characters/lorentz-butterfly.webp)
@@ -122,3 +124,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Lorentz Butterfly | 洛伦兹蝴蝶 | 洛倫茲蝴蝶 | ローレンツバタフライ | 로렌츠 버터플라이 |
+
+## 機制細節
+
+- 3.5 版中，[貝麗爾](/zh-tw/arcanists/beryl/)與狂想[伊索爾德](/zh-tw/arcanists/isolde/)的追擊雖然沒有對應的咒語卡牌，仍算作己方咒語，其傷害會計入底火振翼所統計的本回合己方角色咒語對目標造成的傷害。[^1]
+- 3.5 版中，咒語所附帶的本源創傷一律不計入底火振翼統計的傷害，底火振翼自身的穩態本源創傷與[37](/zh-tw/arcanists/37/)那類一般本源創傷皆然。[^1]
+- 3.5 版中，動力系統不可預測列印出的預備咒語複製品，會保留被複製咒語的階次。[^1]
+- 3.5 版中，動力系統不可預測若經由特殊途徑釋放，例如洛倫茲蝴蝶作為[天使娜娜](/zh-tw/arcanists/anjo-nala/)的締約者，或經由[虛構集](/zh-tw/arcanists/recoleta/)的虛構故事集，會自動複製手牌中最右側可複製的咒語。[^1]
+- 3.5 版中，釋放動力系統不可預測時，若手牌中沒有可複製的普通咒語，就不會複製任何咒語。[^1]
+
+[^1]: [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-05）](https://www.bilibili.com/video/BV1R6PzzAE9k/)

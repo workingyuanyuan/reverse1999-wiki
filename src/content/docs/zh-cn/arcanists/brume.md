@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Brume，修订版 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-11-20）"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-09）"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![灰调蓝全身立绘](/art/characters/brume.webp)
@@ -160,3 +164,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Brume | 灰调蓝 | 灰調藍 | グレイッシュブルー | 브룸 |
+
+## 机制细节
+
+- 3.2 版中，敌人身上的伪装熔解叠满上限后，再赋予的新层会顶替剩余回合数最少的旧层。[^1]
+- 3.2 版中，晶体压电、宝石蓄能期间消耗的热电效应与电涌增幅为风景的代价带来的额外精神创伤，会加进其200%的倍率；晶体压电与超出的热电效应为终点结价带来的额外精神创伤，则加进其600%的倍率。[^1]
+- 3.6 版中，回合结束时[灰调蓝](/zh-cn/arcanists/brume/)的先觉会先将 15 层电能注入涌动电场，宝石蓄能的吟诵才释放风景的代价；因此在[哑谜](/zh-cn/arcanists/enigma/)的洞悉 3 把电能上限提高到 50 层、她持有 50 层电能时，这些攻击在涌动电场lv3 下从[哑谜](/zh-cn/arcanists/enigma/)的电涌增幅得到的是 35 层电能对应的术法威力，即 28%，攻击期间她的电能也只会再增加一点。[^2]
+
+[^1]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-11-20）](https://www.bilibili.com/video/BV18FyFBbEzr/)
+[^2]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-09）](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

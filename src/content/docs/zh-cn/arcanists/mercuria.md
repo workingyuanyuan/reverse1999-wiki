@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Mercuria，修订版 85023"
     url: https://reverse1999.fandom.com/wiki/Mercuria?oldid=85023
+  - title: "【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣（Bilibili，春风满马，2024-07-18）"
+    url: https://www.bilibili.com/video/BV1Fr421M7Fo/
 ---
 
 ![环状水星全身立绘](/art/characters/mercuria.webp)
@@ -124,6 +126,19 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Mercuria | 环状水星 | 環狀水星 | マーキュリア | 머큐리아 |
+
+## 机制细节
+
+- 2.0 版中，宇宙能量带来的创伤加成与[泥鯭的士](/zh-cn/arcanists/an-an-lee/)、[讣告人](/zh-cn/arcanists/necrologist/)给予的创伤加成可以叠加。[^1]
+- 2.0 版中，[维拉](/zh-cn/arcanists/vila/)的鼓舞之歌这类特殊咒语虽然显示为3阶，却不会经由洞悉 1・漫长行迹叠加宇宙能量。[^1]
+- 2.0 版中，被动释放且带有咒语阶次的额外行动同样计入洞悉 1・漫长行迹并带来宇宙能量，例如[北方哨歌](/zh-cn/arcanists/windsong/)与[伽菈波那](/zh-cn/arcanists/kaalaa-baunaa/)在至终的仪式后追击的咒语，以及[露西](/zh-cn/arcanists/lucy/)在至终的仪式后或击败敌人后追击的动能守恒，以及[曲娘](/zh-cn/arcanists/jiu-niangzi/)经由醉意追击的更尽一杯。[^1]
+- 2.0 版中，[37](/zh-cn/arcanists/37/)的补充算式、[葛天](/zh-cn/arcanists/getian/)的诫、[伊索尔德](/zh-cn/arcanists/isolde/)的间奏曲、[塞梅尔维斯](/zh-cn/arcanists/semmelweis/)的真实显露与[J](/zh-cn/arcanists/j/)的高温回火虽属咒语，但没有咒语阶次，因此不会经由洞悉 1・漫长行迹带来宇宙能量。[^1]
+- 2.0 版中，使用每张咒语时获得的宇宙能量即时生效，因此已能提高其后使用的咒语的伤害。[^1]
+- 2.0 版中，回合开始时会先结算宇宙能量的持续时间，持续时间已尽的层数先行消失，之后洞悉 3・漫长行迹Ⅲ才检查层数。[^1]
+- 2.0 版中，调阶以咒语卡顶端阶次栏中多出的一颗蓝色十字星标示；带此标示时，1阶咒语以2阶计、2阶以3阶计，3阶则仍以3阶计。[^1]
+- 2.0 版中，无法放入行动区、因而不占行动次数的特殊咒语（例如[维拉](/zh-cn/arcanists/vila/)的）不算作他者的喧嚷额外伤害所计的行动区咒语。[^1]
+
+[^1]: [【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣（Bilibili，春风满马，2024-07-18）](https://www.bilibili.com/video/BV1Fr421M7Fo/)
 
 ## 版本差异
 

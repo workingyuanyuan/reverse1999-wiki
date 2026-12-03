@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Sentinel, revision 91285"
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![Sentinel, full-length art](/art/characters/sentinel.webp)
@@ -116,3 +118,15 @@ When an ally triggers \[Dread Bullet\], they gain DMG Bonus +(carrier's Max HP x
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Sentinel | 玛丽安娜 | 瑪麗安娜 | センティネル | 센티널 |
+
+## Mechanics in detail
+
+- In version 3.0, Dread Bullet stacks have no upper limit.[^1]
+- In version 3.0, the damage a Dread Bullet adds is shown in gold numbers, set apart from the holder's own damage.[^1]
+- In version 3.0, the damage a Dread Bullet adds is Added Damage, as is the damage [Flutterpage](/arcanists/flutterpage/) adds, and the two stack on the same attack.[^1]
+- In version 3.0, against an enemy whose damage taken is fixed at 1, one attack by an arcanist holding a Dread Bullet takes 1 more HP off it.[^1]
+- In version 3.0, when a mass attack triggers a Dread Bullet, the added damage hits every enemy that the attack hits.[^1]
+- In version 3.0, the damage of a Dread Bullet is computed from the stats of the arcanist whose attack triggers it, buffs included, and it benefits from every buff the holder gains when attacking.[^1]
+- In version 3.0, every Riposte by [J](/arcanists/j/) triggers a Dread Bullet he holds.[^1]
+
+[^1]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Coppélia、版 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-04-30）"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili、春风满马、2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![コッペリアの全身立ち絵](/art/characters/coppelia.webp)
@@ -108,3 +112,13 @@ MPの代わりに同調値を獲得する。ターン開始時、コッペリア
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Coppélia | 珐琅眼 | 琺瑯眼 | コッペリア | 코펠리아 |
+
+## 仕様の詳細
+
+- バージョン 3.7 では、[コッペリア](/ja/arcanists/coppelia/)のエネルギーカードはエネルギー・岩Ⅰ 3 枚、エネルギー・岩Ⅱ 1 枚、跳躍進行 1 枚である。[^1]
+- バージョン 3.7 では、運指の精進が消費するエネルギー・岩 2 はダメージを与える前に消費されるため、初回の発動でもすでにその分がエネルギー消費に含まれ、倍率は 480% ではなく 720% になる。[^1]
+- バージョン 3.8 では、[コッペリア](/ja/arcanists/coppelia/)と[レグルス](/ja/arcanists/regulus/)が同じターンにアルティメットを発動すると、[コッペリア](/ja/arcanists/coppelia/)は消費量の高さからエネルギー・岩を先に使い切り、それからカオスエネルギーを使うことが多い。[^2]
+- バージョン 3.8 では、[コッペリア](/ja/arcanists/coppelia/)による術具調和Ⅰで[レグルス](/ja/arcanists/regulus/)の消費エネルギーが0になると、カオスエネルギーもエネルギー・星もなくても[レグルス](/ja/arcanists/regulus/)はスペルを発動し、その場で術具調和Ⅰを1スタック使ってしまう。[^2]
+
+[^1]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili、春风满马、2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

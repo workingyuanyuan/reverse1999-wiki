@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Nautika, revision 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
+  - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)"
+    url: https://www.bilibili.com/video/BV1zFE1zRE5m/
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![Nautika, full-length art](/art/characters/nautika.webp)
@@ -162,6 +166,16 @@ Each stack of \[Higge\] now grants an additional DMG Bonus +1%.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Nautika | 诺谛卡 | 諾諦卡 | ノーティカ | 노티카 |
+
+## Mechanics in detail
+
+- In version 2.8, the attack of Nautika's Ultimate, Divine Yoik, comes through its channel, counts as an extra action and still receives Ultimate Might bonuses.[^1]
+- In version 2.8, an enemy killed by a spear of A Thousand Scars is not picked by the remaining spears and its exit or revive effects do not trigger at once; the spears cannot be dodged, do not trigger Damage Share and do not trigger the added damage of [Flutterpage](/arcanists/flutterpage/)'s Force Fields.[^1]
+- In version 2.8, all the spears of A Thousand Scars count as a single attack, so they cannot trigger extra-action effects more than once, and a buff counted in uses, such as Bullet or Discernment, is used once for all of them.[^1]
+- In version 3.0, the damage of Nautika's Ultimate does not trigger Added Damage, so a Dread Bullet she holds adds nothing to it.[^2]
+
+[^1]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)](https://www.bilibili.com/video/BV1zFE1zRE5m/)
+[^2]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 
 ## Edition differences
 

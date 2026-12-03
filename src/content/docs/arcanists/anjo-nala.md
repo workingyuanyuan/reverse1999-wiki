@@ -22,6 +22,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Anjo Nala, revision 84950"
     url: https://reverse1999.fandom.com/wiki/Anjo_Nala?oldid=84950
+  - title: "【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)"
+    url: https://www.bilibili.com/video/BV1qhtXe6EpC/
+  - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
+    url: https://www.bilibili.com/video/BV1gkUUYJEuY/
+  - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
+    url: https://www.bilibili.com/video/BV1nBNEetExA/
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
 ---
 
 ![Anjo Nala, full-length art](/art/characters/anjo-nala.webp)
@@ -161,3 +169,16 @@ Star/Mineral \[Form and Phantom\]:When attacking with \[Angel's Temptation\], de
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Anjo Nala | 天使娜娜 | 天使娜娜 | アンジョナナ | 안조 날라 |
+
+## Mechanics in detail
+
+- In version 2.2, Angel's Temptation cast after Hymn completes its channel inflicts Captivated before it deals damage, so the ATK that Captivated moves from the enemies to Anjo Nala already counts in that same hit.[^1]
+- In version 2.3, Titillated is a Neg Status, so it counts toward the Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) requires on the target.[^2]
+- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/) is Bound with [Noire](/arcanists/noire/), the first cast of [Noire](/arcanists/noire/)'s Ultimate also counts as an Extra Action.[^3]
+- In version 3.7, with [Coppélia](/arcanists/coppelia/) as the bound ally, playing her Energy cards gives [Anjo Nala](/arcanists/anjo-nala/) no Moxie, since [Coppélia](/arcanists/coppelia/) has no Moxie, and does not trigger the Extra Action follow-up attacks of [Anjo Nala](/arcanists/anjo-nala/).[^4]
+- In version 3.7, Interwoven Dreams does not make a bound [Coppélia](/arcanists/coppelia/) cast her Ultimate, although the Ultimate's description has the bound ally cast their Ultimate before [Anjo Nala](/arcanists/anjo-nala/) casts hers.[^4]
+
+[^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)](https://www.bilibili.com/video/BV1qhtXe6EpC/)
+[^2]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^3]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^4]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)

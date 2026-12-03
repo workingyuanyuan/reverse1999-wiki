@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Buddy Fairchild、版 84963"
     url: https://reverse1999.fandom.com/wiki/Buddy_Fairchild?oldid=84963
+  - title: "【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣（Bilibili、春风满马、2025-05-20）"
+    url: https://www.bilibili.com/video/BV1X9JbzqE7P/
 ---
 
 ![もぐナッツの全身立ち絵](/art/characters/buddy-fairchild.webp)
@@ -95,3 +97,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Buddy Fairchild | 嚼嚼松果 | 嚼嚼松果 | もぐナッツ | 버디 페어차일드 |
+
+## 仕様の詳細
+
+- バージョン 2.8 では、友情の勲章は特殊の状態で、解除できない。[^1]
+- バージョン 2.8 では、そのターンに使えるスペルは前のターンの終了時に得たものであるため、ターン開始時に洞察 3 で[もぐナッツ](/ja/arcanists/buddy-fairchild/)が最後の 1 MP を得ても、そのターン中にアルティメットは得られない。[^1]
+- バージョン 2.8 では、[サーベス](/ja/arcanists/hissabeth/)がアルティメットとみなされるシャシャー！を使った時も、洞察 1 で友情の勲章のスタックを得る。[^1]
+- バージョン 2.8 では、迷想の海の 250M と 300M の味方キャラ、および背后灵がアルティメットを発動した時も、洞察 1 で友情の勲章のスタックを得る。[^1]
+
+[^1]: [【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣（Bilibili、春风满马、2025-05-20）](https://www.bilibili.com/video/BV1X9JbzqE7P/)

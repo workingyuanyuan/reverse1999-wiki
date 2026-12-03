@@ -381,6 +381,8 @@ def check(path):
 	written = text
 	for k in GENERATED:
 		written = written.replace(blocks(slug, lang).get(k, '\0'), '')
+	# The mechanics from guide videos (pipeline/mechanics.py) carry their own numbers and footnotes.
+	written = re.sub(r'\n## (?:Mechanics in detail|機制細節|仕様の詳細|세부 메커니즘)\n.*?(?=\n## |\Z)', '', written, flags=re.S)
 	written = re.sub(r'^(?:sources|art):\n(?:  .*\n)+', '', written, flags=re.M)
 	written = re.sub(r'^(?:appliesTo|lastVerified|title): .*\n', '', written, flags=re.M)
 	written = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', written)

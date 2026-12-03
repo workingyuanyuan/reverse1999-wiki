@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Tuesday，修订版 85069"
     url: https://reverse1999.fandom.com/wiki/Tuesday?oldid=85069
+  - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-08-08）"
+    url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-31）"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
 ---
 
 ![蓝手帕全身立绘](/art/characters/tuesday.webp)
@@ -120,3 +124,14 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Tuesday | 蓝手帕 | 藍手帕 | チューズデー | 튜즈데이 |
+
+## 机制细节
+
+- 2.1 版中，洞悉 1 的造成本源创伤提升15%是独立的伤害乘区：不与其他神秘学家的增伤效果相加，也不会被其覆盖。[^1]
+- 2.1 版中，客房服务在我方回合结束时补充激情，早于发牌：若补充后激情达到5点，该角色在这次发牌就会拿到至终的仪式，可以连续两回合施放至终的仪式。[^1]
+- 2.1 版中，客房服务补充的激情算作获得激情，可以触发[可度量之心](/zh-cn/psychubes/the-carat-of-a-heart/)等效果。[^1]
+- 2.1 版中，在相同共鸣等级下，亢奋调频至少能比平和多给[蓝手帕](/zh-cn/arcanists/tuesday/)约10%的攻击。[^1]
+- 2.3 版中，恐惧襁褓由每一位友方的行动触发，[蓝手帕](/zh-cn/arcanists/tuesday/)自己也包括在内；它赋予的中毒依触发该次行动的角色的属性计算。[^2]
+
+[^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-08-08）](https://www.bilibili.com/video/BV1BE421w7Z4/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-31）](https://www.bilibili.com/video/BV1cGSEYHEYB/)

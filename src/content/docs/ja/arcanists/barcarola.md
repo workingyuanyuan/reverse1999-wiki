@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Barcarola、版 84957"
     url: https://reverse1999.fandom.com/wiki/Barcarola?oldid=84957
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili、春风满马、2024-12-12）"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![バルカローラの全身立ち絵](/art/characters/barcarola.webp)
@@ -98,3 +100,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Barcarola | 芭卡洛儿 | 芭卡洛兒 | バルカローラ | 바르카롤라 |
+
+## 仕様の詳細
+
+- バージョン 2.4 では、海風交響曲を単独で使っても即興スペルは発動しない。[^1]
+- バージョン 2.4 では、四重奏状態のキャラは、[ルーシー](/ja/arcanists/lucy/)の追撃や[パタパタペーパー](/ja/arcanists/flutterpage/)の白い鳥からの挨拶のように自ら出したのではないアタックカードでも、そのターンの即興スペルに啓示を追加で1点蓄積する。[^1]
+
+[^1]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili、春风满马、2024-12-12）](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

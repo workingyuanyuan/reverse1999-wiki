@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Voyager, revision 89733"
     url: https://reverse1999.fandom.com/wiki/Voyager?oldid=89733
+  - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
+    url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
 ---
 
 ![Voyager, full-length art](/art/characters/voyager.webp)
@@ -120,3 +122,11 @@ On odd-numbered attacks (#1, #3, #5 ...) \[Impromptu Incantation\] splits and at
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Voyager | 远旅 | 遠旅 | ボイジャー | 보이저 |
+
+## Mechanics in detail
+
+- In version 1.1, Voyager enters Refrain on her third action, when the hourglass above her health bar turns into an arrow, and Refrain first inflicts Silence after her fourth action.[^1]
+- In version 1.1, only cards Voyager plays count toward the 3 actions of Refrain; merging her cards does not count.[^1]
+- In version 1.1, Interstellar Blessing stacks that are not used up stay on the unit rather than being lost.[^1]
+
+[^1]: [【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)](https://www.bilibili.com/video/BV1KM4y1J7zQ/)

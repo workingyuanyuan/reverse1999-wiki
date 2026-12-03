@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Brume，修訂版 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-11-20）"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-09）"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![灰調藍全身立繪](/art/characters/brume.webp)
@@ -160,3 +164,12 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Brume | 灰调蓝 | 灰調藍 | グレイッシュブルー | 브룸 |
+
+## 機制細節
+
+- 3.2 版中，敵人身上的偽裝熔解疊滿上限後，再賦予的新層會頂替剩餘回合數最少的舊層。[^1]
+- 3.2 版中，晶體壓電、寶石蓄能期間消耗的熱電效應與電湧增幅為風景的代價帶來的額外精神創傷，會加進其200%的倍率；晶體壓電與超出的熱電效應為終點結價帶來的額外精神創傷，則加進其600%的倍率。[^1]
+- 3.6 版中，回合結束時[灰調藍](/zh-tw/arcanists/brume/)的先覺會先將 15 層電能注入湧動電場，寶石蓄能的吟誦才釋放風景的代價；因此在[啞謎](/zh-tw/arcanists/enigma/)的洞悉 3 把電能上限提高到 50 層、她持有 50 層電能時，這些攻擊在湧動電場lv3 下從[啞謎](/zh-tw/arcanists/enigma/)的電湧增幅得到的是 35 層電能對應的術法威力，即 28%，攻擊期間她的電能也只會再增加一點。[^2]
+
+[^1]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-11-20）](https://www.bilibili.com/video/BV18FyFBbEzr/)
+[^2]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-09）](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Sotheby, 판 85059"
     url: https://reverse1999.fandom.com/wiki/Sotheby?oldid=85059
+  - title: "【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板 (Bilibili, 春风满马, 2023-05-31)"
+    url: https://www.bilibili.com/video/BV1to4y1K77P/
 ---
 
 ![소더비 전신 일러스트](/art/characters/sotheby.webp)
@@ -126,3 +128,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Sotheby | 苏芙比 | 蘇芙比 | サザビー | 소더비 |
+
+## 세부 메커니즘
+
+- 1.0 버전에서 [소더비](/ko/arcanists/sotheby/)의 중독이 주는 고정 피해는 그녀의 공격에 따라서만 늘어나며, 피해를 늘리는 효과는 전혀 받지 않는다. 아군이 주는 피해 증가 버프와 영감 상성이 유리할 때의 추가 피해도 마찬가지다.[^1]
+- 1.0 버전에서 [소더비](/ko/arcanists/sotheby/)의 용량 3배!로 건 중독은 한 번마다 별개의 상태 이상으로 계산되며, 한 상태의 중첩으로 합쳐지지 않는다. 따라서 그녀의 중독을 두 번 받은 적은 상태 이상 2개를 지니게 되어 [밤의 모독자](/ko/psychubes/blasphemer-of-night/)의 상태 이상 2개 이상 조건을 충족한다.[^1]
+
+[^1]: [【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板 (Bilibili, 春风满马, 2023-05-31)](https://www.bilibili.com/video/BV1to4y1K77P/)

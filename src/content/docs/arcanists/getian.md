@@ -21,6 +21,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Getian, revision 84992"
     url: https://reverse1999.fandom.com/wiki/Getian?oldid=84992
+  - title: "【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性 (Bilibili, 春风满马, 2024-02-01)"
+    url: https://www.bilibili.com/video/BV1NJ4m1b7dw/
+  - title: "春风满马's comment under 【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性 (Bilibili, 2024-02-01)"
+    url: https://www.bilibili.com/video/BV1NJ4m1b7dw/#reply205876759328
 ---
 
 ![Getian, full-length art](/art/characters/getian.webp)
@@ -121,3 +125,20 @@ When casting **I Shall Walk, Exist, and Know** under \[A Prophecy Told\], additi
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Getian | 葛天 | 葛天 | 葛天 | 갈천 |
+
+## Mechanics in detail
+
+- In version 1.6, Shape of Bones does not stack: however many times an enemy receives it, its Reality DEF −15% stays −15%.[^1]
+- In version 1.6, the Reality DEF −15% of Shape of Bones stacks with the Reality DEF reductions of other arcanists, such as [6](/arcanists/6/) and [Shamane](/arcanists/shamane/).[^1]
+- In version 1.6, Insight 3 picks its random enemy without regard to Shape of Bones, so it can inflict Shape of Bones on an enemy that already has it.[^1]
+- In version 1.6, [Jiu Niangzi](/arcanists/jiu-niangzi/)'s Tipsy follow-up does not benefit from a Shape of Bones that had only 1 round left; it benefits only when the enemy had 2 rounds of Shape of Bones left before she cast Baijiu Ladle that round.[^1]
+- In version 1.6, against a single enemy, [Jiu Niangzi](/arcanists/jiu-niangzi/)'s Tipsy follow-up does get the Shape of Bones that Insight 3 inflicts at the start of the round.[^2]
+- In version 1.6, the Admonition of Bone Reading resolves as soon as our side has finished acting, before the enemy side acts.[^1]
+- In version 1.6, under A Prophecy Told, Bone Reading spends its Eureka on Admonition first, and the Eureka +1 of Insight 3 comes after it.[^1]
+- In version 1.6, Admonition deals the same damage whether Bone Reading spends 1 Eureka or 2.[^1]
+- In version 1.6, an enemy Ultimate does not end Bone Reading, unlike [Jiu Niangzi](/arcanists/jiu-niangzi/)'s Tipsy; what stops Admonition and her Tipsy follow-up is Disarm, under which the channel can still be cast but its damage is held back, or a control that blocks every kind of action, such as Petrify.[^1]
+- In version 1.6, in the [Jiu Niangzi](/arcanists/jiu-niangzi/) story stage with two deer, which lays various Arrays on our side from time to time, the Ultimate I Shall Walk, Exist, and Know overwrites the stage's Array.[^1]
+- In version 1.6, between two Shape of Bones on one enemy, the one with more rounds left prevails, so while A Prophecy Told has more than 1 round left, the 2-round Shape of Bones of Insight 3 does not take hold on enemies that have the Ultimate's Shape of Bones.[^1]
+
+[^1]: [【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性 (Bilibili, 春风满马, 2024-02-01)](https://www.bilibili.com/video/BV1NJ4m1b7dw/)
+[^2]: [春风满马's comment under 【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性 (Bilibili, 2024-02-01)](https://www.bilibili.com/video/BV1NJ4m1b7dw/#reply205876759328)

@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Buddy Fairchild, 판 84963"
     url: https://reverse1999.fandom.com/wiki/Buddy_Fairchild?oldid=84963
+  - title: "【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣 (Bilibili, 春风满马, 2025-05-20)"
+    url: https://www.bilibili.com/video/BV1X9JbzqE7P/
 ---
 
 ![버디 페어차일드 전신 일러스트](/art/characters/buddy-fairchild.webp)
@@ -95,3 +97,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Buddy Fairchild | 嚼嚼松果 | 嚼嚼松果 | もぐナッツ | 버디 페어차일드 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 우정 배지는 특수 상태이며 해제할 수 없다.[^1]
+- 2.8 버전에서 한 턴에 사용할 수 있는 주문은 이전 턴 종료 시 얻은 것이므로, 턴 시작 시 통찰 3으로 [버디 페어차일드](/ko/arcanists/buddy-fairchild/)가 마지막 열정 1포인트를 얻어도 그 턴에는 최종 술식을 얻지 못한다.[^1]
+- 2.8 버전에서 [히사베스](/ko/arcanists/hissabeth/)가 술식으로 간주되는 쉬익!을 사용할 때도 통찰 1로 우정 배지 스택을 얻는다.[^1]
+- 2.8 버전에서 생각의 바다 250M와 300M의 아군 캐릭터, 그리고 背后灵이 최종 술식을 시전할 때도 통찰 1로 우정 배지 스택을 얻는다.[^1]
+
+[^1]: [【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣 (Bilibili, 春风满马, 2025-05-20)](https://www.bilibili.com/video/BV1X9JbzqE7P/)

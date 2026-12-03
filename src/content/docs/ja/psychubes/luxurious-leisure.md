@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配（Bilibili、春风满马、2023-06-20）"
+    url: https://www.bilibili.com/video/BV11N411r7SH/
 ---
 
 ![娯楽至上の心相イラスト](/art/psychubes/luxurious-leisure.webp)
@@ -56,3 +58,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Luxurious Leisure | 大娱乐至上 | 大娛樂至上 | 娯楽至上 | 오락 지상주의 |
+
+## 仕様の詳細
+
+- バージョン 1.1 では、[娯楽至上](/ja/psychubes/luxurious-leisure/)で記憶者が単体アルティメットの発動後に重ねる与ダメージアップは、アルティメット威力とは別の乗算枠になる。[^1]
+
+[^1]: [【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配（Bilibili、春风满马、2023-06-20）](https://www.bilibili.com/video/BV11N411r7SH/)

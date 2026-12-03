@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lorelei，修訂版 85015"
     url: https://reverse1999.fandom.com/wiki/Lorelei?oldid=85015
+  - title: "【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-06-01）"
+    url: https://www.bilibili.com/video/BV1Uw4m1i7Pf/
 ---
 
 ![羅蕾萊全身立繪](/art/characters/lorelei.webp)
@@ -108,3 +110,11 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Lorelei | 罗蕾莱 | 羅蕾萊 | ローレライ | 로렐라이 |
+
+## 機制細節
+
+- 1.9 版中，每位角色的至終的儀式卡也算咒語，洞悉 1・隨心頌會把它與咒語區裡其他咒語一起計入。[^1]
+- 1.9 版中，越洋通話的暴擊創傷提升施加在我方，因此不會覆蓋[牙仙](/zh-tw/arcanists/tooth-fairy/)與[伊索爾德](/zh-tw/arcanists/isolde/)降低敵方暴擊防禦的減益，而是與之疊加。[^1]
+- 1.9 版中，歌兒正漂流計算加成時，除了角色本身的咒語與至終的儀式，從名人卡或造物取得的指定類型咒語也算在內。[^1]
+
+[^1]: [【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-06-01）](https://www.bilibili.com/video/BV1Uw4m1i7Pf/)

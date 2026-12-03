@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Ezio Auditore、版 84988"
     url: https://reverse1999.fandom.com/wiki/Ezio_Auditore?oldid=84988
+  - title: "【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-08-07）"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/
 ---
 
 ![エツィオの全身立ち絵](/art/characters/ezio-auditore.webp)
@@ -126,6 +128,15 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Ezio Auditore | 艾吉奥·奥迪托雷 | 埃齊歐·奧迪托雷 | エツィオ | 에지오 아디토레 |
+
+## 仕様の詳細
+
+- バージョン S01 では、[エツィオ](/ja/arcanists/ezio-auditore/)のクリティカルテクニックは洞察3・最大レベルで1106あり、敵のクリティカルテクニックは多くが200～300前後である。[^1]
+- バージョン S01 では、暗殺による最終ダメージボーナスは迷想の海やローグライクモードの最終ダメージボーナスとは別の独立した乗算枠であり、それらのボーナスによって薄まることはない。[^1]
+- バージョン S01 では、暗殺はクリティカルテクニックの差を100点単位でのみ数え、差が100未満なら上昇はなく、差が101でも199でも最終ダメージボーナスは同じ5%である。[^1]
+- バージョン S01 では、カウンターキルの反撃でロックオン状態の対象を1回攻撃すると、シンクロ率が10%上がることがある。反撃の暗殺は[エツィオ](/ja/arcanists/ezio-auditore/)の2つのスペルによる暗殺と同じく5%、ロックオンがさらに5%である。[^1]
+
+[^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-08-07）](https://www.bilibili.com/video/BV1qrtvzJEp8/)
 
 ## 版による違い
 

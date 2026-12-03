@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Windsong, 판 85077"
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 
 ![윈드송 전신 일러스트](/art/characters/windsong.webp)
@@ -115,3 +117,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Windsong | 北方哨歌 | 北方哨歌 | スヴィスティ | 윈드송 |
+
+## 세부 메커니즘
+
+- 1.8 버전에서 적에게 피해를 주거나 아군을 회복하는 아군의 행동은 거의 모두 치명타가 발생하면 그녀에게 척도를 주며, 행동 1회당 1스택이다.[^1]
+- 1.8 버전에서 [37](/ko/arcanists/37/) 또는 [에즈라](/ko/arcanists/ezra/)가 주는 치명타가 가능한 고정 피해는 1회 적중마다 그녀에게 척도 2스택을 주지만, 혼합주의의 설명에는 주문 치명타 1회당 1스택으로 되어 있다.[^1]
+- 1.8 버전에서 [릴리아](/ko/arcanists/lilya/)와 [곡랑](/ko/arcanists/jiu-niangzi/)의 추격, [뉴바벨](/ko/arcanists/ms-newbabel/)의 반격은 주문이 아니지만 그녀에게 척도를 주며, 혼합주의의 설명은 주문만 센다.[^1]
+- 1.8 버전에서 더욱 기나긴의 증명의 이유 시전에는 횟수 제한이 없으며, 그 라운드의 적이 모두 쓰러지면 다음 라운드가 있어도 멈추고, 이때 손에 남은 예비 주문 증명의 이유는 사라지지만 예비 주문이 아닌 증명의 이유는 손에 남는다.[^1]
+
+[^1]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)](https://www.bilibili.com/video/BV1qm411y73g/)

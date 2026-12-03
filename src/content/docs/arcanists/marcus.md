@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Marcus, revision 85444"
     url: https://reverse1999.fandom.com/wiki/Marcus?oldid=85444
+  - title: "春风满马's comment under 【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2024-03-21)"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176
+  - title: "【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-03-21)"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/
 ---
 
 ![Marcus, full-length art](/art/characters/marcus.webp)
@@ -128,3 +132,12 @@ When attacking, consumes 2 stacks of \[Life Experience\] to enhance incantation 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Marcus | 马库斯 | 馬庫斯 | マーカス | 마커스 |
+
+## Mechanics in detail
+
+- In version 1.7, Annotate goes to a boss first (an enemy marked with a crown in its info panel); among several bosses it picks one at random; with no boss, it goes to the non-boss enemy with the highest base ATK.[^1]
+- In version 1.7, Annotate is a Neg Status, so it counts toward the 2 or more Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) needs on the target.[^2]
+- In version 1.7, at the start of the round the Precast Incantation - Reading Class from Preparation · Marcus is generated before Read the Page ranks up incantations, so that card can be ranked up in the same round.[^2]
+
+[^1]: [春风满马's comment under 【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2024-03-21)](https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176)
+[^2]: [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-03-21)](https://www.bilibili.com/video/BV1nF4m1F7pd/)

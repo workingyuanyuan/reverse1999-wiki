@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Narcissus、版 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
+  - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili、春风满马、2026-09-03）"
+    url: https://www.bilibili.com/video/BV1srtX6AE1b/
 ---
 
 ![ナルキッソスの全身立ち絵](/art/characters/narcissus.webp)
@@ -132,3 +134,11 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Narcissus | 纳西索斯 | 納西瑟斯 | ナルキッソス | 나르키소스 |
+
+## 仕様の詳細
+
+- バージョン 3.9 では、予察のクリティカル率とクリティカルダメージのアップは、[ストレンジャー](/ja/arcanists/ms-stranger/)の特殊カード、ノンアルコールの狂宴の間にナルキッソスが未解明の神託で発動する拳と水かき、狂想の[葛天](/ja/arcanists/getian/)のアルティメット後の追撃など、アルティメットとみなされる攻撃にだけ適用され、狂想の[ケントゥリオン](/ja/arcanists/centurion/)、狂想の[ルーシー](/ja/arcanists/lucy/)、狂想の[ナイト](/ja/arcanists/a-knight/)のアルティメット威力が乗るスペルは、スペルによる攻撃のままなので適用されない。[^1]
+- バージョン 3.9 では、さざ波によるダメージの無効化は、通常の直接ダメージだけでなく、中毒、汚染、流血などの継続的なジェネシスダメージにも適用される。[^1]
+- バージョン 3.9 では、ダメージがさざ波値以上のときにさざ波が与える30%の軽減は独立した乗数で、洞察 3 のダメージ軽減+30%には加算されず、別に掛かる。[^1]
+
+[^1]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili、春风满马、2026-09-03）](https://www.bilibili.com/video/BV1srtX6AE1b/)

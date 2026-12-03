@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Igor，修订版 88988"
     url: https://reverse1999.fandom.com/wiki/Igor?oldid=88988
+  - title: "【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2026-01-01）"
+    url: https://www.bilibili.com/video/BV1NKiGBeEPe/
 ---
 
 ![伊戈尔全身立绘](/art/characters/igor.webp)
@@ -130,6 +132,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Igor | 伊戈尔 | 伊戈爾 | イゴール | 이고르 |
+
+## 机制细节
+
+- 3.3 版中，[洛佩拉](/zh-cn/arcanists/lopera/)分发的仪式子弹与术法子弹也算作伊戈尔持有的子弹种类：队伍中有她时，伊戈尔最多可持有 8 种子弹，一张掌夜者就能叠出 8 层沙盘推演。[^1]
+
+[^1]: [【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2026-01-01）](https://www.bilibili.com/video/BV1NKiGBeEPe/)
 
 ## 版本差异
 

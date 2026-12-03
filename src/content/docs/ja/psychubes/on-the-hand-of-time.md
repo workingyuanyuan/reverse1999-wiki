@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春风满马による「【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放」へのコメント（Bilibili、2025-08-07）"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/#reply271643639152
 ---
 
 ![秒針の住み処の心相イラスト](/art/psychubes/on-the-hand-of-time.webp)
@@ -55,3 +57,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | On the Hand of Time | 秒针栖息地 | 秒針棲息地 | 秒針の住み処 | 초침의 서식지 |
+
+## 仕様の詳細
+
+- バージョン S01 では、[エツィオ](/ja/arcanists/ezio-auditore/)はチャネル状態にならないため、[秒針の住み処](/ja/psychubes/on-the-hand-of-time/)の貫通率アップは発動しないが、クリティカルダメージアップは容易に最大まで得られる。[^1]
+
+[^1]: [春风满马による「【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放」へのコメント（Bilibili、2025-08-07）](https://www.bilibili.com/video/BV1qrtvzJEp8/#reply271643639152)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Ms. NewBabel、版 85029"
     url: https://reverse1999.fandom.com/wiki/Ms._NewBabel?oldid=85029
+  - title: "【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析（Bilibili、春风满马、2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/
+  - title: "春风满马による「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」へのコメント（Bilibili、2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/#reply189538422992
+  - title: "春风满马による「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」へのコメント（Bilibili、2023-10-10）"
+    url: https://www.bilibili.com/video/BV168411k738/#reply190417769648
 ---
 
 ![ニューバベルの全身立ち絵](/art/characters/ms-newbabel.webp)
@@ -111,3 +117,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Ms. NewBabel | 新巴别塔 | 新巴別塔 | ニューバベル | 뉴바벨 |
+
+## 仕様の詳細
+
+- バージョン 1.3 では、古い考えのダメージの2つの部分は別々に扱われる。リアルダメージの部分はスキルのダメージ増加や与ダメージアップなどのダメージ増加効果を受けるが、ジェネシスダメージの部分は[ニューバベル](/ja/arcanists/ms-newbabel/)のリアル防御力だけで決まり、戦闘環境やキャラクターのほかの要素の影響を受けない。[^1]
+- バージョン 1.3 では、スペル威力はファングパートナーの反撃のうちリアルダメージの部分にだけ効く。反撃のジェネシスダメージの部分はスペル威力と関係せず、[ニューバベル](/ja/arcanists/ms-newbabel/)のリアル防御力を上げたときだけ増える。[^2]
+- バージョン 1.3 では、[ニューバベル](/ja/arcanists/ms-newbabel/)が複数回に分けてダメージを与える攻撃を受けても、洞察 1・先見の明で付与されるガード本能は1スタックだけである。こうした多段攻撃は実際には1段として扱われる。[^3]
+
+[^1]: [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析（Bilibili、春风满马、2023-10-10）](https://www.bilibili.com/video/BV168411k738/)
+[^2]: [春风满马による「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」へのコメント（Bilibili、2023-10-10）](https://www.bilibili.com/video/BV168411k738/#reply189538422992)
+[^3]: [春风满马による「【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析」へのコメント（Bilibili、2023-10-10）](https://www.bilibili.com/video/BV168411k738/#reply190417769648)

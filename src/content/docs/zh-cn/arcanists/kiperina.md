@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Kiperina，修订版 85007"
     url: https://reverse1999.fandom.com/wiki/Kiperina?oldid=85007
+  - title: "【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣（Bilibili，春风满马，2025-04-24）"
+    url: https://www.bilibili.com/video/BV1BLLYzLEML/
 ---
 
 ![库珀花环全身立绘](/art/characters/kiperina.webp)
@@ -108,3 +110,10 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Kiperina | 库珀花环 | 庫珀花環 | カイパリーナ | 키페리나 |
+
+## 机制细节
+
+- 2.7 版中，极光冕达1层以上时给予己方全体的10%创伤加成归类为属性增益，同名的增益效果可将其覆盖。[^1]
+- 2.7 版中，极光冕达8层以上时加给每张普通咒语的1点启示，于回合开始随机分配启示完成后才加上，所以一张普通咒语身上的启示可超过5点上限。[^1]
+
+[^1]: [【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣（Bilibili，春风满马，2025-04-24）](https://www.bilibili.com/video/BV1BLLYzLEML/)

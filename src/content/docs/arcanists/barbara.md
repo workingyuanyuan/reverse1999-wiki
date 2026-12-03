@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Barbara, revision 84956"
     url: https://reverse1999.fandom.com/wiki/Barbara?oldid=84956
+  - title: "【重返未来1999】独特牌权机制！数羊羔角色机制评测｜机制解读＆配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-08-09)"
+    url: https://www.bilibili.com/video/BV1SE421w7HM/
 ---
 
 ![Barbara, full-length art](/art/characters/barbara.webp)
@@ -99,3 +101,16 @@ Self buff. Enter the \[Dream Visit\] status, grant a \[Shield\] with (own ATK x2
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Barbara | 数羊羔 | 數羊羔 | メェプル | 바바라 |
+
+## Mechanics in detail
+
+- In version 2.1, a rank 1 incantation placed right behind Counting Sheep is not ranked down, since rank 1 cannot go lower; neither is a special incantation there, such as [Vila](/arcanists/vila/)'s Song of Inspiration, nor an Ultimate, since an Ultimate has no rank.[^1]
+- In version 2.1, Counting Sheep cannot be played as the last card of a round: the play phase ends as soon as every play slot is filled, and a Counting Sheep still in the hand then disappears from it.[^1]
+- In version 2.1, during Dream Visit the automatic deal first deals [Barbara](/arcanists/barbara/)'s incantations as usual, and her cards can even merge automatically meanwhile; only after the automatic deal ends do her cards turn at random into cards of another arcanist on the field.[^1]
+- In version 2.1, Dream Visit converts only those of [Barbara](/arcanists/barbara/)'s cards that the automatic deal gives; cards produced by 司辰技能 are not converted.[^1]
+- In version 2.1, during Dream Visit, moving and merging [Barbara](/arcanists/barbara/)'s incantations still gives her Moxie, but playing Troubled Sleep or Chat on the Lawn has no effect.[^1]
+- In version 2.1, every card is equally likely to be dealt in the automatic deal, so in a team of four each dealt card belongs to the main damage dealer with chance 1/4; during Dream Visit, [Barbara](/arcanists/barbara/)'s share is split evenly among the other three, which raises that chance to 1/3.[^1]
+- In version 2.1, a 3-round Dream Visit gives 2 Counting Sheep in all, and only 2 Moxie because the Moxie is gained at the start of a round; the extra round from Portrait 5 adds one more of each.[^1]
+- In version 2.1, playing Counting Sheep, a special incantation, does not count as an action for Germ-free Bedroom (Insight 1), so its DMG Taken Reduction can trigger in nearly every round of Dream Visit.[^1]
+
+[^1]: [【重返未来1999】独特牌权机制！数羊羔角色机制评测｜机制解读＆配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-08-09)](https://www.bilibili.com/video/BV1SE421w7HM/)

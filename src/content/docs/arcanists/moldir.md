@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Moldir, revision 86547"
     url: https://reverse1999.fandom.com/wiki/Moldir?oldid=86547
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
+  - title: "春风满马's comment under 【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 2025-06-05)"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552
 ---
 
 ![Moldir, full-length art](/art/characters/moldir.webp)
@@ -143,3 +147,13 @@ After any ally is attacked, Moldir ripostes with the corresponding rank of \[The
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Moldir | 莫莉德尔 | 莫莉德爾 | モルダー | 몰디르 |
+
+## Mechanics in detail
+
+- In version 2.8, each stack of Readiness keeps its own duration.[^1]
+- In version 2.8, at the start of a round Insight 1 counts Moldir's Readiness stacks and grants its effects before the Readiness durations count down.[^1]
+- In version 2.8, when Moldir already has 50 stacks of Readiness, a newly gained stack replaces a stack with fewer rounds left.[^1]
+- In version 2.8, one Ultimate of [Recoleta](/arcanists/recoleta/) cast at 10 Moxie can bring Moldir 15 stacks of Readiness in all: 10 from that Ultimate and 5 from the Flood of Fiction card.[^2]
+
+[^1]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [春风满马's comment under 【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ezra，修訂版 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
+  - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-12-22）"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/
 ---
 
 ![愛茲拉全身立繪](/art/characters/ezra.webp)
@@ -148,6 +150,15 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Ezra | 爱兹拉 | 愛茲拉 | エズラ | 에즈라 |
+
+## 機制細節
+
+- 1.5 版中，易損與明辨的層數可以疊加，但層數變多不會提高效果：易損維持受創減免-25%，明辨維持暴擊創傷+40%，增加的只有層數。[^1]
+- 1.5 版中，[愛茲拉](/zh-tw/arcanists/ezra/)最多持有 5 點靈光，超過 5 點的部分會浪費掉。[^1]
+- 1.5 版中，看護於軀殼額外附加的本源創傷並非追加傷害，因此無法與[37](/zh-tw/arcanists/37/)的靈光機制聯動。[^1]
+- 1.5 版中，勉勵以精神給予的護盾不受受治療效果降低的影響，且這種護盾無法疊加。[^1]
+
+[^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-12-22）](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
 
 ## 版本差異
 

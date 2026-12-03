@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lorentz Butterfly, 판 100694"
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
+  - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)"
+    url: https://www.bilibili.com/video/BV1R6PzzAE9k/
 ---
 
 ![로렌츠 버터플라이 전신 일러스트](/art/characters/lorentz-butterfly.webp)
@@ -122,3 +124,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Lorentz Butterfly | 洛伦兹蝴蝶 | 洛倫茲蝴蝶 | ローレンツバタフライ | 로렌츠 버터플라이 |
+
+## 세부 메커니즘
+
+- 3.5 버전에서 [베릴](/ko/arcanists/beryl/)과 광상 [이졸데](/ko/arcanists/isolde/)의 추격은 해당하는 주문 카드가 없어도 아군 주문으로 취급되므로, 그 피해가 입문자의 날갯짓이 집계하는 해당 턴 아군 주문이 목표에게 준 피해에 포함된다.[^1]
+- 3.5 버전에서 주문에 딸린 고정 피해는 입문자의 날갯짓 자신의 안정 고정 피해든 [37](/ko/arcanists/37/)의 것 같은 일반 고정 피해든 입문자의 날갯짓이 집계하는 피해에 전혀 포함되지 않는다.[^1]
+- 3.5 버전에서 불안정한 동역학계가 프린팅한 예비 주문 복제품은 복제한 주문의 단계를 그대로 유지한다.[^1]
+- 3.5 버전에서 로렌츠 버터플라이가 [안조 날라](/ko/arcanists/anjo-nala/)의 계약자일 때나 [레콜레타](/ko/arcanists/recoleta/)의 허상의 이야기책을 통할 때처럼 불안정한 동역학계가 특수한 방식으로 시전되면, 손패에서 가장 오른쪽에 있는 복제 가능한 주문을 복제한다.[^1]
+- 3.5 버전에서 불안정한 동역학계 시전 시 손패에 복제할 수 있는 일반 주문이 없으면 아무것도 복제하지 않는다.[^1]
+
+[^1]: [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)](https://www.bilibili.com/video/BV1R6PzzAE9k/)

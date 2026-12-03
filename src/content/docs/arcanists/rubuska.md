@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rubuska, revision 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
+    url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
 
 ![Rubuska, full-length art](/art/characters/rubuska.webp)
@@ -127,6 +129,12 @@ After an ally is attacked, Rubuska restores (own Max HP x12%) HP to all allies, 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Rubuska | 野树莓 | 野樹莓 | ルブシカ | 루부스카 |
+
+## Mechanics in detail
+
+- In version 3.1, Rubuska's Insight 3 healing of all allies after an ally is attacked still triggers while she is under Control.[^1]
+
+[^1]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
 
 ## Edition differences
 

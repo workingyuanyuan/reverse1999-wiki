@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Narcissus, 판 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
+  - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)"
+    url: https://www.bilibili.com/video/BV1srtX6AE1b/
 ---
 
 ![나르키소스 전신 일러스트](/art/characters/narcissus.webp)
@@ -132,3 +134,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Narcissus | 纳西索斯 | 納西瑟斯 | ナルキッソス | 나르키소스 |
+
+## 세부 메커니즘
+
+- 3.9 버전에서 선각의 치명타율·치명타 피해 증가는 [미스 스트레인저](/ko/arcanists/ms-stranger/)의 특수 카드, 논알콜 파티 동안 나르키소스가 수수께끼의 신탁으로 시전하는 주먹과 물갈퀴, 광상 [갈천](/ko/arcanists/getian/)의 최종 술식 후 추격처럼 최종 술식으로 간주되는 공격에만 적용되며, 광상 [센츄리온](/ko/arcanists/centurion/), 광상 [루시](/ko/arcanists/lucy/), 광상 [A 나이트](/ko/arcanists/a-knight/)의 최종 술식 위력을 받는 주문은 여전히 주문 공격이므로 적용되지 않는다.[^1]
+- 3.9 버전에서 잔물결의 피해 면역은 일반적인 직접 피해뿐 아니라 중독, 오염, 출혈 같은 지속 고정 피해에도 적용된다.[^1]
+- 3.9 버전에서 피해가 잔물결 수치 이상일 때 잔물결이 주는 30% 감소는 독립된 곱연산 항으로, 통찰 3의 피해 감면 +30%에 더해지지 않고 따로 적용된다.[^1]
+
+[^1]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)](https://www.bilibili.com/video/BV1srtX6AE1b/)

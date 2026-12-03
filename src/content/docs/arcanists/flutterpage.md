@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Flutterpage, revision 84991"
     url: https://reverse1999.fandom.com/wiki/Flutterpage?oldid=84991
+  - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
+    url: https://www.bilibili.com/video/BV1gkUUYJEuY/
+  - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)"
+    url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
 ---
 
 ![Flutterpage, full-length art](/art/characters/flutterpage.webp)
@@ -148,3 +152,15 @@ When entering battle, grant Moxie +2 to self, and gain 10 stacks of \[Gust\] for
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Flutterpage | 纸信圈儿 | 紙信圈兒 | パタパタペーパー | 플러터 페이지 |
+
+## Mechanics in detail
+
+- In version 2.3, the Reality DMG that Flutterpage's Gust Force Fields add to an ally's attack is not an extra action and counts as one action together with the attack that triggers it, but it resolves as a separate hit, so against enemies whose DMG taken is locked at 1, such as the 扩音机 in the 星锑船长 stage and the Puppet Groom in the Ghostly Bride stage, one attack card deals 2 damage, and 3 to the Puppet Groom with [37](/arcanists/37/) also on the field.[^1]
+- In version 2.3, the Reality DMG that Flutterpage's Gust Force Fields add is computed from Flutterpage's own stats and buffs, and buffs on the ally whose attack triggers it do not apply; stack-type buffs on Flutterpage, such as Numeral Perception and Discernment, raise it without losing a stack.[^1]
+- In version 2.3, playing a special card such as [Vila](/arcanists/vila/)'s Song of Inspiration or [Barbara](/arcanists/barbara/)'s Counting Sheep, or using a potion in the roguelike mode, counts as an ally action for "I Can Fly" and gives Flutterpage Gust.[^1]
+- In version 2.3, Flutterpage's Eureka cap is 8 at Insight 3.[^1]
+- In version 2.3, the Regards from the Sky that A Dream That Never Grows Old casts at the end of each round gives Flutterpage 1 Gust.[^1]
+- In version S01, the Critical Rate and Critical DMG that [Kassandra](/arcanists/kassandra/)'s Way of Artemis field grants count toward the DMG Dealt and Genesis DMG bonus of Adieu, Mother Earth, which is based on the character's own Critical Rate and Critical DMG.[^2]
+
+[^1]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^2]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)

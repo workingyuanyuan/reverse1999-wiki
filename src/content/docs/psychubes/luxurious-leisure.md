@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配 (Bilibili, 春风满马, 2023-06-20)"
+    url: https://www.bilibili.com/video/BV11N411r7SH/
 ---
 
 ![Luxurious Leisure, Psychube art](/art/psychubes/luxurious-leisure.webp)
@@ -56,3 +58,9 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Luxurious Leisure | 大娱乐至上 | 大娛樂至上 | 娯楽至上 | 오락 지상주의 |
+
+## Mechanics in detail
+
+- In version 1.1, the DMG Dealt bonus that [Luxurious Leisure](/psychubes/luxurious-leisure/) stacks after the carrier casts a 1-target Ultimate is a separate multiplier from Ultimate Might.[^1]
+
+[^1]: [【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配 (Bilibili, 春风满马, 2023-06-20)](https://www.bilibili.com/video/BV11N411r7SH/)

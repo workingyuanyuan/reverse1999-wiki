@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Jessica、版 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili、春风满马、2023-08-17）"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![ジェシカの全身立ち絵](/art/characters/jessica.webp)
@@ -125,3 +127,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Jessica | 洁西卡 | 潔西卡 | ジェシカ | 제시카 |
+
+## 仕様の詳細
+
+- バージョン 1.2 では、洞察 3 があると、森の奥からのまなざしは中毒のない敵に中毒を2スタック付与する。洞察 3 の中毒とアルティメット自身の中毒の両方が付与される。[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili、春风满马、2023-08-17）](https://www.bilibili.com/video/BV19N411q7LB/)

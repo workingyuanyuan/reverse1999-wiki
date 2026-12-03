@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Mercuria, 판 85023"
     url: https://reverse1999.fandom.com/wiki/Mercuria?oldid=85023
+  - title: "【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)"
+    url: https://www.bilibili.com/video/BV1Fr421M7Fo/
 ---
 
 ![머큐리아 전신 일러스트](/art/characters/mercuria.webp)
@@ -124,6 +126,19 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Mercuria | 环状水星 | 環狀水星 | マーキュリア | 머큐리아 |
+
+## 세부 메커니즘
+
+- 2.0 버전에서 우주 에너지로 얻는 피해 보너스는 [안안 리](/ko/arcanists/an-an-lee/)·[네크롤로지스트](/ko/arcanists/necrologist/)가 주는 피해 보너스와 중첩된다.[^1]
+- 2.0 버전에서 [빌라](/ko/arcanists/vila/)의 격려의 노래 같은 특수 주문은 3단계로 표시되지만, 통찰 1 · 오랜 발자취로 우주 에너지 스택을 쌓지 않는다.[^1]
+- 2.0 버전에서 단계가 있고 자동으로 발동되는 추가 행동도 통찰 1 · 오랜 발자취에 포함되어 우주 에너지 스택을 준다. 예를 들어 [윈드송](/ko/arcanists/windsong/)·[갈라보나](/ko/arcanists/kaalaa-baunaa/)의 최종 술식 후 추격 주문, 그리고 [루시](/ko/arcanists/lucy/)의 최종 술식 후나 적 처치 후 추격하는 에너지 보존, [곡랑](/ko/arcanists/jiu-niangzi/)이 취기로 추격하는 한잔 더가 그렇다.[^1]
+- 2.0 버전에서 [37](/ko/arcanists/37/)의 추가 산식, [갈천](/ko/arcanists/getian/)의 계, [이졸데](/ko/arcanists/isolde/)의 간주곡, [제멜바이스](/ko/arcanists/semmelweis/)의 드러난 진실, [J](/ko/arcanists/j/)의 템퍼링은 주문이지만 단계가 없어 통찰 1 · 오랜 발자취로 우주 에너지 스택을 주지 않는다.[^1]
+- 2.0 버전에서 주문 사용 시 얻은 우주 에너지는 즉시 적용되므로, 그 뒤에 사용하는 주문의 피해를 바로 올린다.[^1]
+- 2.0 버전에서 턴 시작 시 우주 에너지의 지속 턴이 먼저 처리되어 지속 턴이 끝난 스택이 사라진 뒤에 통찰 3 · 오랜 발자취Ⅲ이 스택 수를 확인한다.[^1]
+- 2.0 버전에서 진급은 주문 카드 맨 위 단계 칸에 추가되는 파란 십자 별 하나로 표시된다. 이 표시가 있으면 1단계 주문은 2단계로, 2단계는 3단계로 계산되지만, 3단계는 그대로 3단계로 계산된다.[^1]
+- 2.0 버전에서 행동 구역에 놓을 수 없어 행동 횟수를 쓰지 않는 특수 주문([빌라](/ko/arcanists/vila/)의 것 등)은 타인의 소란의 추가 피해에서 세는 행동 구역 주문에 포함되지 않는다.[^1]
+
+[^1]: [【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)](https://www.bilibili.com/video/BV1Fr421M7Fo/)
 
 ## 판본 차이
 

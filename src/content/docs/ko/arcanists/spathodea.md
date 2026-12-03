@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Spathodea, 판 85060"
     url: https://reverse1999.fandom.com/wiki/Spathodea?oldid=85060
+  - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-11-30)"
+    url: https://www.bilibili.com/video/BV1pb4y1M7Mp/
+  - title: "春风满马가 「【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2023-11-30)"
+    url: https://www.bilibili.com/video/BV1pb4y1M7Mp/#reply196588038480
 ---
 
 ![스파토데아 전신 일러스트](/art/characters/spathodea.webp)
@@ -123,3 +127,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Spathodea | 可燃点 | 可燃點 | カエンボク | 스파토데아 |
+
+## 세부 메커니즘
+
+- 1.5 버전에서 스파토데아가 꼬마 복서를 사용할 때 예열이 부여하는 연소는, 예열의 설명에는 공격 전에 부여한다고 되어 있지만 공격이 적중한 뒤에 부여된다.[^1]
+- 1.5 버전에서 꼬마 복서와 달리 불 속의 불은 예열에 의한 연소를 먼저 부여한 뒤 피해를 주며, 같은 최종 술식이 예열 15스택일 때 26,135, 예열이 없을 때 21,000 이상의 피해를 입혔다.[^2]
+- 1.5 버전에서 사전준비로 생성되는 예비 주문-꼬마 복서는 옮기거나 합성할 때 일반 주문처럼 행동 1회를 쓰고 열정을 얻으며, 합성한 뒤에는 일반 주문이 되어 턴 종료 시 제거되지 않는다.[^1]
+- 1.5 버전에서 이 예비 주문은 패의 원래 자리를 차지하지 않고 추가 1장으로 패의 맨 왼쪽에 나타나며, 일반 카드처럼 자동 합성되고, 司辰技能에 의한 패 교체에도 참여하지만 카드 자체는 바뀌지 않는다.[^1]
+
+[^1]: [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-11-30)](https://www.bilibili.com/video/BV1pb4y1M7Mp/)
+[^2]: [春风满马가 「【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2023-11-30)](https://www.bilibili.com/video/BV1pb4y1M7Mp/#reply196588038480)

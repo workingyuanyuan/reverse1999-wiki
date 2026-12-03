@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lucy, revision 90493"
     url: https://reverse1999.fandom.com/wiki/Lucy?oldid=90493
+  - title: "【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-05-16)"
+    url: https://www.bilibili.com/video/BV1vx4y1p7FD/
 ---
 
 ![Lucy, full-length art](/art/characters/lucy.webp)
@@ -122,3 +124,12 @@ Whenever an enemy is defeated, gain 10 stacks of \[Dynamo\], 1 stack of \[Data I
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Lucy | 露西 | 露西 | ルーシー | 루시 |
+
+## Mechanics in detail
+
+- In version 1.9, Moxie or Eureka that a teammate gains past the cap does not trigger Insight 1, and neither does Moxie Lucy gains past her own cap, so that part gives no Dynamo.[^1]
+- In version 1.9, Insight 3 triggers not only when an ally's attack defeats an enemy but also when an enemy leaves the field through passive damage on the team's side, such as reflected damage from [Balloon Party](/arcanists/balloon-party/), Poison, Burn or Ricochet, or through a mechanic of its own.[^1]
+- In version 1.9, each time Lucy acts she gains her Moxie before Dynamo is consumed, and that Moxie gives her 2 Dynamo through Insight 1, so Power of Speed and Electric Surge already get their Dynamo effect when cast at 8 Dynamo.[^1]
+- In version 1.9, Lucy gains Advancement at most once per round and makes only one reinforcement at the start of the next round, so 40, 60 or even 80 Dynamo gained in one round still gives a single Advancement.[^1]
+
+[^1]: [【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-05-16)](https://www.bilibili.com/video/BV1vx4y1p7FD/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Willow，修訂版 85076"
     url: https://reverse1999.fandom.com/wiki/Willow?oldid=85076
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春風滿馬，2024-10-31）"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-26）"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![篤篤骨全身立繪](/art/characters/willow.webp)
@@ -113,3 +117,12 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Willow | 笃笃骨 | 篤篤骨 | ヴィロー | 윌로우 |
+
+## 機制細節
+
+- 2.3 版中，鬼婆諫言把中毒轉化成毒咒後，不論那個中毒是誰施加的，毒咒都依[篤篤骨](/zh-tw/arcanists/willow/)的攻擊計算傷害，且取的是轉化那一刻的攻擊，之後她的攻擊再變化也不會更新。[^1]
+- 2.3 版中，[篤篤骨](/zh-tw/arcanists/willow/)施加的中毒與毒咒，傷害取的是她施加時的攻擊，以及結算時的暴擊率與暴擊創傷。[^1]
+- 3.5 版中，狂想的[篤篤骨](/zh-tw/arcanists/willow/)的毒咒在疊加時，傷害提升逐次相乘，不同於[拉莫納](/zh-tw/arcanists/ramona/)的靈魂溶劑彼此相加。[^2]
+
+[^1]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春風滿馬，2024-10-31）](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^2]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-26）](https://www.bilibili.com/video/BV13AXHBLEpW/)

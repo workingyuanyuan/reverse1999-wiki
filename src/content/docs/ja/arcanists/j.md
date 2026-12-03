@@ -18,6 +18,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、J、版 94458"
     url: https://reverse1999.fandom.com/wiki/J?oldid=94458
+  - title: "【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-06-27）"
+    url: https://www.bilibili.com/video/BV14n4y1X7DE/
 ---
 
 ![Jの全身立ち絵](/art/characters/j.webp)
@@ -126,6 +128,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | J | J | J | J | J |
+
+## 仕様の詳細
+
+- バージョン 2.0 では、敵の攻撃が熱処理のシールドに当たると、その攻撃でシールドが破られても[J](/ja/arcanists/j/)の高温焼戻しによる反撃が発動する。[^1]
+- バージョン 2.0 では、敵の1回の範囲攻撃が複数の味方の熱処理のシールドに同時に当たると、[J](/ja/arcanists/j/)は当たった味方1人につき1回高温焼戻しを放ち（2人なら2回、3人なら3回、4人なら4回）、各高温焼戻しは追加行動とみなされる。[^1]
+
+[^1]: [【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-06-27）](https://www.bilibili.com/video/BV14n4y1X7DE/)
 
 ## 版による違い
 

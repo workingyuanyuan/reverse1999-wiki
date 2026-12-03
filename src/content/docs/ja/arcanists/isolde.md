@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Isolde、版 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili、春风满马、2024-02-22）"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![イゾルデの全身立ち絵](/art/characters/isolde.webp)
@@ -131,6 +133,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Isolde | 伊索尔德 | 伊索爾德 | イゾルデ | 이졸데 |
+
+## 仕様の詳細
+
+- バージョン 1.7 では、熱度はそれ自体に効果がなくスタック数を数えるだけで、状態強化ではなく特殊に分類されるため、[曲娘](/ja/arcanists/jiu-niangzi/)と[6](/ja/arcanists/6/)の洞察 1 が数える状態に含まれず、このバージョンまでにあるバフ解除スキルでも解除されない。[^1]
+- バージョン 1.7 では、インテルメッツォが燃焼1スタックにつき追加で与える10%のリアルダメージはスキル倍率に入り、アルティメットで上限を超えた燃焼から得るスペル威力は別の乗算枠としてそれと掛け合わされる。[^1]
+
+[^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili、春风满马、2024-02-22）](https://www.bilibili.com/video/BV15v421C7AR/)
 
 ## 版による違い
 

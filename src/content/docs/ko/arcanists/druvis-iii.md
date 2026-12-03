@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Druvis III, 판 84982"
     url: https://reverse1999.fandom.com/wiki/Druvis_III?oldid=84982
+  - title: "春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048
+  - title: "春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880
 ---
 
 ![드루비스 전신 일러스트](/art/characters/druvis-iii.webp)
@@ -133,3 +137,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Druvis III | 槲寄生 | 槲寄生 | ドルーヴィスⅢ | 드루비스 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 통찰 3이 부여하는 끝없는 성장은 해제될 수 있으며, 통찰 3은 최대 1회만 발동하므로 해제된 뒤에는 그 전투에서 다시 회복되지 않는다.[^1]
+- 1.1 버전에서 [드루비스](/ko/arcanists/druvis-iii/)의 공격이 석화를 부여할 때는 피해가 먼저 들어가고 석화는 마지막에 부여된다.[^2]
+
+[^1]: [春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/#reply174320812048)
+[^2]: [春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/#reply174583988880)

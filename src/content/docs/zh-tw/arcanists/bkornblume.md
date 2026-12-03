@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Bkornblume，修訂版 98564"
     url: https://reverse1999.fandom.com/wiki/Bkornblume?oldid=98564
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-17）"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![柏林以東全身立繪](/art/characters/bkornblume.webp)
@@ -108,3 +110,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Bkornblume | 柏林以东 | 柏林以東 | コーンブルメ | 콘블룸 |
+
+## 機制細節
+
+- 1.2 版中，注意牆外造成的現實防禦降低屬於屬性削弱，不屬於狀態異常。[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-17）](https://www.bilibili.com/video/BV19N411q7LB/)

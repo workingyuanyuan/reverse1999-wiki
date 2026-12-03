@@ -21,6 +21,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/#reply174582521664
+  - title: "【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-07-11)"
+    url: https://www.bilibili.com/video/BV158411D7Qf/
+  - title: "春风满马가 「【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-17)"
+    url: https://www.bilibili.com/video/BV19N411q7LB/#reply182997817984
 ---
 
 ![밤의 모독자 의지 일러스트](/art/psychubes/blasphemer-of-night.webp)
@@ -56,3 +62,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Blasphemer of Night | 夜色亵渎者 | 夜色褻瀆者 | 夜を冒涜する者 | 밤의 모독자 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 목표의 석화는 영원한 불안이 요구하는 2개의 상태 이상에 포함되지 않는다.[^1]
+- 1.1 버전에서 [디거스](/ko/arcanists/diggers/)가 부여한 쇠약과 [사츠키](/ko/arcanists/satsuki/)가 부여한 경직이 한 적에게 함께 있으면 영원한 불안이 요구하는 2개의 상태 이상을 충족하며, 그 적이 제어 상태인 동안에는 둘 다 소모되지 않으므로 조건이 계속 유지된다.[^2]
+- 1.2 버전에서 영원한 불안이 요구하는 2개의 상태 이상은 서로 다른 종류일 필요가 없으며, 같은 마도학자가 부여한 중독 2스택으로 조건을 충족한다.[^3]
+
+[^1]: [春风满马가 「【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境」에 남긴 댓글(Bilibili, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/#reply174582521664)
+[^2]: [【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-07-11)](https://www.bilibili.com/video/BV158411D7Qf/)
+[^3]: [春风满马가 「【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/#reply182997817984)

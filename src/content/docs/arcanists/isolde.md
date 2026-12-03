@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Isolde, revision 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![Isolde, full-length art](/art/characters/isolde.webp)
@@ -133,6 +135,13 @@ When holding 15 stacks of \[Heat\], the \[Prelude\] status changes to the \[Inte
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Isolde | 伊索尔德 | 伊索爾德 | イゾルデ | 이졸데 |
+
+## Mechanics in detail
+
+- In version 1.7, Heat has no effect of its own and only keeps a count; it is not a Pos Status but falls in the Special category, so it does not count toward the statuses that the Insight 1 of [Jiu Niangzi](/arcanists/jiu-niangzi/) and of [6](/arcanists/6/) counts, and the dispel skills that exist in that version do not remove it.[^1]
+- In version 1.7, the extra 10% Reality DMG per Burn stack of Intermezzo raises its skill multiplier, while the Incantation Might it gains for each excess Burn stack from the Ultimate is a separate multiplier that multiplies with it.[^1]
+
+[^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)](https://www.bilibili.com/video/BV15v421C7AR/)
 
 ## Edition differences
 

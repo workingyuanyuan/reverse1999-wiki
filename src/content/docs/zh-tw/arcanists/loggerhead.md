@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Loggerhead，修訂版 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
+  - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣（Bilibili，春風滿馬，2025-01-17）"
+    url: https://www.bilibili.com/video/BV1mswnePEKB/
 ---
 
 ![空腦袋全身立繪](/art/characters/loggerhead.webp)
@@ -101,3 +103,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Loggerhead | 空脑袋 | 空腦袋 | ロガーヘッド | 로거헤드 |
+
+## 機制細節
+
+- 2.5 版中，[洛佩拉](/zh-tw/arcanists/lopera/)施加的燃燒每 1 層都讓空腦袋獲得 1 層清晰頭腦。[^1]
+- 2.5 版中，帶著[伊索爾德](/zh-tw/arcanists/isolde/)預燃的角色以群體攻擊出手時，空腦袋可一次獲得多層清晰頭腦，攻擊 3 名敵人即得 3 層。[^1]
+- 2.5 版中，[伊索爾德](/zh-tw/arcanists/isolde/)的額外行動雖不屬於主動釋放咒語，仍會讓空腦袋獲得清晰頭腦，[洛佩拉](/zh-tw/arcanists/lopera/)的額外行動也會；除這兩人以外，其他角色的額外行動即使對敵人施加了狀態異常，也不會帶來清晰頭腦。[^1]
+- 2.5 版中，[藍手帕](/zh-tw/arcanists/tuesday/)與[篤篤骨](/zh-tw/arcanists/willow/)的被動效果額外給敵人的中毒，不會讓空腦袋獲得清晰頭腦；[篤篤骨](/zh-tw/arcanists/willow/)出牌把敵人的中毒轉為毒咒，同樣不會。[^1]
+- 2.5 版中，[藍手帕](/zh-tw/arcanists/tuesday/)的“怯”與“喜”在三個目標間彈跳，讓空腦袋獲得 3 層清晰頭腦；有狂想的[蘇芙比](/zh-tw/arcanists/sotheby/)每打出一張 1 階咒語給 2～3 層；[洛佩拉](/zh-tw/arcanists/lopera/)的燃燒子彈不佔行動數，每回合給 3 層；面對三名敵人時，[伊索爾德](/zh-tw/arcanists/isolde/)單靠自己每回合給 3 層。[^1]
+
+[^1]: [【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣（Bilibili，春風滿馬，2025-01-17）](https://www.bilibili.com/video/BV1mswnePEKB/)

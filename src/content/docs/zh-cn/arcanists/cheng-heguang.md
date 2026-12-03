@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Cheng Heguang，修订版 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
+  - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-02-12）"
+    url: https://www.bilibili.com/video/BV1rvceznErn/
 ---
 
 ![程和光全身立绘](/art/characters/cheng-heguang.webp)
@@ -113,3 +115,10 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Cheng Heguang | 程和光 | 程和光 | 程和光 | 정화광 |
+
+## 机制细节
+
+- 3.4 版中，步月登云在每回合开始时对随机敌人额外追击的那一次断金，不计入戮力同心这个力场每回合触发断金的次数上限。[^1]
+- 3.4 版中，他至终的仪式给予的各个状态与多数增益一样在回合开始时扣减回合数，因此即使在塑造 0、由狂想[梁月](/zh-cn/arcanists/liang-yue/)使它们能永续，也无法无缝衔接：在它们到期、需要再放一次至终的仪式的那一回合，步月登云的咒语获取数量上限 -2 在该回合开始时就已结束，因而影响该回合的出牌。[^1]
+
+[^1]: [【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-02-12）](https://www.bilibili.com/video/BV1rvceznErn/)

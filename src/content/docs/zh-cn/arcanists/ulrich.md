@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ulrich，修订版 85071"
     url: https://reverse1999.fandom.com/wiki/Ulrich?oldid=85071
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-19）"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
 ---
 
 ![乌尔里希全身立绘](/art/characters/ulrich.webp)
@@ -119,6 +121,16 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Ulrich | 乌尔里希 | 烏爾里希 | ウルリッヒ | 울리히 |
+
+## 机制细节
+
+- 2.8 版中，超算分析在回合结束时的攻击属于仪式伤害，所有提升至终的仪式伤害的增益都对它生效，例如狂想[梅兰妮](/zh-cn/arcanists/melania/)的既定计划、[洛佩拉](/zh-cn/arcanists/lopera/)给的仪式子弹。[^1]
+- 2.8 版中，峰电位会得到频率分析给予的仪式威力加成，但礼仪：仪式威力的层数对它无效。[^1]
+- 2.8 版中，密钥不属于任何增益类型，而是分析状态内部的计数，本身不单独显示；点开分析的图示才看得到其中有几组。[^1]
+- 2.8 版中，乌尔里希进入某种分析状态之前无法获得该状态的密钥：要等他的状态栏已有该分析的图示，获得的密钥才会计入。[^1]
+- 2.8 版中，密钥本身没有持续时间，但会随所属分析状态结束而消失，无法保留，下一次分析状态开始后要重新累积。[^1]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-19）](https://www.bilibili.com/video/BV1yNE9zWEF4/)
 
 ## 版本差异
 

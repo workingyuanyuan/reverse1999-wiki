@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Isolde，修訂版 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春風滿馬，2024-02-22）"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![伊索爾德全身立繪](/art/characters/isolde.webp)
@@ -131,6 +133,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Isolde | 伊索尔德 | 伊索爾德 | イゾルデ | 이졸데 |
+
+## 機制細節
+
+- 1.7 版中，熱度本身沒有效果，只用來計層；它不是狀態增益，而歸在特殊類，因此[曲娘](/zh-tw/arcanists/jiu-niangzi/)與[6](/zh-tw/arcanists/6/)的洞悉 1 不會把它算進所計的狀態，該版本已有的驅散技能也移除不了它。[^1]
+- 1.7 版中，間奏曲每層燃燒額外造成的 10% 現實創傷計入技能倍率，至終的儀式使燃燒溢出所給的術法威力則是另一個乘區，與之相乘。[^1]
+
+[^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春風滿馬，2024-02-22）](https://www.bilibili.com/video/BV15v421C7AR/)
 
 ## 版本差異
 

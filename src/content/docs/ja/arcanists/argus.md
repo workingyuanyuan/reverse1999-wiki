@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Argus、版 84951"
     url: https://reverse1999.fandom.com/wiki/Argus?oldid=84951
+  - title: "【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣（Bilibili、春风满马、2024-08-29）"
+    url: https://www.bilibili.com/video/BV1Rw4m1k7eL/
 ---
 
 ![アルゴスの全身立ち絵](/art/characters/argus.webp)
@@ -119,3 +121,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Argus | 阿尔古斯 | 阿爾古斯 | アルゴス | 아르고스 |
+
+## 仕様の詳細
+
+- バージョン 2.1 では、看破が付いた対象には照準に似たアイコンが表示され、その右側に数字が2つある。右上は看破の持続ターン数、右下は看破のスタック数である。[^1]
+- バージョン 2.1 では、看破を1スタック増やすランク無しの攻撃とは、一般に各キャラのアルティメットと、[37](/ja/arcanists/37/)の補充数式、[イゾルデ](/ja/arcanists/isolde/)のインテルメッツォ、[J](/ja/arcanists/j/)の高温焼戻しのような追加の攻撃である。[^1]
+
+[^1]: [【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣（Bilibili、春风满马、2024-08-29）](https://www.bilibili.com/video/BV1Rw4m1k7eL/)

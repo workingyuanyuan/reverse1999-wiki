@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Shamane、版 85056"
     url: https://reverse1999.fandom.com/wiki/Shamane?oldid=85056
+  - title: "【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣（Bilibili、春风满马、2023-09-07）"
+    url: https://www.bilibili.com/video/BV1Wh4y1P7vH/
 ---
 
 ![シャーマィンの全身立ち絵](/art/characters/shamane.webp)
@@ -108,6 +110,14 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Shamane | 鬃毛沙砾 | 鬃毛沙礫 | シャーマィン | 갈기 모래 |
+
+## 仕様の詳細
+
+- バージョン 1.3 では、霊媒の鼓だけで、古の知恵が数えるステータス低下を対象に3種類付与できる。[^1]
+- バージョン 1.3 では、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)の乳歯コレクターによるクリティカル耐性率とクリティカル防御力のダウンは、古の知恵において2種類のステータス低下として数えられる。[^1]
+- バージョン 1.3 では、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)の乳歯コレクターや朦朧による対象のクリティカル耐性率のダウンは、やおよろずの霊の意志がクリティカルダメージに変換する、上限を超えたクリティカル率に算入される。[^1]
+
+[^1]: [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣（Bilibili、春风满马、2023-09-07）](https://www.bilibili.com/video/BV1Wh4y1P7vH/)
 
 ## 版による違い
 

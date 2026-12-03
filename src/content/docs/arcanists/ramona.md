@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ramona, revision 93271"
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![Ramona, full-length art](/art/characters/ramona.webp)
@@ -128,3 +130,10 @@ All \[Poison\] inflicted by Ramona now deals (the user's ATK x50%) Genesis DMG.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Ramona | 拉莫纳 | 拉莫納 | ラモナ | 라모나 |
+
+## Mechanics in detail
+
+- In version 3.5, the resolve DMG +25% that Expellant gains for each round it has lasted is a separate multiplier, and the bonuses of further rounds add to one another rather than multiplying.[^1]
+- In version 3.5, the additional Genesis DMG that Expellant deals at the end of its duration does not gain the resolve DMG bonus from the rounds it has lasted: at Portrait 0 it is at most a fixed 1050% of the user's ATK.[^1]
+
+[^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)](https://www.bilibili.com/video/BV13AXHBLEpW/)

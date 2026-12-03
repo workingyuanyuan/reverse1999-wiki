@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Willow、版 85076"
     url: https://reverse1999.fandom.com/wiki/Willow?oldid=85076
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili、春风满马、2024-10-31）"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-26）"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![ヴィローの全身立ち絵](/art/characters/willow.webp)
@@ -113,3 +117,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Willow | 笃笃骨 | 篤篤骨 | ヴィロー | 윌로우 |
+
+## 仕様の詳細
+
+- バージョン 2.3 では、ハッグの忠告が中毒を魔の毒に変換すると、その中毒を誰が付与したかにかかわらず、魔の毒のダメージは[ヴィロー](/ja/arcanists/willow/)の攻撃力で計算され、使われるのは変換した瞬間の攻撃力であって、その後に攻撃力が変わっても更新されない。[^1]
+- バージョン 2.3 では、[ヴィロー](/ja/arcanists/willow/)が付与した中毒と魔の毒のダメージには、付与したときの攻撃力と、発動したときのクリティカル率とクリティカルダメージが使われる。[^1]
+- バージョン 3.5 では、狂想の[ヴィロー](/ja/arcanists/willow/)の魔の毒は、重なるにつれてダメージアップが順に乗算される。[ラモナ](/ja/arcanists/ramona/)の魂の溶剤のアップが加算されるのとは異なる。[^2]
+
+[^1]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili、春风满马、2024-10-31）](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^2]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-26）](https://www.bilibili.com/video/BV13AXHBLEpW/)

@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Charon、版 84968"
     url: https://reverse1999.fandom.com/wiki/Charon?oldid=84968
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-07-17）"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
 ---
 
 ![カローンの全身立ち絵](/art/characters/charon.webp)
@@ -134,3 +136,10 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Charon | 卡戎 | 卡戎 | カローン | 카론 |
+
+## 仕様の詳細
+
+- バージョン 3.0 では、死の恐怖による固定ジェネシスダメージは敵の残りHPで決まる。10,000未満なら9,999、10,000超100,000未満なら99,999、100,000超1,000,000未満なら999,999で、ジェネシスダメージを増減させる効果はこの値を変えない。[^1]
+- バージョン 3.0 では、たてがみ手配書のボスはHPゲージ1本が100,000のため、死の恐怖の20%ラインは20,000になる。固定ジェネシスダメージのうちそのゲージの残りHPを超えた分は、共有された次のゲージへ持ち越される。[^1]
+
+[^1]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-07-17）](https://www.bilibili.com/video/BV15AgcziEnV/)

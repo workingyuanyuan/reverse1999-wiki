@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Ezra, 판 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
+  - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/
 ---
 
 ![에즈라 전신 일러스트](/art/characters/ezra.webp)
@@ -148,6 +150,15 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Ezra | 爱兹拉 | 愛茲拉 | エズラ | 에즈라 |
+
+## 세부 메커니즘
+
+- 1.5 버전에서 델리케이트와 판별의 스택은 중첩되지만, 스택이 늘어도 효과 수치는 오르지 않는다. 델리케이트는 피해 감면 -25%, 판별은 치명타 피해 +40%로 유지되고 늘어나는 것은 스택 수뿐이다.[^1]
+- 1.5 버전에서 [에즈라](/ko/arcanists/ezra/)는 신기한 빛을 최대 5까지 보유하며, 5를 넘겨 얻은 만큼은 사라진다.[^1]
+- 1.5 버전에서 몸 지키기가 추가로 주는 고정 피해는 추가 피해로 취급되지 않으므로 [37](/ko/arcanists/37/)의 신기한 빛 메커니즘과 연동되지 않는다.[^1]
+- 1.5 버전에서 정신 격려가 부여하는 보호막은 받는 치료 효과 감소의 영향을 받지 않으며, 이 보호막은 중첩되지 않는다.[^1]
+
+[^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
 
 ## 판본 차이
 

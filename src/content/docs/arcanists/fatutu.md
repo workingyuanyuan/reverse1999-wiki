@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Fatutu, revision 84990"
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![Fatutu, full-length art](/art/characters/fatutu.webp)
@@ -110,3 +112,9 @@ After Fatutu accumulates a total of 7 deployments and or retrievals of \[Spirit 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Fatutu | 图图石子 | 圖圖石子 | トゥトゥイ | 파투투 |
+
+## Mechanics in detail
+
+- In version 2.4, damage shared through Shared Shells, Shared Fate is calculated with the DEF of the attacked character and then split into four equal parts, one for each team member; at Portrait 0, the target of a single-target attack therefore takes 25% of it, and an attack that hits all four leaves each of them taking the full amount.[^1]
+
+[^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)

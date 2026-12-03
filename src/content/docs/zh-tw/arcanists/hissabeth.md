@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Hissabeth，修訂版 94459"
     url: https://reverse1999.fandom.com/wiki/Hissabeth?oldid=94459
+  - title: "【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春風滿馬，2025-04-10）"
+    url: https://www.bilibili.com/video/BV1wtd3YSEWh/
+  - title: "春風滿馬在〈【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣〉下的留言（Bilibili，2025-04-10）"
+    url: https://www.bilibili.com/video/BV1wtd3YSEWh/#reply260015245184
 ---
 
 ![冷週六全身立繪](/art/characters/hissabeth.webp)
@@ -124,3 +128,17 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Hissabeth | 冷周六 | 冷週六 | サーベス | 히사베스 |
+
+## 機制細節
+
+- 2.7 版中，嘶嘶！有階數，也會合成，但嘶嘶！合成時不會獲得激情，也不能拖曳來主動合成，只會自動合成。[^1]
+- 2.7 版中，嘶嘶！的階數也算進[環狀水星](/zh-tw/arcanists/mercuria/)、[阿爾古斯](/zh-tw/arcanists/argus/)技能中的階數判定，以及[維拉](/zh-tw/arcanists/vila/)熱忱之歌依階數給的額外傷害。[^1]
+- 2.7 版中，直接提升或降低咒語階數的增益與減益，都不會改變嘶嘶！的階數。[^1]
+- 2.7 版中，持有石棉鱗片的敵人死亡時，若場上已沒有其他敵人可以接收，剩餘的石棉鱗片會全部轉回蛇巢。[^1]
+- 2.7 版中，石棉鱗片的回合結束傷害擊殺敵人時，其身上的鱗片會立即轉到另一名敵人身上（所示情形中，右側的敵人被擊殺，鱗片轉給其左側的敵人），該敵人在同一次回合結束時再受一次石棉鱗片的傷害。[^1]
+- 2.7 版中，回合結束時的連鎖（被石棉鱗片傷害擊殺的敵人身上的鱗片立即轉給另一名敵人並再次造成傷害）只發生在[冷週六](/zh-tw/arcanists/hissabeth/)沒有施放至終的儀式的回合；施放的回合裡，鱗片結算傷害後就成為嘶嘶！回到手牌，不會再轉移。[^2]
+- 2.7 版中，[冷週六](/zh-tw/arcanists/hissabeth/)施放至終的儀式的回合，8 層石棉鱗片結算後回到手牌的 8 張 1 階嘶嘶！，會自動合成為 2 張 3 階嘶嘶！。[^1]
+- 2.7 版中，[洛佩拉](/zh-tw/arcanists/lopera/)的子彈效果（包括儀式子彈）不會加成石棉鱗片的傷害。[^1]
+
+[^1]: [【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春風滿馬，2025-04-10）](https://www.bilibili.com/video/BV1wtd3YSEWh/)
+[^2]: [春風滿馬在〈【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣〉下的留言（Bilibili，2025-04-10）](https://www.bilibili.com/video/BV1wtd3YSEWh/#reply260015245184)

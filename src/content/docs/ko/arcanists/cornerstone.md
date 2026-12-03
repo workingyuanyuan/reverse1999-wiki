@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Cornerstone, 판 101523"
     url: https://reverse1999.fandom.com/wiki/Cornerstone?oldid=101523
+  - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-02)"
+    url: https://www.bilibili.com/video/BV1C6Tr6rEvt/
 ---
 
 ![코너스톤 전신 일러스트](/art/characters/cornerstone.webp)
@@ -144,3 +146,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Cornerstone | 奠基石 | 奠基石 | コーナーストーン | 코너스톤 |
+
+## 세부 메커니즘
+
+- 3.8 버전에서 다른 아군의 반격이 주문이면 시행착오가 그 반격에 추가하는 현실 피해에도 코너스톤의 반격 피해 보너스와 마법 위력이 적용되고, 최종 술식이면 코너스톤의 반격 피해 보너스와 최종 술식 위력이 적용된다.[^1]
+
+[^1]: [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-02)](https://www.bilibili.com/video/BV1C6Tr6rEvt/)

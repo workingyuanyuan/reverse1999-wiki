@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Igor, 판 88988"
     url: https://reverse1999.fandom.com/wiki/Igor?oldid=88988
+  - title: "【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-01-01)"
+    url: https://www.bilibili.com/video/BV1NKiGBeEPe/
 ---
 
 ![이고르 전신 일러스트](/art/characters/igor.webp)
@@ -130,6 +132,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Igor | 伊戈尔 | 伊戈爾 | イゴール | 이고르 |
+
+## 세부 메커니즘
+
+- 3.3 버전에서 [로페라](/ko/arcanists/lopera/)가 나눠 주는 술식 탄환과 마법 탄환도 이고르가 보유한 탄환 종류로 계산된다. 그녀가 파티에 있으면 이고르는 탄환을 최대 8종 보유할 수 있고, 밤의 지배자 한 번으로 모래판 추론을 8스택 얻는다.[^1]
+
+[^1]: [【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-01-01)](https://www.bilibili.com/video/BV1NKiGBeEPe/)
 
 ## 판본 차이
 

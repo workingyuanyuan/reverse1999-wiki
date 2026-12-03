@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Windsong、版 85077"
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-04-25）"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 
 ![スヴィスティの全身立ち絵](/art/characters/windsong.webp)
@@ -115,3 +117,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Windsong | 北方哨歌 | 北方哨歌 | スヴィスティ | 윈드송 |
+
+## 仕様の詳細
+
+- バージョン 1.8 では、敵にダメージを与えるか味方を回復する味方の行動は、ほぼすべてクリティカル発生時に彼女に尺度を与え、1回の行動につき1スタックとなる。[^1]
+- バージョン 1.8 では、[37](/ja/arcanists/37/)または[エズラ](/ja/arcanists/ezra/)が与えるクリティカル可能なジェネシスダメージは1ヒットで彼女に尺度を2スタック与えるが、混合主義の説明文ではスペルのクリティカル1回につき1スタックとなっている。[^1]
+- バージョン 1.8 では、[リーリャ](/ja/arcanists/lilya/)と[曲娘](/ja/arcanists/jiu-niangzi/)の追撃、[ニューバベル](/ja/arcanists/ms-newbabel/)の反撃はスペルではないが、これらでも彼女は尺度を獲得し、スペルだけを数える混合主義の説明文とは異なる。[^1]
+- バージョン 1.8 では、更に遠い果てへによる証明終の発動に回数の上限はなく、そのウェーブの敵がすべて倒れると、次のウェーブがあってもそこで止まり、その時手札に残った予備スペルの証明終は消え、予備スペルでない証明終は手札に残る。[^1]
+
+[^1]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili、春风满马、2024-04-25）](https://www.bilibili.com/video/BV1qm411y73g/)

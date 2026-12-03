@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Perchta?oldid=108771
   - title: "中國大陸版官方網站：4.1 版，2026-11-05 更新"
     url: https://re.bluepoch.com/
+  - title: "【重返未来1999】超越盾辅的一击线！佩施塔0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春風滿馬，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1DL446cEmx/
 ---
 
 ![佩施塔全身立繪](/art/characters/perchta.webp)
@@ -51,3 +53,10 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Perchta | 佩施塔 | 佩施塔（非官方） | ペルヒタ（非官方） | 페르히타（非官方） |
+
+## 機制細節
+
+- 4.1 版中，七友人守護存在時，七友人的急救不會在一次攻擊結算傷害的途中觸發，因此不論單次傷害多高，七友人都承擔其中 70%，我方角色會不會被一擊擊倒，只取決於自身生命扛不扛得住自己承受的 30%：最大生命一萬出頭的角色在滿血時，要承受超過約 33,000 的單次傷害才會倒下。[^1]
+- 4.1 版中，弱點洞穿階段要到所有技能都無法再施放時才結束，之後才是[狩勳女巫紅弩箭](/zh-tw/arcanists/huntsworn-lilya/)的收尾攻擊，因此若狂想[37](/zh-tw/arcanists/37/)的最後一次攻擊剛好觸發[佩施塔](/zh-tw/arcanists/perchta/)的 0 費行動，就必須先打出[佩施塔](/zh-tw/arcanists/perchta/)的攻擊才能進行收尾攻擊，[37](/zh-tw/arcanists/37/)提供的高額本源創傷增益會由[佩施塔](/zh-tw/arcanists/perchta/)的攻擊取得，而不是收尾攻擊。[^1]
+
+[^1]: [【重返未来1999】超越盾辅的一击线！佩施塔0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春風滿馬，2026-11-05）](https://www.bilibili.com/video/BV1DL446cEmx/)

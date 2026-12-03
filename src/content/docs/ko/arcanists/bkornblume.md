@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Bkornblume, 판 98564"
     url: https://reverse1999.fandom.com/wiki/Bkornblume?oldid=98564
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![콘블룸 전신 일러스트](/art/characters/bkornblume.webp)
@@ -138,3 +140,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Bkornblume | 柏林以东 | 柏林以東 | コーンブルメ | 콘블룸 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 입조심의 현실 방어 감소는 속성 감소에 속하며 상태 이상에는 속하지 않는다.[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/)

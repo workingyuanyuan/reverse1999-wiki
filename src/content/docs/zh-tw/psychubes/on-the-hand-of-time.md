@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春風滿馬在〈【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放〉下的留言（Bilibili，2025-08-07）"
+    url: https://www.bilibili.com/video/BV1qrtvzJEp8/#reply271643639152
 ---
 
 ![秒針棲息地心相插圖](/art/psychubes/on-the-hand-of-time.webp)
@@ -55,3 +57,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | On the Hand of Time | 秒针栖息地 | 秒針棲息地 | 秒針の住み処 | 초침의 서식지 |
+
+## 機制細節
+
+- S01 版中，[埃齊歐·奧迪托雷](/zh-tw/arcanists/ezio-auditore/)無法進入吟誦，因此[秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/)的穿透率提升對他從不生效，但其暴擊創傷提升他能輕鬆疊滿。[^1]
+
+[^1]: [春風滿馬在〈【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放〉下的留言（Bilibili，2025-08-07）](https://www.bilibili.com/video/BV1qrtvzJEp8/#reply271643639152)

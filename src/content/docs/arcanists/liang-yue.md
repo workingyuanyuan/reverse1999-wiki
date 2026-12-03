@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Liang Yue, revision 85011"
     url: https://reverse1999.fandom.com/wiki/Liang_Yue?oldid=85011
+  - title: "【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)"
+    url: https://www.bilibili.com/video/BV1HAwVeKEAG/
 ---
 
 ![Liang Yue, full-length art](/art/characters/liang-yue.webp)
@@ -213,3 +215,12 @@ At 8 stacks of \[Ritual Dance\], the Reality DMG bonus of \[Ritual Dance\] is do
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Liang Yue | 梁月 | 梁月 | 梁月 | 양월 |
+
+## Mechanics in detail
+
+- In version 2.5, the extra round that Arise, Qiangliang! gives to incantations played from the 3 leftmost slots of the Spelldock applies only to statuses that last a number of rounds; statuses counted in stacks gain nothing from it.[^1]
+- In version 2.5, an Ultimate played from the 3 leftmost slots of the Spelldock during Arise, Qiangliang! also adds the extra round to the round-based statuses it applies, while statuses applied by an Insight effect that playing a card triggers are not extended.[^1]
+- In version 2.5, the Spelldock sections of Arise, Qiangliang! do not take effect in the round Liang Yue casts her Ultimate, so incantations played after it in that round gain neither bonus; the sections cover that round only when [Anjo Nala](/arcanists/anjo-nala/) has the Ultimate cast before the team plays its incantations.[^1]
+- In version 2.5, Guardian's Blessing I, II and III are three separate Pos Statuses that one character can hold at the same time without any of them replacing another; when that character triggers them, each kind it holds resolves, so Liang Yue casts Banish Evil once for each.[^1]
+
+[^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)](https://www.bilibili.com/video/BV1HAwVeKEAG/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Narcissus, revision 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
+  - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)"
+    url: https://www.bilibili.com/video/BV1srtX6AE1b/
 ---
 
 ![Narcissus, full-length art](/art/characters/narcissus.webp)
@@ -132,3 +134,11 @@ After any ally casts an Ultimate, Narcissus now recovers (Narcissus's ATK x30%) 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Narcissus | 纳西索斯 | 納西瑟斯 | ナルキッソス | 나르키소스 |
+
+## Mechanics in detail
+
+- In version 3.9, the Critical Rate and Critical DMG bonus of Precognition reaches only attacks that count as Ultimates, such as [Ms. Stranger](/arcanists/ms-stranger/)'s special card, the Fists and Fins that Narcissus casts through Oracle's Riddle while in Zero-Proof Revelry, and the follow-up after the Ultimate of [Getian](/arcanists/getian/) with Euphoria; the incantations of [Centurion](/arcanists/centurion/), [Lucy](/arcanists/lucy/) and [A Knight](/arcanists/a-knight/) with Euphoria that benefit from Ultimate Might do not get it, since they remain incantation attacks.[^1]
+- In version 3.9, Ripple's negation of damage applies to Genesis damage over time such as Poison, Pollution and Bleed as well as to ordinary direct damage.[^1]
+- In version 3.9, the 30% reduction that Ripple gives when the damage reaches its value is a separate multiplier from the DMG Taken Reduction +30% of Insight 3, not added to it.[^1]
+
+[^1]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)](https://www.bilibili.com/video/BV1srtX6AE1b/)

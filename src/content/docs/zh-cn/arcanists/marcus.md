@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Marcus，修订版 85444"
     url: https://reverse1999.fandom.com/wiki/Marcus?oldid=85444
+  - title: "春风满马在〈【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2024-03-21）"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176
+  - title: "【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2024-03-21）"
+    url: https://www.bilibili.com/video/BV1nF4m1F7pd/
 ---
 
 ![马库斯全身立绘](/art/characters/marcus.webp)
@@ -128,3 +132,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Marcus | 马库斯 | 馬庫斯 | マーカス | 마커스 |
+
+## 机制细节
+
+- 1.7 版中，标注先给首领（信息面板上带皇冠的敌人）；有多个首领时从中随机挑一名；没有首领时，给基础攻击最高的小怪。[^1]
+- 1.7 版中，标注属于状态异常，因此会计入[夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/)要求目标身上至少 2 个的状态异常。[^2]
+- 1.7 版中，回合开始时，筹备·马库斯的预备咒语-精读课会在翻阅此页升阶之前生成，因此这张牌当回合就能被升阶。[^2]
+
+[^1]: [春风满马在〈【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2024-03-21）](https://www.bilibili.com/video/BV1nF4m1F7pd/#reply213428090176)
+[^2]: [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2024-03-21）](https://www.bilibili.com/video/BV1nF4m1F7pd/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Lilya、版 85416"
     url: https://reverse1999.fandom.com/wiki/Lilya?oldid=85416
+  - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学（Bilibili、春风满马、2023-07-24）"
+    url: https://www.bilibili.com/video/BV1WX4y1n7ZY/
 ---
 
 ![リーリャの全身立ち絵](/art/characters/lilya.webp)
@@ -116,3 +118,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Lilya | 红弩箭 | 紅弩箭 | リーリャ | 릴리아 |
+
+## 仕様の詳細
+
+- バージョン 1.1 では、[リーリャ](/ja/arcanists/lilya/)の洞察効果（ビークルコントロールⅠ～Ⅲ）はステータス画面に反映されない。[^1]
+
+[^1]: [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学（Bilibili、春风满马、2023-07-24）](https://www.bilibili.com/video/BV1WX4y1n7ZY/)

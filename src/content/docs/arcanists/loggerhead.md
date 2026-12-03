@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Loggerhead, revision 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
+  - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣 (Bilibili, 春风满马, 2025-01-17)"
+    url: https://www.bilibili.com/video/BV1mswnePEKB/
 ---
 
 ![Loggerhead, full-length art](/art/characters/loggerhead.webp)
@@ -101,3 +103,13 @@ Mass attack. Deals 400% Mental DMG to all enemies. After attacking, inflicts 2 r
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Loggerhead | 空脑袋 | 空腦袋 | ロガーヘッド | 로거헤드 |
+
+## Mechanics in detail
+
+- In version 2.5, Burn inflicted by [Lopera](/arcanists/lopera/) gives Loggerhead one stack of "Clear Headed" for every Burn stack she adds.[^1]
+- In version 2.5, an ally carrying the Preignition of [Isolde](/arcanists/isolde/) who uses a Mass attack gives Loggerhead several stacks of "Clear Headed" at once: hitting 3 enemies gives 3.[^1]
+- In version 2.5, the Extra Action of [Isolde](/arcanists/isolde/) is not an active incantation cast, yet it gives Loggerhead stacks of "Clear Headed", and so does the Extra Action of [Lopera](/arcanists/lopera/); the Extra Actions of arcanists other than these two give none, even when they inflict Neg Statuses on enemies.[^1]
+- In version 2.5, the extra Poison that the passive effects of [Tuesday](/arcanists/tuesday/) and [Willow](/arcanists/willow/) put on enemies gives Loggerhead no stacks of "Clear Headed", and neither does [Willow](/arcanists/willow/) turning an enemy's Poison into Hag's Bane with an incantation she plays.[^1]
+- In version 2.5, The Horror's Delight of [Tuesday](/arcanists/tuesday/) gives Loggerhead 3 stacks of "Clear Headed" as it bounces among three targets; [Sotheby](/arcanists/sotheby/) with Euphoria gives 2 to 3 stacks with each rank 1 incantation she plays; the Flaming Bullets of [Lopera](/arcanists/lopera/) give 3 stacks each round without taking up an action; and against three enemies [Isolde](/arcanists/isolde/) gives 3 stacks each round on her own.[^1]
+
+[^1]: [【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣 (Bilibili, 春风满马, 2025-01-17)](https://www.bilibili.com/video/BV1mswnePEKB/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Ezra、版 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
+  - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-12-22）"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/
 ---
 
 ![エズラの全身立ち絵](/art/characters/ezra.webp)
@@ -148,6 +150,15 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Ezra | 爱兹拉 | 愛茲拉 | エズラ | 에즈라 |
+
+## 仕様の詳細
+
+- バージョン 1.5 では、壊れ物と明晰のスタックは重ねられるが、スタックが増えても効果量は上がらない。壊れ物はダメージ軽減-25%、明晰はクリティカルダメージ+40%のままで、増えるのはスタック数だけである。[^1]
+- バージョン 1.5 では、[エズラ](/ja/arcanists/ezra/)が持てるひらめきは最大 5 で、5 を超えて得た分は失われる。[^1]
+- バージョン 1.5 では、殻の看護が追加で与えるジェネシスダメージは追加ダメージではないため、[37](/ja/arcanists/37/)のひらめきの仕組みとは連動しない。[^1]
+- バージョン 1.5 では、精神の激励が付与するシールドは被回復効果低下の影響を受けず、このシールドは重ねがけできない。[^1]
+
+[^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-12-22）](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
 
 ## 版による違い
 

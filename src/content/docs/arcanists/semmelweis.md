@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Semmelweis, revision 89245"
     url: https://reverse1999.fandom.com/wiki/Semmelweis?oldid=89245
+  - title: "【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-05-17)"
+    url: https://www.bilibili.com/video/BV15b421B7Nc/
 ---
 
 ![Semmelweis, full-length art](/art/characters/semmelweis.webp)
@@ -121,3 +123,17 @@ When under \[Blood Domain\], if max \[Bloodtithe\] reaches 50/70, after an ally 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Semmelweis | 塞梅尔维斯 | 塞梅爾維斯 | センメルワイス | 제멜바이스 |
+
+## Mechanics in detail
+
+- In version 1.9, with four allies on the field, Semmelweis's Ultimate counts as five HP losses for her Insight 3: one for each of the four allies, herself included, and one for the extra loss of Insight 3; at 30% per loss, the Truth Revealed cast at the end of that round deals at least 230% Reality DMG.[^1]
+- In version 1.9, during Feral Instinct, HP that an ally loses to an enemy's Riposte set off by the ally's attack adds no stack to Truth Revealed, while HP lost to an enemy's Counter set off by the ally's attack adds a stack.[^1]
+- In version 1.9, HP lost to Poison during the allies' round adds no stack to Truth Revealed, while HP lost to Bleed when an ally acts adds a stack.[^1]
+- In version 1.9, an ally with Fresh Blood who plays a card loses HP and adds a stack to Truth Revealed; an extra action by that ally costs no HP and adds no stack.[^1]
+- In version 1.9, Fresh Blood is classified as a Special status and cannot be dispelled.[^1]
+- In version 1.9, when another ally who also holds Fresh Blood loses HP by setting off a skill effect, that one action adds two stacks to Truth Revealed.[^1]
+- In version 1.9, every HP loss from Semmelweis's skills bypasses Shields and takes HP directly; damage that a Shield absorbs during an ally's action, such as from an enemy's Counter or from Bleed, still adds a stack to Truth Revealed.[^1]
+- In version 1.9, the Truth Revealed that Semmelweis casts at the end of the round counts as an extra attack, so it charges the Eureka of [37](/arcanists/37/), and it always resolves before the automatic end-of-round healing of [Vila](/arcanists/vila/).[^1]
+- In version 1.9, the DMG Taken Reduction of Blood Domain stacks with Sturdiness and with damage-reduction buffs.[^1]
+
+[^1]: [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-05-17)](https://www.bilibili.com/video/BV15b421B7Nc/)

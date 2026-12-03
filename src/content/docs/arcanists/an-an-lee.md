@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), An-an Lee, revision 84949"
     url: https://reverse1999.fandom.com/wiki/An-an_Lee?oldid=84949
+  - title: "春风满马's comment under 【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 2023-08-21)"
+    url: https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816
 ---
 
 ![An-an Lee, full-length art](/art/characters/an-an-lee.webp)
@@ -139,6 +141,12 @@ At the start of each round, accumulates points of \[Inspiration\] equal to the n
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | An-an Lee | 泥鯭的士 | 泥鯭的士 | リー・アンアン | 안안 리 |
+
+## Mechanics in detail
+
+- In version 1.2, Insight 3 raises the DMG Taken Reduction of Break Time and the DMG Bonus and Penetration Rate of Exorcism Time from 10% to 15%, not to 25%, although the Insight 3 description (DMG Taken Reduction +15%) reads as a further 15%.[^1]
+
+[^1]: [春风满马's comment under 【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 2023-08-21)](https://www.bilibili.com/video/BV1ZF411k7M2/#reply182192092816)
 
 ## Edition differences
 

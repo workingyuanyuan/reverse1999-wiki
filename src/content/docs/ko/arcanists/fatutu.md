@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Fatutu, 판 84990"
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![파투투 전신 일러스트](/art/characters/fatutu.webp)
@@ -110,3 +112,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Fatutu | 图图石子 | 圖圖石子 | トゥトゥイ | 파투투 |
+
+## 세부 메커니즘
+
+- 2.4 버전에서 운명을 공유하는 조개로 분담하는 피해는 공격받은 캐릭터의 방어로 계산된 뒤 4등분되어 아군 한 명씩에게 나뉜다. 따라서 형상 0에서 단일 공격의 대상은 그중 25%만 받고, 4명 모두를 맞히는 공격에서는 각자가 피해 전부를 받는다.[^1]
+
+[^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)

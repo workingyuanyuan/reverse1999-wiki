@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Avgust, 판 84952"
     url: https://reverse1999.fandom.com/wiki/Avgust?oldid=84952
+  - title: "春风满马가 「【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测」에 남긴 댓글(Bilibili, 2024-04-12)"
+    url: https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248
 ---
 
 ![아브구스트 전신 일러스트](/art/characters/avgust.webp)
@@ -98,3 +100,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Avgust | 阿夫西维 | 阿夫西維 | アヴグスト | 아브구스트 |
+
+## 세부 메커니즘
+
+- 1.8 버전에서 아브구스트의 통찰 1이 전방의 아군에게 부여하는 주는 피해 증가는 아브구스트가 퇴장해도 사라지지 않는다.[^1]
+
+[^1]: [春风满马가 「【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测」에 남긴 댓글(Bilibili, 2024-04-12)](https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248)

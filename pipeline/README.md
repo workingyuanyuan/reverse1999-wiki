@@ -17,6 +17,7 @@ python3 -I pipeline/write_systems.py [lang ...]  # systems/releases, insight, st
 python3 -I pipeline/kit_text.py write <slug> ... # the kit of arcanist pages in the game's text
 python3 -I pipeline/psychube.py text <slug> [lang ...] | write <lang> <slug|all> | check <page.md> ... | indexes | effects | art   # Psychube pages: text for writers, skeletons, check, index pages, effect sections, art lines
 python3 -I pipeline/edition_notes.py write       # the edition differences at the end of arcanist and Psychube pages (then to-zh-cn)
+python3 -I pipeline/mechanics.py write|check     # the mechanics from guide videos (records/mechanics.json) on arcanist, Psychube and system pages, with footnotes (after write_systems, then to-zh-cn)
 python3 -I pipeline/profile.py write [slug ...]  # profile pages from character_data, skin and character_voice
 python3 -I pipeline/check_profile.py [slug ...]  # profile pages, kits, Psychube and status effects hold the game's text only
 python3 -I pipeline/check_pairs.py               # every Psychube-arcanist link has its link back, in every language
@@ -37,6 +38,7 @@ The page scripts write every language but `zh-cn`; `to-zh-cn.py` writes that one
 ## Community section
 
 - `records/community/`: `sources.json` (one record per guide video; `mirror` the creator's YouTube upload, read and linked first where there is one) and `claims.json` (one record per piece of advice, with the second of the video it rests on, or the creator's comment); the `_about` of each gives the fields and how a source's version is set. `build_community.py` resolves every arcanist and Psychube name in a claim against the records or stops, and writes one page per arcanist (`community/<slug>`), each showing only its newest version's guides, one index of guide pages per Afflatus (`community/<afflatus>`, which the home page links: one list of every guide passes the first 5,000 characters) and the section index. A Psychube or Portrait gain table holds at most 12 rows, so that a readability-style extractor keeps the article. In the sidebar the guide pages appear only on the section's own pages (`src/routeData.ts`). Claims carry en, zh-tw, ja and ko; `to-zh-cn.py` writes the zh-cn pages. Transcripts, frames and pictures of a guide stay out of the repository (`../COMMUNITY.md`).
+- A mechanic a guide states or its creator found by testing goes to `records/mechanics.json`, not to the claims: `mechanics.py` writes it to the section Mechanics in detail (機制細節) of the arcanist, Psychube or system page, after the game's text and before the edition differences, with one footnote per video and the video in `sources`. Each sentence names the game version of its video.
 - Terms in claims are the official strings of each language. A term the global client lacks (洞知, a mainland-only mechanic) stays in Simplified Chinese in the English, Japanese and Korean sentences and is converted in Traditional Chinese, as in the edition notes (agent, 2026-12-01): no translation is made up for a game term.
 
 ## Look: values and checks

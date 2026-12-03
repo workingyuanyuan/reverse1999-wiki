@@ -20,6 +20,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-05-19）"
+    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-07-17）"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-11-20）"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
 ---
 
 ![第三次信任心相插圖](/art/psychubes/the-third-commitment.webp)
@@ -54,3 +60,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | The Third Commitment | 第三次信任 | 第三次信任 | 三度目の信頼 | 세 번째 신뢰 |
+
+## 機制細節
+
+- 2.8 版中，狂想[愛茲拉](/zh-tw/arcanists/ezra/)攜帶[第三次信任](/zh-tw/psychubes/the-third-commitment/)時，必須站在隊伍最左側，湧動電場才算是他佈設的術陣。[^1]
+- 3.0 版中，編隊裡不只一名電能角色時，場上的湧動電場預設記在站位最靠前的那名電能角色名下，因此攜帶[第三次信任](/zh-tw/psychubes/the-third-commitment/)的電能角色須排在其他電能角色前面，術陣的額外效果才會生效。[^2]
+- 3.2 版中，[灰調藍](/zh-tw/arcanists/brume/)攜帶[第三次信任](/zh-tw/psychubes/the-third-commitment/)而隊中另有電能角色時，[灰調藍](/zh-tw/arcanists/brume/)的站位須在他們前面，場上的湧動電場才算是[灰調藍](/zh-tw/arcanists/brume/)佈設的術陣。[^3]
+
+[^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-05-19）](https://www.bilibili.com/video/BV1yNE9zWEF4/)
+[^2]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-07-17）](https://www.bilibili.com/video/BV15AgcziEnV/)
+[^3]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-11-20）](https://www.bilibili.com/video/BV18FyFBbEzr/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Mercuria, revision 85023"
     url: https://reverse1999.fandom.com/wiki/Mercuria?oldid=85023
+  - title: "【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)"
+    url: https://www.bilibili.com/video/BV1Fr421M7Fo/
 ---
 
 ![Mercuria, full-length art](/art/characters/mercuria.webp)
@@ -124,6 +126,19 @@ If under \[Critical DMG Up\], Critical DMG +(Critical DMG bonus from Mercuria's 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Mercuria | 环状水星 | 環狀水星 | マーキュリア | 머큐리아 |
+
+## Mechanics in detail
+
+- In version 2.0, the DMG Bonus from Cosmic Energy stacks with the DMG Bonus that [An-an Lee](/arcanists/an-an-lee/) and [Necrologist](/arcanists/necrologist/) give.[^1]
+- In version 2.0, a special incantation such as [Vila](/arcanists/vila/)'s Song of Inspiration shows rank 3 but adds no Cosmic Energy stacks through Insight 1 · Lengthy Journey.[^1]
+- In version 2.0, Insight 1 · Lengthy Journey also counts extra actions that have a rank and are cast passively, so they give Cosmic Energy stacks: for example the incantations that [Windsong](/arcanists/windsong/) and [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/) follow up with after their Ultimates, and the Conservation of Energy that [Lucy](/arcanists/lucy/) follows up with after her Ultimate or after defeating an enemy, and the Bottoms Up that [Jiu Niangzi](/arcanists/jiu-niangzi/) follows up with through Tipsy.[^1]
+- In version 2.0, [37](/arcanists/37/)'s Supplementary Formula, [Getian](/arcanists/getian/)'s Admonition, [Isolde](/arcanists/isolde/)'s Intermezzo, [Semmelweis](/arcanists/semmelweis/)'s Truth Revealed and [J](/arcanists/j/)'s Tempering count as incantations but have no rank, so they give no Cosmic Energy stacks through Insight 1 · Lengthy Journey.[^1]
+- In version 2.0, the Cosmic Energy gained when an incantation is cast takes effect at once, so it already raises the damage of the incantations cast after it.[^1]
+- In version 2.0, at the start of a round the duration of Cosmic Energy stacks is settled first, so stacks whose duration has run out are lost before Insight 3 · Lengthy Journey III checks the stack count.[^1]
+- In version 2.0, Rank Up shows as an extra blue cross-shaped star in the rank bar at the top of an incantation card; with it, a rank 1 incantation counts as rank 2 and a rank 2 as rank 3, while a rank 3 still counts as rank 3.[^1]
+- In version 2.0, special incantations that cannot be placed in the AP Area and so use no action, such as [Vila](/arcanists/vila/)'s, do not count as AP Area incantations for the extra damage of Restless Souls.[^1]
+
+[^1]: [【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)](https://www.bilibili.com/video/BV1Fr421M7Fo/)
 
 ## Edition differences
 

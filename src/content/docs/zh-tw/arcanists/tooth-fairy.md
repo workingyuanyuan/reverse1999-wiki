@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Tooth Fairy，修訂版 85068"
     url: https://reverse1999.fandom.com/wiki/Tooth_Fairy?oldid=85068
+  - title: "春風滿馬在〈【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学〉下的留言（Bilibili，2023-07-27）"
+    url: https://www.bilibili.com/video/BV1ch4y157hN/#reply177779264400
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春風滿馬，2024-02-22）"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![牙仙全身立繪](/art/characters/tooth-fairy.webp)
@@ -117,3 +121,11 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Tooth Fairy | 牙仙 | 牙仙 | トゥースフェアリー | 투스 페어리 |
+
+## 機制細節
+
+- 1.2 版中，乳牙收藏家降低抗暴率與暴擊防禦的效果，不會觸發[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)的增傷。[^1]
+- 1.7 版中，乳牙屬於狀態增益。[^2]
+
+[^1]: [春風滿馬在〈【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学〉下的留言（Bilibili，2023-07-27）](https://www.bilibili.com/video/BV1ch4y157hN/#reply177779264400)
+[^2]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春風滿馬，2024-02-22）](https://www.bilibili.com/video/BV15v421C7AR/)

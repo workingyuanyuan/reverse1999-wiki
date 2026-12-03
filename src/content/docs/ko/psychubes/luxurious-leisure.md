@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配 (Bilibili, 春风满马, 2023-06-20)"
+    url: https://www.bilibili.com/video/BV11N411r7SH/
 ---
 
 ![오락 지상주의 의지 일러스트](/art/psychubes/luxurious-leisure.webp)
@@ -56,3 +58,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Luxurious Leisure | 大娱乐至上 | 大娛樂至上 | 娯楽至上 | 오락 지상주의 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 [오락 지상주의](/ko/psychubes/luxurious-leisure/) 장착 시 기억자가 단일 최종 술식 시전 후 쌓는 주는 피해 증가는 최종 술식 위력과 별도의 곱연산 항이다.[^1]
+
+[^1]: [【重返未来1999】二塑成神？梅兰妮低塑造全面评测丨定位 技能 组合搭配 (Bilibili, 春风满马, 2023-06-20)](https://www.bilibili.com/video/BV11N411r7SH/)

@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Cheng Heguang, revision 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
+  - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-02-12)"
+    url: https://www.bilibili.com/video/BV1rvceznErn/
 ---
 
 ![Cheng Heguang, full-length art](/art/characters/cheng-heguang.webp)
@@ -111,3 +113,10 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Cheng Heguang | 程和光 | 程和光 | 程和光 | 정화광 |
+
+## Mechanics in detail
+
+- In version 3.4, the Piercing Strike that Lofty Ambitions casts on a random enemy at the start of each round does not count toward the per-round limit on Piercing Strikes triggered by the Force Field of Work as One.[^1]
+- In version 3.4, the statuses his Ultimate grants count down their rounds at the start of a round, like most buffs, so although at Portrait 0 [Liang Yue](/arcanists/liang-yue/)'s Euphoria lets them be kept up indefinitely, they do not chain without a gap: in the round they run out and the Ultimate must be cast again, the Incantation Draw Limit -2 of Lofty Ambitions already ends at the start of that round, which affects the cards played in it.[^1]
+
+[^1]: [【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-02-12)](https://www.bilibili.com/video/BV1rvceznErn/)

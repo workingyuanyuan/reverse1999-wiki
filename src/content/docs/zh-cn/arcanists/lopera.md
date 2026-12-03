@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lopera，修订版 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
+  - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-10）"
+    url: https://www.bilibili.com/video/BV1ER2TYGEP3/
+  - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-12）"
+    url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
 
 ![洛佩拉全身立绘](/art/characters/lopera.webp)
@@ -113,3 +117,18 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Lopera | 洛佩拉 | 洛佩拉 | ロペラ | 로페라 |
+
+## 机制细节
+
+- 2.2 版中，坩埚军火库的暴击率+40%属于术阵效果，与其他任何提升暴击率的效果都不会互相覆盖。[^1]
+- 2.2 版中，坩埚军火库的溢出暴击率转化可与[鬃毛沙砾](/zh-cn/arcanists/shamane/)、[北方哨歌](/zh-cn/arcanists/windsong/)的同类转化叠加，但不能与[星锑](/zh-cn/arcanists/regulus/)、[小春雀儿](/zh-cn/arcanists/eagle/)的同类转化叠加。[^1]
+- 2.2 版中，坩埚军火库提高转化系数的子弹种类只计算发动攻击的角色自身持有的子弹；其他友方身上的子弹不计入，自身没有任何子弹的角色攻击时不会获得转化。[^1]
+- 2.2 版中，每次找准靶心消耗 1 层燃烧子弹，且找准靶心算作额外行动，对[37](/zh-cn/arcanists/37/)的效果也是如此。[^1]
+- 2.2 版中，找准靶心预设以出手当下燃烧层数最多的敌人为目标。[^1]
+- 2.2 版中，直击要害取用洛佩拉在找准靶心发动当下的暴击创伤，因此她在此之前获得的暴击创伤提升（例如来自[维拉](/zh-cn/arcanists/vila/)、[环状水星](/zh-cn/arcanists/mercuria/)或[罗蕾莱](/zh-cn/arcanists/lorelei/)）会提高全队获得的数值，而降低敌方暴击防御的效果（例如来自[牙仙](/zh-cn/arcanists/tooth-fairy/)、[阿尔古斯](/zh-cn/arcanists/argus/)）不计入，只有直接给洛佩拉本人的暴击创伤提升才计入。[^1]
+- 2.2 版中，坩埚军火库持续期间，即使洛佩拉身上只有 1 枚燃烧子弹，双重底牌仍会为所有队友分发子弹。[^1]
+- 2.2 版中，洛佩拉被击倒时，坩埚军火库会随之消失。[^1]
+- 2.4 版中，[洛佩拉](/zh-cn/arcanists/lopera/)的子弹无法增幅即兴咒语。[^2]
+
+[^1]: [【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-10）](https://www.bilibili.com/video/BV1ER2TYGEP3/)
+[^2]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-12）](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

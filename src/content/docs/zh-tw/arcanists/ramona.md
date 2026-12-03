@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ramona，修訂版 93271"
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-26）"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![拉莫納全身立繪](/art/characters/ramona.webp)
@@ -128,3 +130,10 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Ramona | 拉莫纳 | 拉莫納 | ラモナ | 라모나 |
+
+## 機制細節
+
+- 3.5 版中，靈魂溶劑每存在 1 回合獲得的結算傷害提升 25% 屬於獨立乘區，多個回合的提升彼此相加，而非相乘。[^1]
+- 3.5 版中，靈魂溶劑持續時間結束時額外造成的本源創傷不享有存在回合帶來的結算傷害提升：塑造 0 時最多為固定的使用者攻擊 1050%。[^1]
+
+[^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-03-26）](https://www.bilibili.com/video/BV13AXHBLEpW/)

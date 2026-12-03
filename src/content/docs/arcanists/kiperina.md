@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kiperina, revision 85007"
     url: https://reverse1999.fandom.com/wiki/Kiperina?oldid=85007
+  - title: "【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)"
+    url: https://www.bilibili.com/video/BV1BLLYzLEML/
 ---
 
 ![Kiperina, full-length art](/art/characters/kiperina.webp)
@@ -112,3 +114,10 @@ Mass Debuff. Inflicts \[Cosmic Radiation\] on all enemies for 3 rounds. Dispels 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Kiperina | 库珀花环 | 庫珀花環 | カイパリーナ | 키페리나 |
+
+## Mechanics in detail
+
+- In version 2.7, the 10% DMG Bonus that Auroral Corona at 1 or more stacks gives all allies is a Stats Up buff, and a buff with the same name overrides it.[^1]
+- In version 2.7, the 1 Inspiration that Auroral Corona at 8 or more stacks gives each basic incantation is added after the round-start random distribution of Inspiration, so one basic incantation can hold more than the 5-point cap.[^1]
+
+[^1]: [【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)](https://www.bilibili.com/video/BV1BLLYzLEML/)

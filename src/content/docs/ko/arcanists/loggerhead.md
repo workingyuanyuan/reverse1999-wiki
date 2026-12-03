@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Loggerhead, 판 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
+  - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣 (Bilibili, 春风满马, 2025-01-17)"
+    url: https://www.bilibili.com/video/BV1mswnePEKB/
 ---
 
 ![로거헤드 전신 일러스트](/art/characters/loggerhead.webp)
@@ -101,3 +103,13 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Loggerhead | 空脑袋 | 空腦袋 | ロガーヘッド | 로거헤드 |
+
+## 세부 메커니즘
+
+- 2.5 버전에서 [로페라](/ko/arcanists/lopera/)가 부여하는 연소는 1스택마다 로거헤드에게 맑은 머리 1스택을 준다.[^1]
+- 2.5 버전에서 [이졸데](/ko/arcanists/isolde/)의 예열을 지닌 캐릭터가 광역 공격을 하면 로거헤드는 맑은 머리를 한 번에 여러 스택 얻으며, 적 3명을 공격하면 3스택이 된다.[^1]
+- 2.5 버전에서 [이졸데](/ko/arcanists/isolde/)의 추가 행동은 주문 직접 시전이 아니지만 로거헤드에게 맑은 머리를 주고 [로페라](/ko/arcanists/lopera/)의 추가 행동도 주며, 이 둘 외의 캐릭터의 추가 행동은 적에게 상태 이상을 부여해도 맑은 머리를 주지 않는다.[^1]
+- 2.5 버전에서 [튜즈데이](/ko/arcanists/tuesday/)와 [윌로우](/ko/arcanists/willow/)의 패시브 효과가 적에게 추가로 부여하는 중독으로는 로거헤드가 맑은 머리를 얻지 못하며, [윌로우](/ko/arcanists/willow/)가 주문을 사용해 적의 중독을 독성 저주로 바꿀 때도 얻지 못한다.[^1]
+- 2.5 버전에서 [튜즈데이](/ko/arcanists/tuesday/)의 공포의 희열은 목표 3명 사이를 튕기며 로거헤드에게 맑은 머리 3스택을 주고, 광상을 개방한 [소더비](/ko/arcanists/sotheby/)는 1단계 주문을 1장 사용할 때마다 2~3스택, [로페라](/ko/arcanists/lopera/)의 연소 탄환은 행동 횟수를 차지하지 않고 매 턴 3스택, 적 3명을 상대하는 [이졸데](/ko/arcanists/isolde/)는 혼자서 매 턴 3스택을 준다.[^1]
+
+[^1]: [【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣 (Bilibili, 春风满马, 2025-01-17)](https://www.bilibili.com/video/BV1mswnePEKB/)

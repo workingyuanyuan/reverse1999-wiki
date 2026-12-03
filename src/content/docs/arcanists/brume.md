@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Brume, revision 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
+  - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)"
+    url: https://www.bilibili.com/video/BV18FyFBbEzr/
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![Brume, full-length art](/art/characters/brume.webp)
@@ -156,3 +160,12 @@ If at least 40 stacks of \[Thermoelectric Conversion\] are consumed during one c
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Brume | 灰调蓝 | 灰調藍 | グレイッシュブルー | 브룸 |
+
+## Mechanics in detail
+
+- In version 3.2, once Disguise Dissolved on an enemy has reached its stack cap, a newly inflicted stack replaces the existing stack with the fewest rounds remaining.[^1]
+- In version 3.2, the additional Mental DMG that Crystalline Discharge, the Thermoelectric Conversion consumed during Prismatic Power and Amplified Surge give Cost of the Roadside View adds to its 200% multiplier, and the additional Mental DMG that Crystalline Discharge and the excess Thermoelectric Conversion give End of the Ride adds to its 600% multiplier.[^1]
+- In version 3.6, at the end of the round [Brume](/arcanists/brume/)'s Precognition transfers 15 Dynamo into the Pulsing Field before her Prismatic Power channel releases Cost of the Roadside View, so when she holds 50 Dynamo under the limit raised to 50 by [Enigma](/arcanists/enigma/)'s Insight 3, those attacks under Pulsing Field Lv.3 get the Incantation Might of [Enigma](/arcanists/enigma/)'s Amplified Surge for 35 Dynamo, 28%, and her Dynamo rises only a little while they hit.[^2]
+
+[^1]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)](https://www.bilibili.com/video/BV18FyFBbEzr/)
+[^2]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

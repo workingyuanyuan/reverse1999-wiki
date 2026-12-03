@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Rubuska，修订版 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-09-19）"
+    url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
 
 ![野树莓全身立绘](/art/characters/rubuska.webp)
@@ -133,6 +135,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Rubuska | 野树莓 | 野樹莓 | ルブシカ | 루부스카 |
+
+## 机制细节
+
+- 3.1 版中，野树莓处于控制状态时，洞悉 3 在己方受到攻击后为己方全体回复生命的效果仍会触发。[^1]
+
+[^1]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-09-19）](https://www.bilibili.com/video/BV1eKWgzaEdC/)
 
 ## 版本差异
 

@@ -20,6 +20,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-07-27）"
+    url: https://www.bilibili.com/video/BV1ch4y157hN/
 ---
 
 ![おとぎの国の外の心相イラスト](/art/psychubes/beyond-wonderland.webp)
@@ -55,3 +57,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Beyond Wonderland | 在仙境之外 | 在仙境之外 | おとぎの国の外 | 원더랜드 너머 |
+
+## 仕様の詳細
+
+- バージョン 1.2 では、[おとぎの国の外](/ja/psychubes/beyond-wonderland/)の HP 16% は記憶者の基礎 HP に対する割合である。[^1]
+
+[^1]: [【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-07-27）](https://www.bilibili.com/video/BV1ch4y157hN/)

@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Nautika, 판 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
+  - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)"
+    url: https://www.bilibili.com/video/BV1zFE1zRE5m/
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![노티카 전신 일러스트](/art/characters/nautika.webp)
@@ -164,6 +168,16 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Nautika | 诺谛卡 | 諾諦卡 | ノーティカ | 노티카 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 노티카의 최종 술식 신성한 요이크의 공격은 음송을 거쳐 발동하며, 추가 행동으로 취급되고 최종 술식 위력 증가 효과도 적용된다.[^1]
+- 2.8 버전에서 천만 개의 상흔의 창에 쓰러진 적은 남은 창의 목표로 다시 선택되지 않고 그 적의 퇴장 또는 부활 효과도 즉시 발동하지 않으며, 창은 회피되지 않고 피해 분담도, [플러터 페이지](/ko/arcanists/flutterpage/)의 역장이 더하는 추가 피해도 발동시키지 않는다.[^1]
+- 2.8 버전에서 천만 개의 상흔의 창은 모두 합쳐 한 번의 공격으로 취급되므로 추가 행동 계열 효과를 여러 번 발동시킬 수 없고, 탄환이나 판별처럼 횟수로 계산되는 버프는 모든 창에 대해 한 번만 소모된다.[^1]
+- 3.0 버전에서 노티카의 최종 술식은 추가 피해를 발동시키지 않으므로, 그녀가 보유한 공포의 탄환도 그 피해에는 더해지지 않는다.[^2]
+
+[^1]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)](https://www.bilibili.com/video/BV1zFE1zRE5m/)
+[^2]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 
 ## 판본 차이
 

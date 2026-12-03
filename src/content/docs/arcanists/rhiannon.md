@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rhiannon, revision 93343"
     url: https://reverse1999.fandom.com/wiki/Rhiannon?oldid=93343
+  - title: "【重返未来1999】百灵百验全能辅！小瑞安侬0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV1HT9hBtESH/
 ---
 
 ![Rhiannon, full-length art](/art/characters/rhiannon.webp)
@@ -129,3 +131,15 @@ At the end of the round, if holding \[Attunement\], consumes 1 stack of \[Attune
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Rhiannon | 小瑞安侬 | 小瑞安儂 | リアンノン | 리아논 |
+
+## Mechanics in detail
+
+- In version 3.7, the extra round of Sensory Bond does not advance the round counter, so it cannot push a stage past its round limit.[^1]
+- In version 3.7, during the extra round of Sensory Bond, the durations of Poison, Pulsing Field and most buffs and debuffs tick down as in a normal round.[^1]
+- In version 3.7, [Rhiannon](/arcanists/rhiannon/) still builds Raptor Kinship charge as usual during the extra round of Sensory Bond.[^1]
+- In version 3.7, Raptor Kinship gains charge from two sources only: 70% from Insight 3 on entering battle, and 8% each time [Rhiannon](/arcanists/rhiannon/) consumes Attunement; Attunement in turn comes only from the 2 stacks Insight 0 grants at the start of each round, so at Portrait 0 the charge grows by at most 16% a round.[^1]
+- In version 3.7, Bendith doubles the multiplier of Babble-Gabble (400% at rank 1) and adds, after the attack, Critical DEF -15% to all enemies plus a further 3% for each stack of Rapport [Rhiannon](/arcanists/rhiannon/) holds (at most 15% more), recalculated whenever the enemy is hit, for 3 rounds.[^1]
+- In version 3.7, Bendith adds to Sneaky-Peeky DMG Bonus +15% for all allies plus a further 3% for each stack of Rapport [Rhiannon](/arcanists/rhiannon/) holds (at most 15% more), recalculated whenever an ally attacks, for 3 rounds.[^1]
+- In version 3.7, while the Bendith from an Ultimate is still active, the next Ultimate of [Rhiannon](/arcanists/rhiannon/) also costs no AP; it has to be cast before that Bendith ends, that is, within 3 rounds.[^1]
+
+[^1]: [【重返未来1999】百灵百验全能辅！小瑞安侬0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1HT9hBtESH/)

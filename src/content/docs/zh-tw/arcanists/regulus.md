@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Regulus，修訂版 101958"
     url: https://reverse1999.fandom.com/wiki/Regulus?oldid=101958
+  - title: "【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-07）"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春風滿馬，2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![星銻全身立繪](/art/characters/regulus.webp)
@@ -138,3 +142,11 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Regulus | 星锑 | 星銻 | レグルス | 레굴루스 |
+
+## 機制細節
+
+- 1.2 版中，躁動的心會把超過 100% 的暴擊率以剛好 1:1 的比例轉為暴擊創傷。1.2 版中，在暴擊率 61.20%、暴擊創傷 177.30%（含洞悉 2）時，同一次攻擊未暴擊造成 2,147，暴擊造成 3,650，處於躁動的心並暴擊時造成 3,889。[^1]
+- 3.8 版中，[星銻](/zh-tw/arcanists/regulus/)的交感能量牌組裡星交感能量Ⅱ與碳酸釋放各只有 1 張，因此兩者都無法在同一回合打出 2 張。[^2]
+
+[^1]: [【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-07）](https://www.bilibili.com/video/BV1Dp4y137pw/)
+[^2]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春風滿馬，2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

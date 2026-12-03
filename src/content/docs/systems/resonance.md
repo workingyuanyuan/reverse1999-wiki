@@ -25,6 +25,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
+  - title: "春风满马's comment under 【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2023-12-22)"
+    url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 ## How Resonance works
 
@@ -138,3 +142,11 @@ Each pattern other than Placidity costs Sharpodonty and materials that differ by
 | Overindulgence | 餍足 | 饜足 | 満足 | 포식 |
 | Quiescence | 沉静 | 沉靜 | 沈静 | 고요 |
 | Prudentiality | 节制 | 節制 | 節制 | 절제 |
+
+## Mechanics in detail
+
+- In version 1.5, [Ezra](/arcanists/ezra/)'s Resonance is shown as Reasoning because he is human; this is not a bug.[^1]
+- In version 1.8, no Resonance Idea carries Incantation Might.[^2]
+
+[^1]: [春风满马's comment under 【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2023-12-22)](https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720)
+[^2]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)](https://www.bilibili.com/video/BV1qm411y73g/)

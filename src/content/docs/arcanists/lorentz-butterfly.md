@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lorentz Butterfly, revision 100694"
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
+  - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)"
+    url: https://www.bilibili.com/video/BV1R6PzzAE9k/
 ---
 
 ![Lorentz Butterfly, full-length art](/art/characters/lorentz-butterfly.webp)
@@ -122,3 +124,13 @@ When 1/2/3 \[Lingering Glow\] allies are present: at the start of the round, for
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Lorentz Butterfly | 洛伦兹蝴蝶 | 洛倫茲蝴蝶 | ローレンツバタフライ | 로렌츠 버터플라이 |
+
+## Mechanics in detail
+
+- In version 3.5, the follow-up attacks of [Beryl](/arcanists/beryl/) and of [Isolde](/arcanists/isolde/) with Euphoria count as allied incantations for The Primer's Flutter although no incantation card is played for them, so their damage is included in the damage allied incantations dealt to the target this round.[^1]
+- In version 3.5, Genesis DMG that comes with an incantation is left out of the damage The Primer's Flutter tallies, both its own Static Genesis DMG and ordinary Genesis DMG such as that of [37](/arcanists/37/).[^1]
+- In version 3.5, the Precast Incantation duplicates printed by The Unstable Dynamical System keep the rank of the incantation they copy.[^1]
+- In version 3.5, when The Unstable Dynamical System is cast by a special route, such as by Lorentz Butterfly as the bound ally of [Anjo Nala](/arcanists/anjo-nala/) or through [Recoleta](/arcanists/recoleta/)'s Flood of Fiction, it copies the rightmost copyable incantation in hand.[^1]
+- In version 3.5, if the hand holds no basic incantation that The Unstable Dynamical System can copy when it is cast, it copies nothing.[^1]
+
+[^1]: [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)](https://www.bilibili.com/video/BV1R6PzzAE9k/)

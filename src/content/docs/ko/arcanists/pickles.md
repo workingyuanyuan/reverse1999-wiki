@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Pickles, 판 85042"
     url: https://reverse1999.fandom.com/wiki/Pickles?oldid=85042
+  - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-07-06)"
+    url: https://www.bilibili.com/video/BV1jF411R7xq/
 ---
 
 ![피클즈 전신 일러스트](/art/characters/pickles.webp)
@@ -122,3 +124,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Pickles | 皮克勒斯 | 皮克勒斯 | ピクルス | 피클즈 |
+
+## 세부 메커니즘
+
+- 1.1 버전에서 명확한 출제는 스택 상한이 없어 계속 쌓인다.[^1]
+
+[^1]: [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-07-06)](https://www.bilibili.com/video/BV1jF411R7xq/)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kakania, 판 85003"
     url: https://reverse1999.fandom.com/wiki/Kakania?oldid=85003
+  - title: "【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)"
+    url: https://www.bilibili.com/video/BV1RD421u7c3/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![카카니아 전신 일러스트](/art/characters/kakania.webp)
@@ -102,3 +108,19 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Kakania | 卡卡尼亚 | 卡卡尼亞 | カカニア | 카카니아 |
+
+## 세부 메커니즘
+
+- 1.9 버전에서 원초아, 자아, 초자아의 목표가 턴 종료 전에 쓰러지면, 기록한 피해에 따른 안정 고정 피해는 사라진다.[^1]
+- 1.9 버전에서 통찰 3의 고정 피해는 통찰이나 카드가 직접 회복한 HP로만 발동한다. 예를 들어 [투스 페어리](/ko/arcanists/tooth-fairy/), [빌라](/ko/arcanists/vila/), 카카니아 자신의 통찰에 의한 자동 회복과 대부분의 치료 캐릭터의 치료 카드가 그렇다.[^1]
+- 1.9 버전에서 버프를 통한 회복은 통찰 3의 고정 피해를 발동시키지 않는다. [소더비](/ko/arcanists/sotheby/)의 치료 카드는 버프인 유합을 통해 간접적으로 HP를 회복하므로 발동하지 않는다.[^1]
+- 1.9 버전에서 [드루비스](/ko/arcanists/druvis-iii/)의 끝없는 성장이 주는 피해 회복과 흡혈률도 통찰 3의 고정 피해를 발동시키지 않는다.[^1]
+- 1.9 버전에서 [빌라](/ko/arcanists/vila/) 또는 [예니세이](/ko/arcanists/yenisei/)의 치료 카드가 카카니아를 여러 번에 나누어 회복시키면, 한 번마다 통찰 3의 모든 적군에 대한 고정 피해가 한 번씩 발동한다.[^1]
+- 1.9 버전에서 카카니아가 치료받을 때 통찰 3이 주는 고정 피해는 추가 행동이 아니다.[^1]
+- 2.3 버전에서 원초아, 자아, 초자아가 시작하는 피해 기록은 적군 턴이 끝날 때까지 이어지므로, 중독과 [윌로우](/ko/arcanists/willow/)의 독성 저주가 결산될 때 목표가 받는 피해도 기록된다.[^2]
+- 2.4 버전에서 [파투투](/ko/arcanists/fatutu/)와 카카니아가 함께 출전해 있으면 카카니아의 통찰 1로 다른 아군 대신 받는 피해가 운명을 공유하는 조개에 덮어씌워져, 두 사람이 동시에 아군의 피해를 대신 받지 않는다.[^3]
+- 2.4 버전에서 [파투투](/ko/arcanists/fatutu/)의 통찰 1로 영혼의 조개껍데기를 회수할 때의 회복은 카카니아 통찰 3의 고정 피해를 발동시키지 않는다. 통찰 3의 설명에는 치료받을 시 준다고 되어 있다.[^3]
+
+[^1]: [【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)](https://www.bilibili.com/video/BV1RD421u7c3/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^3]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)

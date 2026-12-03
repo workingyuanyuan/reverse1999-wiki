@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Mr. Duncan, revision 85027"
     url: https://reverse1999.fandom.com/wiki/Mr._Duncan?oldid=85027
+  - title: "【重返未来1999】5星C能否撑起子弹体系？邓肯先生全面评测丨 技能解析 配队推荐 塑造&心相＆共鸣 (Bilibili, 春风满马, 2024-09-20)"
+    url: https://www.bilibili.com/video/BV18GtoeuEK8/
 ---
 
 ![Mr. Duncan, full-length art](/art/characters/mr-duncan.webp)
@@ -103,3 +105,18 @@ Whenever this unit scores 3 critical hits, this unit gains Moxie +1.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Mr. Duncan | 邓肯先生 | 鄧肯先生 | ダンカン | 던컨 |
+
+## Mechanics in detail
+
+- In version 2.2, every type of Bullet a unit holds takes effect on each of its attacks, and each type then loses one bullet; when one type has several bullets, they are not all fired at once but one per attack.[^1]
+- In version 2.2, Military Experience counts Bullets that take effect, not actions: a single Swift Riposte that used up two types of Bullet gave 1 stack of Ceremonious.[^1]
+- In version 2.2, each stack of Acidic Bullet's Reality DEF -5% counts down its own 2 rounds.[^1]
+- In version 2.2, the extra Genesis DMG of Fragmented Bullet is not a follow-up attack.[^1]
+- In version 2.2, one cast of Lethal Melody triggers Military Experience III only once even when both targets take critical hits, and its additional Genesis DMG cannot be a critical hit and is not an extra action.[^1]
+- In version 2.2, Swift Riposte from Quick Draw counts as a follow-up attack.[^1]
+- In version 2.2, Swift Riposte resolves as soon as an enemy attacks [Mr. Duncan](/arcanists/mr-duncan/), so when it defeats the attacker, [Mr. Duncan](/arcanists/mr-duncan/) takes no damage from that attack.[^1]
+- In version 2.2, Swift Riposte has no incantation rank, so it gains none of the rank-based extra damage of [Vila](/arcanists/vila/)'s Song of Passion.[^1]
+- In version 2.2, the Reality DEF -5% that Acidic Bullet inflicts can trigger the Poison chance of [Tuesday](/arcanists/tuesday/)'s Fear's Cradle.[^1]
+- In version 2.2, Swift Riposte also counts as an extra action, so it stacks the effect of [Outside the City](/psychubes/outside-the-city/).[^1]
+
+[^1]: [【重返未来1999】5星C能否撑起子弹体系？邓肯先生全面评测丨 技能解析 配队推荐 塑造&心相＆共鸣 (Bilibili, 春风满马, 2024-09-20)](https://www.bilibili.com/video/BV18GtoeuEK8/)

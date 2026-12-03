@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Bkornblume, revision 98564"
     url: https://reverse1999.fandom.com/wiki/Bkornblume?oldid=98564
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![Bkornblume, full-length art](/art/characters/bkornblume.webp)
@@ -108,3 +110,9 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Bkornblume | 柏林以东 | 柏林以東 | コーンブルメ | 콘블룸 |
+
+## Mechanics in detail
+
+- In version 1.2, the Reality DEF reduction from Prying Ear counts as Stats Down, not as a Neg Status.[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/)

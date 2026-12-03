@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Argus, revision 84951"
     url: https://reverse1999.fandom.com/wiki/Argus?oldid=84951
+  - title: "【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)"
+    url: https://www.bilibili.com/video/BV1Rw4m1k7eL/
 ---
 
 ![Argus, full-length art](/art/characters/argus.webp)
@@ -121,3 +123,10 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Argus | 阿尔古斯 | 阿爾古斯 | アルゴス | 아르고스 |
+
+## Mechanics in detail
+
+- In version 2.1, a target with Pinpointed shows a crosshair-like icon with two numbers to its right: the upper one is Pinpointed's duration in rounds and the lower one is its stacks.[^1]
+- In version 2.1, the rankless attacks that add 1 stack of Pinpointed are, in general, each arcanist's Ultimate and extra attacks such as [37](/arcanists/37/)'s Supplementary Formula, [Isolde](/arcanists/isolde/)'s Intermezzo and [J](/arcanists/j/)'s Tempering.[^1]
+
+[^1]: [【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)](https://www.bilibili.com/video/BV1Rw4m1k7eL/)

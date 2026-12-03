@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Everecho, revision 102002"
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![Everecho, full-length art](/art/characters/everecho.webp)
@@ -127,3 +129,12 @@ When entering battle, Everecho gains Harmonization +30.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Everecho | 回声谣 | 回聲謠 | エバーエコー | 에버에코 |
+
+## Mechanics in detail
+
+- In version 3.8, the Energy deck of [Everecho](/arcanists/everecho/) holds 3 Light's Might and 2 Chaotic Energy II, so all its Energy is Chaotic Energy, which the Conduit incantations of every Afflatus can spend.[^1]
+- In version 3.8, neither incantation of [Everecho](/arcanists/everecho/) costs Energy.[^1]
+- In version 3.8, each cast of Yesterday's Yearning gives [Everecho](/arcanists/everecho/) 5 Harmonization, and each cast of Tomorrow's Hope gives her 10.[^1]
+- In version 3.8, because Conduits start only at the end of the action order, the Control removal of Tomorrow's Hope comes too late for a non-Conduit ally Controlled in that round, such as [Rhiannon](/arcanists/rhiannon/), whose incantations are placed earlier.[^1]
+
+[^1]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Vila, revision 85073"
     url: https://reverse1999.fandom.com/wiki/Vila?oldid=85073
+  - title: "【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 春风满马, 2024-04-11)"
+    url: https://www.bilibili.com/video/BV1uC41157Td/
+  - title: "春风满马's comment under 【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 2024-04-11)"
+    url: https://www.bilibili.com/video/BV1uC41157Td/#reply216374357792
+  - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
+    url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
 
 ![Vila, full-length art](/art/characters/vila.webp)
@@ -115,3 +121,16 @@ If in the \[Rusalka\] status at the end of the round, recover (own ATK x60%) HP 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Vila | 维拉 | 維拉 | ヴィラ | 빌라 |
+
+## Mechanics in detail
+
+- In version 1.8, Rusalka is a Special status, not one of the Stats Up, Pos Status and Counter kinds that dispels remove, so it cannot be dispelled.[^1]
+- In version 1.8, Song of Inspiration is granted at the start of the round only after Rusalka's duration has counted down, so a Rusalka that lasts 3 rounds yields only 2 Song of Inspiration cards.[^1]
+- In version 1.8, playing the Precast Incantation Song of Inspiration uses no action and earns Vila no Moxie for the play, and its user is the Timekeeper rather than Vila, with no animation or voice line; playing the Precast Incantations of [Spathodea](/arcanists/spathodea/) and [Marcus](/arcanists/marcus/) uses an action and earns Moxie, and their user is the arcanist herself, with her animation and voice line.[^1]
+- In version 1.8, playing Song of Inspiration does not count as Vila actively casting an incantation: in a round where she casts none of her own incantations, the 50% heal of Insight 3 still takes place at the end of the round after Song of Inspiration is played.[^1]
+- In version 1.8, the heals of Insight 3 cannot be critical, but the heal of Wordless Song can.[^2]
+- In version 3.1, Vila's Euphoria Epiphany 1, level 1 effect, a rank 1 Wordless Song after an ally is attacked, does not trigger while Vila is under Control.[^3]
+
+[^1]: [【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 春风满马, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/)
+[^2]: [春风满马's comment under 【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/#reply216374357792)
+[^3]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)

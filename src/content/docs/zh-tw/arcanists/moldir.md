@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Moldir，修訂版 86547"
     url: https://reverse1999.fandom.com/wiki/Moldir?oldid=86547
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
+  - title: "春風滿馬在〈【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣〉下的留言（Bilibili，2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552
 ---
 
 ![莫莉德爾全身立繪](/art/characters/moldir.webp)
@@ -143,3 +147,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Moldir | 莫莉德尔 | 莫莉德爾 | モルダー | 몰디르 |
+
+## 機制細節
+
+- 2.8 版中，每一層戰備各自計算持續回合。[^1]
+- 2.8 版中，回合開始時，洞悉 1 先依莫莉德爾的戰備層數判定並給予效果，之後戰備的持續回合才減少。[^1]
+- 2.8 版中，莫莉德爾的戰備已達 50 層時，新獲得的戰備會取代剩餘回合數較少的戰備。[^1]
+- 2.8 版中，[虛構集](/zh-tw/arcanists/recoleta/)在 10 點激情時施放一次至終的儀式，合計可為莫莉德爾帶來 15 層戰備：該次至終的儀式 10 層，虛構故事集卡 5 層。[^2]
+
+[^1]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [春風滿馬在〈【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣〉下的留言（Bilibili，2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552)

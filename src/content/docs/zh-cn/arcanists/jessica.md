@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Jessica，修订版 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
+  - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春风满马，2023-08-17）"
+    url: https://www.bilibili.com/video/BV19N411q7LB/
 ---
 
 ![洁西卡全身立绘](/art/characters/jessica.webp)
@@ -123,3 +125,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Jessica | 洁西卡 | 潔西卡 | ジェシカ | 제시카 |
+
+## 机制细节
+
+- 1.2 版中，有洞悉 3 时，凝视来自深林之中会对未处于中毒的敌人施加2层中毒：洞悉 3 的中毒与至终的仪式本身的中毒都会生效。[^1]
+
+[^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春风满马，2023-08-17）](https://www.bilibili.com/video/BV19N411q7LB/)

@@ -23,6 +23,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Kakania，修訂版 85003"
     url: https://reverse1999.fandom.com/wiki/Kakania?oldid=85003
+  - title: "【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-06-06）"
+    url: https://www.bilibili.com/video/BV1RD421u7c3/
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春風滿馬，2024-10-31）"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-26）"
+    url: https://www.bilibili.com/video/BV1PhCqY8EwV/
 ---
 
 ![卡卡尼亞全身立繪](/art/characters/kakania.webp)
@@ -102,3 +108,19 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Kakania | 卡卡尼亚 | 卡卡尼亞 | カカニア | 카카니아 |
+
+## 機制細節
+
+- 1.9 版中，本我，自我，超我的目標若在回合結束前死亡，依其記錄值計算的穩態本源創傷便不會打出。[^1]
+- 1.9 版中，洞悉 3 的本源創傷只由洞悉或卡牌直接回復的生命觸發，例如[牙仙](/zh-tw/arcanists/tooth-fairy/)、[維拉](/zh-tw/arcanists/vila/)與卡卡尼亞自己的洞悉自動回復的生命，以及多數治療角色的治療卡牌。[^1]
+- 1.9 版中，經由增益產生的回復不會觸發洞悉 3 的本源創傷：[蘇芙比](/zh-tw/arcanists/sotheby/)的治療卡牌以增益癒合間接回復生命，不會觸發。[^1]
+- 1.9 版中，[槲寄生](/zh-tw/arcanists/druvis-iii/)的生生不息所帶來的受創回復與吸血率，同樣不會觸發洞悉 3 的本源創傷。[^1]
+- 1.9 版中，[維拉](/zh-tw/arcanists/vila/)或[小葉尼塞](/zh-tw/arcanists/yenisei/)的治療卡牌分多段為卡卡尼亞回復生命時，每一段都會各觸發一次洞悉 3 對敵方全體的本源創傷。[^1]
+- 1.9 版中，卡卡尼亞受到治療時由洞悉 3 造成的本源創傷不屬於額外行動。[^1]
+- 2.3 版中，本我，自我，超我開始的傷害記錄會持續到敵方回合結束，因此目標在中毒與[篤篤骨](/zh-tw/arcanists/willow/)的毒咒結算時受到的傷害也會被記錄。[^2]
+- 2.4 版中，[圖圖石子](/zh-tw/arcanists/fatutu/)與卡卡尼亞同時上場時，同一串貝殼會覆蓋卡卡尼亞洞悉 1 替其他友方承受的傷害，兩人不會同時為友方承傷。[^3]
+- 2.4 版中，[圖圖石子](/zh-tw/arcanists/fatutu/)洞悉 1 在回收象形貝殼時的回復不會觸發卡卡尼亞洞悉 3 的本源創傷，儘管洞悉 3 的說明寫的是受到治療時造成。[^3]
+
+[^1]: [【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-06-06）](https://www.bilibili.com/video/BV1RD421u7c3/)
+[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春風滿馬，2024-10-31）](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^3]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-26）](https://www.bilibili.com/video/BV1PhCqY8EwV/)

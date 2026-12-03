@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Recoleta，修订版 92845"
     url: https://reverse1999.fandom.com/wiki/Recoleta?oldid=92845
+  - title: "【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春风满马，2025-02-27）"
+    url: https://www.bilibili.com/video/BV1Ab9cYHEC6/
+  - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-06-05）"
+    url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
 
 ![虚构集全身立绘](/art/characters/recoleta.webp)
@@ -123,6 +127,18 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Recoleta | 虚构集 | 虛構集 | レコレータ | 레콜레타 |
+
+## 机制细节
+
+- 2.6 版中，若有数名己方角色并列激情最高，虚构故事集会随机挑选其中一名。[^1]
+- 2.6 版中，经由虚构故事集释放的至终的仪式以首领为优先的主目标。[^1]
+- 2.6 版中，未开狂想时，虚构故事集可以选中[虚构集](/zh-cn/arcanists/recoleta/)本人作为激情最高的己方角色；她的狂想闪念 1・等级 1 的文字把目标改为除她以外激情最高的己方角色。[^1]
+- 2.6 版中，虚构故事集选中因控制或吟诵效果而无法行动的角色时，该角色不会释放至终的仪式。[^1]
+- 2.6 版中，下现实主义迷宫额外消耗至少 5 点激情时，翻倍的是这次攻击的全部仪式威力：除了额外激情带来的加成，也包括队友增益等其他来源给予的仪式威力。[^1]
+- 2.8 版中，[虚构集](/zh-cn/arcanists/recoleta/)的至终的仪式分配给其他友方的激情，会优先给队伍中位置较前的角色。[^2]
+
+[^1]: [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春风满马，2025-02-27）](https://www.bilibili.com/video/BV1Ab9cYHEC6/)
+[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-06-05）](https://www.bilibili.com/video/BV1evTHzWErW/)
 
 ## 版本差异
 

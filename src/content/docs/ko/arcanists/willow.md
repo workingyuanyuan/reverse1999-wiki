@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Willow, 판 85076"
     url: https://reverse1999.fandom.com/wiki/Willow?oldid=85076
+  - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
+    url: https://www.bilibili.com/video/BV1cGSEYHEYB/
+  - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)"
+    url: https://www.bilibili.com/video/BV13AXHBLEpW/
 ---
 
 ![윌로우 전신 일러스트](/art/characters/willow.webp)
@@ -113,3 +117,12 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Willow | 笃笃骨 | 篤篤骨 | ヴィロー | 윌로우 |
+
+## 세부 메커니즘
+
+- 2.3 버전에서 마귀할멈의 충고가 중독을 독성 저주로 전환하면, 그 중독을 누가 부여했든 독성 저주는 [윌로우](/ko/arcanists/willow/)의 공격으로 피해를 계산하며, 이때 공격은 전환한 순간의 값으로 고정되어 이후 공격이 바뀌어도 갱신되지 않는다.[^1]
+- 2.3 버전에서 [윌로우](/ko/arcanists/willow/)가 부여한 중독과 독성 저주의 피해에는 부여할 때의 공격과 결산할 때의 치명타율 및 치명타 피해가 적용된다.[^1]
+- 3.5 버전에서 광상 [윌로우](/ko/arcanists/willow/)의 독성 저주는 중첩될 때 피해 증가가 차례로 곱해진다. [라모나](/ko/arcanists/ramona/)의 영혼 클리너 증가가 합산되는 것과 다르다.[^2]
+
+[^1]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^2]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)](https://www.bilibili.com/video/BV13AXHBLEpW/)

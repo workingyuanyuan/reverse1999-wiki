@@ -22,6 +22,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Kaalaa Baunaa，修订版 85001"
     url: https://reverse1999.fandom.com/wiki/Kaalaa_Baunaa?oldid=85001
+  - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣（Bilibili，春风满马，2023-09-28）"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/
+  - title: "春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736
+  - title: "春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144
+  - title: "春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）"
+    url: https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712
 ---
 
 ![伽菈波那全身立绘](/art/characters/kaalaa-baunaa.webp)
@@ -143,3 +151,15 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Kaalaa Baunaa | 伽菈波那 | 伽菈波那 | カーラ・ボナー | 갈라보나 |
+
+## 机制细节
+
+- 1.3 版中，行星数量已达上限的情况下，每获得一颗新行星就会挤掉最早获得的那颗，被挤掉的行星算作移除。[^1]
+- 1.3 版中，至终的仪式移除盈月、土星、火星各一颗时，移星之学Ⅲ给的是盈月的效果。[^2]
+- 1.3 版中，至终的仪式移除火星所得的火星占卜，会作用在至终的仪式本身那一击，并与身上原有的火星占卜叠加：塑造 0 时移除 3 颗火星、身上原有 1 层火星占卜，那一击的吸血率为 48%；塑造 1 时 4 颗火星加 1 层火星占卜为 60%。[^3]
+- 1.3 版中，至终的仪式消耗掉的占卜效果不会作用到移星之学Ⅲ随后释放的追击，该追击只受行星常驻效果的加成。[^4]
+
+[^1]: [【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣（Bilibili，春风满马，2023-09-28）](https://www.bilibili.com/video/BV1BF41117Vk/)
+[^2]: [春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）](https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736)
+[^3]: [春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）](https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144)
+[^4]: [春风满马在〈【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣〉下的留言（Bilibili，2023-09-28）](https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712)

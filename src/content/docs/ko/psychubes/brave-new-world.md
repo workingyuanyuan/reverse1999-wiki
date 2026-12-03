@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "春风满马가 「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-07)"
+    url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
 
 ![멋진 신세계 의지 일러스트](/art/psychubes/brave-new-world.webp)
@@ -56,3 +58,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Brave New World | 美丽新世界 | 美麗新世界 | 美しい新世界 | 멋진 신세계 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 [멋진 신세계](/ko/psychubes/brave-new-world/)의 마법 위력 증가는 턴이 끝나도 사라지지 않으며, 최종 술식 후 다음 일반 주문을 다음 턴에 시전해도 적용된다.[^1]
+
+[^1]: [春风满马가 「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-07)](https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816)

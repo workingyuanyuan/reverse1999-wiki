@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Mr. Duncan，修订版 85027"
     url: https://reverse1999.fandom.com/wiki/Mr._Duncan?oldid=85027
+  - title: "【重返未来1999】5星C能否撑起子弹体系？邓肯先生全面评测丨 技能解析 配队推荐 塑造&心相＆共鸣（Bilibili，春风满马，2024-09-20）"
+    url: https://www.bilibili.com/video/BV18GtoeuEK8/
 ---
 
 ![邓肯先生全身立绘](/art/characters/mr-duncan.webp)
@@ -103,3 +105,18 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Mr. Duncan | 邓肯先生 | 鄧肯先生 | ダンカン | 던컨 |
+
+## 机制细节
+
+- 2.2 版中，单位身上的每一种子弹都会在它每次攻击时生效，之后各少一颗；同一种子弹有多颗时，不会一次全部打出，而是每次攻击只用一颗。[^1]
+- 2.2 版中，军旅底蕴计算的是生效的子弹次数而非行动次数：一次速射反击消耗两种子弹，就获得 1 层礼仪。[^1]
+- 2.2 版中，酸性弹药的现实防御-5% 每一层各自计算 2 回合的持续时间。[^1]
+- 2.2 版中，裂片弹药额外附加的本源伤害不算追击。[^1]
+- 2.2 版中，致命小调施放一次，即使两个目标都被暴击，也只触发一次军旅底蕴Ⅲ；其额外附加的本源创伤不能暴击，也不算额外行动。[^1]
+- 2.2 版中，快速拔枪施放的速射反击算作追击。[^1]
+- 2.2 版中，速射反击在敌方攻击[邓肯先生](/zh-cn/arcanists/mr-duncan/)时就会结算，因此若它击败了攻击者，[邓肯先生](/zh-cn/arcanists/mr-duncan/)就不会受到该次攻击的伤害。[^1]
+- 2.2 版中，速射反击没有咒语阶次，因此吃不到[维拉](/zh-cn/arcanists/vila/)热忱之歌依咒语阶次附加的伤害。[^1]
+- 2.2 版中，酸性弹药施加的现实防御-5% 可以触发[蓝手帕](/zh-cn/arcanists/tuesday/)恐惧襁褓赋予中毒的概率。[^1]
+- 2.2 版中，速射反击也算作额外行动，因此能叠加[在四方城外](/zh-cn/psychubes/outside-the-city/)的效果。[^1]
+
+[^1]: [【重返未来1999】5星C能否撑起子弹体系？邓肯先生全面评测丨 技能解析 配队推荐 塑造&心相＆共鸣（Bilibili，春风满马，2024-09-20）](https://www.bilibili.com/video/BV18GtoeuEK8/)

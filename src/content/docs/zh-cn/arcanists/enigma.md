@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Enigma，修订版 92535"
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
+  - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-09）"
+    url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
 ---
 
 ![哑谜全身立绘](/art/characters/enigma.webp)
@@ -123,3 +125,9 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Enigma | 哑谜 | 啞謎 | エニグマ | 이니그마 |
+
+## 机制细节
+
+- 3.6 版中，全队承受群体攻击时，壁障会依先后顺序判定给各名角色，这个顺序与角色站位有关，站位靠前的角色往往先消耗壁障；壁障用完后，排在后面的角色就会以生命值承受伤害。[^1]
+
+[^1]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-09）](https://www.bilibili.com/video/BV1BiDpB9EEJ/)

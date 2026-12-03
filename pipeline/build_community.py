@@ -202,6 +202,39 @@ class Names:
         return slug
 
 
+def make_fill(names, wrap=None):
+    """fill(text, lang): {arc:X} and {psy:X} in a sentence -> that name in the page's language;
+    wrap(kind, slug, name, lang), where given, turns the name into a link."""
+
+    def fill(text, lang):
+        """{arc:X} and {psy:X} in a claim's sentence -> that name in the page's language."""
+        def plain(m):
+            return (names.arcs[names.arc(m.group(2))] if m.group(1) == 'arc' else names.psys[names.psy(m.group(2))])[lang]
+
+        def one(m):
+            if not wrap:
+                return plain(m)
+            slug = names.arc(m.group(2)) if m.group(1) == 'arc' else names.psy(m.group(2))
+            return wrap(m.group(1), slug, plain(m), lang)
+        if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
+            def josa(m):
+                name, shown, p = plain(m), one(m), m.group(3)
+                last = name.rstrip(')）]」』\'" ')[-1:]
+                if not ('가' <= last <= '힣'):
+                    return shown + p
+                jong = (ord(last) - 0xAC00) % 28
+                if p in ('로', '으로'):
+                    return shown + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
+                pair = KO_JOSA[p]
+                return shown + (pair[0] if jong else pair[1])
+            text = re.sub(PH + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+        out = re.sub(PH, one, text)
+        if re.search(r'[{}]', out):
+            die(f'a brace left in {text!r}')
+        return out
+    return fill
+
+
 def check_langs(c, key):
     if key in c and set(c[key]) != TEXT_LANGS:
         die(f"{key} needs exactly {sorted(TEXT_LANGS)} (zh-cn comes from scripts/to-zh-cn.py): {json.dumps(c, ensure_ascii=False)[:120]}")
@@ -281,26 +314,7 @@ def main():
         claims = data['claims'] if isinstance(data, dict) else data
     names = Names()
 
-    def fill(text, lang):
-        """{arc:X} and {psy:X} in a claim's sentence -> that name in the page's language."""
-        def one(m):
-            return (names.arcs[names.arc(m.group(2))] if m.group(1) == 'arc' else names.psys[names.psy(m.group(2))])[lang]
-        if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
-            def josa(m):
-                name, p = one(m), m.group(3)
-                last = name.rstrip(')）]」』\'" ')[-1:]
-                if not ('가' <= last <= '힣'):
-                    return name + p
-                jong = (ord(last) - 0xAC00) % 28
-                if p in ('로', '으로'):
-                    return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
-                pair = KO_JOSA[p]
-                return name + (pair[0] if jong else pair[1])
-            text = re.sub(PH + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
-        out = re.sub(PH, one, text)
-        if re.search(r'[{}]', out):
-            die(f'a brace left in {text!r}')
-        return out
+    fill = make_fill(names)
 
     validate(claims, sources, names, fill)
     if check:

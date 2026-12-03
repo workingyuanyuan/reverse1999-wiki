@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kassandra, revision 85006"
     url: https://reverse1999.fandom.com/wiki/Kassandra?oldid=85006
+  - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)"
+    url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
 ---
 
 ![Kassandra, full-length art](/art/characters/kassandra.webp)
@@ -152,3 +154,17 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Kassandra | 卡珊德拉 | 卡珊卓 | カサンドラ | 카산드라 |
+
+## Mechanics in detail
+
+- In version S01, Kassandra's Rush Assassination works as other arcanists' Ultimates do: playing it costs AP, it takes up a slot in her hand, and it does not disappear at the end of the round.[^1]
+- In version S01, while a Rush Assassination card is in Kassandra's hand, reaching 10 Adrenaline again does not generate a second one, and those 10 Adrenaline go to waste.[^1]
+- In version S01, Kassandra has an Ability Points system of three paths, Hunter, Warrior and Assassin, with three abilities each, and at Insight 3 she has 5 Ability Points.[^1]
+- In version S01, Kassandra's Ability Points must first take all three abilities of one path, which becomes her main path, and only then can the remaining 2 points go to the other paths, lowest ability first.[^1]
+- In version S01, each of Kassandra's paths has its own Force Field (Hunter: Way of Artemis, Warrior: Way of Ares, Assassin: Way of Nyx); the three cannot exist at the same time, and her main path decides which one she has.[^1]
+- In version S01, the abilities of Kassandra's secondary paths buff only herself instead of the whole team: a secondary Hunter path gives her Critical Rate, Warrior gives Incantation Might and Assassin gives Penetration Rate.[^1]
+- In version S01, with Assassin as her main path, Kassandra gains 1 Adrenaline each time anyone on her team triggers an Assassination or casts an Ultimate.[^1]
+- In version S01, with 3 points in Assassin, when Kassandra's Rush Assassination lands a critical hit she gets a Rush Assassination - Combo card in the next round, and playing that card costs no AP.[^1]
+- In version S01, 2 points in Assassin make Kassandra's Fury of Ares and Advent of Artemis count as Assassinations, and she then no longer gets Sparta Kick or Rain of Destruction from Adrenaline.[^1]
+
+[^1]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Sentinel，修订版 91285"
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
+  - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）"
+    url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
 
 ![玛丽安娜全身立绘](/art/characters/sentinel.webp)
@@ -122,3 +124,15 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Sentinel | 玛丽安娜 | 瑪麗安娜 | センティネル | 센티널 |
+
+## 机制细节
+
+- 3.0 版中，惊惧子弹的层数没有上限。[^1]
+- 3.0 版中，惊惧子弹附加的伤害以金色数字标示，可与持有者自己打出的伤害分辨。[^1]
+- 3.0 版中，惊惧子弹附加的伤害属于附加伤害，与[纸信圈儿](/zh-cn/arcanists/flutterpage/)附加的伤害同类，两者可在同一次攻击上叠加。[^1]
+- 3.0 版中，对受到伤害固定为 1 的敌人，持有惊惧子弹的角色一次攻击会多扣它 1 点生命。[^1]
+- 3.0 版中，以群体攻击触发惊惧子弹时，附加伤害会落在这次攻击命中的每个目标上。[^1]
+- 3.0 版中，惊惧子弹的伤害数值依触发它的角色的面板（含增益）计算，持有者攻击当下得到的所有增益也都会吃到。[^1]
+- 3.0 版中，[J](/zh-cn/arcanists/j/)的每一次反击都会触发他身上的惊惧子弹。[^1]
+
+[^1]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）](https://www.bilibili.com/video/BV1uEKdzgEHx/)

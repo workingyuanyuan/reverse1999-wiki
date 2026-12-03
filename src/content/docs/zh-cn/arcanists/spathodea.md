@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Spathodea，修订版 85060"
     url: https://reverse1999.fandom.com/wiki/Spathodea?oldid=85060
+  - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2023-11-30）"
+    url: https://www.bilibili.com/video/BV1pb4y1M7Mp/
+  - title: "春风满马在〈【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-11-30）"
+    url: https://www.bilibili.com/video/BV1pb4y1M7Mp/#reply196588038480
 ---
 
 ![可燃点全身立绘](/art/characters/spathodea.webp)
@@ -126,3 +130,13 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Spathodea | 可燃点 | 可燃點 | カエンボク | 스파토데아 |
+
+## 机制细节
+
+- 1.5 版中，可燃点施放小拳击手时由预燃赋予的燃烧是在攻击命中之后才挂上，虽然预燃的说明写的是攻击前赋予。[^1]
+- 1.5 版中，与小拳击手不同，火于之火会先结算预燃赋予的燃烧再造成伤害：同一个至终的仪式在身上有 15 层预燃时造成 26,135 伤害，没有预燃时为 21,000 以上。[^2]
+- 1.5 版中，筹备生成的预备咒语-小拳击手在移动或合成时，与一般咒语一样消耗一次行动并获得激情；合成之后它就成为一般咒语，回合结束时不再被移除。[^1]
+- 1.5 版中，这张预备咒语不占用原本的手牌位置，而是作为额外的一张出现在手牌最左侧；它与一般卡牌一样会自动合成，也会参与司辰技能的洗牌，但本身不会改变。[^1]
+
+[^1]: [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2023-11-30）](https://www.bilibili.com/video/BV1pb4y1M7Mp/)
+[^2]: [春风满马在〈【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-11-30）](https://www.bilibili.com/video/BV1pb4y1M7Mp/#reply196588038480)

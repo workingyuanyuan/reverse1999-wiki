@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Hedone，修訂版 108711"
     url: https://reverse1999.fandom.com/wiki/Hedone?oldid=108711
+  - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春風滿馬，2026-08-13）"
+    url: https://www.bilibili.com/video/BV1Tign6vEXN/
 ---
 
 ![赫多涅全身立繪](/art/characters/hedone.webp)
@@ -130,3 +132,12 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Hedone | 赫多涅 | 赫多涅 | ヘドネ | 헤도네 |
+
+## 機制細節
+
+- 3.9 版中，復燃再燃熔煉的普通交感能量是星交感能量Ⅰ、岩交感能量Ⅰ、混沌交感能量這類標準卡牌；[琺瑯眼](/zh-tw/arcanists/coppelia/)、[雙生舞伶](/zh-tw/arcanists/the-twins/)、[回聲謠](/zh-tw/arcanists/everecho/)等角色的特殊能量牌不會被熔煉，即使咒語區沒有普通交感能量也一樣。[^1]
+- 3.9 版中，復燃再燃的熔煉等同棄牌：被熔煉的能量牌和打出的牌一樣進入棄牌堆，而不是移出本場戰鬥；能量牌庫洗牌、回收棄牌堆時，這張牌會回來，並可再次被熔煉。[^1]
+- 3.9 版中，復燃再燃可以超過累積熔煉 4 點後停止的界限：已累積 2 點能量、咒語區有且僅有 1 張 1 點能量牌且其餘都是更高能量時，它熔煉這張牌後會再熔煉 1 張而超過 4 點，例如熔煉 1 張 2 點能量牌而達到 5 點。[^1]
+- 3.9 版中，復燃再燃在回合結束、手牌補齊之後才進行熔煉，所以這次補進手中的牌也可能被熔煉；熔煉騰出的空位要到下一回合開始補牌時才補上。[^1]
+
+[^1]: [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春風滿馬，2026-08-13）](https://www.bilibili.com/video/BV1Tign6vEXN/)

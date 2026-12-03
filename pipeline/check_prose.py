@@ -98,8 +98,11 @@ def check(path):
     m = re.match(r'arcanists/([^/]+)\.md$', rel) or re.match(r'psychubes/((?!(?:index|critical|damage-\d|might|survival)\.md$)[^/]+)\.md$', rel)
     if m and (m.group(1) in GAME_KIT or rel.startswith('psychubes/')):
         heads = [k for k, l in enumerate(lines) if l.startswith('## ')]
-        if len(heads) > 1:
-            lines = lines[:heads[0]] + [''] * (heads[-1] - heads[0]) + lines[heads[-1]:]
+        # Up to the names table: the sections after it (mechanics, edition differences) are ours.
+        names = [k for k in heads if lines[k][3:].strip() in ('Names', '名稱', '名称', '名前', '이름')]
+        end = names[0] if names else heads[-1] if heads else 0
+        if heads and end > heads[0]:
+            lines = lines[:heads[0]] + [''] * (end - heads[0]) + lines[end:]
     # The effect column of the Statuses page is the game's text (pipeline/write_systems.py): its rows
     # hold the game's names, the game's text and links.
     if rel == 'systems/statuses.md':

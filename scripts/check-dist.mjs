@@ -65,11 +65,16 @@ function withoutGameText(doc, id) {
 	if (!KIT_PAGES.has(bareId(id))) return doc;
 	const copy = doc.cloneNode(true);
 	const heads = [...copy.querySelectorAll('.sl-markdown-content > .sl-heading-wrapper.level-h2')];
-	if (heads.length < 2) return copy;
-	for (let el = heads[0]; el && el !== heads.at(-1); ) {
-		const next = el.nextElementSibling;
-		el.remove();
-		el = next;
+	if (heads.length >= 2) {
+		for (let el = heads[0]; el && el !== heads.at(-1); ) {
+			const next = el.nextElementSibling;
+			el.remove();
+			el = next;
+		}
+	}
+	// The sections after the kit (Mechanics in detail) name skills and cards, one of which is 翻閱此頁.
+	for (const el of copy.querySelectorAll('.sl-markdown-content li, .sl-markdown-content p')) {
+		if (/翻[閱阅]此[頁页]/.test(el.textContent)) el.textContent = el.textContent.replace(/翻[閱阅]此[頁页]/g, '翻閱');
 	}
 	return copy;
 }

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Everecho、版 102002"
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili、春风满马、2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![エバーエコーの全身立ち絵](/art/characters/everecho.webp)
@@ -137,3 +139,12 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Everecho | 回声谣 | 回聲謠 | エバーエコー | 에버에코 |
+
+## 仕様の詳細
+
+- バージョン 3.8 では、[エバーエコー](/ja/arcanists/everecho/)のエネルギーカードの山札は光の息吹3枚とカオスエネルギーⅡ2枚からなり、得られるのはすべてカオスエネルギーで、どの本源の術具スペルにも使える。[^1]
+- バージョン 3.8 では、[エバーエコー](/ja/arcanists/everecho/)のスペルはどちらもエネルギーを消費しない。[^1]
+- バージョン 3.8 では、[エバーエコー](/ja/arcanists/everecho/)は在りし日の願いを1回発動するごとに同調値を5、明日への憧れを1回発動するごとに10得る。[^1]
+- バージョン 3.8 では、術具は行動エリアの最後になって稼働するため、明日への憧れによる行動阻害の解除は、そのターンに行動阻害を受けた術具以外の味方には間に合わない。先にスペルを置く[リアンノン](/ja/arcanists/rhiannon/)がその例である。[^1]
+
+[^1]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili、春风满马、2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

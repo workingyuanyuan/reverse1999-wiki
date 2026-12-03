@@ -22,6 +22,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Tooth Fairy, 판 85068"
     url: https://reverse1999.fandom.com/wiki/Tooth_Fairy?oldid=85068
+  - title: "春风满马가 「【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学」에 남긴 댓글(Bilibili, 2023-07-27)"
+    url: https://www.bilibili.com/video/BV1ch4y157hN/#reply177779264400
+  - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)"
+    url: https://www.bilibili.com/video/BV15v421C7AR/
 ---
 
 ![투스 페어리 전신 일러스트](/art/characters/tooth-fairy.webp)
@@ -117,3 +121,11 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Tooth Fairy | 牙仙 | 牙仙 | トゥースフェアリー | 투스 페어리 |
+
+## 세부 메커니즘
+
+- 1.2 버전에서 유치 수집가의 치명타 저항률·치명타 방어 감소로는 [밤의 모독자](/ko/psychubes/blasphemer-of-night/)의 피해 증가가 발동하지 않는다.[^1]
+- 1.7 버전에서 유치는 버프 상태에 속한다.[^2]
+
+[^1]: [春风满马가 「【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学」에 남긴 댓글(Bilibili, 2023-07-27)](https://www.bilibili.com/video/BV1ch4y157hN/#reply177779264400)
+[^2]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)](https://www.bilibili.com/video/BV15v421C7AR/)

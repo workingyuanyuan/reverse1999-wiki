@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Everecho，修订版 102002"
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
+  - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）"
+    url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
 ---
 
 ![回声谣全身立绘](/art/characters/everecho.webp)
@@ -127,3 +129,12 @@ sources:
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Everecho | 回声谣 | 回聲謠 | エバーエコー | 에버에코 |
+
+## 机制细节
+
+- 3.8 版中，[回声谣](/zh-cn/arcanists/everecho/)的交感能量牌组有 3 张光的生息与 2 张混沌交感能量Ⅱ，提供的全是混沌交感能量，任何灵感的术具咒语都能使用。[^1]
+- 3.8 版中，[回声谣](/zh-cn/arcanists/everecho/)的两个咒语都不消耗交感能量。[^1]
+- 3.8 版中，[回声谣](/zh-cn/arcanists/everecho/)每施放一次往日所寻求获得 5 点同调值，每施放一次明日所期盼获得 10 点。[^1]
+- 3.8 版中，由于术具在行动序列末尾才启动，明日所期盼的解除控制赶不上本回合被控制的非术具队友，例如出牌排在前面的[小瑞安侬](/zh-cn/arcanists/rhiannon/)。[^1]
+
+[^1]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)

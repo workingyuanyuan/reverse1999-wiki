@@ -18,6 +18,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，J，修訂版 94458"
     url: https://reverse1999.fandom.com/wiki/J?oldid=94458
+  - title: "【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-06-27）"
+    url: https://www.bilibili.com/video/BV14n4y1X7DE/
 ---
 
 ![J全身立繪](/art/characters/j.webp)
@@ -126,6 +128,13 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | J | J | J | J | J |
+
+## 機制細節
+
+- 2.0 版中，敵方攻擊打在熱處理的護盾上時，即使該次攻擊擊破護盾，仍會觸發[J](/zh-tw/arcanists/j/)的高溫回火反擊。[^1]
+- 2.0 版中，敵方的一次群體攻擊同時打在多名我方角色的熱處理護盾上時，[J](/zh-tw/arcanists/j/)會按被打中的角色數各釋放一次高溫回火（2名2次、3名3次、4名4次），且每次高溫回火都視為額外行動。[^1]
+
+[^1]: [【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-06-27）](https://www.bilibili.com/video/BV14n4y1X7DE/)
 
 ## 版本差異
 

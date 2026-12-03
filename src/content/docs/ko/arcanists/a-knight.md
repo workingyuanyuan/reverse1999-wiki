@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), A Knight, 판 84944"
     url: https://reverse1999.fandom.com/wiki/A_Knight?oldid=84944
+  - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)"
+    url: https://www.bilibili.com/video/BV1Yh4y1R7aN/
 ---
 
 ![A 나이트 전신 일러스트](/art/characters/a-knight.webp)
@@ -131,3 +133,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | A Knight | 未锈铠 | 未鏽鎧 | ナイト | A 나이트 |
+
+## 세부 메커니즘
+
+- 1.0 버전에서 적군이 HP를 20% 잃을 때마다 연민의 주는 피해 10% 증가는 피해 보너스에 더해져 격앙의 50%와 같은 항에 들어가고, 연민Ⅲ의 방어 무시율 10%는 대상의 방어를 10% 덜 계산한 뒤 공격에서 그 방어를 빼게 하며, 최종 술식 위력이나 마법 위력은 별도의 곱셈 항이 된다.[^1]
+
+[^1]: [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)](https://www.bilibili.com/video/BV1Yh4y1R7aN/)

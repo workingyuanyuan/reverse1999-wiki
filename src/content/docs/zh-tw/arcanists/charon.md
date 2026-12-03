@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Charon，修訂版 84968"
     url: https://reverse1999.fandom.com/wiki/Charon?oldid=84968
+  - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-07-17）"
+    url: https://www.bilibili.com/video/BV15AgcziEnV/
 ---
 
 ![卡戎全身立繪](/art/characters/charon.webp)
@@ -134,3 +136,10 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Charon | 卡戎 | 卡戎 | カローン | 카론 |
+
+## 機制細節
+
+- 3.0 版中，懼亡造成的穩態本源創傷依敵人剩餘生命值而定：低於 10,000 時為 9,999，高於 10,000、低於 100,000 時為 99,999，高於 100,000、低於 1,000,000 時為 999,999；提高或降低本源創傷的效果都不會改變這個數值。[^1]
+- 3.0 版中，鬃毛郵報首領的每條血條都是 100,000 生命，懼亡的 20% 斬殺線因此落在 20,000；穩態本源創傷超出該血條剩餘生命的部分，會繼續打進首領共用的後續血條。[^1]
+
+[^1]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-07-17）](https://www.bilibili.com/video/BV15AgcziEnV/)

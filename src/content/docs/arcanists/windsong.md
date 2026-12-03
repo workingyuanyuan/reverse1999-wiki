@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Windsong, revision 85077"
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
+  - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
+    url: https://www.bilibili.com/video/BV1qm411y73g/
 ---
 
 ![Windsong, full-length art](/art/characters/windsong.webp)
@@ -115,3 +117,12 @@ After casting an Ultimate, gain 1 stack of \[Preparation - Windsong\].
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Windsong | 北方哨歌 | 北方哨歌 | スヴィスティ | 윈드송 |
+
+## Mechanics in detail
+
+- In version 1.8, almost any ally action that deals damage to enemies or heals allies gives her Measure when it scores a critical hit, 1 stack per action.[^1]
+- In version 1.8, one hit of the crit-capable Genesis DMG dealt by [37](/arcanists/37/) or [Ezra](/arcanists/ezra/) gives her 2 stacks of Measure, while the description of Interdisciplinary Research gives 1 stack per critical hit of an incantation.[^1]
+- In version 1.8, the follow-up attacks of [Lilya](/arcanists/lilya/) and [Jiu Niangzi](/arcanists/jiu-niangzi/) and the Riposte of [Ms. NewBabel](/arcanists/ms-newbabel/) also give her Measure, although they are not incantations and the description of Interdisciplinary Research counts only incantations.[^1]
+- In version 1.8, Long Long Journey casts Rehabilitation with no limit on the count and stops once every enemy of the current wave is defeated, even when another wave follows; the precast Rehabilitation cards then left in hand disappear, while Rehabilitation cards that are not precast stay in hand.[^1]
+
+[^1]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)](https://www.bilibili.com/video/BV1qm411y73g/)

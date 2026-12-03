@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Sotheby，修訂版 85059"
     url: https://reverse1999.fandom.com/wiki/Sotheby?oldid=85059
+  - title: "【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板（Bilibili，春風滿馬，2023-05-31）"
+    url: https://www.bilibili.com/video/BV1to4y1K77P/
 ---
 
 ![蘇芙比全身立繪](/art/characters/sotheby.webp)
@@ -110,3 +112,10 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Sotheby | 苏芙比 | 蘇芙比 | サザビー | 소더비 |
+
+## 機制細節
+
+- 1.0 版中，[蘇芙比](/zh-tw/arcanists/sotheby/)的中毒造成的本源創傷只隨她的攻擊提高，不受任何增傷影響，包括我方隊友提高傷害的增益與靈感克制多造成的傷害。[^1]
+- 1.0 版中，[蘇芙比](/zh-tw/arcanists/sotheby/)的三倍用量！每次施加的中毒各算一個狀態異常，不會疊成同一個狀態的層數；敵人中了她兩次中毒，身上就有兩個狀態異常，滿足[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)至少 2 個狀態異常的條件。[^1]
+
+[^1]: [【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板（Bilibili，春風滿馬，2023-05-31）](https://www.bilibili.com/video/BV1to4y1K77P/)

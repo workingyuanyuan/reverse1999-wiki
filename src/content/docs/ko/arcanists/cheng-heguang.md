@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Cheng Heguang, 판 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
+  - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-02-12)"
+    url: https://www.bilibili.com/video/BV1rvceznErn/
 ---
 
 ![정화광 전신 일러스트](/art/characters/cheng-heguang.webp)
@@ -113,3 +115,10 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Cheng Heguang | 程和光 | 程和光 | 程和光 | 정화광 |
+
+## 세부 메커니즘
+
+- 3.4 버전에서 원대한 포부가 매 턴 시작 시 무작위 적에게 추가로 발동하는 단금은 협력과 단결의 역장이 턴마다 단금을 발동하는 횟수 상한에 포함되지 않는다.[^1]
+- 3.4 버전에서 그의 최종 술식이 부여하는 상태들은 대부분의 버프와 마찬가지로 턴 시작 시에 남은 턴 수가 줄어든다. 따라서 형상 0에서 광상 [양월](/ko/arcanists/liang-yue/)이 이 상태들을 계속 유지시켜 주더라도 끊김 없이 이어지지는 않는다. 상태가 끝나 최종 술식을 다시 시전해야 하는 턴에는 원대한 포부의 주문 획득 수량 최대치 -2가 그 턴 시작 시에 이미 끝나 있어, 그 턴에 내는 카드에 영향을 준다.[^1]
+
+[^1]: [【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-02-12)](https://www.bilibili.com/video/BV1rvceznErn/)

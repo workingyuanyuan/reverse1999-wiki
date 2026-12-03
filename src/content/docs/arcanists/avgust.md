@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Avgust, revision 84952"
     url: https://reverse1999.fandom.com/wiki/Avgust?oldid=84952
+  - title: "春风满马's comment under 【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 2024-04-12)"
+    url: https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248
 ---
 
 ![Avgust, full-length art](/art/characters/avgust.webp)
@@ -98,3 +100,9 @@ Mass attack. Deals 300% Mental DMG to all enemies; then grants 1 stack of \[Rous
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Avgust | 阿夫西维 | 阿夫西維 | アヴグスト | 아브구스트 |
+
+## Mechanics in detail
+
+- In version 1.8, the DMG Dealt increase that Avgust's Insight 1 grants to the allies in front of him does not end when he retreats.[^1]
+
+[^1]: [春风满马's comment under 【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 2024-04-12)](https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248)

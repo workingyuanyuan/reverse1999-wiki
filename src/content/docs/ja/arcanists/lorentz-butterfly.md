@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Lorentz Butterfly、版 100694"
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
+  - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-05）"
+    url: https://www.bilibili.com/video/BV1R6PzzAE9k/
 ---
 
 ![ローレンツバタフライの全身立ち絵](/art/characters/lorentz-butterfly.webp)
@@ -122,3 +124,13 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Lorentz Butterfly | 洛伦兹蝴蝶 | 洛倫茲蝴蝶 | ローレンツバタフライ | 로렌츠 버터플라이 |
+
+## 仕様の詳細
+
+- バージョン 3.5 では、[ベリル](/ja/arcanists/beryl/)と狂想の[イゾルデ](/ja/arcanists/isolde/)の追撃は、対応するスペルカードがなくても味方のスペルとして扱われ、そのダメージは引き金の微動が数える当該ターン中に味方が対象に与えたダメージに含まれる。[^1]
+- バージョン 3.5 では、スペルに付随するジェネシスダメージは、引き金の微動自身の固定ジェネシスダメージも[37](/ja/arcanists/37/)のような通常のジェネシスダメージも含め、引き金の微動が数えるダメージに一切含まれない。[^1]
+- バージョン 3.5 では、予測不能な力学系がプリントする予備スペルのレプリカは、コピー元のスペルのランクを引き継ぐ。[^1]
+- バージョン 3.5 では、ローレンツバタフライが[アンジョナナ](/ja/arcanists/anjo-nala/)の契約対象である場合や[レコレータ](/ja/arcanists/recoleta/)の虚構の物語集による場合など、予測不能な力学系が特殊な方法で発動されると、手札で最も右にあるコピー可能なスペルがコピーされる。[^1]
+- バージョン 3.5 では、予測不能な力学系の発動時に手札にコピーできる通常スペルがない場合、何もコピーされない。[^1]
+
+[^1]: [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-03-05）](https://www.bilibili.com/video/BV1R6PzzAE9k/)

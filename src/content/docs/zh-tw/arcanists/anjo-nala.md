@@ -22,6 +22,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Anjo Nala，修訂版 84950"
     url: https://reverse1999.fandom.com/wiki/Anjo_Nala?oldid=84950
+  - title: "【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-09-19）"
+    url: https://www.bilibili.com/video/BV1qhtXe6EpC/
+  - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）"
+    url: https://www.bilibili.com/video/BV1gkUUYJEuY/
+  - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春風滿馬，2025-02-06）"
+    url: https://www.bilibili.com/video/BV1nBNEetExA/
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）"
+    url: https://www.bilibili.com/video/BV1yA9hBFEXp/
 ---
 
 ![天使娜娜全身立繪](/art/characters/anjo-nala.webp)
@@ -161,3 +169,16 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Anjo Nala | 天使娜娜 | 天使娜娜 | アンジョナナ | 안조 날라 |
+
+## 機制細節
+
+- 2.2 版中，歡頌吟誦完成後釋放的天使的邀約會先施加魅惑再造成創傷，因此魅惑從敵方轉給天使娜娜的攻擊，在同一次攻擊中就已計入。[^1]
+- 2.3 版中，傾心屬於狀態異常，因此計入[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)要求目標攜帶的狀態異常。[^2]
+- 2.5 版中，[天使娜娜](/zh-tw/arcanists/anjo-nala/)與[菲林士多](/zh-tw/arcanists/noire/)締約時，[菲林士多](/zh-tw/arcanists/noire/)的至終的儀式第一次釋放也算作額外行動。[^3]
+- 3.7 版中，締約者為[琺瑯眼](/zh-tw/arcanists/coppelia/)時，由於[琺瑯眼](/zh-tw/arcanists/coppelia/)沒有激情，打出她的交感能量牌不會讓[天使娜娜](/zh-tw/arcanists/anjo-nala/)獲得激情，也不會觸發[天使娜娜](/zh-tw/arcanists/anjo-nala/)的額外行動追擊。[^4]
+- 3.7 版中，墜入美夢盡頭無法讓締約的[琺瑯眼](/zh-tw/arcanists/coppelia/)釋放她的至終的儀式，儘管該至終的儀式的描述寫明締約者會先於[天使娜娜](/zh-tw/arcanists/anjo-nala/)釋放自身至終的儀式。[^4]
+
+[^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-09-19）](https://www.bilibili.com/video/BV1qhtXe6EpC/)
+[^2]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^3]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春風滿馬，2025-02-06）](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^4]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)

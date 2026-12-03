@@ -22,6 +22,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Name Day、版 87550"
     url: https://reverse1999.fandom.com/wiki/Name_Day?oldid=87550
+  - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili、春风满马、2025-04-12）"
+    url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
 ---
 
 ![ネイムデーの全身立ち絵](/art/characters/name-day.webp)
@@ -97,3 +99,11 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Name Day | 命名日 | 命名日 | ネイムデー | 네임데이 |
+
+## 仕様の詳細
+
+- バージョン 2.7 では、ネイムデーの洞察 1 を発動させる行動には受動的なスペル発動も含まれ、[レコレータ](/ja/arcanists/recoleta/)の虚構の物語集によって彼がアルティメットを発動した場合も洞察 1 が発動する。[^1]
+- バージョン 2.7 では、ネイムデーの洞察 3 は[サーベス](/ja/arcanists/hissabeth/)のシャシャー！と[レコレータ](/ja/arcanists/recoleta/)の予備スペル虚構の物語集もアルティメットとして数え、彼の前にいる味方がどちらかを発動すると MP が1増える。[^1]
+- バージョン 2.7 では、[ノワール](/ja/arcanists/noire/)のアルティメットの再発動もネイムデーの洞察 3 に数えられ、彼女のアルティメット1回で彼の MP は安定して2増え、一定の確率で3増える。[^1]
+
+[^1]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili、春风满马、2025-04-12）](https://www.bilibili.com/video/BV1dwdoYPEJ2/)
