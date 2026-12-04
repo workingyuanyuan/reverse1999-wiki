@@ -18,6 +18,10 @@ State on 2026-11-23: a page for every released arcanist (138; Evelyn not yet), s
 - Claims from the pinned comments of co-writer 元气少年老约翰 (Lucy 5, Lopera 4) are credited to the guide, which credits him. Mechanics stated without advice are leads for fact pages, not claims.
 - Prose ledger: Claude Opus 5.5 (`claude -p`, effort high, no tools) read about 20,000 new units; 117 flags, of which 26 were accepted as misreadings (the guide-page answer template, narration-versus-card sentences, a Psychube name, gain-table row conditions) and the rest fixed in the claims by a Claude Opus 5.5 agent (26 claims merged into their neighbours, 39 rewritten), checked by diff against the claims before. Index pages per Afflatus, a 12-row cap on gain tables and a sidebar that lists guide pages only on the section's pages followed from `pnpm verify`. `pnpm scout watch` reads 春风满马's uploads and YouTube channel and four keyword searches (no NGA board found yet).
 
+## 2026-12-04: community watch, unattended run
+
+- 26 candidates, none taken: 春风满马's evaluations of Perchta and Evelyn were already sources. 7 declined (previews, a version-system video and their YouTube uploads, a newcomer resource guide); 19 held for the owner (character evaluations by other creators, Euphoria analyses, version tier lists, team videos), since the section takes only 春风满马's evaluations and has no page for the other kinds. Decided by Claude Opus 5.5 from titles and the rules; no video read, so no claim to check.
+
 ## Advisors (2026-11-22)
 
 Fable, Astra and Neon were asked (`~/.local/state/delegation-log/docs-sites/20261122-r1999-plan*`). All three proposed the global service; the owner chose the mainland service (`AGENTS.md`, Decisions: Service).
