@@ -1,10 +1,13 @@
 {
-  "_about": "What the daily watch (../site-watch.sh, ../WATCH.md) needs to know of this site. A kind matches a report line that starts with it. autoKinds: lines whose run may go live by itself when site-watch-classify.mjs passes the diff. versionKinds: lines of a new game version; their pull request is labelled version and the community stage waits until it is merged. There is no --write, so no noteFlush. pins: files a new version edits, where only lines matching the pattern may change.",
+  "_about": "What the daily watch (../site-watch.sh, ../WATCH.md) needs to know of this site. A kind matches a report line that starts with it. autoKinds: lines whose run may go live by itself when site-watch-classify.mjs passes the diff. versionKinds: lines of a new game version; their pull request is labelled version and the community stage waits until it is merged. There is no --write, so no noteFlush. pins: files a new version edits, where only lines matching the pattern may change. keepCache: git-ignored folders kept between runs (their files are keyed by commit).",
   "autoKinds": [],
   "versionKinds": [
     "community: new arcanist",
     "index: ",
     "psychubes: new Psychube"
   ],
-  "pins": {}
+  "pins": {},
+  "keepCache": [
+    "cache"
+  ]
 }
