@@ -41,7 +41,15 @@ Exit 0: no difference. 1: differences. 2: the comparison could not be made (netw
 2. `python3 -I pipeline/build_records.py` rebuilds `records/arcanists.json` and `cache/source/`.
 3. Correct the English pages named in the report, then the zh-TW, ja and ko pages; write zh-CN with `scripts/to-zh-cn.py`.
 4. Update `appliesTo` and the source links (commit and build) of every page that was read again, and its `lastVerified`.
-5. `pnpm verify`, then the owner confirms before the change goes live.
+5. `pnpm verify`. The change waits for the owner's Merge: this site has no kind of line whose change goes live by itself (`../WATCH.md`).
+
+## Held lines
+
+`upstream/held.json`, where it exists, maps the first two fields of a line (`"<page>: <detail>"`, the whole of most lines) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference. There is no manifest and no `--write`: the pins in `records/sources.json` are the record. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the workflow closes its issue.
+
+## Unattended runs
+
+`../site-watch.sh` runs this command every day and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`). `upstream/unattended.json` names the lines of a new version.
 
 ## Schedule
 

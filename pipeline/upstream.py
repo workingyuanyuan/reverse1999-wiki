@@ -26,6 +26,9 @@ and compares, page by page, the facts each page rests on:
 Report: one line per difference, naming the page; lines starting "note" do not fail the check
 (a new client build, a newer revision of a cited wiki page).
 Exit 0: no difference. 1: differences. 2: the comparison could not be made.
+A line whose first two fields (`page: detail`, or `kind: id` where a line has a third) are a key of
+upstream/held.json is printed as `held: <line> — <reason>` and does not count as a difference.
+There is no manifest and no --write: the pins in records/sources.json are the record.
 upstream/README.md says how to update the pages after a difference.
 """
 import json
@@ -43,6 +46,12 @@ import fetch_data  # noqa: E402
 
 PINNED = json.loads((ROOT / 'records' / 'sources.json').read_text())
 DOCS = ROOT / 'src' / 'content' / 'docs'
+HELD = ROOT / 'upstream' / 'held.json'
+
+
+def key_of(line):
+	"""The key a line is held by: its first two fields."""
+	return ': '.join(line.split(': ')[:2])
 
 
 def head(repo):
@@ -242,10 +251,18 @@ def main():
 	except Exception as e:  # noqa: BLE001
 		print(f'comparison failed: {e}', file=sys.stderr)
 		return 2
-	for line in lines:
+	held = json.loads(HELD.read_text(encoding='utf-8')) if HELD.exists() else {}
+	differences = [l for l in lines if not l.startswith('note') and key_of(l) not in held]
+	holding = [l for l in lines if not l.startswith('note') and key_of(l) in held]
+	notes = [l for l in lines if l.startswith('note')]
+	notes += [f'note: held, not reported: {key}' for key in held if not any(key_of(l) == key for l in holding)]
+	for line in differences:
 		print(line)
-	differences = [l for l in lines if not l.startswith('note')]
-	print(f'{len(differences)} difference(s), {len(lines) - len(differences)} note(s)')
+	for line in holding:
+		print(f'held: {line} — {held[key_of(line)]}')
+	for line in notes:
+		print(line)
+	print(f'{len(differences)} difference(s), {len(notes)} note(s), {len(holding)} held')
 	return 1 if differences else 0
 
 
