@@ -1,4 +1,258 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV19LxF6pExH",
+   "published": "2026-10-29",
+   "decided": "2026-12-04 11:23",
+   "creator": "元气少年老约翰",
+   "title": "佩施塔前瞻：什么叫洞知队来了个有护盾的奶妈？",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV1rdsf6KErS",
+   "published": "2026-10-29",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "兼具护盾与治疗 洞知生存实装！佩施塔技能分析 抽取建议",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收；佩施塔的0塑造评测已收錄"
+  },
+  {
+   "id": "yt:iu__L1mDE00",
+   "published": "2026-11-02",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "兼具護盾與治療 洞知生存實裝！佩施塔技能分析 抽取建議",
+   "reason": "BV1rdsf6KErS 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV15BxZ6XEpH",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "元气少年老约翰",
+   "title": "佩施塔评测：玩洞知就得抽？不玩呢？要补塑造吗？",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測（此人為春风满马的合作者，依規則與其算作同一來源）",
+   "held": true
+  },
+  {
+   "id": "BV18CxZ6JE9D",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "雪霁霁_",
+   "title": "奶妈强在哪？佩施塔角色配队机制—实战讲解",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1SN486vEJt",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "叫我棉被",
+   "title": "佩施塔攻略 不占牌权也能轻松保全队",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1XBxZ6XEfy",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "Sn斯诺",
+   "title": "T0存位·佩施塔评测",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1c64b6XEFF",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "暴雨科算日记",
+   "title": "佩施塔测评 洞知完美拼图+泛用生存",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1fMxf6wEBr",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "银翼哆啦",
+   "title": "4.1上 六大最强T0阵容配队攻略",
+   "reason": "配隊攻略：社群攻略沒有配隊頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1i14466ELP",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "雪霁霁_",
+   "title": "组长电能队最新启动+充能手法演示/乌尔里希新狂想",
+   "reason": "隊伍手法演示：社群攻略沒有配隊頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1mXxZ6VEk1",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "绝不是dd",
+   "title": "重返未来4.1版本强度榜",
+   "reason": "版本強度榜：社群攻略沒有強度榜頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1nsxZ6aEr9",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "问就是操作解决",
+   "title": "佩施塔角色测评解析",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1xM486YE2b",
+   "published": "2026-11-05",
+   "decided": "2026-12-04 11:23",
+   "creator": "麒麟Kt",
+   "title": "露西电能队18t提前速杀毁灭的履带全局",
+   "reason": "單一關卡的隊伍全程紀錄：社群攻略沒有配隊頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV13Q4i6tE5N",
+   "published": "2026-11-06",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "有数值有机制！乌尔里希&鬃毛沙砾「狂想」增幅解析！",
+   "reason": "狂想（Euphoria）增幅解析：社群攻略沒有狂想頁面，也沒有收不收的決定（AGENTS.md：每位角色一份评测），待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1Bo4v6NEi1",
+   "published": "2026-11-06",
+   "decided": "2026-12-08 11:32",
+   "creator": "雪霁霁_",
+   "title": "【1999】4.1洞知队实战手法逻辑省流+出牌全程",
+   "reason": "隊伍手法演示（洞知隊出牌全程）：社群攻略沒有配隊頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1VL4h6mEYe",
+   "published": "2026-11-06",
+   "decided": "2026-12-04 11:23",
+   "creator": "晓杰425",
+   "title": "4.1纯新手开荒指南！慢版本资源少，新手只能极限运营",
+   "reason": "版本資源與抽取規劃指南，AGENTS.md：版本與抽取建議不收"
+  },
+  {
+   "id": "BV1zZ4q6GEkg",
+   "published": "2026-11-06",
+   "decided": "2026-12-04 11:23",
+   "creator": "向日葵_泡饭",
+   "title": "乌尔里希狂想攻略/电场循环要点",
+   "reason": "其他創作者的狂想（Euphoria）攻略：社群攻略沒有狂想頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1VV476rELB",
+   "published": "2026-11-07",
+   "decided": "2026-12-04 11:23",
+   "creator": "暴雨科算日记",
+   "title": "乌尔里希狂想 不是优秀，而是登顶！",
+   "reason": "其他創作者的狂想（Euphoria）解析：社群攻略沒有狂想頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1CT4x6mEs4",
+   "published": "2026-11-08",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "Buff整合能否为环境带来大变？邮报改版实为休闲顶尖玩家双赢！",
+   "reason": "版本系統改動解說，非角色评测；AGENTS.md：版本影片不收"
+  },
+  {
+   "id": "yt:2g-Rv3VyslE",
+   "published": "2026-11-08",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "有數值有機制！烏爾裏希&鬃毛沙礫「狂想」增幅解析！",
+   "reason": "BV13Q4i6tE5N 的 YouTube 上傳（收錄時先讀此份）；狂想增幅解析，待站主決定",
+   "held": true
+  },
+  {
+   "id": "yt:L_kQ_3wlk9U",
+   "published": "2026-11-17",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "Buff整合能否爲環境帶來大變？郵報改版實爲休閒頂尖玩家雙贏！",
+   "reason": "BV1CT4x6mEs4 的 YouTube 上傳；版本影片不收"
+  },
+  {
+   "id": "BV1FEy8zUEda",
+   "published": "2026-11-21",
+   "decided": "2026-12-04 11:23",
+   "creator": "春风满马",
+   "title": "最有机制的一集！位移主C伊芙琳技能分析 角色前瞻",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收；伊芙琳的0塑造评测已收錄"
+  },
+  {
+   "id": "BV1Nny1zaE8s",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 11:23",
+   "creator": "问就是操作解决",
+   "title": "伊芙琳角色测评",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1RxyUzREyk",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 11:23",
+   "creator": "叫我棉被",
+   "title": "伊芙琳攻略 位移体系全新主C 何移位组合再升级？！",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1fvymzfEoh",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 11:23",
+   "creator": "元气少年老约翰",
+   "title": "伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測（此人為春风满马的合作者，依規則與其算作同一來源）",
+   "held": true
+  },
+  {
+   "id": "BV1m8yyziEoK",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 11:23",
+   "creator": "雪霁霁_",
+   "title": "伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队",
+   "reason": "其他創作者的角色評測：AGENTS.md 社群攻略只收春风满马合集的角色评测、每位角色一份，待站主決定是否收其他創作者的評測",
+   "held": true
+  },
+  {
+   "id": "BV1yBykzpETZ",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 11:23",
+   "creator": "绝不是dd",
+   "title": "重返未来4.1下半强度榜",
+   "reason": "版本強度榜：社群攻略沒有強度榜頁面，也沒有收不收的決定，待站主決定",
+   "held": true
+  },
+  {
+   "id": "BV1gMkYzNEp4",
+   "published": "2026-12-05",
+   "decided": "2026-12-07 10:32",
+   "creator": "春风满马",
+   "title": "【重返未来1999】双重补强！薪血队的春天？爱丝琳前瞻分析 技能解析 定位预测",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "yt:QPvcuXG_3GI",
+   "published": "2026-12-06",
+   "decided": "2026-12-09 07:48",
+   "creator": "春风满马",
+   "title": "【重返未來1999】我閃轉騰挪，你轉瞬即死！伊芙琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點",
+   "reason": "BV1bjySzDEXC（已收錄的 chunfeng-evelyn）的 YouTube 上傳：同一旁白，已核對，應記為 sources.json 的 mirror；加入後伊芙琳頁說明句改變，需 prose-review run，無人值守執行無法啟動閱讀器，待能執行散文審閱的工作階段加入 mirror 並 release",
+   "held": true
+  }
+ ]
 }
