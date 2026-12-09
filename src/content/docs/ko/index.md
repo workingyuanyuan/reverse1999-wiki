@@ -66,6 +66,8 @@ sources:
 - [상태 효과](/ko/systems/statuses/)
 - [통찰과 레벨](/ko/systems/insight/)
 - [공명](/ko/systems/resonance/)
+- [재료](/ko/systems/materials/)
+- [자원 스테이지](/ko/systems/resource-stages/)
 - [출시일](/ko/systems/releases/)
 - [생일](/ko/systems/birthdays/)
 - [모집과 천장](/ko/systems/summoning/)

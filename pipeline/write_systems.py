@@ -2,7 +2,7 @@
 
   python3 -I pipeline/write_systems.py [lang ...]     (default: en zh-tw ja ko)
 
-Writes src/content/docs/{,zh-tw/,ja/,ko/}systems/{releases,birthdays,insight,statuses,resonance}.md (zh-cn: scripts/to-zh-cn.py).
+Writes src/content/docs/{,zh-tw/,ja/,ko/}systems/{releases,birthdays,insight,statuses,resonance,materials,resource-stages}.md (zh-cn: scripts/to-zh-cn.py).
 Overwrites them; they are not edited by hand. Change the wording here.
 
 releases: every arcanist's release date on the mainland and the global service (records/releases.json,
@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gamedata as g  # noqa: E402
+import materials as mat  # noqa: E402
 import scaffold as s  # noqa: E402
 import write_indexes as wi  # noqa: E402
 
@@ -713,7 +714,8 @@ def _stat(attr, lang):
 	return psychube._attr_name(attr, lang)
 
 
-PAGES = {'releases': releases, 'birthdays': birthdays, 'insight': insight, 'statuses': statuses, 'resonance': resonance}
+PAGES = {'releases': releases, 'birthdays': birthdays, 'insight': insight, 'statuses': statuses, 'resonance': resonance,
+	'materials': lambda lang: mat.materials(lang, fm), 'resource-stages': lambda lang: mat.resource_stages(lang, fm)}
 
 
 def main():

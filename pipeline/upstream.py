@@ -19,6 +19,10 @@ and compares, page by page, the facts each page rests on:
   systems/combat     the Field Manual tips, the stat names and the Moxie cost of every Ultimate
   systems/resonance  levels, grid, main Idea, materials, Resonance Patterns and their costs by rarity,
                      and each arcanist's set (pipeline/write_systems.py resonance_data)
+  systems/materials  each material's kind, rarity, recipe, the stages that drop it with their labels and
+                     its other sources; whether the two clients still agree (pipeline/materials.py)
+  systems/resource-stages  each resource stage's cost, drops, free-clear and first-clear rewards, and the
+                     Insight stages of each Afflatus
   community/         a new arcanist in the mainland client: its version's guides are looked for
   story/             the Story Compendium's commit (records/story.json): a newer commit that changes the
                      reading text is a note
@@ -130,6 +134,17 @@ def system_facts(pins):
 		'stats': [(r['id'], r['name']) for r in gamedata.cn('character_attribute')],
 		'ultimate cost': sorted(str(c['uniqueSkill_point']) for c in gamedata.cn('character')),
 	}
+	import materials
+	for page, read in (('materials', lambda: {str(r['id']): {k: v for k, v in r.items() if k != 'id'} for r in materials.materials_data(codes={})}),
+			('resource-stages', lambda: {**{str(c): rows for c, rows in materials.resource_data().items()}, 'afflatus': materials.afflatus_stages()})):
+		try:
+			out[page] = read()
+		except (AssertionError, KeyError, ValueError) as e:  # the data no longer fits what the page assumes
+			out[page] = {'cannot be written': repr(e)}
+	try:
+		materials.check_clients()
+	except AssertionError as e:  # the pages give one value where the clients now differ
+		out['materials']['clients differ'] = out['resource-stages']['clients differ'] = str(e)
 	try:
 		r = write_systems.resonance_data()
 		out['resonance'] = {
@@ -243,7 +258,7 @@ def main():
 					lines.append(f'psychubes/{slug}: gone from the mainland client')
 				else:
 					lines.append(f'psychubes/{slug}: changed in {", ".join(diff_parts(old["psychubes"][slug], new["psychubes"][slug]))}')
-			for page in ('statuses', 'insight', 'combat', 'resonance'):
+			for page in ('statuses', 'insight', 'combat', 'resonance', 'materials', 'resource-stages'):
 				for part in diff_parts(old[page], new[page]):
 					lines.append(f'systems/{page}: {part} changed')
 		lines += fandom_notes()

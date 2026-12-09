@@ -66,6 +66,8 @@ sources:
 - [状態効果](/ja/systems/statuses/)
 - [洞察とレベル](/ja/systems/insight/)
 - [共鳴](/ja/systems/resonance/)
+- [素材](/ja/systems/materials/)
+- [資源ステージ](/ja/systems/resource-stages/)
 - [実装日](/ja/systems/releases/)
 - [誕生日](/ja/systems/birthdays/)
 - [召喚と天井](/ja/systems/summoning/)

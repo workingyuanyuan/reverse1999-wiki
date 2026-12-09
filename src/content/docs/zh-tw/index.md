@@ -66,6 +66,8 @@ sources:
 - [狀態效果](/zh-tw/systems/statuses/)
 - [洞悉與等級](/zh-tw/systems/insight/)
 - [共鳴](/zh-tw/systems/resonance/)
+- [材料](/zh-tw/systems/materials/)
+- [資源關卡](/zh-tw/systems/resource-stages/)
 - [上線日期](/zh-tw/systems/releases/)
 - [生日](/zh-tw/systems/birthdays/)
 - [徵集與保底](/zh-tw/systems/summoning/)

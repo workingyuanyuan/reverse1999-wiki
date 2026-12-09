@@ -37,6 +37,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - Best Psychube for X / which Psychubes give Critical Rate?
 - What does Burn / Poison / Halo do?
 - When is Sonetto's birthday? Which arcanists share a birthday?
+- Where do I farm Esoteric Bones, and how much Dust does The Poussiere VI give?
 
 ## 繁體中文
 
@@ -53,6 +54,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 心相增幅有什麼差別？
 - 克制關係怎麼看？靈和智剋誰？
 - 十四行詩的生日是哪天？哪些神秘學家同一天生日？
+- 未知種根骨在哪裡刷？靈系角色的洞悉材料要打哪個關卡？
 
 ## 简体中文
 
@@ -64,6 +66,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 佩施塔 技能？七友人？
 - 国际服什么时候出佩施塔？
 - 十四行诗生日是哪天？
+- 合成双头形骨架要什么材料？尘埃运动 6 给多少微尘？
 
 ## 日本語
 
@@ -77,6 +80,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 中国版の新しい心相はグローバル版にある？効果は？ (T30)
 - 本源の相性（有利）はどうなっている？
 - ソネットの誕生日はいつ？
+- 知系の神秘学家の洞察素材はどのステージで集める？
 
 ## 한국어
 
@@ -91,6 +95,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 4성 마도학자는 통찰 몇까지 가능하고 최대 레벨은? (T31)
 - 의지 추천 / 치명타 의지
 - 소네트 생일은 언제? 리버스 1999 캐릭터 생일 목록
+- 정체불명의 뼈는 어디서 파밍하나요? 먼지 소탕 6은 미세입자를 얼마나 주나요?
 
 ## Agent test set
 

@@ -35,6 +35,7 @@ TABLES = [
 	'talent_style', 'talent_style_cost', 'talent_effectiveness', 'talent_upgrade_item',  # Resonance
 	'chapter', 'episode',  # story chapters and stages: codes, names, in-game dates
 	'character_data', 'character_voice', 'skin',  # arcanist profiles: file, items, culture, voice lines, outfits
+	'bonus', 'jump', 'formula', 'formula_showtype', 'language_coder',  # materials and resource stages: rewards, obtain lists, recipes, drop labels
 ]
 FILES = {
 	'cn': ['data/meta.json'] + [f'data/json/{t}.json' for t in TABLES],
