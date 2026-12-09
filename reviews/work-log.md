@@ -22,6 +22,10 @@ State on 2026-11-23: a page for every released arcanist (138; Evelyn not yet), s
 
 - 26 candidates, none taken: 春风满马's evaluations of Perchta and Evelyn were already sources. 7 declined (previews, a version-system video and their YouTube uploads, a newcomer resource guide); 19 held for the owner (character evaluations by other creators, Euphoria analyses, version tier lists, team videos), since the section takes only 春风满马's evaluations and has no page for the other kinds. Decided by Claude Opus 5.5 from titles and the rules; no video read, so no claim to check.
 
+## 2026-12-09: community watch, unattended run
+
+- 1 new candidate: 春风满马's YouTube upload of the Evelyn evaluation (yt:QPvcuXG_3GI), the same video as the source `chunfeng-evelyn` (793 s against 792.6 s; local `asr` of the YouTube audio matches the narration at the second of each of the 50 claims; empty description, no comments). Held, not recorded as `mirror`: the mirror changes the answer line of the Evelyn guide pages, and the unattended run could not start the prose reader, so `pnpm verify` would fail. 20 candidates stay held for the owner. Claude Opus 5.5; no claim written, so none to check.
+
 ## Advisors (2026-11-22)
 
 Fable, Astra and Neon were asked (`~/.local/state/delegation-log/docs-sites/20261122-r1999-plan*`). All three proposed the global service; the owner chose the mainland service (`AGENTS.md`, Decisions: Service).
