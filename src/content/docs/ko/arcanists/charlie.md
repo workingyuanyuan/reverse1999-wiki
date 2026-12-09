@@ -32,6 +32,7 @@ sources:
 | 영감 | 천체 |
 | 피해 유형 | 정신 |
 | 태그 | 공격, 해제 |
+| 생일 | 4월 23일 |
 | 공명 변조 | [T자형 그룹](/ko/systems/resonance/): 이해, 정성, 광분, 격려, 제한 없는 상상 |
 | 게임 내 추천 의지 | [풍족한 식탁](/ko/psychubes/a-satisfied-eater/), [우레와 같은 박수](/ko/psychubes/thunderous-applause/) |
 | 중국 본토 출시 | 2023-05-31 |

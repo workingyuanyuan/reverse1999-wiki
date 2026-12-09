@@ -33,6 +33,7 @@ sources:
 | 灵感 | 兽 |
 | 创伤类型 | 精神 |
 | 标签 | 辅助 |
+| 生日 | 4 月 30 日 |
 | 共鸣调频 | [U 形组](/zh-cn/systems/resonance/)：亢奋、餍足、沉静、节制、安恬泰然 |
 | 游戏内推荐的心相 | [美丽新世界](/zh-cn/psychubes/brave-new-world/)、[跳房子游戏](/zh-cn/psychubes/hopscotch/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-05-31 |

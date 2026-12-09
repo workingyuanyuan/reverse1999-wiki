@@ -32,6 +32,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, Remove Buffs |
+| Birthday | May 14 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |

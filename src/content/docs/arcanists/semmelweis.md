@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, HP Sacrifice, Support, Array |
+| Birthday | August 19 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [The Third Commitment](/psychubes/the-third-commitment/), [In the Shadow](/psychubes/in-the-shadow/), [From the Depths](/psychubes/from-the-depths/) |
 | Mainland release | 2024-05-16 |

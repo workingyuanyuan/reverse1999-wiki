@@ -37,6 +37,7 @@ sources:
 | 本源 | 霊 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、中毒、サポート、陣法 |
+| 誕生日 | 10月30日 |
 | 共鳴の変調 | [T字型グループ](/ja/systems/resonance/)：通暁、誠実、亢奮、鼓舞、一意専心 |
 | ゲーム内のおすすめ心相 | [メイドは見た](/ja/psychubes/and-the-maid-says/)、[迷道の外](/ja/psychubes/one-with-the-flow/) |
 | 中国本土版の実装 | 2024-08-08 |

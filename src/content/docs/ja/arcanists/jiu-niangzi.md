@@ -37,6 +37,7 @@ sources:
 | 本源 | 岩 |
 | ダメージタイプ | リアル |
 | タグ | アタッカー、追加行動、チャネル |
+| 誕生日 | 2月10日 |
 | 共鳴の変調 | [Z字型グループ](/ja/systems/resonance/)：通暁、誠実、慈悲、泰然自若、均衡調和 |
 | ゲーム内のおすすめ心相 | [四方城の外にて](/ja/psychubes/outside-the-city/)、[夜の奥深くへと](/ja/psychubes/stray-off-the-path/) |
 | 中国本土版の実装 | 2024-01-11 |

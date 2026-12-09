@@ -35,6 +35,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | DPS, Poison, Rewrite |
+| Birthday | April 13 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Drown Out the Hustle](/psychubes/drown-out-the-hustle/) |
 | Mainland release | 2026-03-26 |

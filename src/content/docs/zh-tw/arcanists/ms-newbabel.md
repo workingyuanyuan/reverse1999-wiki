@@ -39,6 +39,7 @@ sources:
 | 靈感 | 岩 |
 | 創傷類型 | 現實 |
 | 標籤 | 護盾、反擊 |
+| 生日 | 11 月 16 日 |
 | 共鳴調頻 | [U 形組](/zh-tw/systems/resonance/)：亢奮、饜足、沉靜、節制、安恬泰然 |
 | 遊戲內推薦的心相 | [鏡頭註腳](/zh-tw/psychubes/off-the-scene/)、[漸近的雨聲](/zh-tw/psychubes/approaching-rain/) |
 | 中國大陸版上線 | 2023-05-31 |

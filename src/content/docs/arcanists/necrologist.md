@@ -33,6 +33,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Mental |
 | Tags | DPS, Remove Buffs |
+| Birthday | November 2 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/), [Faded Epitaphs](/psychubes/faded-epitaphs/) |
 | Mainland release | 2023-05-31 |

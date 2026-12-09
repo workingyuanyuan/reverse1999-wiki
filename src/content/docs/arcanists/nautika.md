@@ -37,6 +37,7 @@ sources:
 | Afflatus | Spirit |
 | Damage | Reality |
 | Tags | DPS, Bloodtithe, Channel |
+| Birthday | February 16 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Embrace the Past](/psychubes/embrace-the-past/) |
 | Mainland release | 2025-05-15 |

@@ -31,6 +31,7 @@ sources:
 | 靈感 | 木 |
 | 創傷類型 | 精神 |
 | 標籤 | 輸出、控制 |
+| 生日 | 5 月 1 日 |
 | 共鳴調頻 | [十字形組](/zh-tw/systems/resonance/)：洞徹、赤誠、恍然驚詫、希冀、瞬息迷狂 |
 | 遊戲內推薦的心相 | [夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)、[大娛樂至上](/zh-tw/psychubes/luxurious-leisure/) |
 | 中國大陸版上線 | 2023-05-31 |

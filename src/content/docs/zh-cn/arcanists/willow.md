@@ -37,6 +37,7 @@ sources:
 | 灵感 | 木 |
 | 创伤类型 | 精神 |
 | 标签 | 输出、中毒、吟诵 |
+| 生日 | 11 月 1 日 |
 | 共鸣调频 | [Z 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、怜悯、安恬泰然、循序平衡 |
 | 游戏内推荐的心相 | [无韵律跳步](/zh-cn/psychubes/offbeat-strides/)、[非物质真情](/zh-cn/psychubes/transcendent-love/) |
 | 中国大陆版上线 | 2024-10-31 |

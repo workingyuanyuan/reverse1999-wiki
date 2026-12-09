@@ -33,6 +33,7 @@ sources:
 | 灵感 | 岩 |
 | 创伤类型 | 精神 |
 | 标签 | 输出、驱散 |
+| 生日 | 11 月 2 日 |
 | 共鸣调频 | [T 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、亢奋、鼓舞、纵情狂想 |
 | 游戏内推荐的心相 | [第二次生命](/zh-cn/psychubes/her-second-life/)、[碑文已逝](/zh-cn/psychubes/faded-epitaphs/) |
 | 中国大陆版上线 | 2023-05-31 |

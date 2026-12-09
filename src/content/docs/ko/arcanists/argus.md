@@ -35,6 +35,7 @@ sources:
 | 영감 | 나무 |
 | 피해 유형 | 현실 |
 | 태그 | 공격, 승급, 보조, 해제 |
+| 생일 | 12월 11일 |
 | 공명 변조 | [Z자형 그룹](/ko/systems/resonance/): 이해, 정성, 연민, 편안과 태연, 순환 균형 |
 | 게임 내 추천 의지 | [밤의 깊은 곳](/ko/psychubes/stray-off-the-path/), [성 밖의 세상](/ko/psychubes/outside-the-city/), [우레와 같은 박수](/ko/psychubes/thunderous-applause/) |
 | 중국 본토 출시 | 2024-08-29 |

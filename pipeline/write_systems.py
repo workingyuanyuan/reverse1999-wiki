@@ -2,11 +2,13 @@
 
   python3 -I pipeline/write_systems.py [lang ...]     (default: en zh-tw ja ko)
 
-Writes src/content/docs/{,zh-tw/,ja/,ko/}systems/{releases,insight,statuses,resonance}.md (zh-cn: scripts/to-zh-cn.py).
+Writes src/content/docs/{,zh-tw/,ja/,ko/}systems/{releases,birthdays,insight,statuses,resonance}.md (zh-cn: scripts/to-zh-cn.py).
 Overwrites them; they are not edited by hand. Change the wording here.
 
 releases: every arcanist's release date on the mainland and the global service (records/releases.json,
   read from the Fandom infobox), newest first, with the days between them.
+birthdays: every arcanist's birthday by month, from roleBirthday of character.json (month/day); the
+  mainland and global clients agree for every arcanist in both.
 insight: what each Insight gives and costs by rarity, from character_rank.json of the mainland client.
   Levels in that table run on across Insight stages (caps 30, 70, 120, 180): the cap of Insight n is the
   difference. Level costs (character_cosume.json) are left out: their rows do not line up one to one with
@@ -46,12 +48,12 @@ FIRST = {
 }
 
 
-def fm(title, desc, applies, caveat, aliases, sources):
+def fm(title, desc, applies, caveat, aliases, sources, verified=LAST_VERIFIED):
 	aliases = [a for a in aliases if a != title]
 	src = '\n'.join(f'  - title: "{t}"\n    url: {u}' for t, u in sources)
 	return '\n'.join([
 		'---', f'title: "{title}"', f'description: "{desc}"', f'appliesTo: "{applies}"', f'caveat: "{caveat}"',
-		f'lastVerified: {LAST_VERIFIED}', 'aliases:\n' + '\n'.join(f'  - "{a}"' for a in aliases), 'sources:\n' + src, '---', ''])
+		f'lastVerified: {verified}', 'aliases:\n' + '\n'.join(f'  - "{a}"' for a in aliases), 'sources:\n' + src, '---', ''])
 
 
 def link(a, lang):
@@ -143,6 +145,61 @@ def releases(lang):
 		(wi.T[lang]['src'][0][0].format(cn=s.CN['build']), s.CN_CHAR)]
 	body = [f'## {FIRST["releases"][lang]}', '', lead, '', f'## {t["only"]}', '', only, '', f'## {t["all"]}', '', head] + rows
 	return fm(t['title'], t['desc'].format(lo2=min(later), hi=max(later)), l['applies_gl'], caveat, t['aliases'], srcs) + '\n'.join(body) + '\n'
+
+
+# ---------------------------------------------------------------- birthdays
+
+BDAY_VERIFIED = '2026-12-09'  # the birthday page was read against both clients then
+BDAY_ALIASES = ['Birthdays', '生日', '誕生日', '생일', 'Arcanist birthdays', '神秘學家生日', '神秘学家生日', 'キャラクター 誕生日', '캐릭터 생일']
+MONTHS = {
+	'en': 'January February March April May June July August September October November December'.split(),
+	'zh-tw': [f'{m} 月' for m in range(1, 13)], 'ja': [f'{m}月' for m in range(1, 13)], 'ko': [f'{m}월' for m in range(1, 13)],
+}
+BT = {
+	'en': dict(title='Birthdays', desc='Each of the {n} arcanists of Reverse: 1999 has a birthday; {k} dates are shared by two or three.',
+		caveat='A birthday is a month and a day, with no year; the mainland and global clients give the same date for every arcanist in both.',
+		cols=('Date', 'Arcanist'), sep=', ',
+		src=('re1999-data, mainland client {cn}: character.json (roleBirthday)', 're1999-data-global, global client {gl}: character.json (roleBirthday)')),
+	'zh-tw': dict(title='生日', desc='重返未來：1999 的 {n} 位神秘學家各有一個生日，其中 {k} 天有兩、三位同一天生日。',
+		caveat='生日只有月和日，沒有年份；兩個用戶端都有的神秘學家，中國大陸版與國際版給的日期相同。',
+		cols=('日期', '神秘學家'), sep='、',
+		src=('re1999-data，中國大陸版用戶端 {cn}：character.json（roleBirthday）', 're1999-data-global，國際版用戶端 {gl}：character.json（roleBirthday）')),
+	'ja': dict(title='誕生日', desc='リバース：1999 の神秘学家 {n} 人にはそれぞれ誕生日があり、そのうち {k} の日付は 2〜3 人の誕生日が重なる。',
+		caveat='誕生日は月と日だけで、年はない。両方のクライアントにいる神秘学家では、中国本土版とグローバル版の日付は同じ。',
+		cols=('日付', '神秘学家'), sep='、',
+		src=('re1999-data、中国本土版クライアント {cn}：character.json（roleBirthday）', 're1999-data-global、グローバル版クライアント {gl}：character.json（roleBirthday）')),
+	'ko': dict(title='생일', desc='리버스: 1999 마도학자 {n}명은 저마다 생일이 있고, 그중 {k}개 날짜는 두세 명의 생일이 겹친다.',
+		caveat='생일은 월과 일만 있고 연도는 없다. 두 클라이언트에 모두 있는 마도학자는 중국 본토와 글로벌 클라이언트의 날짜가 같다.',
+		cols=('날짜', '마도학자'), sep=', ',
+		src=('re1999-data, 중국 본토 클라이언트 {cn}: character.json(roleBirthday)', 're1999-data-global, 글로벌 클라이언트 {gl}: character.json(roleBirthday)')),
+}
+
+
+def birthdays(lang):
+	"""Every arcanist's birthday (roleBirthday of character.json, month/day), grouped by month."""
+	t, l = BT[lang], s.L[lang]
+	days = collections.defaultdict(list)
+	for a in s.REC.values():
+		if a['slug'] in wi.SKIP:
+			continue
+		m = re.fullmatch(r'(\d{1,2})/(\d{1,2})', a.get('birthday') or '')
+		if m:
+			days[(int(m[1]), int(m[2]))].append(a)
+	n = sum(len(v) for v in days.values())
+	k = sum(len(v) > 1 for v in days.values())
+	assert max(len(v) for v in days.values()) <= 3, 'the description says two or three'
+	body = []
+	for month in range(1, 13):
+		dates = sorted(d for d in days if d[0] == month)
+		if not dates:
+			continue
+		body += [f'## {MONTHS[lang][month - 1]}', '', f'| {t["cols"][0]} | {t["cols"][1]} |', '| --- | --- |']
+		for d in dates:
+			arcs = sorted(days[d], key=lambda a: a['names']['en'])
+			body.append(f'| {l["bday"](*d)} | {t["sep"].join(link(a, lang) for a in arcs)} |')
+		body.append('')
+	srcs = [(t['src'][0].format(cn=s.CN['build']), s.CN_CHAR), (t['src'][1].format(gl=s.GL['build']), s.GL_CHAR)]
+	return fm(t['title'], t['desc'].format(n=n, k=k), l['applies_gl'], t['caveat'], BDAY_ALIASES, srcs, BDAY_VERIFIED) + '\n'.join(body).rstrip('\n') + '\n'
 
 
 # ---------------------------------------------------------------- insight
@@ -656,7 +713,7 @@ def _stat(attr, lang):
 	return psychube._attr_name(attr, lang)
 
 
-PAGES = {'releases': releases, 'insight': insight, 'statuses': statuses, 'resonance': resonance}
+PAGES = {'releases': releases, 'birthdays': birthdays, 'insight': insight, 'statuses': statuses, 'resonance': resonance}
 
 
 def main():

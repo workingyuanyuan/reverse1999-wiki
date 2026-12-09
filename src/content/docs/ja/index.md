@@ -67,6 +67,7 @@ sources:
 - [洞察とレベル](/ja/systems/insight/)
 - [共鳴](/ja/systems/resonance/)
 - [実装日](/ja/systems/releases/)
+- [誕生日](/ja/systems/birthdays/)
 - [召喚と天井](/ja/systems/summoning/)
 
 ## ストーリー

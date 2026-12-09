@@ -33,6 +33,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, Extra Action, Immunity |
+| Birthday | May 6 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Ready on Call](/psychubes/ready-on-call/), [Outside the City](/psychubes/outside-the-city/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2025-01-16 |

@@ -32,6 +32,7 @@ sources:
 | 영감 | 나무 |
 | 피해 유형 | 정신 |
 | 태그 | 보조, 제어 |
+| 생일 | 4월 28일 |
 | 공명 변조 | [T자형 그룹](/ko/systems/resonance/): 이해, 정성, 광분, 격려, 제한 없는 상상 |
 | 게임 내 추천 의지 | [멋진 신세계](/ko/psychubes/brave-new-world/), [땅따먹기 게임](/ko/psychubes/hopscotch/), [두 번째 생명](/ko/psychubes/her-second-life/) |
 | 중국 본토 출시 | 2023-05-31 |

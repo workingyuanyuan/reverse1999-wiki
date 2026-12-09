@@ -35,6 +35,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | Support, All-Rounder |
+| Birthday | March 1 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [The Soft Rain of Yesterday](/psychubes/the-soft-rain-of-yesterday/) |
 | Mainland release | 2026-04-30 |

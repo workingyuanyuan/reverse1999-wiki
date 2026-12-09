@@ -33,6 +33,7 @@ sources:
 | 灵感 | 智 |
 | 创伤类型 | 精神 |
 | 标签 | 输出、控制 |
+| 生日 | 9 月 20 日 |
 | 共鸣调频 | [Z 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、怜悯、安恬泰然、循序平衡 |
 | 游戏内推荐的心相 | [留置心底](/zh-cn/psychubes/the-severed-and-the-rest/) |
 | 中国大陆版上线 | 2023-05-31 |

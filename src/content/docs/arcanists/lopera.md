@@ -36,6 +36,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | Support, Burn, Channel, Bullet, Array |
+| Birthday | May 6 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [The Third Commitment](/psychubes/the-third-commitment/), [Family Mentor](/psychubes/family-mentor/), [Stray Off the Path](/psychubes/stray-off-the-path/) |
 | Mainland release | 2024-10-10 |

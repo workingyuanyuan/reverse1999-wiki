@@ -33,6 +33,7 @@ sources:
 | 本源 | 星 |
 | ダメージタイプ | メンタル |
 | タグ | 回復、弱体無効 |
+| 誕生日 | 3月4日 |
 | 共鳴の変調 | [U字型グループ](/ja/systems/resonance/)：亢奮、満足、沈静、節制、泰然自若 |
 | ゲーム内のおすすめ心相 | [長い夜話](/ja/psychubes/long-night-talk/)、[苦しい旅の途中](/ja/psychubes/take-the-hard-journey/)、[いざ出航](/ja/psychubes/lets-set-sail/) |
 | 中国本土版の実装 | 2024-01-11 |

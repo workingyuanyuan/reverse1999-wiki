@@ -36,6 +36,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | Support, Lingering Glow, DPS, Channel |
+| Birthday | April 18 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [To Choose Against Fate (not yet official)](/psychubes/to-choose-against-fate/) |
 | Mainland release | version 4.0 |

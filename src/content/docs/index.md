@@ -67,6 +67,7 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 - [Insight and levels](/systems/insight/)
 - [Resonance](/systems/resonance/)
 - [Release dates](/systems/releases/)
+- [Birthdays](/systems/birthdays/)
 - [Summoning and pity](/systems/summoning/)
 
 ## Story

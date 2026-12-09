@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Mental |
 | Tags | Support, Extra Action, Remove Debuffs |
+| Birthday | October 31 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2024-11-21 |

@@ -32,6 +32,7 @@ sources:
 | 靈感 | 木 |
 | 創傷類型 | 精神 |
 | 標籤 | 輔助、控制 |
+| 生日 | 4 月 28 日 |
 | 共鳴調頻 | [T 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、亢奮、鼓舞、縱情狂想 |
 | 遊戲內推薦的心相 | [美麗新世界](/zh-tw/psychubes/brave-new-world/)、[跳房子遊戲](/zh-tw/psychubes/hopscotch/)、[第二次生命](/zh-tw/psychubes/her-second-life/) |
 | 中國大陸版上線 | 2023-05-31 |

@@ -54,12 +54,12 @@ VERSION_ONLY = {'drake': '4.0', 'glyndwr': '4.0'}
 L = {
 	'en': dict(
 		dir='', stars='{n} stars', head=('Field', 'Value'),
-		rows=('Rarity', 'Afflatus', 'Damage', 'Tags', 'Resonance Patterns', 'Psychubes recommended in game', 'Mainland release', 'Global release', 'Profile'),
+		rows=('Rarity', 'Afflatus', 'Damage', 'Tags', 'Birthday', 'Resonance Patterns', 'Psychubes recommended in game', 'Mainland release', 'Global release', 'Profile'),
 		prof='[Cover, items, stories, skins and voice lines](/arcanists/{s}/profile/)',
 		res='[{s} set](/systems/resonance/): {p}',
 		afflatus={'Star': 'Star', 'Mineral': 'Mineral', 'Beast': 'Beast', 'Plant': 'Plant', 'Spirit': 'Spirit', 'Intellect': 'Intellect', 101: 'Mineral and Star'},
 		damage={'Reality': 'Reality', 'Mental': 'Mental'}, tagsep=', ',
-		version='version {v}', unknown='—', notyet='not yet', unplayable='not playable', inclient='in the global client',
+		version='version {v}', bday=lambda m, d: ('January February March April May June July August September October November December'.split()[m - 1] + f' {d}'), unknown='—', notyet='not yet', unplayable='not playable', inclient='in the global client',
 		mat=('Insight', 'Max level', 'Materials'), matsep='; ', num='{:,}',
 		names=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
 		unofficial='{n} (not yet official)', none='not yet official',
@@ -81,12 +81,12 @@ L = {
 	),
 	'zh-tw': dict(
 		dir='zh-tw/', stars='{n} 星', head=('項目', '內容'),
-		rows=('稀有度', '靈感', '創傷類型', '標籤', '共鳴調頻', '遊戲內推薦的心相', '中國大陸版上線', '國際版上線', '檔案'),
+		rows=('稀有度', '靈感', '創傷類型', '標籤', '生日', '共鳴調頻', '遊戲內推薦的心相', '中國大陸版上線', '國際版上線', '檔案'),
 		prof='[封面、單品、文化、皮膚與語音](/zh-tw/arcanists/{s}/profile/)',
 		res='[{s}組](/zh-tw/systems/resonance/)：{p}',
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獸', 'Plant': '木', 'Spirit': '靈', 'Intellect': '智', 101: '岩與星'},
 		damage={'Reality': '現實', 'Mental': '精神'}, tagsep='、',
-		version='{v} 版', unknown='—', notyet='尚未上線', unplayable='未開放為可用角色', inclient='已在國際版用戶端中',
+		version='{v} 版', bday=lambda m, d: f'{m} 月 {d} 日', unknown='—', notyet='尚未上線', unplayable='未開放為可用角色', inclient='已在國際版用戶端中',
 		mat=('洞悉', '等級上限', '材料'), matsep='；', num='{:,}',
 		names=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
 		unofficial='{n}（非官方）', none='尚無官方譯名',
@@ -108,12 +108,12 @@ L = {
 	),
 	'ja': dict(
 		dir='ja/', stars='★{n}', head=('項目', '内容'),
-		rows=('レア度', '本源', 'ダメージタイプ', 'タグ', '共鳴の変調', 'ゲーム内のおすすめ心相', '中国本土版の実装', 'グローバル版の実装', 'プロフィール'),
+		rows=('レア度', '本源', 'ダメージタイプ', 'タグ', '誕生日', '共鳴の変調', 'ゲーム内のおすすめ心相', '中国本土版の実装', 'グローバル版の実装', 'プロフィール'),
 		prof='[表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/{s}/profile/)',
 		res='[{s}グループ](/ja/systems/resonance/)：{p}',
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獣', 'Plant': '木', 'Spirit': '霊', 'Intellect': '知', 101: '岩と星'},
 		damage={'Reality': 'リアル', 'Mental': 'メンタル'}, tagsep='、',
-		version='バージョン {v}', unknown='—', notyet='未実装', unplayable='プレイアブル未実装', inclient='グローバル版クライアントに収録',
+		version='バージョン {v}', bday=lambda m, d: f'{m}月{d}日', unknown='—', notyet='未実装', unplayable='プレイアブル未実装', inclient='グローバル版クライアントに収録',
 		mat=('洞察', '最大レベル', '素材'), matsep='、', num='{:,}',
 		names=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
 		unofficial='{n}（非公式）', none='公式名なし',
@@ -135,12 +135,12 @@ L = {
 	),
 	'ko': dict(
 		dir='ko/', stars='{n}성', head=('항목', '내용'),
-		rows=('희귀도', '영감', '피해 유형', '태그', '공명 변조', '게임 내 추천 의지', '중국 본토 출시', '글로벌 출시', '프로필'),
+		rows=('희귀도', '영감', '피해 유형', '태그', '생일', '공명 변조', '게임 내 추천 의지', '중국 본토 출시', '글로벌 출시', '프로필'),
 		prof='[표지, 물품, 문화, 스킨, 음성](/ko/arcanists/{s}/profile/)',
 		res='[{s} 그룹](/ko/systems/resonance/): {p}',
 		afflatus={'Star': '천체', 'Mineral': '암석', 'Beast': '야수', 'Plant': '나무', 'Spirit': '영혼', 'Intellect': '지능', 101: '암석과 천체'},
 		damage={'Reality': '현실', 'Mental': '정신'}, tagsep=', ',
-		version='{v} 버전', unknown='—', notyet='출시 전', unplayable='플레이 불가', inclient='글로벌 클라이언트에 있음',
+		version='{v} 버전', bday=lambda m, d: f'{m}월 {d}일', unknown='—', notyet='출시 전', unplayable='플레이 불가', inclient='글로벌 클라이언트에 있음',
 		mat=('통찰', '최대 레벨', '재료'), matsep=', ', num='{:,}',
 		names=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
 		unofficial='{n} (비공식)', none='공식 명칭 없음',
@@ -208,6 +208,12 @@ def release(a, lang):
 	else:
 		glob = r.get('global') or t['inclient']
 	return mainland, glob
+
+
+def birthday(a, lang):
+	"""The birthday that character.json gives (roleBirthday, month/day; both clients agree), or None."""
+	m = re.fullmatch(r'(\d{1,2})/(\d{1,2})', a.get('birthday') or '')
+	return L[lang]['bday'](int(m[1]), int(m[2])) if m else None
 
 
 @functools.cache
@@ -293,7 +299,7 @@ def blocks(slug, lang):
 	# profile
 	tags = t['tagsep'].join(TAGS.get(z, {}).get(lang, z) for z in a['tagsZh']) or None  # Schneider has none
 	mainland, glob = release(a, lang)
-	vals = (t['stars'].format(n=a['stars']), t['afflatus'][a['afflatus']], t['damage'][a['damage']], tags, resonance(slug, lang),
+	vals = (t['stars'].format(n=a['stars']), t['afflatus'][a['afflatus']], t['damage'][a['damage']], tags, birthday(a, lang), resonance(slug, lang),
 		psychubes(slug, lang), mainland, glob, profile_link(slug, lang))
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 		+ [f'| {k} | {v} |' for k, v in zip(t['rows'], vals) if v is not None])

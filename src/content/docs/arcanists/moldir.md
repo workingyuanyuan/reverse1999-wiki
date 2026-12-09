@@ -37,6 +37,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | Support, Ritual, DPS, Riposte |
+| Birthday | September 13 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Family Mentor](/psychubes/family-mentor/), [Never-Ending Q&A](/psychubes/never-ending-q-a/) |
 | Mainland release | 2025-06-05 |

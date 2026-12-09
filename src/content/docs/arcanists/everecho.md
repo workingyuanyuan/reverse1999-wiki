@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | Heal, Conduit, Support |
+| Birthday | April 16 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [A Dream Beyond Light](/psychubes/a-dream-beyond-light/) |
 | Mainland release | 2026-06-11 |

@@ -33,6 +33,7 @@ sources:
 | Afflatus | Spirit |
 | Damage | Mental |
 | Tags | Shield, Shift, Support |
+| Birthday | July 9 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2024-06-27 |

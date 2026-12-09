@@ -33,6 +33,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, Bullet |
+| Birthday | January 1 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Luxurious Leisure](/psychubes/luxurious-leisure/), [His Bounden Duty](/psychubes/his-bounden-duty/) |
 | Mainland release | 2023-05-31 |

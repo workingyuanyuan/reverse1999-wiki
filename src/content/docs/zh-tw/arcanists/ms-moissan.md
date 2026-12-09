@@ -32,6 +32,7 @@ sources:
 | 靈感 | 岩 |
 | 創傷類型 | 現實 |
 | 標籤 | 護盾、控制 |
+| 生日 | 11 月 25 日 |
 | 共鳴調頻 | [Z 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、憐憫、安恬泰然、循序平衡 |
 | 遊戲內推薦的心相 | [漫長悄悄話](/zh-tw/psychubes/long-night-talk/)、[步此苦旅](/zh-tw/psychubes/take-the-hard-journey/)、[勇往直前](/zh-tw/psychubes/lets-set-sail/) |
 | 中國大陸版上線 | 2023-05-31 |

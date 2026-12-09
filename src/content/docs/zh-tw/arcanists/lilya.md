@@ -35,6 +35,7 @@ sources:
 | 靈感 | 星 |
 | 創傷類型 | 現實 |
 | 標籤 | 輸出、追擊 |
+| 生日 | 11 月 14 日 |
 | 共鳴調頻 | [十字形組](/zh-tw/systems/resonance/)：洞徹、赤誠、恍然驚詫、希冀、瞬息迷狂 |
 | 遊戲內推薦的心相 | [在四方城外](/zh-tw/psychubes/outside-the-city/)、[掌聲如雷鳴](/zh-tw/psychubes/thunderous-applause/) |
 | 中國大陸版上線 | 2023-05-31 |

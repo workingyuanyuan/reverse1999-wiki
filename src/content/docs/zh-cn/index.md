@@ -67,6 +67,7 @@ sources:
 - [洞悉与等级](/zh-cn/systems/insight/)
 - [共鸣](/zh-cn/systems/resonance/)
 - [上线日期](/zh-cn/systems/releases/)
+- [生日](/zh-cn/systems/birthdays/)
 - [征集与保底](/zh-cn/systems/summoning/)
 
 ## 剧情

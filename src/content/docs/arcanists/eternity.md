@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS |
+| Birthday | December 25 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/), [A Satisfied Eater](/psychubes/a-satisfied-eater/), [Night After Night](/psychubes/night-after-night/), [Into the Gentle Current](/psychubes/into-the-gentle-current/) |
 | Mainland release | 2023-05-31 |

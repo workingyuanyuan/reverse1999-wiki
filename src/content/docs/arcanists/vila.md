@@ -39,6 +39,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | Heal, Rank Up, Support, Remove Debuffs |
+| Birthday | April 6 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Dawn Is Coming](/psychubes/dawn-is-coming/), [Melodies Old and New](/psychubes/melodies-old-and-new/), [Off the Scene](/psychubes/off-the-scene/) |
 | Mainland release | 2024-04-11 |

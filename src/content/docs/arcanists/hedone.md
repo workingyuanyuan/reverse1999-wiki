@@ -34,6 +34,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | Support, Conduit, DPS |
+| Birthday | August 8 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Arrow of Verdict](/psychubes/arrow-of-verdict/) |
 | Mainland release | 2026-08-13 |

@@ -36,6 +36,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | DPS, Support, Control |
+| Birthday | October 23 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/), [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/) |
 | Mainland release | 2023-05-31 |

@@ -37,6 +37,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | DPS |
+| Birthday | August 15 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Thunderous Applause](/psychubes/thunderous-applause/), [Another Story](/psychubes/another-story/), [Belt It Out](/psychubes/belt-it-out/), [For Rehabilitation](/psychubes/for-rehabilitation/) |
 | Mainland release | 2023-05-31 |

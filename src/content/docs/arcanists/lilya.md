@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, Follow-Up |
+| Birthday | November 14 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Thunderous Applause](/psychubes/thunderous-applause/) |
 | Mainland release | 2023-05-31 |

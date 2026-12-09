@@ -33,6 +33,7 @@ sources:
 | 靈感 | 獸 |
 | 創傷類型 | 現實 |
 | 標籤 | 輸出、控制 |
+| 生日 | 6 月 1 日 |
 | 共鳴調頻 | [十字形組](/zh-tw/systems/resonance/)：洞徹、赤誠、恍然驚詫、希冀、瞬息迷狂 |
 | 遊戲內推薦的心相 | [大娛樂至上](/zh-tw/psychubes/luxurious-leisure/)、[家庭指導員](/zh-tw/psychubes/family-mentor/) |
 | 中國大陸版上線 | 2023-05-31 |

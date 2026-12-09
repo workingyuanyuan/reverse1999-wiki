@@ -34,6 +34,7 @@ sources:
 | 靈感 | 木 |
 | 創傷類型 | 現實 |
 | 標籤 | 輸出、儀式 |
+| 生日 | 5 月 20 日 |
 | 共鳴調頻 | [Z 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、憐憫、安恬泰然、循序平衡 |
 | 遊戲內推薦的心相 | [雙焦點問答](/zh-tw/psychubes/never-ending-q-a/)、[驚魂拍檔](/zh-tw/psychubes/your-friendly-exorcist/) |
 | 中國大陸版上線 | 2025-05-15 |

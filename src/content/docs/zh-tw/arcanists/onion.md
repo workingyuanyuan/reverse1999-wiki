@@ -33,6 +33,7 @@ sources:
 | 靈感 | 岩 |
 | 創傷類型 | 現實 |
 | 標籤 | 輸出 |
+| 生日 | 2 月 5 日 |
 | 共鳴調頻 | [十字形組](/zh-tw/systems/resonance/)：洞徹、赤誠、恍然驚詫、希冀、瞬息迷狂 |
 | 遊戲內推薦的心相 | [漫長悄悄話](/zh-tw/psychubes/long-night-talk/)、[步此苦旅](/zh-tw/psychubes/take-the-hard-journey/)、[勇往直前](/zh-tw/psychubes/lets-set-sail/) |
 | 中國大陸版上線 | 2023-05-31 |

@@ -36,6 +36,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - How much Moxie does an Ultimate cost? (T28)
 - Best Psychube for X / which Psychubes give Critical Rate?
 - What does Burn / Poison / Halo do?
+- When is Sonetto's birthday? Which arcanists share a birthday?
 
 ## 繁體中文
 
@@ -51,6 +52,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 燃燒狀態每回合扣多少？最多幾層？ (T29)
 - 心相增幅有什麼差別？
 - 克制關係怎麼看？靈和智剋誰？
+- 十四行詩的生日是哪天？哪些神秘學家同一天生日？
 
 ## 简体中文
 
@@ -61,6 +63,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 十四行诗的增益持续几回合？
 - 佩施塔 技能？七友人？
 - 国际服什么时候出佩施塔？
+- 十四行诗生日是哪天？
 
 ## 日本語
 
@@ -73,6 +76,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - リーリャの洞察3に必要な素材は？ (T20)
 - 中国版の新しい心相はグローバル版にある？効果は？ (T30)
 - 本源の相性（有利）はどうなっている？
+- ソネットの誕生日はいつ？
 
 ## 한국어
 
@@ -86,6 +90,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 37 광상은 언제 열리나요? 글로벌에도 있나요? (T21)
 - 4성 마도학자는 통찰 몇까지 가능하고 최대 레벨은? (T31)
 - 의지 추천 / 치명타 의지
+- 소네트 생일은 언제? 리버스 1999 캐릭터 생일 목록
 
 ## Agent test set
 

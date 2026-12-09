@@ -32,6 +32,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | DPS, Support |
+| Birthday | September 23 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |

@@ -35,6 +35,7 @@ sources:
 | Afflatus | Spirit |
 | Damage | Mental |
 | Tags | Support, Rank Up, DPS |
+| Birthday | February 18 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [One with the Flow](/psychubes/one-with-the-flow/), [Starlight Wellspring](/psychubes/starlight-wellspring/) |
 | Mainland release | 2024-07-18 |

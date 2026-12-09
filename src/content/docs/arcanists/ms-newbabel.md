@@ -39,6 +39,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | Shield, Riposte |
+| Birthday | November 16 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Off the Scene](/psychubes/off-the-scene/), [Approaching Rain](/psychubes/approaching-rain/) |
 | Mainland release | 2023-05-31 |

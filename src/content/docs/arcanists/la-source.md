@@ -32,6 +32,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | Heal |
+| Birthday | January 29 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [You Deserve It](/psychubes/you-deserve-it/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |

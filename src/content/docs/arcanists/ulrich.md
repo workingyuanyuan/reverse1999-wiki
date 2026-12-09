@@ -35,6 +35,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Reality |
 | Tags | DPS, Dynamo, Support, Channel, Array |
+| Birthday | May 30 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [A Tingle of a Thought](/psychubes/a-tingle-of-a-thought/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2025-05-15 |

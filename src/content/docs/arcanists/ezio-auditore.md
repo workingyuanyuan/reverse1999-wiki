@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, Poison, Ritual, Extra Action, Assassination |
+| Birthday | June 24 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [As the Bell Tolls](/psychubes/as-the-bell-tolls/) |
 | Mainland release | 2025-08-07 |

@@ -33,6 +33,7 @@ sources:
 | 靈感 | 岩 |
 | 創傷類型 | 精神 |
 | 標籤 | 輸出、驅散 |
+| 生日 | 11 月 2 日 |
 | 共鳴調頻 | [T 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、亢奮、鼓舞、縱情狂想 |
 | 遊戲內推薦的心相 | [第二次生命](/zh-tw/psychubes/her-second-life/)、[碑文已逝](/zh-tw/psychubes/faded-epitaphs/) |
 | 中國大陸版上線 | 2023-05-31 |

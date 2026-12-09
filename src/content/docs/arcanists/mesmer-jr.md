@@ -33,6 +33,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Mental |
 | Tags | DPS, Control |
+| Birthday | September 20 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [The Severed and the Rest](/psychubes/the-severed-and-the-rest/) |
 | Mainland release | 2023-05-31 |

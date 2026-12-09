@@ -35,6 +35,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Mental |
 | Tags | Support, Lingering Glow, DPS, Rewrite |
+| Birthday | September 19 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [The Fluttering Moment](/psychubes/the-fluttering-moment/) |
 | Mainland release | 2026-03-05 |

@@ -32,6 +32,7 @@ sources:
 | 本源 | 獣 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー |
+| 誕生日 | 7月24日 |
 | 共鳴の変調 | [T字型グループ](/ja/systems/resonance/)：通暁、誠実、亢奮、鼓舞、一意専心 |
 | ゲーム内のおすすめ心相 | [サティスファイド・イーター](/ja/psychubes/a-satisfied-eater/)、[娯楽至上](/ja/psychubes/luxurious-leisure/) |
 | 中国本土版の実装 | 2023-05-31 |

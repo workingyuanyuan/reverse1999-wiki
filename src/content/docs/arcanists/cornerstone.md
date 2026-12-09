@@ -34,6 +34,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, Riposte |
+| Birthday | February 9 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Where Light and Shadows Rest](/psychubes/where-light-and-shadows-rest/) |
 | Mainland release | 2026-07-02 |

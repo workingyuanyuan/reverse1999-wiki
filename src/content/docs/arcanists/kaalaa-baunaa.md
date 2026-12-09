@@ -40,6 +40,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Mental |
 | Tags | DPS, Follow-Up |
+| Birthday | July 15 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Another Story](/psychubes/another-story/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2023-09-28 |

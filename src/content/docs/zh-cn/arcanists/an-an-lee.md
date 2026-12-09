@@ -34,6 +34,7 @@ sources:
 | 灵感 | 木 |
 | 创伤类型 | 现实 |
 | 标签 | 辅助、输出、控制 |
+| 生日 | 7 月 27 日 |
 | 共鸣调频 | [T 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、亢奋、鼓舞、纵情狂想 |
 | 游戏内推荐的心相 | [惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/)、[漫长悄悄话](/zh-cn/psychubes/long-night-talk/) |
 | 中国大陆版上线 | 2023-03-31 |

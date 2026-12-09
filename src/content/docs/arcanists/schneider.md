@@ -33,6 +33,7 @@ sources:
 | Rarity | 5 stars |
 | Afflatus | Beast |
 | Damage | Mental |
+| Birthday | October 22 |
 | Mainland release | not playable |
 | Global release | not playable |
 | Profile | [Cover, items, stories, skins and voice lines](/arcanists/schneider/profile/) |

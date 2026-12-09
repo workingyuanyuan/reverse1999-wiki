@@ -32,6 +32,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Reality |
 | Tags | DPS, Shift, Control, Channel |
+| Birthday | January 15 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Balance, Please](/psychubes/balance-please/) |
 | Mainland release | 2024-09-19 |

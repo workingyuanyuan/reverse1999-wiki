@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | Support, DPS, Control |
+| Birthday | November 12 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Addio Coda](/psychubes/addio-coda/), [Belt It Out](/psychubes/belt-it-out/) |
 | Mainland release | 2023-05-31 |

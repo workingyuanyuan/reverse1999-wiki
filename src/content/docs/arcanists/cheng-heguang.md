@@ -33,6 +33,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | Support, Extra Action, DPS, Follow-Up |
+| Birthday | July 3 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [All Honor is but Dust](/psychubes/all-honor-is-but-dust/) |
 | Mainland release | 2026-02-12 |

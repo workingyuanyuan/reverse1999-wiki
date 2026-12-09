@@ -34,6 +34,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Reality |
 | Tags | DPS, Dynamo |
+| Birthday | December 30 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Steps Forward](/psychubes/steps-forward/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2024-05-16 |

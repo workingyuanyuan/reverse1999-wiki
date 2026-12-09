@@ -35,6 +35,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | Heal, Support, Remove Buffs |
+| Birthday | August 7 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2024-04-11 |

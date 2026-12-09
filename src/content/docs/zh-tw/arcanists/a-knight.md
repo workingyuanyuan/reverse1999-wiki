@@ -35,6 +35,7 @@ sources:
 | 靈感 | 靈 |
 | 創傷類型 | 現實 |
 | 標籤 | 輸出 |
+| 生日 | 2 月 29 日 |
 | 共鳴調頻 | [Z 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、憐憫、安恬泰然、循序平衡 |
 | 遊戲內推薦的心相 | [可度量之心](/zh-tw/psychubes/the-carat-of-a-heart/)、[請保持平衡](/zh-tw/psychubes/balance-please/)、[造夢的預演](/zh-tw/psychubes/rehearsal-of-dreams/) |
 | 中國大陸版上線 | 2023-05-31 |

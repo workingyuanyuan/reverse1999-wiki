@@ -35,6 +35,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | DPS, Riposte, Bullet |
+| Birthday | June 30 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Family Mentor](/psychubes/family-mentor/) |
 | Mainland release | 2024-09-19 |

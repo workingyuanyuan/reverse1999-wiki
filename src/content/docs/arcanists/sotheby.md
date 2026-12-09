@@ -35,6 +35,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Reality |
 | Tags | Heal, Poison |
+| Birthday | April 15 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/), [Her Mournful Face](/psychubes/her-mournful-face/) |
 | Mainland release | 2023-05-31 |

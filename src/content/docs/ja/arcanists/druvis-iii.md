@@ -36,6 +36,7 @@ sources:
 | 本源 | 木 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、サポート、行動阻害 |
+| 誕生日 | 10月23日 |
 | 共鳴の変調 | [Z字型グループ](/ja/systems/resonance/)：通暁、誠実、慈悲、泰然自若、均衡調和 |
 | ゲーム内のおすすめ心相 | [二度目の人生](/ja/psychubes/her-second-life/)、[除霊パートナー](/ja/psychubes/your-friendly-exorcist/) |
 | 中国本土版の実装 | 2023-05-31 |

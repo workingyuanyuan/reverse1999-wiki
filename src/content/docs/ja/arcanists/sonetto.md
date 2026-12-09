@@ -33,6 +33,7 @@ sources:
 | 本源 | 岩 |
 | ダメージタイプ | リアル |
 | タグ | アタッカー、サポート、行動阻害 |
+| 誕生日 | 1月10日 |
 | 共鳴の変調 | [U字型グループ](/ja/systems/resonance/)：亢奮、満足、沈静、節制、泰然自若 |
 | ゲーム内のおすすめ心相 | [遥かなる前途](/ja/psychubes/her-bright-future/)、[二度目の人生](/ja/psychubes/her-second-life/) |
 | 中国本土版の実装 | 2023-05-31 |

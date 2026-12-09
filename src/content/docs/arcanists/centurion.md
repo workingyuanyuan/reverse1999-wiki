@@ -33,6 +33,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | DPS |
+| Birthday | August 13 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Another Story](/psychubes/another-story/), [The Final Roll](/psychubes/the-final-roll/) |
 | Mainland release | 2023-05-31 |

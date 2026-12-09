@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | Shield, Inspiration, Support, Eureka |
+| Birthday | April 19 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Aurora After Winter](/psychubes/aurora-after-winter/), [Long Night Talk](/psychubes/long-night-talk/) |
 | Mainland release | 2025-04-24 |

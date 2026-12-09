@@ -33,6 +33,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, Support, Control |
+| Birthday | January 10 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Her Bright Future](/psychubes/her-bright-future/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |

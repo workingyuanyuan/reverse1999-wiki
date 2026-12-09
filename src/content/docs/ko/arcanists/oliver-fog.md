@@ -33,6 +33,7 @@ sources:
 | 영감 | 천체 |
 | 피해 유형 | 현실 |
 | 태그 | 공격, 보조 |
+| 생일 | 12월 26일 |
 | 공명 변조 | [Z자형 그룹](/ko/systems/resonance/): 이해, 정성, 연민, 편안과 태연, 순환 균형 |
 | 게임 내 추천 의지 | [황당한 여생](/ko/psychubes/remaining-absurdity/), [땅따먹기 게임](/ko/psychubes/hopscotch/), [두 번째 생명](/ko/psychubes/her-second-life/) |
 | 중국 본토 출시 | 2023-05-31 |

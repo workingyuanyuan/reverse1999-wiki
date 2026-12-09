@@ -67,6 +67,7 @@ sources:
 - [통찰과 레벨](/ko/systems/insight/)
 - [공명](/ko/systems/resonance/)
 - [출시일](/ko/systems/releases/)
+- [생일](/ko/systems/birthdays/)
 - [모집과 천장](/ko/systems/summoning/)
 
 ## 스토리

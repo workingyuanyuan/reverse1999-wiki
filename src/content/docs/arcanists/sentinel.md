@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | Support, Bloodtithe, DPS, Bullet |
+| Birthday | December 22 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Homecoming Lament](/psychubes/homecoming-lament/), [Outside the City](/psychubes/outside-the-city/) |
 | Mainland release | 2025-06-26 |

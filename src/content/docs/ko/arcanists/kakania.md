@@ -39,6 +39,7 @@ sources:
 | 영감 | 나무 |
 | 피해 유형 | 정신 |
 | 태그 | 치료, 보조 |
+| 생일 | 12월 7일 |
 | 공명 변조 | [U자형 그룹](/ko/systems/resonance/): 광분, 포식, 고요, 절제, 편안과 태연 |
 | 게임 내 추천 의지 | [용자의 충고](/ko/psychubes/the-fighters-best-wishes/) |
 | 중국 본토 출시 | 2024-06-06 |

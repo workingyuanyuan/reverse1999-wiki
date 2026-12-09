@@ -32,6 +32,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | Heal |
+| Birthday | October 10 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Take the Hard Journey](/psychubes/take-the-hard-journey/) |
 | Mainland release | 2023-05-31 |

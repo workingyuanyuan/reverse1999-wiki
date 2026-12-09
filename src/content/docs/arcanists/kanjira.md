@@ -32,6 +32,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | DPS, Poison, Support |
+| Birthday | April 8 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Her Mournful Face](/psychubes/her-mournful-face/) |
 | Mainland release | 2023-09-07 |

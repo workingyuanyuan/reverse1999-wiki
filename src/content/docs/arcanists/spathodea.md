@@ -37,6 +37,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | DPS, Burn |
+| Birthday | January 10 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Luxurious Leisure](/psychubes/luxurious-leisure/), [Never-Ending Q&A](/psychubes/never-ending-q-a/) |
 | Mainland release | 2023-11-30 |

@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | Shield, Support, Eureka |
+| Birthday | June 1 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Beyond Wonderland](/psychubes/beyond-wonderland/), [Melodies Old and New](/psychubes/melodies-old-and-new/), [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/) |
 | Mainland release | 2023-12-21 |

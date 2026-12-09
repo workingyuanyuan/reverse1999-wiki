@@ -35,6 +35,7 @@ sources:
 | 本源 | 霊 |
 | ダメージタイプ | メンタル |
 | タグ | サポート、ランクUP、アタッカー |
+| 誕生日 | 2月18日 |
 | 共鳴の変調 | [十字型グループ](/ja/systems/resonance/)：通暁、誠実、奇想天外、希望、無我夢中 |
 | ゲーム内のおすすめ心相 | [迷道の外](/ja/psychubes/one-with-the-flow/)、[流れゆく泉のように](/ja/psychubes/starlight-wellspring/) |
 | 中国本土版の実装 | 2024-07-18 |

@@ -37,6 +37,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | DPS, Ritual, Control |
+| Birthday | December 23 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Never-Ending Q&A](/psychubes/never-ending-q-a/), [Luxurious Leisure](/psychubes/luxurious-leisure/) |
 | Mainland release | 2025-04-10 |

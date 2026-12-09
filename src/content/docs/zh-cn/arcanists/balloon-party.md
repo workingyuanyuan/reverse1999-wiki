@@ -33,6 +33,7 @@ sources:
 | 灵感 | 岩 |
 | 创伤类型 | 现实 |
 | 标签 | 治疗 |
+| 生日 | 4 月 14 日 |
 | 共鸣调频 | [U 形组](/zh-cn/systems/resonance/)：亢奋、餍足、沉静、节制、安恬泰然 |
 | 游戏内推荐的心相 | [勇敢者赠言](/zh-cn/psychubes/the-fighters-best-wishes/) |
 | 中国大陆版上线 | 2023-05-31 |

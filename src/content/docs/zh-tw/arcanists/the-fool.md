@@ -32,6 +32,7 @@ sources:
 | 靈感 | 星 |
 | 創傷類型 | 精神 |
 | 標籤 | 輸出 |
+| 生日 | 9 月 4 日 |
 | 共鳴調頻 | [U 形組](/zh-tw/systems/resonance/)：亢奮、饜足、沉靜、節制、安恬泰然 |
 | 遊戲內推薦的心相 | [美麗新世界](/zh-tw/psychubes/brave-new-world/)、[跳房子遊戲](/zh-tw/psychubes/hopscotch/)、[第二次生命](/zh-tw/psychubes/her-second-life/) |
 | 中國大陸版上線 | 2023-05-31 |

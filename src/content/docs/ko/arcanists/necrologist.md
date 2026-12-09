@@ -33,6 +33,7 @@ sources:
 | 영감 | 암석 |
 | 피해 유형 | 정신 |
 | 태그 | 공격, 해제 |
+| 생일 | 11월 2일 |
 | 공명 변조 | [T자형 그룹](/ko/systems/resonance/): 이해, 정성, 광분, 격려, 제한 없는 상상 |
 | 게임 내 추천 의지 | [두 번째 생명](/ko/psychubes/her-second-life/), [사라진 비문](/ko/psychubes/faded-epitaphs/) |
 | 중국 본토 출시 | 2023-05-31 |

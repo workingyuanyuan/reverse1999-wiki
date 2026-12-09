@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Mental |
 | Tags | Heal, Extra Action, Remove Debuffs |
+| Birthday | September 28 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Cracks in the Shell](/psychubes/cracks-in-the-shell/), [Melodies Old and New](/psychubes/melodies-old-and-new/) |
 | Mainland release | 2024-12-26 |

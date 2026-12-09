@@ -33,6 +33,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | Shield, Lingering Glow, Support, Remove Debuffs |
+| Birthday | April 10 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Singleness of Heart](/psychubes/singleness-of-heart/) |
 | Mainland release | 2025-12-11 |

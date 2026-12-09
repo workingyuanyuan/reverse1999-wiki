@@ -37,6 +37,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | DPS, Poison, Channel |
+| Birthday | November 1 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Offbeat Strides](/psychubes/offbeat-strides/), [Transcendent Love](/psychubes/transcendent-love/) |
 | Mainland release | 2024-10-31 |

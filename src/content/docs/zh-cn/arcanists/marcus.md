@@ -37,6 +37,7 @@ sources:
 | 灵感 | 木 |
 | 创伤类型 | 精神 |
 | 标签 | 输出、升阶、灵光 |
+| 生日 | 1 月 12 日 |
 | 共鸣调频 | [T 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、亢奋、鼓舞、纵情狂想 |
 | 游戏内推荐的心相 | [另一个故事](/zh-cn/psychubes/another-story/)、[夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/) |
 | 中国大陆版上线 | 2024-03-21 |

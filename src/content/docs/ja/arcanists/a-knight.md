@@ -35,6 +35,7 @@ sources:
 | 本源 | 霊 |
 | ダメージタイプ | リアル |
 | タグ | アタッカー |
+| 誕生日 | 2月29日 |
 | 共鳴の変調 | [Z字型グループ](/ja/systems/resonance/)：通暁、誠実、慈悲、泰然自若、均衡調和 |
 | ゲーム内のおすすめ心相 | [測定可能な心](/ja/psychubes/the-carat-of-a-heart/)、[バランスに注意](/ja/psychubes/balance-please/)、[夢づくりのリハーサル](/ja/psychubes/rehearsal-of-dreams/) |
 | 中国本土版の実装 | 2023-05-31 |

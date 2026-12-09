@@ -28,6 +28,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Reality |
 | Tags | DPS, Remove Buffs, Control |
+| Birthday | May 30 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Brave New World](/psychubes/brave-new-world/), [Hopscotch](/psychubes/hopscotch/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |

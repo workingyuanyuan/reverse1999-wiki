@@ -37,6 +37,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, Extra Action, Channel |
+| Birthday | February 10 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Stray Off the Path](/psychubes/stray-off-the-path/) |
 | Mainland release | 2024-01-11 |

@@ -35,6 +35,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | Heal, Ritual, Support |
+| Birthday | March 21 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Tides Held Within](/psychubes/tides-held-within/) |
 | Mainland release | 2026-09-03 |

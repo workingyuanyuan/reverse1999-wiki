@@ -36,6 +36,7 @@ sources:
 | 영감 | 천체 |
 | 피해 유형 | 정신 |
 | 태그 | 치료, 보조, 정화 |
+| 생일 | 11월 27일 |
 | 공명 변조 | [십자형 그룹](/ko/systems/resonance/): 이해, 정성, 불시의 의아함, 희망, 순식간의 광증 |
 | 게임 내 추천 의지 | [원더랜드 너머](/ko/psychubes/beyond-wonderland/), [이별 변주곡](/ko/psychubes/addio-coda/) |
 | 중국 본토 출시 | 2023-07-27 |

@@ -33,6 +33,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, Support |
+| Birthday | July 22 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Spinning Yarns](/psychubes/spinning-yarns/) |
 | Mainland release | 2023-07-27 |

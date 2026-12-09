@@ -33,6 +33,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | Support |
+| Birthday | January 19 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |

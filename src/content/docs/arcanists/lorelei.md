@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | Support, DPS |
+| Birthday | April 16 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Tiny Wish](/psychubes/tiny-wish/) |
 | Mainland release | 2024-05-30 |

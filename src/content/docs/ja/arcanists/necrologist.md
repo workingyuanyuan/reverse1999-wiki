@@ -33,6 +33,7 @@ sources:
 | 本源 | 岩 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、バフ解除 |
+| 誕生日 | 11月2日 |
 | 共鳴の変調 | [T字型グループ](/ja/systems/resonance/)：通暁、誠実、亢奮、鼓舞、一意専心 |
 | ゲーム内のおすすめ心相 | [二度目の人生](/ja/psychubes/her-second-life/)、[色褪せたエピタフ](/ja/psychubes/faded-epitaphs/) |
 | 中国本土版の実装 | 2023-05-31 |

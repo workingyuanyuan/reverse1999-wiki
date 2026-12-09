@@ -37,6 +37,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | DPS, Conduit, Support |
+| Birthday | April 11 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [The Silent Anthem](/psychubes/the-silent-anthem/) |
 | Mainland release | 2026-04-30 |

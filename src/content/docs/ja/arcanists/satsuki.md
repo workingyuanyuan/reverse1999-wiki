@@ -31,6 +31,7 @@ sources:
 | 本源 | 木 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、行動阻害 |
+| 誕生日 | 5月1日 |
 | 共鳴の変調 | [十字型グループ](/ja/systems/resonance/)：通暁、誠実、奇想天外、希望、無我夢中 |
 | ゲーム内のおすすめ心相 | [夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)、[娯楽至上](/ja/psychubes/luxurious-leisure/) |
 | 中国本土版の実装 | 2023-05-31 |

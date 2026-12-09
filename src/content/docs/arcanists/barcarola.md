@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Mental |
 | Tags | DPS, Inspiration, Support, Eureka |
+| Birthday | November 13 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Addio Coda](/psychubes/addio-coda/), [Belt It Out](/psychubes/belt-it-out/) |
 | Mainland release | 2024-12-12 |

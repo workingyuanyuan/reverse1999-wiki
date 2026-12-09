@@ -32,6 +32,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | Support, Control |
+| Birthday | April 28 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Brave New World](/psychubes/brave-new-world/), [Hopscotch](/psychubes/hopscotch/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |

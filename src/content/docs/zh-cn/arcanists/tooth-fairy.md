@@ -36,6 +36,7 @@ sources:
 | 灵感 | 星 |
 | 创伤类型 | 精神 |
 | 标签 | 治疗、辅助、净化 |
+| 生日 | 11 月 27 日 |
 | 共鸣调频 | [十字形组](/zh-cn/systems/resonance/)：洞彻、赤诚、恍然惊诧、希冀、瞬息迷狂 |
 | 游戏内推荐的心相 | [在仙境之外](/zh-cn/psychubes/beyond-wonderland/)、[离别变奏曲](/zh-cn/psychubes/addio-coda/) |
 | 中国大陆版上线 | 2023-07-27 |

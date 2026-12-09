@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral |
 | Damage | Reality |
 | Tags | Heal, Bloodtithe, Support |
+| Birthday | May 29 |
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Psychubes recommended in game | [The Wandering Improviser](/psychubes/the-wandering-improviser/) |
 | Mainland release | 2025-09-19 |

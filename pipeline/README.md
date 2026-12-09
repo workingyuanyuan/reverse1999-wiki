@@ -13,7 +13,7 @@ python3 -I pipeline/kit.py <slug> [lang ...]              # an arcanist's kit te
 python3 -I pipeline/scaffold.py write <lang> <slug> ...   # page skeleton: generated blocks plus WRITE marks
 python3 -I pipeline/scaffold.py profile <page.md> ...     # rewrite the profile table of finished pages (then to-zh-cn)
 python3 -I pipeline/write_indexes.py             # the Afflatus index pages and the home page's generated parts
-python3 -I pipeline/write_systems.py [lang ...]  # systems/releases, insight, statuses and resonance
+python3 -I pipeline/write_systems.py [lang ...]  # systems/releases, birthdays, insight, statuses and resonance
 python3 -I pipeline/kit_text.py write <slug> ... # the kit of arcanist pages in the game's text
 python3 -I pipeline/psychube.py text <slug> [lang ...] | write <lang> <slug|all> | check <page.md> ... | indexes | effects | art   # Psychube pages: text for writers, skeletons, check, index pages, effect sections, art lines
 python3 -I pipeline/edition_notes.py write       # the edition differences at the end of arcanist and Psychube pages (then to-zh-cn)

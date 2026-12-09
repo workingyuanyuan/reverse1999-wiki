@@ -32,6 +32,7 @@ sources:
 | 本源 | 星 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、バフ解除 |
+| 誕生日 | 4月23日 |
 | 共鳴の変調 | [T字型グループ](/ja/systems/resonance/)：通暁、誠実、亢奮、鼓舞、一意専心 |
 | ゲーム内のおすすめ心相 | [サティスファイド・イーター](/ja/psychubes/a-satisfied-eater/)、[万雷の拍手](/ja/psychubes/thunderous-applause/) |
 | 中国本土版の実装 | 2023-05-31 |

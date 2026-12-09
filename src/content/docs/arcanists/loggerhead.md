@@ -35,6 +35,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Mental |
 | Tags | Heal |
+| Birthday | June 1 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/) |
 | Mainland release | 2025-01-16 |

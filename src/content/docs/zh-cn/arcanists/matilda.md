@@ -33,6 +33,7 @@ sources:
 | 灵感 | 星 |
 | 创伤类型 | 精神 |
 | 标签 | 输出、辅助 |
+| 生日 | 6 月 22 日 |
 | 共鸣调频 | [十字形组](/zh-cn/systems/resonance/)：洞彻、赤诚、恍然惊诧、希冀、瞬息迷狂 |
 | 游戏内推荐的心相 | [离别变奏曲](/zh-cn/psychubes/addio-coda/)、[纵情一曲](/zh-cn/psychubes/belt-it-out/)、[“倒影”所指](/zh-cn/psychubes/in-their-figures/) |
 | 中国大陆版上线 | 2023-05-31 |

@@ -37,6 +37,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | Support, Extra Action, DPS, Channel, Eureka |
+| Birthday | July 14 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [On the Hand of Time](/psychubes/on-the-hand-of-time/), [Transcendent Love](/psychubes/transcendent-love/), [Aurora After Winter](/psychubes/aurora-after-winter/) |
 | Mainland release | 2024-11-21 |

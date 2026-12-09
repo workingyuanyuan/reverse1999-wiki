@@ -33,6 +33,7 @@ sources:
 | Afflatus | Plant |
 | Damage | Reality |
 | Tags | DPS, Ritual, Support, Follow-Up |
+| Birthday | July 21 |
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Psychubes recommended in game | [Growing Pains](/psychubes/growing-pains/) |
 | Mainland release | 2026-04-30 |

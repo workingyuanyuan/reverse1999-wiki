@@ -35,6 +35,7 @@ sources:
 | Afflatus | Star |
 | Damage | Reality |
 | Tags | DPS, 洞知, Channel |
+| Birthday | November 14 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Atop the Tempest (not yet official)](/psychubes/atop-the-tempest/) |
 | Mainland release | 2026-09-24 |

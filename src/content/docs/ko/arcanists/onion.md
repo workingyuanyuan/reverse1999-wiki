@@ -33,6 +33,7 @@ sources:
 | 영감 | 암석 |
 | 피해 유형 | 현실 |
 | 태그 | 공격 |
+| 생일 | 2월 5일 |
 | 공명 변조 | [십자형 그룹](/ko/systems/resonance/): 이해, 정성, 불시의 의아함, 희망, 순식간의 광증 |
 | 게임 내 추천 의지 | [기나긴 속삭임](/ko/psychubes/long-night-talk/), [고통의 여정](/ko/psychubes/take-the-hard-journey/), [용감한 전진](/ko/psychubes/lets-set-sail/) |
 | 중국 본토 출시 | 2023-05-31 |

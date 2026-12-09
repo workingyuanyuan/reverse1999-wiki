@@ -35,6 +35,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Reality |
 | Tags | DPS, Support, Extra Action, Follow-Up |
+| Birthday | September 19 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [Luck Be a Lady](/psychubes/luck-be-a-lady/) |
 | Mainland release | version 4.0 |

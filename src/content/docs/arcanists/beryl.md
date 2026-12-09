@@ -33,6 +33,7 @@ sources:
 | Afflatus | Intellect |
 | Damage | Mental |
 | Tags | DPS, Lingering Glow, Extra Action, Rank Up |
+| Birthday | December 21 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [The Thousandfold Fate](/psychubes/the-thousandfold-fate/) |
 | Mainland release | 2025-10-30 |

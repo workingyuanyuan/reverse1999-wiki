@@ -37,6 +37,7 @@ sources:
 | Afflatus | Beast |
 | Damage | Mental |
 | Tags | DPS, Dynamo, Support, Channel, Array |
+| Birthday | December 19 |
 | Resonance Patterns | [Z-shaped set](/systems/resonance/): Elucidation, Genuinity, Mercy, Equanimity, Equibalance |
 | Psychubes recommended in game | [Her Willful Leap](/psychubes/her-willful-leap/) |
 | Mainland release | 2025-11-20 |

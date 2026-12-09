@@ -35,6 +35,7 @@ sources:
 | Afflatus | Mineral and Star |
 | Damage | Reality |
 | Tags | DPS, Conduit |
+| Birthday | June 19 |
 | Resonance Patterns | [Cross-shaped set](/systems/resonance/): Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia |
 | Psychubes recommended in game | [The Art of Atoms](/psychubes/the-art-of-atoms/), [The Dance of Science](/psychubes/the-dance-of-science/) |
 | Mainland release | 2026-07-23 |

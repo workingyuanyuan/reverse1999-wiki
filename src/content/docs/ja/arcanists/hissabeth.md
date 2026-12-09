@@ -37,6 +37,7 @@ sources:
 | 本源 | 木 |
 | ダメージタイプ | メンタル |
 | タグ | アタッカー、アルティメット、行動阻害 |
+| 誕生日 | 12月23日 |
 | 共鳴の変調 | [十字型グループ](/ja/systems/resonance/)：通暁、誠実、奇想天外、希望、無我夢中 |
 | ゲーム内のおすすめ心相 | [終わらないQ&A](/ja/psychubes/never-ending-q-a/)、[娯楽至上](/ja/psychubes/luxurious-leisure/) |
 | 中国本土版の実装 | 2025-04-10 |
