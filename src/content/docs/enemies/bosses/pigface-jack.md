@@ -29,21 +29,21 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| MA-01 | Mintage Aesthetics | Lv.20 | 2,045 | 1 |
-| Issue 39 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 37,549 | 2 |
-| Issue 40 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 37,549 | 3 |
-| Issue 47 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 30,039 | 4 |
-| Issue 61 EX-7 · Battle 1 | Limbo | Insight III Level 45 | 317,566 | 5 |
-| Issue 63 EX-7 · Battle 2 | Limbo | Insight III Level 45 | 407,566 | 5 |
-| Issue 2 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 503,747 | 6 |
-| Issue 5 EX-4 · Battle 2 | Lucidscape | Insight III Level 45 | 666,724 | 7 |
-| Issue 9 EX-3 · Battle 2 | Lucidscape | Insight III Level 20 | 243,172 | 8 |
-| Issue 11 EX-4 · Battle 2 | Lucidscape | Insight III Level 45 | 860,074 | 9 |
-| Issue 17 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 906,724 | 10 |
-| Issue 20 EX-3 · Battle 2 | Lucidscape | Insight III Level 20 | 243,172 | 8 |
-| Issue 22 EX-4 · Battle 2 | Lucidscape | Insight III Level 45 | 1,006,724 | — |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| MA-01 | Mintage Aesthetics | Intellect | Lv.20 | 2,045 | 1 |
+| Issue 39 EX-4 · Battle 2 | Limbo | Plant | Insight III Level 1 | 37,549 | 2 |
+| Issue 40 EX-4 · Battle 2 | Limbo | Beast | Insight III Level 1 | 37,549 | 3 |
+| Issue 47 EX-4 · Battle 2 | Limbo | Mineral | Insight III Level 1 | 30,039 | 4 |
+| Issue 61 EX-7 · Battle 1 | Limbo | Plant | Insight III Level 45 | 317,566 | 5 |
+| Issue 63 EX-7 · Battle 2 | Limbo | Plant | Insight III Level 45 | 407,566 | 5 |
+| Issue 2 EX-4 · Battle 1 | Lucidscape | Mineral | Insight III Level 45 | 503,747 | 6 |
+| Issue 5 EX-4 · Battle 2 | Lucidscape | Intellect | Insight III Level 45 | 666,724 | 7 |
+| Issue 9 EX-3 · Battle 2 | Lucidscape | Spirit | Insight III Level 20 | 243,172 | 8 |
+| Issue 11 EX-4 · Battle 2 | Lucidscape | Star | Insight III Level 45 | 860,074 | 9 |
+| Issue 17 EX-4 · Battle 1 | Lucidscape | Plant | Insight III Level 45 | 906,724 | 10 |
+| Issue 20 EX-3 · Battle 2 | Lucidscape | Spirit | Insight III Level 20 | 243,172 | 8 |
+| Issue 22 EX-4 · Battle 2 | Lucidscape | Mineral | Insight III Level 45 | 1,006,724 | — |
 
 ## Description
 

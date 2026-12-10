@@ -26,18 +26,18 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| MA-04 | Mintage Aesthetics | Insight I Level 30 | 7,600 | 1 |
-| MA-05 | Mintage Aesthetics | Insight II Level 5 | 8,156 | 1 |
-| MA-06 | Mintage Aesthetics | Insight II Level 15 | 9,842 | 1 |
-| Issue 33 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 2 |
-| Issue 34 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 3 |
-| Issue 37 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 2 |
-| Issue 48 EX-7 · Battle 1 | Limbo | Insight III Level 45 | 323,446 | 4 |
-| Issue 51 EX-5 · Battle 2 | Limbo | Insight III Level 10 | 90,909 | 3 |
-| Issue 54 EX-6 · Battle 2 | Limbo | Insight III Level 20 | 202,644 | 5 |
-| Issue 62 EX-7 · Battle 1 | Limbo | Insight III Level 45 | 403,446 | 4 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| MA-04 | Mintage Aesthetics | Intellect | Insight I Level 30 | 7,600 | 1 |
+| MA-05 | Mintage Aesthetics | Intellect | Insight II Level 5 | 8,156 | 1 |
+| MA-06 | Mintage Aesthetics | Intellect | Insight II Level 15 | 9,842 | 1 |
+| Issue 33 EX-6 · Battle 1 | Limbo | Star | Insight III Level 20 | 121,586 | 2 |
+| Issue 34 EX-6 · Battle 1 | Limbo | Plant | Insight III Level 20 | 121,586 | 3 |
+| Issue 37 EX-6 · Battle 1 | Limbo | Star | Insight III Level 20 | 121,586 | 2 |
+| Issue 48 EX-7 · Battle 1 | Limbo | Mineral | Insight III Level 45 | 323,446 | 4 |
+| Issue 51 EX-5 · Battle 2 | Limbo | Plant | Insight III Level 10 | 90,909 | 3 |
+| Issue 54 EX-6 · Battle 2 | Limbo | Spirit | Insight III Level 20 | 202,644 | 5 |
+| Issue 62 EX-7 · Battle 1 | Limbo | Mineral | Insight III Level 45 | 403,446 | 4 |
 
 ## Description
 

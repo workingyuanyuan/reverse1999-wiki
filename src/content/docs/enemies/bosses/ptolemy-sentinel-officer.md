@@ -29,12 +29,12 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 8TH-18 | Story Mode | Insight III Level 1 | 29,357 | 1 |
-| 8TH-18 | Hard Mode | Insight III Level 30 | 34,043 | 1 |
-| Issue 1 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 499,872 | 2 |
-| Issue 11 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 888,538 | 1 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 8TH-18 | Story Mode | Plant | Insight III Level 1 | 29,357 | 1 |
+| 8TH-18 | Hard Mode | Plant | Insight III Level 30 | 34,043 | 1 |
+| Issue 1 EX-4 · Battle 1 | Lucidscape | Beast | Insight III Level 45 | 499,872 | 2 |
+| Issue 11 EX-4 · Battle 1 | Lucidscape | Plant | Insight III Level 45 | 888,538 | 1 |
 
 ## Description
 

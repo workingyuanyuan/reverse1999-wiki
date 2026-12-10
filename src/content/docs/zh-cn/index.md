@@ -80,8 +80,10 @@ sources:
 - [资源关卡首领](/zh-cn/enemies/bosses-resource/)
 - [鬃毛邮报首领](/zh-cn/enemies/bosses-manes/)
 - [回声屿首领](/zh-cn/enemies/bosses-isle/)
-- [深眠域首领](/zh-cn/enemies/limbo/)
-- [醒梦域首领](/zh-cn/enemies/lucidscape/)
+- [深眠域首领 I](/zh-cn/enemies/bosses-limbo/)
+- [深眠域首领 II](/zh-cn/enemies/bosses-limbo-2/)
+- [醒梦域首领 I](/zh-cn/enemies/bosses-lucidscape/)
+- [醒梦域首领 II](/zh-cn/enemies/bosses-lucidscape-2/)
 
 ## 剧情
 

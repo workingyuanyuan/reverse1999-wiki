@@ -29,16 +29,16 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 2ND-14 | Story Mode | Insight I Level 10 | 14,264 | 1 |
-| 2ND-14 | Hard Mode | Insight I Level 25 | 20,857 | 2 |
-| Issue 31 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 99,363 | 3 |
-| Issue 32 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 99,363 | 3 |
-| Issue 41 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 62,101 | 3 |
-| Issue 42 EX-4 · Battle 2 | Limbo | Insight III Level 1 | 62,101 | 4 |
-| Issue 44 EX-7 · Battle 1 | Limbo | Insight III Level 45 | 529,276 | 5 |
-| Issue 51 EX-6 · Battle 2 | Limbo | Insight III Level 20 | 308,330 | 6 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 2ND-14 | Story Mode | Spirit | Insight I Level 10 | 14,264 | 1 |
+| 2ND-14 | Hard Mode | Spirit | Insight I Level 25 | 20,857 | 2 |
+| Issue 31 EX-4 · Battle 2 | Limbo | Star | Insight III Level 1 | 99,363 | 3 |
+| Issue 32 EX-4 · Battle 2 | Limbo | Star | Insight III Level 1 | 99,363 | 3 |
+| Issue 41 EX-4 · Battle 2 | Limbo | Star | Insight III Level 1 | 62,101 | 3 |
+| Issue 42 EX-4 · Battle 2 | Limbo | Beast | Insight III Level 1 | 62,101 | 4 |
+| Issue 44 EX-7 · Battle 1 | Limbo | Star | Insight III Level 45 | 529,276 | 5 |
+| Issue 51 EX-6 · Battle 2 | Limbo | Plant | Insight III Level 20 | 308,330 | 6 |
 
 ## Description
 

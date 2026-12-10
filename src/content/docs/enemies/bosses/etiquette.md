@@ -29,13 +29,13 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 1ST-14 | Story Mode | Lv.13 | 1,956 | 1 |
-| Issue 9 EX-2 · Battle 2 | Lucidscape | Insight III Level 1 | 80,425 | 2 |
-| Issue 11 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 47,643 | 3 |
-| Issue 12 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,266 | 4 |
-| Issue 15 EX-2 · Battle 2 | Lucidscape | Insight III Level 1 | 80,425 | 5 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 1ST-14 | Story Mode | Star | Lv.13 | 1,956 | 1 |
+| Issue 9 EX-2 · Battle 2 | Lucidscape | Plant | Insight III Level 1 | 80,425 | 2 |
+| Issue 11 EX-1 · Battle 2 | Lucidscape | Star | Insight II Level 35 | 47,643 | 3 |
+| Issue 12 EX-1 · Battle 2 | Lucidscape | Mineral | Insight II Level 35 | 55,266 | 4 |
+| Issue 15 EX-2 · Battle 2 | Lucidscape | Beast | Insight III Level 1 | 80,425 | 5 |
 
 ## Description
 

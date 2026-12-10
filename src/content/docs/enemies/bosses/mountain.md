@@ -1,0 +1,74 @@
+---
+title: "\"Mountain\""
+description: "\"Mountain\" is an Intellect and Plant boss that deals Reality DMG, met in Lucidscape."
+appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+caveat: "Level and HP are those of each stage: the same boss has other values in another stage or mode."
+lastVerified: 2026-12-09
+aliases:
+  - "“不可撼動者”"
+  - "“不可撼动者”"
+  - "「動かざる者」"
+  - "‘흔들리지 않는 자’"
+sources:
+  - title: "re1999-data, mainland client 113.0.1422: episode.json, battle.json, monster_group.json, monster.json, monster_skill_template.json, monster_template.json, monster_instance.json, monster_sub.json, monster_level.json, monster_job.json, fight_monster_unique_index.json, skill.json, skill_effect.json, skill_eff_desc.json, const.json, language_coder.json, weekwalk_ver2.json, weekwalk_ver2_scene.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data, mainland client 113.0.1422: CharacterDataConfig.lua (the HP of an enemy)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/CharacterDataConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: WeekWalk_2HeartResultView.lua (Lucidscape)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/weekwalk_2/view/WeekWalk_2HeartResultView.lua
+  - title: "re1999-data-global, global client 111.0.1077: episode.json, battle.json, monster_group.json, monster.json, monster_skill_template.json, monster_template.json, monster_instance.json, monster_sub.json, monster_level.json, monster_job.json, fight_monster_unique_index.json, skill.json, skill_effect.json, skill_eff_desc.json, const.json, language_coder.json, weekwalk_ver2.json, weekwalk_ver2_scene.json and the text in each language"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+---
+| Field | Value |
+| --- | --- |
+| Afflatus | Intellect, Plant |
+| Damage | Reality |
+| Met in | [Lucidscape](/enemies/lucidscape/) |
+
+## Stages
+
+| Stage | Mode | Afflatus | Level | HP |
+| --- | --- | --- | --- | --- |
+| Issue 9 EX-3 · Battle 2 | Lucidscape | Intellect | Insight III Level 20 | 506,734 |
+| Issue 20 EX-3 · Battle 2 | Lucidscape | Plant | Insight III Level 20 | 506,734 |
+
+## Description
+
+> The clues point to a Sage of the Cult of Kosmos.
+>
+> A climactic figure found in every heroic saga: cold, powerful, proud and exactly the battle you've been waiting for. The Sage remains confident in his strength despite you having cut away his wings. Go on, defeat him now. Your journey won't end here.
+
+## Skills
+
+### Passive
+
+**Intense Vendetta: Butcher**: When taking fatal damage for the first time, purifies \[Stats Down\], \[Neg Status\], and \[Control\] from self, and gains \[Immunity\] this round, recovering 100% of Max HP, then at the start of each subsequent round, gains 2 stacks of \[Bloody Hunt\].
+
+**Blood Frenzy**: When in the \[Bloody Hunt\] state, damage dealt increases by 30%.
+
+### Incantation
+
+**Trepanation · Rank 1**: 1-target attack. Deals 100% Reality DMG. Inflicts the \[Bleed\] status for 1 round on the target hit.
+
+**Trepanation · Rank 2**: 1-target attack. Deals 100% Reality DMG. Inflicts the \[Bleed\] status for 2 rounds on the target hit.
+
+**Carnal Hanging · Rank 1**: 1-target attack. Deals 175% Reality DMG. Targets afflicted with \[Neg Status\] take an additional 30% damage.
+
+**Carnal Hanging · Rank 2**: 1-target attack. Deals 225% Reality DMG. Targets afflicted with \[Neg Status\] take an additional 30% damage.
+
+### Ultimate
+
+**Manic Syndrome**: 1-target attack. Deals 450% Reality DMG and gains 2 stacks of \[Bloody Hunt\].
+
+## Statuses
+
+- **Control**: Statuses that limit characters' actions: Daze, Petrify, Nightmare, Freeze, Disarm, Silence, Seal.
+- **Immunity**: Immune to \[Stats Down\], \[Neg Status\], and \[Control\] statuses.
+- **Bloody Hunt**: When attacked, casts 1 Brain Surgery incantation on the source of the damage. (Decreases by 1 stack after taking effect.)
+- **Bleed**: After action, takes (the caster's ATK ×100%) Genesis DMG.
+
+## Names
+
+| English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
+| --- | --- | --- | --- | --- |
+| "Mountain" | “不可撼动者” | “不可撼動者” | 「動かざる者」 | ‘흔들리지 않는 자’ |

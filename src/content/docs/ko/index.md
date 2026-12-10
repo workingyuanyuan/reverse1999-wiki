@@ -80,8 +80,10 @@ sources:
 - [자원 스테이지 보스](/ko/enemies/bosses-resource/)
 - [갈기의 게시판 보스](/ko/enemies/bosses-manes/)
 - [메아리의 섬 보스](/ko/enemies/bosses-isle/)
-- [무의식 영역 보스](/ko/enemies/limbo/)
-- [각성 영역 보스](/ko/enemies/lucidscape/)
+- [무의식 영역 보스 I](/ko/enemies/bosses-limbo/)
+- [무의식 영역 보스 II](/ko/enemies/bosses-limbo-2/)
+- [각성 영역 보스 I](/ko/enemies/bosses-lucidscape/)
+- [각성 영역 보스 II](/ko/enemies/bosses-lucidscape-2/)
 
 ## 스토리
 

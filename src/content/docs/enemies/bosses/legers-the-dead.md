@@ -35,15 +35,15 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| Primitive Urge 9 | Isle of Echoes | Insight III Level 35 | 197,910 | 1 |
-| Primitive Urge 10 | Isle of Echoes | Insight III Level 40 | 302,292 | 1 |
-| Issue 51 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 110,770 | 2 |
-| Issue 53 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 126,594 | 3 |
-| Issue 56 EX-6 · Battle 2 | Limbo | Insight III Level 20 | 187,679 | 4 |
-| Issue 1 EX-4 · Battle 2 | Lucidscape | Insight III Level 45 | 514,574 | 5 |
-| Issue 11 EX-4 · Battle 2 | Lucidscape | Insight III Level 45 | 606,445 | 4 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| Primitive Urge 9 | Isle of Echoes | Mineral | Insight III Level 35 | 197,910 | 1 |
+| Primitive Urge 10 | Isle of Echoes | Mineral | Insight III Level 40 | 302,292 | 1 |
+| Issue 51 EX-6 · Battle 1 | Limbo | Spirit | Insight III Level 20 | 110,770 | 2 |
+| Issue 53 EX-6 · Battle 1 | Limbo | Plant | Insight III Level 20 | 126,594 | 3 |
+| Issue 56 EX-6 · Battle 2 | Limbo | Star | Insight III Level 20 | 187,679 | 4 |
+| Issue 1 EX-4 · Battle 2 | Lucidscape | Mineral | Insight III Level 45 | 514,574 | 5 |
+| Issue 11 EX-4 · Battle 2 | Lucidscape | Star | Insight III Level 45 | 606,445 | 4 |
 
 ## Description
 

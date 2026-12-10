@@ -30,14 +30,14 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 1ST-16 | Story Mode | Lv.18 | 8,010 | 1 |
-| 1ST-16 | Hard Mode | Lv.30 | 10,998 | 2 |
-| Issue 25 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 201,085 | 3 |
-| Issue 26 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 201,085 | 3 |
-| Issue 1 EX-3 · Battle 2 | Lucidscape | Insight III Level 20 | 87,136 | 4 |
-| Issue 11 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 367,553 | 5 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 1ST-16 | Story Mode | Plant | Lv.18 | 8,010 | 1 |
+| 1ST-16 | Hard Mode | Plant | Lv.30 | 10,998 | 2 |
+| Issue 25 EX-6 · Battle 1 | Limbo | Beast | Insight III Level 20 | 201,085 | 3 |
+| Issue 26 EX-6 · Battle 1 | Limbo | Beast | Insight III Level 20 | 201,085 | 3 |
+| Issue 1 EX-3 · Battle 2 | Lucidscape | Mineral | Insight III Level 20 | 87,136 | 4 |
+| Issue 11 EX-4 · Battle 1 | Lucidscape | Plant | Insight III Level 45 | 367,553 | 5 |
 
 ## Description
 

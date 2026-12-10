@@ -29,21 +29,21 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 2ND-05 | Story Mode | Lv.22 | 4,260 | 1 |
-| 2ND-05 | Hard Mode | Insight I Level 5 | 6,678 | 1 |
-| Issue 1 EX-2 · Battle 2 | Lucidscape | Insight III Level 1 | 79,284 | 2 |
-| Issue 3 EX-2 · Battle 2 | Lucidscape | Insight III Level 1 | 79,284 | 3 |
-| Issue 4 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 58,752 | 4 |
-| Issue 5 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 58,752 | 1 |
-| Issue 8 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 3 |
-| Issue 9 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,227 | 1 |
-| Issue 11 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 58,752 | 1 |
-| Issue 16 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 58,752 | 2 |
-| Issue 17 EX-2 · Battle 1 | Lucidscape | Insight III Level 1 | 78,752 | 1 |
-| Issue 18 EX-2 · Battle 2 | Lucidscape | Insight III Level 1 | 78,752 | 5 |
-| Issue 19 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 58,752 | 5 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 2ND-05 | Story Mode | Plant | Lv.22 | 4,260 | 1 |
+| 2ND-05 | Hard Mode | Plant | Insight I Level 5 | 6,678 | 1 |
+| Issue 1 EX-2 · Battle 2 | Lucidscape | Mineral | Insight III Level 1 | 79,284 | 2 |
+| Issue 3 EX-2 · Battle 2 | Lucidscape | Spirit | Insight III Level 1 | 79,284 | 3 |
+| Issue 4 EX-1 · Battle 1 | Lucidscape | Intellect | Insight II Level 35 | 58,752 | 4 |
+| Issue 5 EX-1 · Battle 1 | Lucidscape | Plant | Insight II Level 35 | 58,752 | 1 |
+| Issue 8 EX-1 · Battle 2 | Lucidscape | Spirit | Insight II Level 35 | 55,610 | 3 |
+| Issue 9 EX-1 · Battle 2 | Lucidscape | Plant | Insight II Level 35 | 55,227 | 1 |
+| Issue 11 EX-1 · Battle 1 | Lucidscape | Plant | Insight II Level 35 | 58,752 | 1 |
+| Issue 16 EX-1 · Battle 1 | Lucidscape | Mineral | Insight II Level 35 | 58,752 | 2 |
+| Issue 17 EX-2 · Battle 1 | Lucidscape | Plant | Insight III Level 1 | 78,752 | 1 |
+| Issue 18 EX-2 · Battle 2 | Lucidscape | Beast | Insight III Level 1 | 78,752 | 5 |
+| Issue 19 EX-1 · Battle 1 | Lucidscape | Beast | Insight II Level 35 | 58,752 | 5 |
 
 ## Description
 

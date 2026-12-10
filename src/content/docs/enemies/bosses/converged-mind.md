@@ -67,24 +67,24 @@ sources:
 
 ## Stages
 
-| Stage | Boss | Mode | Level | HP |
-| --- | --- | --- | --- | --- |
-| 5TH-20 | Converged Mind α | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind α | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind β | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind β | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind γ | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind γ | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind δ | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind δ | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind ε | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind ε | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind ζ | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind ζ | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind η | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind η | Hard Mode | Insight III Level 20 | 80,434 |
-| 5TH-20 | Converged Mind θ | Story Mode | Insight II Level 35 | 66,219 |
-| 5TH-20 | Converged Mind θ | Hard Mode | Insight III Level 20 | 80,434 |
+| Stage | Boss | Mode | Damage | Level | HP |
+| --- | --- | --- | --- | --- | --- |
+| 5TH-20 | Converged Mind α | Story Mode | Reality | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind α | Hard Mode | Reality | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind β | Story Mode | Reality | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind β | Hard Mode | Reality | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind γ | Story Mode | Reality | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind γ | Hard Mode | Reality | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind δ | Story Mode | Reality | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind δ | Hard Mode | Reality | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind ε | Story Mode | Mental | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind ε | Hard Mode | Mental | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind ζ | Story Mode | Mental | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind ζ | Hard Mode | Mental | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind η | Story Mode | Mental | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind η | Hard Mode | Mental | Insight III Level 20 | 80,434 |
+| 5TH-20 | Converged Mind θ | Story Mode | Mental | Insight II Level 35 | 66,219 |
+| 5TH-20 | Converged Mind θ | Hard Mode | Mental | Insight III Level 20 | 80,434 |
 
 ## Description
 

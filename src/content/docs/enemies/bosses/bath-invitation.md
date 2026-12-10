@@ -31,10 +31,10 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| Harbinger of the New Era SP-1 | Isle of Echoes | Insight III Level 45 | 902,315 | 1 |
-| Issue 53 EX-7 · Battle 2 | Limbo | Insight III Level 45 | 389,857 | 2 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| Harbinger of the New Era SP-1 | Isle of Echoes | Spirit | Insight III Level 45 | 902,315 | 1 |
+| Issue 53 EX-7 · Battle 2 | Limbo | Star | Insight III Level 45 | 389,857 | 2 |
 
 ## Description
 

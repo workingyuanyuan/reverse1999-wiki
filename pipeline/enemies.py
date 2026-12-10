@@ -7,9 +7,9 @@ Writes src/content/docs/{,zh-tw/,ja/,ko/}enemies/: one index of bosses per kind 
 (bosses-story, bosses-resource), one page per boss (bosses/<slug>), one page per main-story chapter
 (<code>, the enemies of each stage) and one for the resource stages (resource-stages); for the
 endgame modes (enemy_modes.py) a boss index and a line-up page for Mane's Bulletin (bosses-manes,
-manes-bulletin) and Isle of Echoes (bosses-isle, isle-of-echoes), and one page each for Limbo and
-Lucidscape. A boss met in a mode joins its story page; a new page is written only for a boss of
-PAGE_MODES (bosses met only in Limbo or Lucidscape are named there without a page). zh-cn:
+manes-bulletin) and Isle of Echoes (bosses-isle, isle-of-echoes), one page of issues each for Limbo and
+Lucidscape, and four indexes of the bosses met only there (WW_INDEX). A boss met in a mode joins its story page; every other boss the global client names
+gets a page of its own, those met only in Limbo or Lucidscape included. zh-cn:
 scripts/to-zh-cn.py calls write_zh_cn(), which writes the same pages with the mainland client's
 names and text and the Traditional labels converted. Overwrites the pages; they are not edited by hand.
 
@@ -64,7 +64,6 @@ STORY = list(range(101, 114))  # 1ST to 13TH; 5SP (310) has no battle
 HARD = list(range(201, 214))
 MAINLAND = [114, 214]  # 14TH: in the mainland client only
 RESOURCE = [401, 501, 601, 701, 702, 703, 704, 1001]
-PAGE_MODES = {'manes', 'isle'}  # endgame modes whose bosses get a page (bosses())
 AFFLATUS = {1: 'Mineral', 2: 'Star', 3: 'Plant', 4: 'Beast', 5: 'Spirit', 6: 'Intellect'}
 DAMAGE = {1: 'Reality', 2: 'Mental'}
 RANK_LEVELS = 49  # const.json: the level caps of each Insight (ConstEnum.RankMaxLevel)
@@ -344,10 +343,9 @@ def bosses():
 			for w, ks in waves.items():
 				if ks != set(p['keys']):
 					raise SystemExit(f'{slug}: battle {w[0]} wave {w[1]} has the parts {sorted(ks)}, not all of {p["keys"]}')
-	# A boss gets a page where the global client names it and it is met outside Limbo and Lucidscape:
-	# the bosses met there alone are listed on those modes' pages (the size of the build, SOURCES.md).
+	# A boss gets a page where the global client names it.
 	for p in pages.values():
-		p['page'] = p['global'] and any(not is_mode(a) or a['chapter'] in PAGE_MODES for a in p['apps'])
+		p['page'] = p['global']
 	return pages
 
 
@@ -553,7 +551,10 @@ L = {
 		desc_ww='{m} issues {a} to {b} have {n} layers of two battles each, with {k} bosses.',
 		cav_manes='A target that returns in a later activity keeps the same enemies, levels and HP.',
 		cav_isle='A {mm} is an ally the player levels up on {m}, not an enemy of its battles.',
-		cav_ww='Issues {x} are in the mainland China client only.'),
+		cav_ww='Issues {x} are in the mainland China client only.',
+		missues='{m} issues', mbosses_n='{m} bosses {r}', firstmet='First met',
+		desc_bww='{n} bosses met only in {only}, first met in {m} issues {a} to {b}.', both_ww='{l} and {u}',
+		cav_bww='A boss can have another Afflatus in each issue.'),
 	'zh-tw': dict(dir='zh-tw/', sep='、', and_='與', colon='：', dot='・', paren='（{x}）', num='{:,}', bars='{hp} × {n} 條',
 		group='敵人', head=('項目', '內容'), rows=('靈感', '創傷類型', '出現章節'), skillset='技能組 {n}', skills='技能',
 		stages='關卡', stcols=('關卡', '模式', '等級', '生命', '技能組'), descr='簡介', statuses='狀態', names='名稱',
@@ -600,7 +601,10 @@ L = {
 		desc_ww='{m}第 {a} 至 {b} 期共 {n} 層，每層兩場戰鬥，首領 {k} 名。',
 		cav_manes='目標在之後的活動再次出現時，敵人、等級與生命不變。',
 		cav_isle='{mm}是玩家在{m}培養的我方助戰，不是其戰鬥中的敵人。',
-		cav_ww='第 {x} 期只在中國大陸版用戶端中。'),
+		cav_ww='第 {x} 期只在中國大陸版用戶端中。',
+		missues='{m}各期', mbosses_n='{m}首領 {r}', firstmet='首次出現',
+		desc_bww='只在{only}出現的首領 {n} 名，首次出現於{m}第 {a} 至 {b} 期。', both_ww='{l}與{u}',
+		cav_bww='同一名首領在各期的靈感可能不同。'),
 	'ja': dict(dir='ja/', sep='、', and_='と', colon='：', dot='・', paren='（{x}）', num='{:,}', bars='{hp} × {n}本',
 		group='敵', head=('項目', '内容'), rows=('本源', 'ダメージタイプ', '登場する章'), skillset='スキルセット {n}', skills='スキル',
 		stages='ステージ', stcols=('ステージ', 'モード', 'レベル', 'HP', 'スキルセット'), descr='紹介', statuses='状態', names='名前',
@@ -647,7 +651,10 @@ L = {
 		desc_ww='{m}の第{a}〜{b}期は計{n}層で、各層2戦、ボスは{k}体。',
 		cav_manes='後の活動で再登場するターゲットは、敵・レベル・HPが変わらない。',
 		cav_isle='{mm}はプレイヤーが{m}で育成する味方で、その戦闘の敵ではない。',
-		cav_ww='第{x}期は中国本土版クライアントにのみある。'),
+		cav_ww='第{x}期は中国本土版クライアントにのみある。',
+		missues='{m}の各期', mbosses_n='{m}のボス {r}', firstmet='初登場',
+		desc_bww='{only}にのみ登場するボス{n}体で、{m}の第{a}〜{b}期に初登場する。', both_ww='{l}と{u}',
+		cav_bww='同じボスでも期ごとに本源が異なることがある。'),
 	'ko': dict(dir='ko/', sep=', ', and_=' 및 ', colon=': ', dot=' · ', paren=' ({x})', num='{:,}', bars='{hp} × {n}줄',
 		group='적', head=('항목', '내용'), rows=('영감', '피해 유형', '등장 챕터'), skillset='스킬 세트 {n}', skills='스킬',
 		stages='스테이지', stcols=('스테이지', '모드', '레벨', 'HP', '스킬 세트'), descr='소개', statuses='상태', names='이름',
@@ -694,7 +701,10 @@ L = {
 		desc_ww='{m} {a}~{b}회차는 모두 {n}층이며, 층마다 전투 2번, 보스는 {k}명이다.',
 		cav_manes='나중 활동에 다시 나오는 대상은 적, 레벨, HP가 같다.',
 		cav_isle='{mm}은 플레이어가 {m}에서 육성하는 아군이며, 그 전투의 적이 아니다.',
-		cav_ww='{x}회차는 중국 본토 클라이언트에만 있다.'),
+		cav_ww='{x}회차는 중국 본토 클라이언트에만 있다.',
+		missues='{m} 회차', mbosses_n='{m} 보스 {r}', firstmet='첫 등장',
+		desc_bww='{only}에만 등장하는 보스 {n}명으로, {m} {a}~{b}회차에 처음 등장한다.', both_ww='{l}·{u}',
+		cav_bww='같은 보스라도 회차마다 영감이 다를 수 있다.'),
 }
 LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 FILES = 'episode.json, battle.json, monster_group.json, monster.json, monster_skill_template.json, monster_template.json, monster_instance.json, monster_sub.json, monster_level.json, monster_job.json, fight_monster_unique_index.json, skill.json, skill_effect.json, skill_eff_desc.json, const.json, language_coder.json'
@@ -966,6 +976,15 @@ def boss_titles():
 		names = {lang: boss_names(p, lang) for lang in langs}
 		clash = any(names[lang] in taken[lang] for lang in langs)
 		out[slug] = {lang: (names[lang] + L['zh-tw' if lang == 'zh-cn' else lang]['paren'].format(x=word('boss', lang)) if clash else names[lang]) for lang in langs}
+	# Two bosses the game names alike in one language (ja: Etiquette and One of Etiquette are both
+	# エチケット): the later page takes its English name in brackets there.
+	for lang in langs:
+		seen = set()
+		for slug in out:
+			t = out[slug][lang]
+			if t in seen:
+				out[slug][lang] = t + L['zh-tw' if lang == 'zh-cn' else lang]['paren'].format(x=out[slug]['en'])
+			seen.add(t)
 	for lang in langs:
 		ts = [v[lang] for v in out.values()]
 		dup = {x for x in ts if ts.count(x) > 1}
@@ -1050,10 +1069,11 @@ def fm(lang, title, desc, caveat, aliases, srcs):
 	return '\n'.join(out + ['---', ''])
 
 
-def name_row(mids, lang):
-	"""English, Simplified (mainland), Traditional, Japanese and Korean names of a monster."""
+def name_row(mids, lang, key=None):
+	"""English, Simplified (mainland), Traditional, Japanese and Korean names of a monster. key: the
+	global name key, for a monster that only the mainland client has (name_key)."""
 	m = mids[0]
-	key = client('gl').name(m)
+	key = key or client('gl').name(m)
 	return [text(key, 'en'), g.clean(client('cn').name(m)), text(key, 'zh-tw'), text(key, 'ja'), text(key, 'ko')]
 
 
@@ -1126,12 +1146,22 @@ def boss_page(slug, lang):
 	cols = list(t['stcols']) if len(sections) > 1 else list(t['stcols'][:4])
 	if p['stem']:
 		cols = [t['stcols'][0], word('boss', lang)] + list(t['stcols'][1:4])
+	# A boss whose Afflatus or damage differs by stage (Limbo and Lucidscape set each issue's) gives
+	# them per stage, after the mode, so the fields row is not read as one boss holding them all.
+	by_aff, by_dmg = len(careers) > 1, len(dmgs) > 1
+	at = cols.index(t['stcols'][1]) + 1
+	cols[at:at] = ([t['rows'][0]] if by_aff else []) + ([t['rows'][1]] if by_dmg else [])
 	body += [f'## {t["stages"]}', '', '| ' + ' | '.join(cols) + ' |', '|' + ' --- |' * len(cols)]
 	for a in apps:
 		cells = [stage_label(a, lang)]
 		if p['stem']:
 			cells.append(mname(a['monster'], lang))
-		cells += [mode_label(a, lang), level_text(c.monster[a['monster']]['level'], lang), hp_text(a['monster'], lang)]
+		cells.append(mode_label(a, lang))
+		if by_aff:
+			cells.append(afflatus(c.field(a['monster'], 'career'), lang))
+		if by_dmg:
+			cells.append(damage(c.field(a['monster'], 'dmgType'), lang))
+		cells += [level_text(c.monster[a['monster']]['level'], lang), hp_text(a['monster'], lang)]
 		if len(sections) > 1 and not p['stem']:
 			cells.append(str(set_of.get(id(a), '—')))
 		body.append('| ' + ' | '.join(cells) + ' |')
@@ -1173,7 +1203,7 @@ def boss_page(slug, lang):
 	keys = p['keys'] if p['stem'] else p['keys'][:1]
 	for k in keys:
 		mid = next(a['monster'] for a in sorted(apps, key=lambda a: a['monster'] not in client('gl').monster) if name_key(a['monster']) == k)
-		body.append('| ' + ' | '.join(name_row([mid], lang)) + ' |')
+		body.append('| ' + ' | '.join(name_row([mid], lang, k)) + ' |')
 	# Where the global client gives a stage's monster another Afflatus (enemies.client_notes).
 	notes = [t['diffaff'].format(name=mname(a['monster'], lang), stage=stage_label(a, lang), a=afflatus(client_notes()[0]['career'][a['monster']], lang))
 		for a in apps if a['monster'] in client_notes()[0]['career']]
@@ -1367,14 +1397,21 @@ def manifest(lang):
 # ---------------------------------------------------------------- endgame mode pages
 
 MODE_INDEX = {'bosses-manes': 'manes', 'bosses-isle': 'isle'}
+# The bosses met only in Limbo and Lucidscape, which no other index lists: two pages per mode, split at
+# the issue that halves them, as one list of about 50 passes the first 5,000 characters. A boss met in
+# both is listed under Limbo.
+WW_INDEX = {'bosses-limbo': ('limbo', 1), 'bosses-limbo-2': ('limbo', 2), 'bosses-lucidscape': ('lucid', 1), 'bosses-lucidscape-2': ('lucid', 2)}
 MANIFEST = 'language_10061151'  # Myth Manifest
 
 
 def mode_titles(page):
 	"""{lang: title} of an endgame page: the boss indexes, the line-ups of Mane's Bulletin and Isle of
-	Echoes, the boss lists of Limbo and Lucidscape."""
+	Echoes, the issues of Limbo and Lucidscape and the indexes of the bosses met only there."""
+	if page in WW_INDEX:
+		mode, part = WW_INDEX[page]
+		return {lang: lab_static(lang)['mbosses_n'].format(m=em.mode_name(mode, lang), r='I' * part) for lang in LANGS + ['zh-cn']}
 	mode = MODE_INDEX.get(page) or next(m for m, slug in em.PAGE.items() if slug == page)
-	kind = 'menemies' if page in ('manes-bulletin', 'isle-of-echoes') else 'mbosses'
+	kind = 'menemies' if page in ('manes-bulletin', 'isle-of-echoes') else 'missues' if mode in ('limbo', 'lucid') else 'mbosses'
 	return {lang: lab_static(lang)[kind].format(m=em.mode_name(mode, lang)) for lang in LANGS + ['zh-cn']}
 
 
@@ -1382,7 +1419,7 @@ def lab_static(lang):
 	"""lab() without the converter: zh-cn takes the Traditional template converted by a fixed map."""
 	if lang != 'zh-cn':
 		return L[lang]
-	return {'menemies': '{m}敌人', 'mbosses': '{m}首领'}
+	return {'menemies': '{m}敌人', 'mbosses': '{m}首领', 'missues': '{m}各期', 'mbosses_n': '{m}首领 {r}'}
 
 
 def mode_head(lang, page, desc, caveat, modes, toc=2):
@@ -1492,6 +1529,52 @@ def weekwalk_page(mode, lang):
 	return mode_head(lang, em.PAGE[mode], desc, caveat, [mode], toc=0) + '\n'.join(body).rstrip('\n') + '\n'
 
 
+@functools.cache
+def ww_parts():
+	"""{index key: [(slug, first issue)]}: the bosses met only in Limbo and Lucidscape, by the mode they are
+	listed under (Limbo where met in both) and the issue they are first met in there."""
+	by_mode = {'limbo': [], 'lucid': []}
+	for slug, p in bosses().items():
+		if not p['page'] or not all(a['chapter'] in ('limbo', 'lucid') for a in p['apps']):
+			continue
+		mode = 'limbo' if any(a['chapter'] == 'limbo' for a in p['apps']) else 'lucid'
+		first = min(a['stage']['issue']['issue'] for a in p['apps'] if a['chapter'] == mode)
+		by_mode[mode].append((slug, first))
+	out = {}
+	for mode, rows in by_mode.items():
+		rows.sort(key=lambda r: r[1])
+		issues = sorted({r[1] for r in rows})
+		# The last issue of the first part: the one that leaves the two parts nearest in size.
+		cut = min(issues[:-1], key=lambda x: abs(2 * sum(r[1] <= x for r in rows) - len(rows)))
+		keys = [k for k, (m, _) in WW_INDEX.items() if m == mode]
+		out[keys[0]] = [r for r in rows if r[1] <= cut]
+		out[keys[1]] = [r for r in rows if r[1] > cut]
+	return out
+
+
+def ww_index_page(key, lang):
+	"""An index of bosses met only in Limbo and Lucidscape (WW_INDEX)."""
+	t = lab(lang)
+	c = client('cn')
+	mode, _ = WW_INDEX[key]
+	rows = ww_parts()[key]
+	titles = mode_titles(key)
+	body = ['| ' + ' | '.join(list(t['icols'][:3]) + [t['firstmet']]) + ' |', '| --- | --- | --- | --- |']
+	for slug, first in rows:
+		apps = bosses()[slug]['apps']
+		careers = list(dict.fromkeys(c.field(a['monster'], 'career') for a in apps))
+		dmgs = list(dict.fromkeys(c.field(a['monster'], 'dmgType') for a in apps))
+		body.append('| ' + ' | '.join([boss_link(slug, lang), t['sep'].join(afflatus(x, lang) for x in careers),
+			t['sep'].join(damage(d, lang) for d in dmgs), t['issue'].format(n=first)]) + ' |')
+	body += ['', f'## {t["stages"]}', '', f'- {where_short(mode, lang)}']
+	# Limbo's pages hold the bosses met in both modes too; Lucidscape's only those met there alone.
+	only = t['both_ww'].format(l=em.mode_name('limbo', lang), u=em.mode_name('lucid', lang)) if mode == 'limbo' else em.mode_name(mode, lang)
+	desc = t['desc_bww'].format(n=len(rows), only=only, m=em.mode_name(mode, lang), a=rows[0][1], b=rows[-1][1])
+	aliases = [titles[x] for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')] + [em.mode_name(mode, x) for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')]
+	srcs = sources(lang, story=False, modes=['limbo', 'lucid'])
+	return fm(lang, titles[lang], desc, t['cav_bww'], aliases, srcs) + '\n'.join(body) + '\n'
+
+
 # ---------------------------------------------------------------- writing
 
 def pages(lang):
@@ -1508,6 +1591,8 @@ def pages(lang):
 	out['enemies/isle-of-echoes.md'] = isle_page(lang)
 	out['enemies/limbo.md'] = weekwalk_page('limbo', lang)
 	out['enemies/lucidscape.md'] = weekwalk_page('lucid', lang)
+	for key in WW_INDEX:
+		out[f'enemies/{key}.md'] = ww_index_page(key, lang)
 	for slug, p in bosses().items():
 		if p['page']:
 			out[f'enemies/bosses/{slug}.md'] = boss_page(slug, lang)
@@ -1597,7 +1682,7 @@ def main(argv):
 			print(x)
 		print(f'HP: {len(FANDOM_HP)} monsters agree with Fandom; clients: {len(d)} difference(s); '
 			f'{sum(p["page"] for p in bosses().values())} boss pages, {sum(not p["global"] for p in bosses().values())} boss(es) in the mainland client only, '
-			f'{sum(p["global"] and not p["page"] for p in bosses().values())} met in Limbo or Lucidscape alone')
+			f'{sum(p["page"] and all(a["chapter"] in ("limbo", "lucid") for a in p["apps"]) for p in bosses().values())} of them met in Limbo or Lucidscape alone')
 		return 1 if d else 0
 	if argv[:1] == ['write']:
 		check_hp()

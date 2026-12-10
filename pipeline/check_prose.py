@@ -30,7 +30,7 @@ PATTERNS = {
                r'遊戲資料(列|顯示|中|寫)', r'according to', r'根據', r'記載'],
     'HEDGE': [r'截至', r'目前(?!生命)', r'尚未(公布|公告|確認|證實|说明|說明)', r'未公布', r'沒有公告', r'未說明', r'未提及', r'不明', r'未知(?!種根骨|种根骨|彼端|の彼方)',  # 未知種根骨 is an item (Esoteric Bones), 未知彼端 an enemy (The Unknown Beyond); 目前生命, 現在HP, 현재 HP are game stats (current HP)
              
-              r'\bas of\b', r'up to 20\d\d', r'not (yet )?(announced|stated|confirmed|known)', r'\bunknown\b(?! Beyond)',
+              r'\bas of\b', r'up to 20\d\d', r'not (yet )?(announced|stated|confirmed|known)', r'\bunknown\b(?![ -][Bb]eyond)',
               r'no (official )?notice', r'unverified', r'(?<!版)本頁', r'this page'],
     'TIMED': [r'補償', r'預先下載', r'預下載', r'簽到', r'限時', r'登入活動', r'compensation', r'pre-?download',
               r'limited-time', r'sign-in', r'log-in event', r'過期', r'expire'],

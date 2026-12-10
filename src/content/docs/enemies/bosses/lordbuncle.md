@@ -33,24 +33,24 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 4TH-20 | Story Mode | Insight II Level 10 | 7,937 | 1 |
-| 4TH-20 | Hard Mode | Insight II Level 40 | 11,800 | 1 |
-| LP-01 | The Poussiere | Lv.12 | 1,776 | 1 |
-| LP-02 | The Poussiere | Lv.25 | 2,986 | 1 |
-| Issue 33 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 2 |
-| Issue 34 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 3 |
-| Issue 37 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 121,586 | 2 |
-| Issue 51 EX-5 · Battle 2 | Limbo | Insight III Level 10 | 90,909 | 3 |
-| Issue 1 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 4 |
-| Issue 3 EX-1 · Battle 1 | Lucidscape | Insight II Level 35 | 65,620 | 4 |
-| Issue 5 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 5 |
-| Issue 10 EX-2 · Battle 1 | Lucidscape | Insight III Level 1 | 80,106 | 6 |
-| Issue 14 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 1 |
-| Issue 16 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 7 |
-| Issue 18 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 65,620 | 7 |
-| Issue 21 EX-1 · Battle 2 | Lucidscape | Insight II Level 35 | 55,610 | 4 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 4TH-20 | Story Mode | Spirit | Insight II Level 10 | 7,937 | 1 |
+| 4TH-20 | Hard Mode | Spirit | Insight II Level 40 | 11,800 | 1 |
+| LP-01 | The Poussiere | Spirit | Lv.12 | 1,776 | 1 |
+| LP-02 | The Poussiere | Spirit | Lv.25 | 2,986 | 1 |
+| Issue 33 EX-6 · Battle 1 | Limbo | Star | Insight III Level 20 | 121,586 | 2 |
+| Issue 34 EX-6 · Battle 1 | Limbo | Plant | Insight III Level 20 | 121,586 | 3 |
+| Issue 37 EX-6 · Battle 1 | Limbo | Star | Insight III Level 20 | 121,586 | 2 |
+| Issue 51 EX-5 · Battle 2 | Limbo | Plant | Insight III Level 10 | 90,909 | 3 |
+| Issue 1 EX-1 · Battle 2 | Lucidscape | Mineral | Insight II Level 35 | 55,610 | 4 |
+| Issue 3 EX-1 · Battle 1 | Lucidscape | Mineral | Insight II Level 35 | 65,620 | 4 |
+| Issue 5 EX-1 · Battle 2 | Lucidscape | Intellect | Insight II Level 35 | 55,610 | 5 |
+| Issue 10 EX-2 · Battle 1 | Lucidscape | Plant | Insight III Level 1 | 80,106 | 6 |
+| Issue 14 EX-1 · Battle 2 | Lucidscape | Spirit | Insight II Level 35 | 55,610 | 1 |
+| Issue 16 EX-1 · Battle 2 | Lucidscape | Beast | Insight II Level 35 | 55,610 | 7 |
+| Issue 18 EX-1 · Battle 2 | Lucidscape | Beast | Insight II Level 35 | 65,620 | 7 |
+| Issue 21 EX-1 · Battle 2 | Lucidscape | Mineral | Insight II Level 35 | 55,610 | 4 |
 
 ## Description
 

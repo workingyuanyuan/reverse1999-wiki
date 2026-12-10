@@ -29,13 +29,13 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| HP-01 | Harvest Prime | Lv.25 | 2,963 | 1 |
-| HP-02 | Harvest Prime | Insight I Level 10 | 4,982 | 2 |
-| HP-03 | Harvest Prime | Insight I Level 25 | 7,746 | 2 |
-| HP-04 | Harvest Prime | Insight II Level 1 | 12,026 | 3 |
-| Operatic Reflection SP-2 | Isle of Echoes | Insight III Level 50 | 467,640 | 4 |
+| Stage | Mode | Damage | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| HP-01 | Harvest Prime | Reality | Lv.25 | 2,963 | 1 |
+| HP-02 | Harvest Prime | Reality | Insight I Level 10 | 4,982 | 2 |
+| HP-03 | Harvest Prime | Reality | Insight I Level 25 | 7,746 | 2 |
+| HP-04 | Harvest Prime | Reality | Insight II Level 1 | 12,026 | 3 |
+| Operatic Reflection SP-2 | Isle of Echoes | Mental | Insight III Level 50 | 467,640 | 4 |
 
 ## Description
 

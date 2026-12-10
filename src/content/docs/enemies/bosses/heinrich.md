@@ -28,13 +28,13 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 6TH-21 | Story Mode | Insight II Level 45 | 30,296 | 1 |
-| 6TH-21 | Hard Mode | Insight III Level 30 | 39,991 | 1 |
-| Issue 27 EX-5 · Battle 2 | Limbo | Insight III Level 10 | 56,943 | 2 |
-| Issue 28 EX-5 · Battle 2 | Limbo | Insight III Level 10 | 56,943 | 2 |
-| Issue 59 EX-6 · Battle 1 | Limbo | Insight III Level 20 | 126,943 | 2 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 6TH-21 | Story Mode | Spirit | Insight II Level 45 | 30,296 | 1 |
+| 6TH-21 | Hard Mode | Spirit | Insight III Level 30 | 39,991 | 1 |
+| Issue 27 EX-5 · Battle 2 | Limbo | Plant | Insight III Level 10 | 56,943 | 2 |
+| Issue 28 EX-5 · Battle 2 | Limbo | Plant | Insight III Level 10 | 56,943 | 2 |
+| Issue 59 EX-6 · Battle 1 | Limbo | Plant | Insight III Level 20 | 126,943 | 2 |
 
 ## Description
 

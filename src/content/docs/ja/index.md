@@ -80,8 +80,10 @@ sources:
 - [資源ステージのボス](/ja/enemies/bosses-resource/)
 - [たてがみ手配書のボス](/ja/enemies/bosses-manes/)
 - [残響の島のボス](/ja/enemies/bosses-isle/)
-- [深眠域のボス](/ja/enemies/limbo/)
-- [明晰域のボス](/ja/enemies/lucidscape/)
+- [深眠域のボス I](/ja/enemies/bosses-limbo/)
+- [深眠域のボス II](/ja/enemies/bosses-limbo-2/)
+- [明晰域のボス I](/ja/enemies/bosses-lucidscape/)
+- [明晰域のボス II](/ja/enemies/bosses-lucidscape-2/)
 
 ## ストーリー
 

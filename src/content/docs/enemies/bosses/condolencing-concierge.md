@@ -29,10 +29,10 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 2ND-06 | Story Mode | Lv.22 | 2,279 | 1 |
-| Issue 1 EX-4 · Battle 1 | Lucidscape | Insight III Level 45 | 105,855 | 2 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 2ND-06 | Story Mode | Spirit | Lv.22 | 2,279 | 1 |
+| Issue 1 EX-4 · Battle 1 | Lucidscape | Beast | Insight III Level 45 | 105,855 | 2 |
 
 ## Description
 

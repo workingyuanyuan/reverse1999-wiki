@@ -80,8 +80,10 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 - [Resource stage bosses](/enemies/bosses-resource/)
 - [Mane's Bulletin bosses](/enemies/bosses-manes/)
 - [Isle of Echoes bosses](/enemies/bosses-isle/)
-- [Limbo bosses](/enemies/limbo/)
-- [Lucidscape bosses](/enemies/lucidscape/)
+- [Limbo bosses I](/enemies/bosses-limbo/)
+- [Limbo bosses II](/enemies/bosses-limbo-2/)
+- [Lucidscape bosses I](/enemies/bosses-lucidscape/)
+- [Lucidscape bosses II](/enemies/bosses-lucidscape-2/)
 
 ## Story
 

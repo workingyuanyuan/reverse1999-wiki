@@ -28,12 +28,12 @@ sources:
 
 ## Stages
 
-| Stage | Mode | Level | HP | Skill set |
-| --- | --- | --- | --- | --- |
-| 7TH-12 | Story Mode | Insight II Level 50 | 41,707 | 1 |
-| 7TH-12 | Hard Mode | Insight III Level 30 | 62,605 | 1 |
-| Issue 31 EX-6 · Battle 2 | Limbo | Insight III Level 20 | 120,547 | 2 |
-| Issue 32 EX-6 · Battle 2 | Limbo | Insight III Level 20 | 120,547 | 2 |
+| Stage | Mode | Afflatus | Level | HP | Skill set |
+| --- | --- | --- | --- | --- | --- |
+| 7TH-12 | Story Mode | Intellect | Insight II Level 50 | 41,707 | 1 |
+| 7TH-12 | Hard Mode | Intellect | Insight III Level 30 | 62,605 | 1 |
+| Issue 31 EX-6 · Battle 2 | Limbo | Star | Insight III Level 20 | 120,547 | 2 |
+| Issue 32 EX-6 · Battle 2 | Limbo | Star | Insight III Level 20 | 120,547 | 2 |
 
 ## Description
 
