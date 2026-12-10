@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
     url: https://www.bilibili.com/video/BV1uEKdzgEHx/
+  - title: "玛丽安娜机制测试 (NGA, 欧米嘉·风焰, 2025-06-28)"
+    url: https://bbs.nga.cn/read.php?tid=44480264
 ---
 
 ![Sentinel, full-length art](/art/characters/sentinel.webp)
@@ -130,5 +132,19 @@ When an ally triggers \[Dread Bullet\], they gain DMG Bonus +(carrier's Max HP x
 - In version 3.0, when a mass attack triggers a Dread Bullet, the added damage hits every enemy that the attack hits.[^1]
 - In version 3.0, the damage of a Dread Bullet is computed from the stats of the arcanist whose attack triggers it, buffs included, and it benefits from every buff the holder gains when attacking.[^1]
 - In version 3.0, every Riposte by [J](/arcanists/j/) triggers a Dread Bullet he holds.[^1]
+- In version 3.0, Dread Bullet is a bullet status classed as a Pos Status, and [Lopera](/arcanists/lopera/)'s Crucible Arsenal can keep the last Dread Bullet from being used up.[^2]
+- In version 3.0, the DMG Bonus of Insight 1 follows the holder's exact Max HP rather than steps: at Portrait 0, a holder with 10,000 Max HP gains 25%, and one with 30,000 gains 75%.[^2]
+- In version 3.0, the conversion of excess Critical Rate into Critical DMG from Insight 1 does not add to other such conversions, that of [Lopera](/arcanists/lopera/)'s Crucible Arsenal included: when several are active only the highest applies, to both the attack and the Dread Bullet's added damage.[^2]
+- In version 3.0, the Critical Rate +30% of Insight 1 is an effect held for as long as a Dread Bullet is carried, not one applied on attack, so it counts toward [Flutterpage](/arcanists/flutterpage/)'s Adieu, Mother Earth.[^2]
+- In version 3.0, the added damage of a Dread Bullet takes the Afflatus advantage of the attacking arcanist, and it rolls its critical hit apart from the added damage of [Flutterpage](/arcanists/flutterpage/) or [Nautika](/arcanists/nautika/): when all of them crit or none does, the numbers show merged, otherwise they show apart.[^2]
+- In version 3.0, [Nautika](/arcanists/nautika/)'s Ultimate and the attack card of her second incantation do not trigger a Dread Bullet's added damage, but they still use up a Dread Bullet and trigger the effects of Insight 1.[^2]
+- In version 3.0, only Dread Bullets trigger Insight 3, although its text names any bullet, so holding several kinds of bullet does not trigger it more than once.[^2]
+- In version 3.0, while Sentinel has Fresh Wound, HP lost to attacks counts toward Bloodtithe at 1.5 times its amount instead of 30%, so 2,000 damage from attacks already gives 1 Bloodtithe.[^2]
+- In version 3.0, Expiation grants Fresh Wound after the attack, so it does so whether it is cast or triggered, and its after-attack effects apply even when the attack is dodged.[^2]
+- In version 3.0, while Sentinel has Locked On, every Expiation uses 30% of her Max HP in place of ATK, whether cast from the hand, as a riposte or as a follow-up attack, although the text gives the extra 10% only to Expiations triggered by Hour of Repentance.[^2]
+- In version 3.0, when the channel of Hour of Repentance ends because Sentinel's Dread Bullets run out, any Locked On she still holds stays; her next Night Watch adds 2 more stacks to it, and all are used up in that round.[^2]
+- In version 3.0, an Expiation that Locked On triggers after an enemy acts is a riposte among Extra Actions and benefits from the Euphoria of [Ms. NewBabel](/arcanists/ms-newbabel/), while one triggered at the end of the enemy round is a follow-up attack among Extra Actions and does not.[^2]
+- In version 3.0, Infernal Mercy heals for each Fresh Wound stack in turn, each time 5% of the HP lost at that moment, so with half her HP lost, 20 stacks bring Sentinel back to 82% rather than to full HP.[^2]
 
 [^1]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
+[^2]: [玛丽安娜机制测试 (NGA, 欧米嘉·风焰, 2025-06-28)](https://bbs.nga.cn/read.php?tid=44480264)

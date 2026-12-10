@@ -25,6 +25,14 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Ezio_Auditore?oldid=84988
   - title: "【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)"
     url: https://www.bilibili.com/video/BV1qrtvzJEp8/
+  - title: "艾吉奥机制测试 (NGA, 欧米嘉·风焰, 2025-08-07)"
+    url: https://bbs.nga.cn/read.php?tid=44791131
+  - title: "欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-08)"
+    url: https://bbs.nga.cn/read.php?pid=835292760
+  - title: "欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-08)"
+    url: https://bbs.nga.cn/read.php?pid=835304997
+  - title: "欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-30)"
+    url: https://bbs.nga.cn/read.php?pid=838112010
 ---
 
 ![Ezio Auditore, full-length art](/art/characters/ezio-auditore.webp)
@@ -138,8 +146,24 @@ When any ally triggers \[Assassination\], gain 1 stack of \[Apprentice Assassin\
 - In version S01, the Final DMG Dealt bonus of Assassination is a multiplier of its own, separate from the final DMG bonuses of Depths of Myth and the roguelike mode, so those bonuses do not dilute it.[^1]
 - In version S01, Assassination counts the Critical Technique gap only in full steps of 100: a gap below 100 adds nothing, and a gap of 101 and a gap of 199 both give the same 5% Final DMG Dealt.[^1]
 - In version S01, one Counter Kill riposte against an enemy with Eyes Caught can raise Synchronization by 10%: the riposte's Assassination gives 5%, like an Assassination triggered by either of [Ezio Auditore](/arcanists/ezio-auditore/)'s two incantations, and Eyes Caught adds another 5%.[^1]
+- In version S01, effects that raise or lower Moxie or the Moxie cap do not change Ezio's Synchronization, and his attacks do not use up Passion Drain.[^2]
+- In version S01, while Ezio is under Seal his Ultimate does not fire and his Synchronization is not reset; he casts it automatically at the start of the round after Seal ends.[^2]
+- In version S01, a Counter Kill riposte that defeats a target under Eyes Caught raises Ezio's Synchronization by 15%, not 20%: the defeat resolves first, so the 5% for Eyes Caught is not given.[^2]
+- In version S01, Master Assassin is given to the team only once, when Apprentice Assassin reaches 8 stacks, so an arcanist who enters later from the reserve does not get it.[^2]
+- In version S01, an enemy under Eyes Caught aims every attack at Ezio unless the attack has special targeting, and casting Serve the Light again adds to the duration of Fighting Experience but not to that of Eyes Caught.[^2]
+- In version S01, unlike [Nautika](/arcanists/nautika/)'s Ultimate, each hit of Ezio's Ultimate is a separate attack that uses up one stack of a per-attack buff, so a buff removed after one attack boosts only the first hit.[^2]
+- In version S01, with the Condottiero War Hammer and the Channeled Cinquedea, the 15% Synchronization the weapon gives at the start of the round is added before the check for casting the Ultimate, so Synchronization above 85% before the round starts is enough.[^2]
+- In version S01, with the Captain's Sword, the Assassination bonus to the Genesis DMG the sword adds is still a multiplier of its own, multiplying with other Genesis DMG increases instead of adding to them.[^2]
+- In version S01, with the Captain's Sword and the Sultan's Knife, when Ezio's target dies every other enemy receives a copy of up to 10 of its Poisons, each enemy the full number rather than a share, and the copies keep their multiplier and the ATK of the arcanist who applied them.[^2]
+- In version S01, with the Captain's Sword and the Sultan's Knife, defeating the last enemy of a wave copies its Poison to the enemies of the next wave, and because the enemy's end of round is skipped, the copies keep the rounds the Poison had left.[^3]
+- In version S01, the Genesis DMG that the Captain's Sword adds to the hits of the Ultimate does land critical hits once the Poison count allows it, although the numbers show no critical-hit effect.[^4]
+- In version S01, against a boss that takes at most a set share of its Max HP per hit, such as the one at Depths of Myth 240M, the four hits of Ezio's Ultimate are checked against that cap as one combined total.[^5]
 
 [^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)](https://www.bilibili.com/video/BV1qrtvzJEp8/)
+[^2]: [艾吉奥机制测试 (NGA, 欧米嘉·风焰, 2025-08-07)](https://bbs.nga.cn/read.php?tid=44791131)
+[^3]: [欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-08)](https://bbs.nga.cn/read.php?pid=835292760)
+[^4]: [欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-08)](https://bbs.nga.cn/read.php?pid=835304997)
+[^5]: [欧米嘉·风焰's reply in 艾吉奥机制测试 (NGA, 2025-08-30)](https://bbs.nga.cn/read.php?pid=838112010)
 
 ## Edition differences
 

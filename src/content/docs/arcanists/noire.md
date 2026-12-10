@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Noire?oldid=85037
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
     url: https://www.bilibili.com/video/BV1nBNEetExA/
+  - title: "菲林士多机制测试 (NGA, 欧米嘉·风焰, 2025-02-06)"
+    url: https://bbs.nga.cn/read.php?tid=43206703
   - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
     url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
@@ -133,7 +135,17 @@ When recast 3 or more times in a single round, deals an additional (original bas
 - In version 2.5, when [Noire](/arcanists/noire/) reaches 5 Moxie through Insight 3 at the start of a round, her Ultimate card is not dealt into the hand at once, because the hand is already full.[^1]
 - In version 2.5, Spotlight triggers Insight 3 (Moxie and Genius Idea) only when it moves to a new target, so against a lone boss Experimental Montage gains her no Moxie.[^1]
 - In version 2.5, each recast of Climactic Moment counts as an Extra Action, while the first cast does not.[^1]
-- In version 2.8, when [Noire](/arcanists/noire/) casts her Ultimate several times in a row, Moxie is truly consumed only once, so the repeated casts bring [Moldir](/arcanists/moldir/) no further Readiness.[^2]
+- In version 2.5, at the start of a round buffs and debuffs are applied before channels resolve, so when [Anjo Nala](/arcanists/anjo-nala/) is bound to Noire and casts her Ultimate, Spotlight from Insight 1 is inflicted at the start of the next round before Noire's Ultimate goes off, and the Ultimate does not miss it.[^2]
+- In version 2.5, the Poison that Spotlight inflicts deals damage based on 30% of ATK and lasts 2 rounds.[^2]
+- In version 2.5, Experimental Montage moves the Neg Statuses before its own attack resolves, so that attack also triggers the Spotlight just moved onto the target.[^2]
+- In version 2.5, Experimental Montage cannot move Neg Statuses past their own limits: for example, it cannot gather several Shape of Bones onto one enemy.[^2]
+- In version 2.5, moving Neg Statuses with Experimental Montage does not count as inflicting them: with [Tuesday](/arcanists/tuesday/)'s Fear's Cradle the card rolls for Poison at most once, when Spotlight inflicts its status, so moving Poisons back and forth does not multiply them, while the status that Spotlight inflicts through the card does count as inflicted by that action.[^2]
+- In version 2.5, a Neg Status such as Poison that Experimental Montage moves onto the target is recalculated on Noire's ATK, while the statuses already on that target keep the values of the arcanist who applied them.[^2]
+- In version 2.5, the section of [Liang Yue](/arcanists/liang-yue/)'s Arise, Qiangliang! that adds 1 round to the statuses an incantation applies lengthens neither the Neg Statuses that Experimental Montage moves, Spotlight included, nor the Poison that Spotlight inflicts.[^2]
+- In version 2.5, each extra trigger of Spotlight from Stunt Take rolls its own status, so one cast can give 5 stacks of Burn and 1 stack of Rigidity instead of 10 stacks of Burn.[^2]
+- In version 2.5, Stunt Take adds Spotlight's extra statuses only when it hits the target holding Spotlight, but it gives Noire Genius Idea whether or not it hits that target.[^2]
+- In version 2.8, when [Noire](/arcanists/noire/) casts her Ultimate several times in a row, Moxie is truly consumed only once, so the repeated casts bring [Moldir](/arcanists/moldir/) no further Readiness.[^3]
 
 [^1]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [菲林士多机制测试 (NGA, 欧米嘉·风焰, 2025-02-06)](https://bbs.nga.cn/read.php?tid=43206703)
+[^3]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)

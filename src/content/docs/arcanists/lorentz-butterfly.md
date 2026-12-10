@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
   - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)"
     url: https://www.bilibili.com/video/BV1R6PzzAE9k/
+  - title: "洛伦兹蝴蝶机制测试 (NGA, 欧米嘉·风焰, 2026-03-09)"
+    url: https://bbs.nga.cn/read.php?tid=46337593
 ---
 
 ![Lorentz Butterfly, full-length art](/art/characters/lorentz-butterfly.webp)
@@ -134,5 +136,19 @@ When 1/2/3 \[Lingering Glow\] allies are present: at the start of the round, for
 - In version 3.5, the Precast Incantation duplicates printed by The Unstable Dynamical System keep the rank of the incantation they copy.[^1]
 - In version 3.5, when The Unstable Dynamical System is cast by a special route, such as by Lorentz Butterfly as the bound ally of [Anjo Nala](/arcanists/anjo-nala/) or through [Recoleta](/arcanists/recoleta/)'s Flood of Fiction, it copies the rightmost copyable incantation in hand.[^1]
 - In version 3.5, if the hand holds no basic incantation that The Unstable Dynamical System can copy when it is cast, it copies nothing.[^1]
+- In version 3.5, for Insight 1 The Primer's Flutter counts the other debuff-type basic incantations and Chaos Criteria the other buff-type ones in the AP Area, Ultimate and extra cards excluded; her own copies count for one another, so three rank 1 The Primer's Flutter all become rank 3.[^2]
+- In version 3.5, [Vila](/arcanists/vila/)'s extra card is classed as an extra card both as shown and internally, no longer as a buff, so it does not raise the rank of Chaos Criteria.[^2]
+- In version 3.5, the rank-ups of Insight 1 and of [An-an Lee](/arcanists/an-an-lee/)'s Epiphany 2 are checked at the same moment in the team's position order, so with [An-an Lee](/arcanists/an-an-lee/) ahead, her rank-up can add a debuff card before Lorentz Butterfly's is checked; [Liang Yue](/arcanists/liang-yue/)'s rank-up always comes before both, whatever the positions.[^2]
+- In version 3.5, [Aleph](/arcanists/aleph/) records the ranks of incantations before the rank-ups of Insight 1 and [An-an Lee](/arcanists/an-an-lee/) but adds the recorded cards in the next round after those rank-ups, so a The Primer's Flutter that rose to rank 3 comes back at rank 1 and the returned cards do not help that round's rank-ups; before cards are played in that round, Lorentz Butterfly's cards in hand wrongly show a rank-up hint.[^2]
+- In version 3.5, the special cards of [Beryl](/arcanists/beryl/) and [Barbara](/arcanists/barbara/) take effect after the rank-ups of Insight 1 and [An-an Lee](/arcanists/an-an-lee/), always from left to right.[^2]
+- In version 3.5, an arcanist who casts an Ultimate by any route, including through [Recoleta](/arcanists/recoleta/)'s extra card or as [Anjo Nala](/arcanists/anjo-nala/)'s bound ally, gets no Moxie from Insight 3 in the round that Ultimate resolves; the Moxie is given at the end of the allied round.[^2]
+- In version 3.5, the DMG Bonus and Incantation Might of Insight 3 are set from Lingering Glow before it decays at the start of the round, and amounts under 100 points count proportionally; with 0 Lingering Glow allies still receive these Stats Up buffs, at 0%.[^2]
+- In version 3.5, The Primer's Flutter inflicts its Burn before attacking whether or not it hits, but its later effects need the hit, so a dodged cast adds no Static Genesis DMG; its Lingering Glow bonus also counts amounts under 100 points proportionally.[^2]
+- In version 3.5, the damage The Primer's Flutter tallies includes the Mental DMG of the same cast, but not additional damage such as that of [Flutterpage](/arcanists/flutterpage/) or [Sentinel](/arcanists/sentinel/), which is also how most effects that turn HP into ATK deal their damage, nor damage that removes a percentage of HP.[^2]
+- In version 3.5, The Igniting Wingbeat is a Pos Status, and Chaos Criteria counts as a single-target buff at rank 1 but as a mass buff at ranks 2 and 3: [Dawn Is Coming](/psychubes/dawn-is-coming/) triggers on the rank 1 card and not on the rank 2 card.[^2]
+- In version 3.5, the card The Unstable Dynamical System copies is chosen among the skill cards in hand, extra and Ultimate cards excluded; the chosen card stays in hand and can still be played after the Ultimate, the copies keep its rewrites other than the surface, and they are dealt at the start of the next round with the Precast Incantations, after [Flutterpage](/arcanists/flutterpage/)'s round-start follow-up attack, and [Cheng Heguang](/arcanists/cheng-heguang/) does not convert them.[^2]
+- In version 3.5, frame rewrites and surface rewrites each do not stack, the later one replacing the earlier, but one card can carry a frame and a surface rewrite at once; a card in hand rewritten as frozen can still be chosen for The Unstable Dynamical System, and its copies carry only Fractal Dimension.[^2]
+- In version 3.5, a Fractal Dimension card costs AP and grants Moxie when it is moved; when it is played its Moxie gain is forced to 0, even under [Willow](/arcanists/willow/)'s Ultimate, but the card's own Moxie effect, as on [A Knight](/arcanists/a-knight/)'s rank 2 Glory, and Moxie from other sources after it is played, as from [Marcus](/arcanists/marcus/), still apply; it cannot be merged with a card of the same name nor with the wildcard card from Tuning.[^2]
 
 [^1]: [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)](https://www.bilibili.com/video/BV1R6PzzAE9k/)
+[^2]: [洛伦兹蝴蝶机制测试 (NGA, 欧米嘉·风焰, 2026-03-09)](https://bbs.nga.cn/read.php?tid=46337593)

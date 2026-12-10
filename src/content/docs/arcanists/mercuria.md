@@ -25,6 +25,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Mercuria?oldid=85023
   - title: "【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)"
     url: https://www.bilibili.com/video/BV1Fr421M7Fo/
+  - title: "环状水星机制测试 (NGA, 欧米嘉·风焰, 2024-07-20)"
+    url: https://bbs.nga.cn/read.php?tid=40938525
+  - title: "欧米嘉·风焰's reply in 环状水星机制测试 (NGA, 2024-07-20)"
+    url: https://bbs.nga.cn/read.php?pid=771684763
 ---
 
 ![Mercuria, full-length art](/art/characters/mercuria.webp)
@@ -139,8 +143,17 @@ If under \[Critical DMG Up\], Critical DMG +(Critical DMG bonus from Mercuria's 
 - In version 2.0, at the start of a round the duration of Cosmic Energy stacks is settled first, so stacks whose duration has run out are lost before Insight 3 · Lengthy Journey III checks the stack count.[^1]
 - In version 2.0, Rank Up shows as an extra blue cross-shaped star in the rank bar at the top of an incantation card; with it, a rank 1 incantation counts as rank 2 and a rank 2 as rank 3, while a rank 3 still counts as rank 3.[^1]
 - In version 2.0, special incantations that cannot be placed in the AP Area and so use no action, such as [Vila](/arcanists/vila/)'s, do not count as AP Area incantations for the extra damage of Restless Souls.[^1]
+- In version 2.0, the Critical DMG and Incantation Might increases of Insight 3 and the Critical Rate increase of Self-Focusing are Stats Up.[^2]
+- In version 2.0, at the 25-stack limit, newly gained Cosmic Energy stacks with more rounds left replace older stacks with fewer, unlike a similar mechanic of [Ms. NewBabel](/arcanists/ms-newbabel/): with 20 stacks and 10 more gained, 10 remain at the start of the next round.[^2]
+- In version 2.0, Insight 3 and [Jiu Niangzi](/arcanists/jiu-niangzi/)'s Insight 3 trigger in the same step at the start of the round, in team order; if Mercuria stands before a Portrait 5 [Jiu Niangzi](/arcanists/jiu-niangzi/), her 20% Incantation Might comes first, and the 25% that [Jiu Niangzi](/arcanists/jiu-niangzi/) gives does not replace it.[^2]
+- In version 2.0, the Moxie of Insight 3 is checked only at the end of the allied round, so rank 3 incantations cast in the enemy round, such as [Lucy](/arcanists/lucy/)'s follow-ups set off by a riposte, do not count toward it.[^2]
+- In version 2.0, a follow-up of [Lucy](/arcanists/lucy/) set off when [Getian](/arcanists/getian/)'s Admonition defeats an enemy at the end of the allied round still counts toward the Moxie of Insight 3.[^3]
+- In version 2.0, the bonus of Restless Souls is fixed once the cards of the AP Area are chosen, whatever order they are played in, and the card counts itself: a rank 2 Restless Souls deals at least 270%.[^2]
+- In version 2.0, two follow-ups of [Lucy](/arcanists/lucy/) under Rank Up count as rank 3 incantations for the Moxie of Insight 3, but a bug gives them the rank 2 bonus of [Vila](/arcanists/vila/)'s Song of Passion instead of the rank 3 one.[^2]
 
 [^1]: [【重返未来1999】「新力场」下的泛用辅助？——环状水星0塑造全面评测丨机制详解 技能解析 角色定位 心相＆共鸣 (Bilibili, 春风满马, 2024-07-18)](https://www.bilibili.com/video/BV1Fr421M7Fo/)
+[^2]: [环状水星机制测试 (NGA, 欧米嘉·风焰, 2024-07-20)](https://bbs.nga.cn/read.php?tid=40938525)
+[^3]: [欧米嘉·风焰's reply in 环状水星机制测试 (NGA, 2024-07-20)](https://bbs.nga.cn/read.php?pid=771684763)
 
 ## Edition differences
 

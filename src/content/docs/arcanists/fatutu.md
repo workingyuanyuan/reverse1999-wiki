@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
   - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
     url: https://www.bilibili.com/video/BV1PhCqY8EwV/
+  - title: "图图石子机制测试 (NGA, 欧米嘉·风焰, 2024-12-27)"
+    url: https://bbs.nga.cn/read.php?tid=42849518
 ---
 
 ![Fatutu, full-length art](/art/characters/fatutu.webp)
@@ -118,5 +120,18 @@ After Fatutu accumulates a total of 7 deployments and or retrievals of \[Spirit 
 ## Mechanics in detail
 
 - In version 2.4, damage shared through Shared Shells, Shared Fate is calculated with the DEF of the attacked character and then split into four equal parts, one for each team member; at Portrait 0, the target of a single-target attack therefore takes 25% of it, and an attack that hits all four leaves each of them taking the full amount.[^1]
+- In version 2.4, the total number of Spirit Shells on Fatutu and on the enemies stays fixed for the whole battle at the number she enters with: 12 at Insight 3 and Portrait 0, 16 at Portrait 1.[^2]
+- In version 2.4, Spirit Shell belongs to the Special category both on Fatutu, where it has no effect, and on enemies, and ordinary dispels cannot remove it.[^2]
+- In version 2.4, every attack on an enemy carrying Spirit Shells sends exactly 1 stack back to Fatutu, whether or not it is an extra action and however many hits it deals, Impromptu Incantation attacks included, and a dodged attack still moves shells both to and from Fatutu, except that a placement through shared damage needs damage actually shared and so does not happen on a dodge.[^2]
+- In version 2.4, when Fatutu leaves the battle, the Spirit Shells on enemies vanish at once without being recollected, so they heal no one.[^2]
+- In version 2.4, each time Fatutu places Spirit Shells on an enemy she gets a single 20% chance of 1 Moxie however many stacks she places at once.[^2]
+- In version 2.4, the healing from recollected Spirit Shells can be a critical hit but does not set off the Genesis DMG of [Kakania](/arcanists/kakania/)'s Insight 3, and shells recollected because an enemy leaves or has its statuses cleared heal as well.[^2]
+- In version 2.4, one enemy mass attack can add several counts to Shell Necklace III at once, and an attack on an enemy with Shell Beacon counts twice because the recollected shell is placed back at once.[^2]
+- In version 2.4, the rank 1 Unmendable Cracks from Shell Necklace III is an extra action with every effect of the incantation, its dispel included, and because it recollects a shell and then places 3, it adds 2 to the next count, so after the first trigger 5 more placements or recollections set off the next one.[^2]
+- In version 2.4, Ocean in the Shell evens out the HP percentages of all allies, not their HP values, without dealing damage or healing, so it triggers nothing tied to damage or healing, such as [Kakania](/arcanists/kakania/)'s Empathy or [Semmelweis](/arcanists/semmelweis/)'s Feral Instinct.[^2]
+- In version 2.4, a stack of Shared Shells, Shared Fate is used up even by an attack that is dodged; HP that arcanists spend on themselves mostly does not use it, but damage that [Eternity](/arcanists/eternity/) with Euphoria deals to allies does.[^2]
+- In version 2.4, when Shared Shells, Shared Fate and [Kakania](/arcanists/kakania/)'s damage sharing could both apply, Shared Shells, Shared Fate always resolves first and [Kakania](/arcanists/kakania/) takes no share.[^2]
+- In version 2.4, Proverb of the Sea applies Shell Beacon and its shells even when the attack is dodged, moves only the shells Fatutu holds and leaves those already on other enemies where they are, and Shell Beacon is a Neg Status that can be dispelled.[^2]
 
 [^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)
+[^2]: [图图石子机制测试 (NGA, 欧米嘉·风焰, 2024-12-27)](https://bbs.nga.cn/read.php?tid=42849518)

@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Hedone?oldid=108711
   - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)"
     url: https://www.bilibili.com/video/BV1Tign6vEXN/
+  - title: "赫多涅机制测试 (NGA, 欧米嘉·风焰, 2026-08-13)"
+    url: https://bbs.nga.cn/read.php?tid=47362739
 ---
 
 ![Hedone, full-length art](/art/characters/hedone.webp)
@@ -140,5 +142,12 @@ Whenever an ally activates a Conduit, for each Energy consumed by the Conduit, H
 - In version 3.9, smelting by Flame Undying discards the card: it goes to the discard pile like a played card rather than leaving the battle, comes back when the discard pile is shuffled back into the Energy deck, and can then be smelted again.[^1]
 - In version 3.9, Flame Undying can smelt past its stop at 4 Energy: when it already stores 2 Energy and the Spelldock holds exactly one 1-Energy card, the rest higher, it smelts that card and then one more, going beyond 4, for example to 5 with a 2-Energy card.[^1]
 - In version 3.9, Flame Undying smelts after the hand is refilled at the end of the round, so cards drawn in that refill can be smelted, and the slots that smelting empties are filled at the refill at the start of the next round.[^1]
+- In version 3.9, Flame Undying smelts one card at a time and, at Portrait 0, checks before each card whether it stores 3 Energy or less, so from 3 stored it smelts one more card and ends at 4, 5 or 6 with a 1-, 2- or 3-Energy card, and it cannot reach 7 or more.[^2]
+- In version 3.9, Absolute Prowess records as incantation damage all damage except Genesis DMG and Static Genesis DMG, Added Damage and HP loss.[^2]
+- In version 3.9, the Harmonization that Insight 3 gives for allies' Conduit Energy follows the original cost, so it is not reduced when [Coppélia](/arcanists/coppelia/) cuts the cost.[^2]
+- In version 3.9, Hedone's Energy deck holds 2 Mineral Energy II and 3 Mineral Energy I, and Flame Undying is itself an Energy card.[^2]
+- In version 3.9, Seared, applied by At Full Draw, is a Neg Status.[^2]
+- In version 3.9, The Thirteenth Labor resolves in the order of its text: it deals its own damage first, then settles Absolute Prowess, whose record by then includes that damage.[^2]
 
 [^1]: [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)](https://www.bilibili.com/video/BV1Tign6vEXN/)
+[^2]: [赫多涅机制测试 (NGA, 欧米嘉·风焰, 2026-08-13)](https://bbs.nga.cn/read.php?tid=47362739)

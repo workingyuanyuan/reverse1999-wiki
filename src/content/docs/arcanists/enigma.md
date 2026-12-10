@@ -25,6 +25,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
   - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
     url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
+  - title: "哑谜机制测试 (NGA, 欧米嘉·风焰, 2026-04-10)"
+    url: https://bbs.nga.cn/read.php?tid=46546281
+  - title: "欧米嘉·风焰's reply in 哑谜机制测试 (NGA, 2026-04-14)"
+    url: https://bbs.nga.cn/read.php?pid=864601392
 ---
 
 ![Enigma, full-length art](/art/characters/enigma.webp)
@@ -131,5 +135,18 @@ At the start of the round, if this unit is holding a \[Bastion\], grants DMG Tak
 ## Mechanics in detail
 
 - In version 3.6, when the team takes a mass attack, Bastion is drawn on by the allies one after another, in an order that depends on where they stand, and allies standing further forward tend to draw on it first; once it runs out, the allies still to come take the damage to their HP.[^1]
+- In version 3.6, in the round the field becomes Pulsing Field Lv.3 it changes level before the round-start effects, so the team already gets the 3 Ciphertext of Amplified Surge that round.[^2]
+- In version 3.6, [Lucy](/arcanists/lucy/)'s Overcharged Ammunition adds its 10 Dynamo before that attack's damage is calculated, so with Overcharged Ammunition and at least 40 Dynamo before she acts she gets the full 50-Dynamo bonus of Enigma's Amplified Surge.[^2]
+- In version 3.6, [Corvus](/arcanists/corvus/)'s end-of-round Sew It All Up attacks before it transfers its Dynamo, so with 50 Dynamo before the attack it gets the full bonus of Enigma's Amplified Surge.[^2]
+- In version 3.6, casting the Ultimate while holding 4 Loop Chain wastes 1 stack, and an enemy attack that hits several allies at once gives only 1 Loop Chain.[^2]
+- In version 3.6, Closed-Loop Principle is an extra action and neither a follow-up attack nor a Counter: it gets no follow-up DMG bonus from [All Honor is but Dust](/psychubes/all-honor-is-but-dust/), and [Ms. NewBabel](/arcanists/ms-newbabel/) does not change its damage.[^2]
+- In version 3.6, Infinite Translation still gives its Dynamo and Ciphertext when the attack is dodged.[^2]
+- In version 3.6, Bastion is a category of its own, as Shield is, so effects that work on Shield do not work on it; the Bastion Enigma has on entering battle is added directly as a status, not through an extra action, and its cap is set from her ATK when she gains it, so raising her ATK in battle does not raise the cap while the Bastion lasts.[^2]
+- In version 3.6, when an attack that carries Control breaks the Bastion, the damage resolves first, breaking the Bastion and ending its immunity to Control, and the Control is applied after.[^2]
+- In version 3.6, when the team is attacked, each ally's actual damage taken is worked out first and the absorption rate set by the number of allies hit, then a share such as [Fatutu](/arcanists/fatutu/)'s Shared Shells, Shared Fate splits the damage once more, and only then is the Bastion drawn on ally by ally.[^2]
+- In version 3.6, Cipher Machine is a Pos Status, not a Force Field; when Enigma casts the Ultimate it takes the count of Ciphertext removed since her last Ultimate and then resets that count.[^2]
+- In version 3.6, Amplified Surge is a hidden status that each Dynamo arcanist holds for themselves, so under Pulsing Field Lv.3 every Dynamo arcanist in the team triggers their own, not only the one in the first position.[^3]
 
 [^1]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)
+[^2]: [哑谜机制测试 (NGA, 欧米嘉·风焰, 2026-04-10)](https://bbs.nga.cn/read.php?tid=46546281)
+[^3]: [欧米嘉·风焰's reply in 哑谜机制测试 (NGA, 2026-04-14)](https://bbs.nga.cn/read.php?pid=864601392)

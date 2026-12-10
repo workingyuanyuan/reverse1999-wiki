@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Charon?oldid=84968
   - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)"
     url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "卡戎机制测试 (NGA, 欧米嘉·风焰, 2025-07-17)"
+    url: https://bbs.nga.cn/read.php?tid=44628301
 ---
 
 ![Charon, full-length art](/art/characters/charon.webp)
@@ -143,5 +145,18 @@ Gains Moxie +2. For every other Spirit or Intellect ally present, gains an extra
 
 - In version 3.0, the Static Genesis DMG of Fear of Death depends on the enemy's remaining HP: 9,999 when it is below 10,000, 99,999 when it is above 10,000 and below 100,000, and 999,999 when it is above 100,000 and below 1,000,000; effects that raise or lower Genesis DMG do not change it.[^1]
 - In version 3.0, each HP bar of a Mane's Bulletin boss holds 100,000 HP, so the 20% line of Fear of Death lies at 20,000 HP; the part of the Static Genesis DMG beyond what is left of the bar carries on into the boss's further shared HP bars.[^1]
+- In version 3.0, Pulsing Field is an Array, and when several arcanists in the team can deploy it, the frontmost one does.[^2]
+- In version 3.0, Insight 1 transfers Dynamo at the end of the allies' round and only from the Dynamo Charon holds; while Charon channels the Ultimate, Day of Remorse first gives Dynamo, counted from the Shock Wave left after that round's cost (90 stacks less 50 leaves 40, which gives 8 Dynamo), and that Dynamo is then transferred at once.[^2]
+- In version 3.0, at the end of the round, whatever the positions, [Ulrich](/arcanists/ulrich/) gains his Decryption Key before Charon transfers Dynamo, and [Ezra](/arcanists/ezra/) transfers Dynamo before [Ulrich](/arcanists/ulrich/) gains his Decryption Key.[^2]
+- In version 3.0, Shock Wave from excess Dynamo counts only once the field is already Pulsing Field Lv.3: Dynamo transferred beyond 90 while it is still Lv.1 gives none, nor does Dynamo that overflows an arcanist's own stacks rather than the field.[^2]
+- In version 3.0, stored Moxie always takes excess Moxie first, whatever the positions, so an ally gives Charon Shock Wave only once both their Moxie and their store are full; but an ally at 4 Moxie with 5 stored who acts 3 times still gives 60 stacks, as if 3 Moxie overflowed instead of 2.[^2]
+- In version 3.0, Consternation is a Pos Status that can be dispelled, and at its cap of 10 stacks a new stack replaces one with fewer rounds left.[^2]
+- In version 3.0, Fear of Death checks the target's HP after each attack, whatever it was before the attack, and added damage is not a separate attack, so it does not trigger a second Static Genesis DMG.[^2]
+- In version 3.0, the Static Genesis DMG of Fear of Death counts toward the damage that [Kakania](/arcanists/kakania/) records.[^2]
+- In version 3.0, a target whose HP is below the Fear of Death line but which holds a large Shield takes the Static Genesis DMG again on every attack, and the amount is still set by its HP and Charon's ATK, not by its Shield.[^2]
+- In version 3.0, Charon's Ultimate destroys only the cards still in the hand, not those already placed in the round's casting queue, and the destroyed cards give their Shock Wave without their own effects.[^2]
+- In version 3.0, at the end of each round the channel of Shadow of the Past checks Shock Wave before Day of Remorse attacks: if the stacks fall short, the channel ends without the attack and the stacks are kept; like other channels, it also ends early when a Control effect stops Charon from acting.[^2]
+- In version 3.0, Day of Remorse is a follow-up attack that benefits from Incantation Might as well as from its share of Ultimate Might, and the two Mights belong to the same multiplier, so they add together.[^2]
 
 [^1]: [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-07-17)](https://www.bilibili.com/video/BV15AgcziEnV/)
+[^2]: [卡戎机制测试 (NGA, 欧米嘉·风焰, 2025-07-17)](https://bbs.nga.cn/read.php?tid=44628301)

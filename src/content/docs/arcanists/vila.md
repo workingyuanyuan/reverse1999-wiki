@@ -27,6 +27,10 @@ sources:
     url: https://www.bilibili.com/video/BV1uC41157Td/
   - title: "春风满马's comment under 【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 2024-04-11)"
     url: https://www.bilibili.com/video/BV1uC41157Td/#reply216374357792
+  - title: "维拉机制测试 (NGA, 欧米嘉·风焰, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?tid=39830015
+  - title: "欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?pid=752821195
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
     url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
@@ -131,8 +135,22 @@ If in the \[Rusalka\] status at the end of the round, recover (own ATK x60%) HP 
 - In version 1.8, playing the Precast Incantation Song of Inspiration uses no action and earns Vila no Moxie for the play, and its user is the Timekeeper rather than Vila, with no animation or voice line; playing the Precast Incantations of [Spathodea](/arcanists/spathodea/) and [Marcus](/arcanists/marcus/) uses an action and earns Moxie, and their user is the arcanist herself, with her animation and voice line.[^1]
 - In version 1.8, playing Song of Inspiration does not count as Vila actively casting an incantation: in a round where she casts none of her own incantations, the 50% heal of Insight 3 still takes place at the end of the round after Song of Inspiration is played.[^1]
 - In version 1.8, the heals of Insight 3 cannot be critical, but the heal of Wordless Song can.[^2]
-- In version 3.1, Vila's Euphoria Epiphany 1, level 1 effect, a rank 1 Wordless Song after an ally is attacked, does not trigger while Vila is under Control.[^3]
+- In version 1.8, the Mental DMG allies that Insight 1 counts for its Moxie on entering battle include NPC allies but not a support arcanist.[^3]
+- In version 1.8, Song of Inspiration always reaches the hand after the Precast Incantations of [Spathodea](/arcanists/spathodea/) and [Marcus](/arcanists/marcus/) have been dealt, whatever the team positions or skill order, so their cards can still merge automatically with the leftmost rank 1 incantation in hand.[^3]
+- In version 1.8, once every enemy of the current wave is defeated, a Song of Inspiration played afterwards gives its target no Moxie or Eureka, while buffs, debuffs, heals and card moves made afterwards still give Moxie as usual.[^3]
+- In version 1.8, the two end-of-round heals of Insight 3 can both take place in the same round when both conditions are met, and Silence does not stop either of them.[^3]
+- In version 1.8, Song of Generosity is a Stats Up and can be dispelled, while Song of Passion is a Pos Status.[^3]
+- In version 1.8, the added damage of Song of Passion is calculated with the holder's stats and is credited to the holder in the battle statistics.[^3]
+- In version 1.8, the added damage of Song of Passion comes only with skills that have a rank 1, 2 or 3: buffs, debuffs, heals and Counters without an attack do not get it, nor do the Counters of arcanists such as [Voyager](/arcanists/voyager/), Ultimates, Ripostes such as [Ms. NewBabel](/arcanists/ms-newbabel/)'s, or [Getian](/arcanists/getian/)'s Admonition, while other ordinary incantations do.[^3]
+- In version 1.8, for the incantations of [Jiu Niangzi](/arcanists/jiu-niangzi/) and [Lilya](/arcanists/lilya/) that include a follow-up attack, the incantation's own hit gets the added damage of Song of Passion but the follow-up does not, nor do the follow-up attacks of [37](/arcanists/37/) and [Isolde](/arcanists/isolde/), while the follow-up after [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/)'s Ultimate gets it.[^3]
+- In version 1.8, during Rusalka the two extra heals of Wordless Song can go to different allies, so one cast heals up to 3 targets, and the extra heals can be critical too.[^3]
+- In version 1.8, Rusalka withholds only the Ultimate card, not Moxie, and because buff durations count down at the start of a round while cards are normally dealt before its end, two Rusalkas always have a one-round gap between them even with full Moxie, except when the hand is refilled at the start of a round after Rusalka has ended, which deals the Ultimate card at once.[^3]
+- In version 1.8, a Song of Passion does not turn back into Song of Generosity when Rusalka ends.[^3]
+- In version 1.8, the added damage of Song of Passion is part of the same hit as the incantation, which simply gains the extra multiplier, so it gives [37](/arcanists/37/) no Eureka.[^4]
+- In version 3.1, Vila's Euphoria Epiphany 1, level 1 effect, a rank 1 Wordless Song after an ally is attacked, does not trigger while Vila is under Control.[^5]
 
 [^1]: [【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 春风满马, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/)
 [^2]: [春风满马's comment under 【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/#reply216374357792)
-[^3]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
+[^3]: [维拉机制测试 (NGA, 欧米嘉·风焰, 2024-04-11)](https://bbs.nga.cn/read.php?tid=39830015)
+[^4]: [欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)](https://bbs.nga.cn/read.php?pid=752821195)
+[^5]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)

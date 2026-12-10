@@ -24,6 +24,12 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Anjo_Nala?oldid=84950
   - title: "【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)"
     url: https://www.bilibili.com/video/BV1qhtXe6EpC/
+  - title: "天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 欧米嘉·风焰, 2024-09-19)"
+    url: https://bbs.nga.cn/read.php?tid=41718985
+  - title: "欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-21)"
+    url: https://bbs.nga.cn/read.php?pid=784463251
+  - title: "欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-22)"
+    url: https://bbs.nga.cn/read.php?pid=784500101
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
@@ -175,12 +181,27 @@ Star/Mineral \[Form and Phantom\]:When attacking with \[Angel's Temptation\], de
 ## Mechanics in detail
 
 - In version 2.2, Angel's Temptation cast after Hymn completes its channel inflicts Captivated before it deals damage, so the ATK that Captivated moves from the enemies to Anjo Nala already counts in that same hit.[^1]
-- In version 2.3, Titillated is a Neg Status, so it counts toward the Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) requires on the target.[^2]
-- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/) is Bound with [Noire](/arcanists/noire/), the first cast of [Noire](/arcanists/noire/)'s Ultimate also counts as an Extra Action.[^3]
-- In version 3.7, with [Coppélia](/arcanists/coppelia/) as the bound ally, playing her Energy cards gives [Anjo Nala](/arcanists/anjo-nala/) no Moxie, since [Coppélia](/arcanists/coppelia/) has no Moxie, and does not trigger the Extra Action follow-up attacks of [Anjo Nala](/arcanists/anjo-nala/).[^4]
-- In version 3.7, Interwoven Dreams does not make a bound [Coppélia](/arcanists/coppelia/) cast her Ultimate, although the Ultimate's description has the bound ally cast their Ultimate before [Anjo Nala](/arcanists/anjo-nala/) casts hers.[^4]
+- In version 2.2, the bond of Oath Bound gives Anjo Nala and the bound ally each a buff of the Special category that adds a share of the other's stats, without taking anything away from the other.[^2]
+- In version 2.2, the ATK that Mind and Flesh gives is taken from the bound ally's ATK after that ally's Insight 2 and other on-entry buffs have applied, and the Mental DEF that Form and Phantom gives is likewise taken after the bound ally's Insight 2.[^2]
+- In version 2.2, the Feast of Lust that Mind and Flesh adds, the Angel's Temptation that Form and Phantom adds, and the two Ultimates cast at the start of the round after Interwoven Dreams all count as follow-up attacks.[^2]
+- In version 2.2, the attack that Oath Bound III adds resolves before Hymn's duration drops, so with 1 round of Hymn left, a Mind and Flesh ally's cast makes Anjo Nala cast Feast of Lust first and only then release the Angel's Temptation that ends the channel.[^2]
+- In version 2.2, each stack of Titillated keeps its own 2-round duration, so 3 stacks must land within 2 rounds to turn into Captivated, and its DMG Bonus -10% is the same at any number of stacks.[^2]
+- In version 2.2, Feast of Lust deals its damage before inflicting Titillated, so the Titillated it applies adds nothing to that same hit's bonus for Neg Statuses.[^2]
+- In version 2.2, a Control that stops Anjo Nala from acting removes Hymn, and Hymn removed this way does not release Angel's Temptation.[^2]
+- In version 2.2, the Angel's Temptation released when Hymn ends and the Ultimate that Anjo Nala herself casts when the channel of Interwoven Dreams completes both receive the bonus of the [Same Old Story](/psychubes/same-old-story/) she carries.[^2]
+- In version 2.2, the channel of Interwoven Dreams shows no status icon and is not removed by Control, but at the start of the next round a bound ally under Control does not cast its Ultimate, and if Anjo Nala is under Control, neither of them does.[^2]
+- In version 2.2, of the Collection of Debuffs that Interwoven Dreams inflicts, Confusion lasts 1 round and Scared is a single stack that the Ultimate's own hit uses up, while the rest last 2 rounds.[^2]
+- In version 2.2, the follow-up Feast of Lust has a rank, so [Vila](/arcanists/vila/)'s Song of Passion and [Mercuria](/arcanists/mercuria/)'s Rank Up work on it, while Angel's Temptation has no rank and gets neither.[^3]
+- In version 2.2, the bound ally's single-target Ultimate in the next round hits the enemy that Anjo Nala targeted when she cast Interwoven Dreams.[^4]
+- In version 2.3, Titillated is a Neg Status, so it counts toward the Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) requires on the target.[^5]
+- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/) is Bound with [Noire](/arcanists/noire/), the first cast of [Noire](/arcanists/noire/)'s Ultimate also counts as an Extra Action.[^6]
+- In version 3.7, with [Coppélia](/arcanists/coppelia/) as the bound ally, playing her Energy cards gives [Anjo Nala](/arcanists/anjo-nala/) no Moxie, since [Coppélia](/arcanists/coppelia/) has no Moxie, and does not trigger the Extra Action follow-up attacks of [Anjo Nala](/arcanists/anjo-nala/).[^7]
+- In version 3.7, Interwoven Dreams does not make a bound [Coppélia](/arcanists/coppelia/) cast her Ultimate, although the Ultimate's description has the bound ally cast their Ultimate before [Anjo Nala](/arcanists/anjo-nala/) casts hers.[^7]
 
 [^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)](https://www.bilibili.com/video/BV1qhtXe6EpC/)
-[^2]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
-[^3]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^4]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^2]: [天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 欧米嘉·风焰, 2024-09-19)](https://bbs.nga.cn/read.php?tid=41718985)
+[^3]: [欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-21)](https://bbs.nga.cn/read.php?pid=784463251)
+[^4]: [欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-22)](https://bbs.nga.cn/read.php?pid=784500101)
+[^5]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^6]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^7]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)

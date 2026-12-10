@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Barcarola?oldid=84957
   - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
     url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
+  - title: "芭卡洛儿和即兴咒语机制测试&多个最终减伤算法 (NGA, 欧米嘉·风焰, 2024-12-14)"
+    url: https://bbs.nga.cn/read.php?tid=42734101
 ---
 
 ![Barcarola, full-length art](/art/characters/barcarola.webp)
@@ -123,5 +125,18 @@ After each attack instance of \[Impromptu Incantation\] within the same round, \
 
 - In version 2.4, casting Sea Breeze Serenade on its own does not trigger Impromptu Incantation.[^1]
 - In version 2.4, an arcanist in Quartet adds the extra point of Inspiration to the round's Impromptu Incantation even for an attack card that is not played from the hand, such as [Lucy](/arcanists/lucy/)'s Follow-up Attack or [Flutterpage](/arcanists/flutterpage/)'s Regards from the Sky.[^1]
+- In version 2.4, Impromptu Incantation adds one more action at the end of the spell queue, which always comes after [Argus](/arcanists/argus/)'s, whatever the team order.[^2]
+- In version 2.4, Impromptu Incantation does not trigger [37](/arcanists/37/)'s Eureka gain, [Windsong](/arcanists/windsong/)'s Measure or [Flutterpage](/arcanists/flutterpage/)'s Gust, and its damage is listed on its own in the battle statistics.[^2]
+- In version 2.4, enemies take Impromptu Incantation as they take an action's attack: each of its hits removes a stack of a buff such as Sturdiness, unlike Genesis DMG or Added Damage, which are further instances within one attack.[^2]
+- In version 2.4, Impromptu Incantation averages the allies' ATK, Critical Rate, Critical DMG, DMG Bonus, Incantation Might and Penetration Rate, counting only stats an arcanist holds and not bonuses that trigger on attacking; buffs that last a number of uses apply to it without losing a stack, and Exhilaration, which [Spathodea](/arcanists/spathodea/) holds until she attacks, is counted too.[^2]
+- In version 2.4, Impromptu Incantation has no Star Afflatus of its own and takes it only from [Barcarola](/arcanists/barcarola/) in the team, and neither the advantage boost of [Lucy](/arcanists/lucy/)'s force field nor [Brave New World](/psychubes/brave-new-world/) affects it.[^2]
+- In version 2.4, the effects with which [Barcarola](/arcanists/barcarola/), [Voyager](/arcanists/voyager/) with Euphoria and [Matilda](/arcanists/matilda/) with Euphoria strengthen Impromptu Incantation all stack, repeats of one card included: casting Music of the Heart twice in a round raises Impromptu Incantation's damage by 40%.[^2]
+- In version 2.4, a card receives at most 5 Inspiration when it is distributed, but merging cards adds their Inspiration together and can go beyond that limit.[^2]
+- In version 2.4, when [Voyager](/arcanists/voyager/) with Euphoria makes Impromptu Incantation hit more targets, its secondary targets take only 30% of the damage, and this multiplies with any Final DMG Reduction they have: with a 20% one they take 24%.[^2]
+- In version 2.4, [Barcarola](/arcanists/barcarola/), [Addio Coda](/psychubes/addio-coda/), [Voyager](/arcanists/voyager/) with Euphoria and [Matilda](/arcanists/matilda/) with Euphoria each only give the team the ability to turn Eureka into Inspiration, so with more than one of them each Eureka consumed still gives 1 Inspiration.[^2]
+- In version 2.4, Inspiration is distributed after the round's refill and the Precast Incantations from Preparation are dealt, later than almost every start-of-round effect and earlier only than [Lorelei](/arcanists/lorelei/)'s Insight 1, and the DMG Dealt buff of [Barcarola](/arcanists/barcarola/)'s Insight 3, a Stats Up effect, is applied at the same moment.[^2]
+- In version 2.4, [Barcarola](/arcanists/barcarola/) gains her Insight 1 Eureka only after an attack-type incantation, Ultimates included, has resolved, so the Ultimate of [Voyager](/arcanists/voyager/) with Euphoria, which becomes a debuff, gives her none; when she casts an incantation in Quartet, the incantation consumes 2 Eureka, then Quartet consumes 1, then Insight 1 returns 1.[^2]
+- In version 2.4, Quartet's ATK is a flat bonus, and the 15% per ally in Quartet that raises [Barcarola](/arcanists/barcarola/)'s own bonus counts only allies other than her.[^2]
 
 [^1]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)
+[^2]: [芭卡洛儿和即兴咒语机制测试&多个最终减伤算法 (NGA, 欧米嘉·风焰, 2024-12-14)](https://bbs.nga.cn/read.php?tid=42734101)

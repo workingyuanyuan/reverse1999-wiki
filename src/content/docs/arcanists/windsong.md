@@ -24,6 +24,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
     url: https://www.bilibili.com/video/BV1qm411y73g/
+  - title: "北方哨歌机制测试 (NGA, 欧米嘉·风焰, 2024-04-25)"
+    url: https://bbs.nga.cn/read.php?tid=39968668
+  - title: "欧米嘉·风焰's reply in 北方哨歌机制测试 (NGA, 2024-04-25)"
+    url: https://bbs.nga.cn/read.php?pid=755426837
 ---
 
 ![Windsong, full-length art](/art/characters/windsong.webp)
@@ -126,5 +130,18 @@ After casting an Ultimate, gain 1 stack of \[Preparation - Windsong\].
 - In version 1.8, one hit of the crit-capable Genesis DMG dealt by [37](/arcanists/37/) or [Ezra](/arcanists/ezra/) gives her 2 stacks of Measure, while the description of Interdisciplinary Research gives 1 stack per critical hit of an incantation.[^1]
 - In version 1.8, the follow-up attacks of [Lilya](/arcanists/lilya/) and [Jiu Niangzi](/arcanists/jiu-niangzi/) and the Riposte of [Ms. NewBabel](/arcanists/ms-newbabel/) also give her Measure, although they are not incantations and the description of Interdisciplinary Research counts only incantations.[^1]
 - In version 1.8, Long Long Journey casts Rehabilitation with no limit on the count and stops once every enemy of the current wave is defeated, even when another wave follows; the precast Rehabilitation cards then left in hand disappear, while Rehabilitation cards that are not precast stay in hand.[^1]
+- In version 1.8, [Getian](/arcanists/getian/)'s Admonition, which is not a follow-up attack, gives her 1 stack of Measure, but because of when it triggers she benefits from that stack for only 1 round.[^2]
+- In version 1.8, when the Mental DMG of [37](/arcanists/37/) or [Ezra](/arcanists/ezra/) defeats the target so that the Genesis DMG does not occur, a critical hit gives her only 1 stack of Measure.[^2]
+- In version 1.8, a bug gives her 3 stacks of Measure when [37](/arcanists/37/)'s Curve Mapping crits a secondary target and its Genesis DMG defeats that target.[^2]
+- In version 1.8, damage that a Shield absorbs completely gives no Measure, while a mass attack that breaks a secondary target's Shield gives 1 extra stack.[^2]
+- In version 1.8, the Precast Incantations of Preparation - Windsong are dealt at the start of the round in the same step as those of [Marcus](/arcanists/marcus/) and [Spathodea](/arcanists/spathodea/), in team order with the front position first, while [Vila](/arcanists/vila/)'s are always dealt last.[^2]
+- In version 1.8, Rehabilitation and Practicability gain their Eureka before they deal damage, and Rehabilitation also spends its 2 Eureka before the damage, though the animation shows both afterwards; so in Mapping the Measure from an overflowing point already raises that Rehabilitation's damage.[^2]
+- In version 1.8, the Eureka that Rehabilitation spends triggers [Another Story](/psychubes/another-story/) in time for its Incantation Might to apply to that same card.[^2]
+- In version 1.8, Rehabilitation cast at 5 Eureka first lets the point it gains overflow and then spends 2, leaving 3.[^3]
+- In version 1.8, Long Long Journey turns only the Practicability cards still in hand into Rehabilitation; cards already chosen as actions stay as they are, and the change does not set off an automatic merge at once.[^2]
+- In version 1.8, Long Long Journey casts the cards in hand from right to left, and each card counts as one follow-up attack, giving [37](/arcanists/37/) 1 Eureka.[^2]
+- In version 1.8, cards can still be moved to merge after Long Long Journey is chosen: its 5 Moxie is deducted first, then the Moxie from automatic or moved merges is gained, it casts the cards as they stand after the merges, and Moxie from moving a card it later casts is kept.[^2]
 
 [^1]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)](https://www.bilibili.com/video/BV1qm411y73g/)
+[^2]: [北方哨歌机制测试 (NGA, 欧米嘉·风焰, 2024-04-25)](https://bbs.nga.cn/read.php?tid=39968668)
+[^3]: [欧米嘉·风焰's reply in 北方哨歌机制测试 (NGA, 2024-04-25)](https://bbs.nga.cn/read.php?pid=755426837)

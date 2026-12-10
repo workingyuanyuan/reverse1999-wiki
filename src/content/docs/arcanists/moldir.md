@@ -27,6 +27,10 @@ sources:
     url: https://www.bilibili.com/video/BV1evTHzWErW/
   - title: "春风满马's comment under 【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 2025-06-05)"
     url: https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552
+  - title: "莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)"
+    url: https://bbs.nga.cn/read.php?tid=44267557
+  - title: "欧米嘉·风焰's reply in 莫莉德尔机制测试 (NGA, 2025-06-10)"
+    url: https://bbs.nga.cn/read.php?pid=826997824
 ---
 
 ![Moldir, full-length art](/art/characters/moldir.webp)
@@ -156,6 +160,20 @@ After any ally is attacked, Moldir ripostes with the corresponding rank of \[The
 - In version 2.8, at the start of a round Insight 1 counts Moldir's Readiness stacks and grants its effects before the Readiness durations count down.[^1]
 - In version 2.8, when Moldir already has 50 stacks of Readiness, a newly gained stack replaces a stack with fewer rounds left.[^1]
 - In version 2.8, one Ultimate of [Recoleta](/arcanists/recoleta/) cast at 10 Moxie can bring Moldir 15 stacks of Readiness in all: 10 from that Ultimate and 5 from the Flood of Fiction card.[^2]
+- In version 2.8, Armament Enhancement converts excess Critical Rate into Critical DMG at a ratio of 1 to 1.[^3]
+- In version 2.8, Moxie that an enemy effect takes away from allies counts as Moxie consumed for Insight 1, so it also gives Moldir Readiness.[^3]
+- In version 2.8, an effect that inflicts Disconcert at the start of the round acts before Moldir gains Assertiveness in round 1, so Assertiveness does not block it then, but acts after she gains it in later rounds, when Assertiveness does block it.[^3]
+- In version 2.8, when [Liang Yue](/arcanists/liang-yue/) gives Moldir her riposte status, the riposte it triggers is made by [Liang Yue](/arcanists/liang-yue/), so it does not trigger the Moxie gain of Moldir's Insight 3.[^3]
+- In version 2.8, the Readiness that The Future Reclaimed grants lasts 3 rounds.[^3]
+- In version 2.8, Total Onslaught and Lightning Trigger are Counter statuses, and like every Counter status they are removed when Moldir is hit by a Control effect that stops her from acting; a Pos Status that grants a riposte is not removed this way.[^3]
+- In version 2.8, when one arcanist holds several riposte effects, they trigger in the order they were applied: if Moldir casts The Future Reclaimed and [Liang Yue](/arcanists/liang-yue/) then gives her a riposte status, Moldir ripostes first and [Liang Yue](/arcanists/liang-yue/) ripostes after.[^3]
+- In version 2.8, Lightning Trigger statuses from different ranks of The Future Reclaimed can be held at the same time, and each gives its own riposte.[^3]
+- In version 2.8, Ceremonious: Critical DMG is not removed by an Ultimate that does not land a critical hit.[^3]
+- In version 2.8, when [Recoleta](/arcanists/recoleta/)'s Flood of Fiction makes Moldir cast her Ultimate, the cast counts as active and deals the additional Reality DMG of an active cast.[^3]
+- In version 2.8, at the start of the round Doctrine counts down before the check for Assertiveness, so its 2 rounds keep Moldir from gaining Assertiveness for only one round.[^3]
+- In version 2.8, Ceremonious: Critical DMG applies to Ultimates only, so its Critical DMG does not count toward the increase that [Flutterpage](/arcanists/flutterpage/)'s Adieu, Mother Earth computes from an arcanist's Critical DMG.[^4]
 
 [^1]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
 [^2]: [春风满马's comment under 【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/#reply264703491552)
+[^3]: [莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)](https://bbs.nga.cn/read.php?tid=44267557)
+[^4]: [欧米嘉·风焰's reply in 莫莉德尔机制测试 (NGA, 2025-06-10)](https://bbs.nga.cn/read.php?pid=826997824)

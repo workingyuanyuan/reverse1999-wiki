@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/The_Twins?oldid=109164
   - title: "【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-23)"
     url: https://www.bilibili.com/video/BV13xgD69E6p/
+  - title: "双生舞伶机制测试 (NGA, 欧米嘉·风焰, 2026-07-25)"
+    url: https://bbs.nga.cn/read.php?tid=47254694
 ---
 
 ![The Twins, full-length art](/art/characters/the-twins.webp)
@@ -153,5 +155,13 @@ After \[Balancé Across the Stars\] reduces an enemy's Afflatus Guard to 0, gain
 - In version S02, Balancé Across the Stars, in much the same way as Polymeric Ray, settles its count of attacks before it attacks.[^1]
 - In version S02, the base values are as follows: Atomic Fusion and Extreme Overclocking each cost no Energy and grant Harmonization +8, Polymeric Ray costs 3 Mineral Energy and grants Harmonization +8, Balancé Across the Stars costs 1 Star Energy and grants Harmonization +5, and Technological Breakthrough spends 100 Harmonization.[^1]
 - In version S02, the extra Harmonization of Insight 3 (+1 per Energy consumed) also comes from Technological Breakthrough: cast with 12 Energy, it gives Harmonization +12.[^1]
+- In version S02, the Twins still count as one character in calculations such as that of Impromptu Incantations.[^2]
+- In version S02, when Conduit arcanists and other arcanists share a team, the opening hand first deals each other arcanist one card of each of their incantations, then Energy cards numbering twice the Conduit arcanists, and the rest at random.[^2]
+- In version S02, the lasting extra stat of the Twins' second Psychube does not show in the stat panel outside battle but does apply in battle.[^2]
+- In version S02, both Star and Plant attacks hit the Twins with Afflatus advantage.[^2]
+- In version S02, the Precast duplicate from Insight 1 is generated after the cards other arcanists generate at the start of the round, even when the Twins stand first, so [Beryl](/arcanists/beryl/)'s special card and [Windsong](/arcanists/windsong/)'s Precast card come before it, and the duplicate takes up AP.[^2]
+- In version S02, the Mineral or Star Energy +1 that Insight 1 gives after an attack reduces an enemy's Afflatus Guard to 0 needs no card: it is added directly to the Energy played in the next round.[^2]
+- In version S02, against an enemy weak to both Mineral and Star, Technological Breakthrough applies the Afflatus advantage multiplier once, not twice.[^2]
 
 [^1]: [【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-07-23)](https://www.bilibili.com/video/BV13xgD69E6p/)
+[^2]: [双生舞伶机制测试 (NGA, 欧米嘉·风焰, 2026-07-25)](https://bbs.nga.cn/read.php?tid=47254694)

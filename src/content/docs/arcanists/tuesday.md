@@ -25,6 +25,14 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Tuesday?oldid=85069
   - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)"
     url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "蓝手帕机制测试 (NGA, 欧米嘉·风焰, 2024-08-08)"
+    url: https://bbs.nga.cn/read.php?tid=41171323
+  - title: "欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-12)"
+    url: https://bbs.nga.cn/read.php?pid=776149241
+  - title: "欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-14)"
+    url: https://bbs.nga.cn/read.php?pid=776657055
+  - title: "欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-16)"
+    url: https://bbs.nga.cn/read.php?pid=776980220
   - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
     url: https://www.bilibili.com/video/BV1cGSEYHEYB/
 ---
@@ -133,7 +141,23 @@ Tuesday now gains Moxie +1 after casting **Please, Come On In**.
 - In version 2.1, Room Service refills Moxie at the end of the allied round, before the next cards are dealt: if the refill brings an arcanist to 5 Moxie, that arcanist is dealt an Ultimate card at once and can cast Ultimates in two consecutive rounds.[^1]
 - In version 2.1, Moxie refilled by Room Service counts as Moxie gained, so it can trigger effects such as [The Carat of a Heart](/psychubes/the-carat-of-a-heart/).[^1]
 - In version 2.1, at the same Resonance level, the Hyper pattern gives [Tuesday](/arcanists/tuesday/) at least about 10% more ATK than Placidity.[^1]
-- In version 2.3, Fear's Cradle triggers on the actions of every ally, [Tuesday](/arcanists/tuesday/) included, and the Poison it inflicts is calculated from the stats of the arcanist whose action triggered it.[^2]
+- In version 2.1, Fear's Cradle rolls separately for each debuff an action applies, so an incantation of [Shamane](/arcanists/shamane/) that applies 3 Stats Down rolls 3 times; adding Burn to a target that already has Burn also rolls, but only once however many stacks are added.[^2]
+- In version 2.1, debuffs that an Insight applies rather than the action itself do not trigger Fear's Cradle, such as the Poison of [Jessica](/arcanists/jessica/)'s Insight and the debuffs [6](/arcanists/6/)'s Insight applies before his Ultimate, and neither do the debuffs from the explosion of [Ezra](/arcanists/ezra/)'s Honey Fungus.[^2]
+- In version 2.1, [Ezra](/arcanists/ezra/)'s Discernment raises the Critical DMG of Poison that crits through Fear's Cradle, and the Poison does not use up its stacks.[^2]
+- In version 2.1, a bug skips the Moxie refill of Room Service, and the Ultimate card it would bring, when an Ultimate defeats every enemy of a wave.[^2]
+- In version 2.1, the first bounce of rank 1 The Horror's Delight always goes to an enemy other than the main target and the second may come back to it: against one enemy the main target gets 2 Poison, against two it gets 3 and the other 1, and against three there is a 50% chance of each of those two splits, 3 and 1, or 2 and 1 each.[^2]
+- In version 2.1, the Genesis DMG Taken increase of In Mother's Arms is a Neg Status, while its Critical Resist Rate reduction is a Stats Down.[^2]
+- In version 2.1, if the Mental DMG of Please, Come On In is dodged, it applies no Poison and deals no Genesis DMG either.[^2]
+- In version 2.1, casting Please, Come On In while Horror Story Night is in place deals its damage and Poison first, then the new array replaces the old one, which resolves every Poison on the enemies, leaving a new 3-round array with no Poison on them.[^2]
+- In version 2.1, under Horror Story Night each Poison deals one round of damage at the start and again at the end of the enemy round without losing duration, and when the array runs out at the start of an allied round, all Poison on the enemies resolves.[^2]
+- In version 2.1, Moxie stored by Room Service does not count toward Moxie-based bonuses such as those of [Centurion](/arcanists/centurion/)'s Insight 1 and Victorious General: her damage is the same at 5 Moxie with or without 5 more stored.[^3]
+- In version 2.1, increases to Poison damage, such as that of [And the Maid Says](/psychubes/and-the-maid-says/), form a separate damage multiplier.[^4]
+- In version 2.1, the extra Poison that Fear's Cradle adds off Please, Come On In comes only after the Ultimate has resolved.[^5]
+- In version 2.3, Fear's Cradle triggers on the actions of every ally, [Tuesday](/arcanists/tuesday/) included, and the Poison it inflicts is calculated from the stats of the arcanist whose action triggered it.[^6]
 
 [^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)](https://www.bilibili.com/video/BV1BE421w7Z4/)
-[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^2]: [蓝手帕机制测试 (NGA, 欧米嘉·风焰, 2024-08-08)](https://bbs.nga.cn/read.php?tid=41171323)
+[^3]: [欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-12)](https://bbs.nga.cn/read.php?pid=776149241)
+[^4]: [欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-14)](https://bbs.nga.cn/read.php?pid=776657055)
+[^5]: [欧米嘉·风焰's reply in 蓝手帕机制测试 (NGA, 2024-08-16)](https://bbs.nga.cn/read.php?pid=776980220)
+[^6]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)

@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=101270
   - title: "Mainland official site: version 4.1, updated 2026-11-05"
     url: https://re.bluepoch.com/
+  - title: "狩勋女巫红弩箭机制测试 (NGA, 欧米嘉·风焰, 2026-09-24)"
+    url: https://bbs.nga.cn/read.php?tid=47617442
 ---
 
 ![Huntsworn Lilya, full-length art](/art/characters/huntsworn-lilya.webp)
@@ -55,3 +57,19 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Huntsworn Lilya | 狩勋女巫红弩箭 | 狩勳女巫紅弩箭 (not yet official) | not yet official | not yet official |
+
+## Mechanics in detail
+
+- In version 4.0, of 洞知, Bloodtithe and Lingering Glow only one is active at a time and the frontmost arcanist decides which, and once no 洞知 arcanist is left on the field, tapping the 洞知点 no longer enters 弱点洞穿.[^1]
+- In version 4.0, [Huntsworn Lilya](/arcanists/huntsworn-lilya/) enters 极限速度 before the Precast cards of the round are dealt, so its 2 rounds give 2 rank-3 Precast 极限俯冲 cards in all.[^1]
+- In version 4.0, 试试杀手锏 deals its damage with the 弹药装填 stacks still held and removes the stacks it consumes only afterwards, so the attack always gains the Ultimate Might of the count before the removal.[^1]
+- In version 4.0, the extra damage of 极限俯冲 applies only while [Huntsworn Lilya](/arcanists/huntsworn-lilya/) is in 雷鸣引擎 or 极限速度, so outside them only the second 极限俯冲 of the sequence 极限俯冲, 眼镜蛇机动, 极限俯冲 is enhanced, while in them the first 极限俯冲 of the round is enhanced however it is cast, including one [Brimley](/arcanists/brimley/) makes her cast.[^1]
+- In version 4.0, an enhanced 极限俯冲 is a single hit with a raised multiplier, not two hits, so against an enemy that takes only 1 damage per hit it deals 1 in total.[^1]
+- In version 4.0, attacks in 弱点洞穿 have no Might multiplier; 洞知创伤 takes its place as a new multiplier, separate from DMG Bonus and from every other known final multiplier.[^1]
+- In version 4.0, targets can be switched during 弱点洞穿.[^1]
+- In version 4.0, 洞知 attacks are active actions rather than Extra Actions, so each one gives [Enigma](/arcanists/enigma/) Loop Chain: 6 actions of [37](/arcanists/37/) and the finishing attack of [Huntsworn Lilya](/arcanists/huntsworn-lilya/) in one 弱点洞穿 give 7 stacks.[^1]
+- In version 4.0, 洞知 attacks count as rankless incantations: 6 actions of [37](/arcanists/37/) and the finishing attack of [Huntsworn Lilya](/arcanists/huntsworn-lilya/) add 7 stacks to the Pinpointed that [Argus](/arcanists/argus/) inflicts, taking it from 1 to 8.[^1]
+- In version 4.0, no 洞知 attack of [37](/arcanists/37/) or [Huntsworn Lilya](/arcanists/huntsworn-lilya/) counts as an Ultimate, so none of them gives [Recoleta](/arcanists/recoleta/) Moxie.[^1]
+- In version 4.0, 洞知 attacks can be dodged.[^1]
+
+[^1]: [狩勋女巫红弩箭机制测试 (NGA, 欧米嘉·风焰, 2026-09-24)](https://bbs.nga.cn/read.php?tid=47617442)

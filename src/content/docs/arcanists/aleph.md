@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Aleph?oldid=84946
   - title: "春风满马's comment under 【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-03-20)"
     url: https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168
+  - title: "阿莱夫机制测试 (NGA, 欧米嘉·风焰, 2025-03-20)"
+    url: https://bbs.nga.cn/read.php?tid=43587014
 ---
 
 ![Aleph, full-length art](/art/characters/aleph.webp)
@@ -120,5 +122,16 @@ Whenever an ally in the \[Clarification\] status actively casts and attacks with
 ## Mechanics in detail
 
 - In version 2.6, in the round after Aleph casts Reflections of Omniscience, his incantations can be played as usual, although the text of Hyperthymesia says he cannot act while channeling and the interface shows those incantations as invalid.[^1]
+- In version 2.6, the attacks that make Aleph's Insight 1 spend Eureka for Interpretation include attacking incantations and Ultimates, and a card that deals damage counts even if it is not an attack card, such as [Voyager](/arcanists/voyager/)'s Starlight Sonata at rank 2 or 3; [Barcarola](/arcanists/barcarola/)'s Ultimate, [Voyager](/arcanists/voyager/)'s Concerto in D-fense and Aleph's own Idealist's Declaration and Ultimate do not count, and at 0 Eureka the effect no longer triggers.[^2]
+- In version 2.6, when [Voyager](/arcanists/voyager/) makes an Impromptu Incantation attack several targets, Aleph's Interpretation is inflicted on each of them.[^2]
+- In version 2.6, when Interpretation is at its cap of 8 stacks or Clarification at its cap of 4, a new stack replaces the stack with the least time left.[^2]
+- In version 2.6, the further stacks of Interpretation do not include the first stack, so it lowers Mental DEF and DMG Taken Reduction by at most 24% at Portrait 0 and 31% at Portrait 2.[^2]
+- In version 2.6, Insight 3 rolls once each time Aleph spends Eureka, not once per point: Disciplinary Power and Idealist's Declaration spend 2 Eureka at once and recover at most 1.[^2]
+- In version 2.6, Aleph's Continuous Action I stays on him and can exist alongside the one on [Flutterpage](/arcanists/flutterpage/), but the next round still gains only 1 AP.[^2]
+- In version 2.6, Aleph's Ultimate is a channel, not an attack, so it does not trigger his Insight 1; like other channels, it ends early when a Control that stops him from acting lands on him.[^2]
+- In version 2.6, in the round Hyperthymesia resolves, the Interpretation from each Impromptu Incantation attack does not add to that of Insight 1: each attack inflicts at most 1 stack.[^2]
+- In version 2.6, each card Aleph memorizes is cast by the arcanist it belongs to, and if that arcanist has left the field, the card is not added to the queue.[^2]
+- In version 2.6, Memorize does not keep the count that [Liang Yue](/arcanists/liang-yue/)'s Ultimate keeps toward her follow-up attacks, so Aleph cannot add to them; nor does it keep the bonus of the leftmost section of the Spelldock under Arise, Qiangliang! or [Mercuria](/arcanists/mercuria/)'s Rank Up.[^2]
 
 [^1]: [春风满马's comment under 【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 2025-03-20)](https://www.bilibili.com/video/BV1LkXPYLER2/#reply258234503168)
+[^2]: [阿莱夫机制测试 (NGA, 欧米嘉·风焰, 2025-03-20)](https://bbs.nga.cn/read.php?tid=43587014)

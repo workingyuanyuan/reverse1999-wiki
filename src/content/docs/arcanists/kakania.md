@@ -25,6 +25,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Kakania?oldid=85003
   - title: "【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)"
     url: https://www.bilibili.com/video/BV1RD421u7c3/
+  - title: "卡卡尼亚机制测试 (NGA, 欧米嘉·风焰, 2024-06-06)"
+    url: https://bbs.nga.cn/read.php?tid=40438254
+  - title: "欧米嘉·风焰's reply in 卡卡尼亚机制测试 (NGA, 2024-06-06)"
+    url: https://bbs.nga.cn/read.php?pid=763457817
   - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)"
     url: https://www.bilibili.com/video/BV1cGSEYHEYB/
   - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)"
@@ -119,10 +123,24 @@ When being healed, deals (Current \[Empathy\] x100%) Genesis DMG to all enemies.
 - In version 1.9, the DMG Heal and Leech Rate of [Druvis III](/arcanists/druvis-iii/)'s Circle of Life do not trigger the Genesis DMG of Insight 3 either.[^1]
 - In version 1.9, when the healing card of [Vila](/arcanists/vila/) or [Yenisei](/arcanists/yenisei/) heals Kakania in several hits, each hit triggers the Genesis DMG of Insight 3 on all enemies once.[^1]
 - In version 1.9, the Genesis DMG that Insight 3 deals when Kakania is healed is not an Extra Action.[^1]
-- In version 2.3, the damage recording that Id, Ego, and Superego starts lasts until the end of the enemy round, so it also records the damage the target takes when Poison and [Willow](/arcanists/willow/)'s Hag's Bane resolve.[^2]
-- In version 2.4, when [Fatutu](/arcanists/fatutu/) and Kakania are both on the field, Shared Shells, Shared Fate overrides the damage that Kakania's Insight 1 takes on for other allies, so the two do not take damage for allies at the same time.[^3]
-- In version 2.4, the healing from [Fatutu](/arcanists/fatutu/)'s Insight 1 when she retrieves Spirit Shell does not trigger the Genesis DMG of Kakania's Insight 3, although the description of Insight 3 says it is dealt when she is healed.[^3]
+- In version 1.9, Empathy only counts damage taken and moves no damage into storage: when Kakania takes on half of an ally's damage, the total stays the same, 1163 for one arcanist alone and 582 plus 581 when shared.[^2]
+- In version 1.9, the half of an ally's damage that Kakania takes on is not reduced by her own DEF or DMG Taken Reduction.[^3]
+- In version 1.9, Empathy grows from damage Kakania takes for allies or directly, from damage a Shield absorbs and from the HP that Association costs her; it does not grow from attacks she dodges, nor from HP other allies spend on their own skills or from damage over time such as Poison, which do not count as being attacked and so are not shared with her.[^2]
+- In version 1.9, effects that an enemy attack applies, such as Poison, are not applied to Kakania when she takes on part of its damage.[^2]
+- In version 1.9, the healing of Insight 3 cannot crit and is raised by Healing Done, and the Genesis DMG of Insight 3 is raised by Genesis DMG increases, which add up across sources: 75% from a stage and 15% from her Psychube make 90%.[^2]
+- In version 1.9, [6](/arcanists/6/)'s Vitalize and [Avgust](/arcanists/avgust/)'s Cure do not trigger the Genesis DMG of Insight 3.[^2]
+- In version 1.9, when Empathy rises by 6% of Kakania's max HP at once, the healing of Insight 3 triggers twice in a row.[^2]
+- In version 1.9, Kakania's Genesis DMG cannot crit, unlike that of [37](/arcanists/37/) and [Ezra](/arcanists/ezra/), and the Genesis DMG of Subconscious is raised by Genesis DMG increases.[^2]
+- In version 1.9, Association's healing on Kakania can crit and is raised by Healing Done, and the HP it costs her when cast on an ally can defeat her: the game does not leave her at 1 HP.[^2]
+- In version 1.9, Solace is a Pos Status whose value is set when it is cast, after the HP that Association costs has been added to Empathy, and it does not change afterwards, even when Kakania's Ultimate clears Empathy.[^2]
+- In version 1.9, the percentage ATK bonuses gained after entering battle multiply the ATK on entering battle first, and the flat ATK of Solace is added after that: 1747 × 1.05 + 315 = 2149.[^2]
+- In version 1.9, Id, Ego, and Superego does not record its own damage, and dealing the recorded damage is not an Extra Action, so [37](/arcanists/37/) gains no Eureka from it.[^2]
+- In version 2.3, the damage recording that Id, Ego, and Superego starts lasts until the end of the enemy round, so it also records the damage the target takes when Poison and [Willow](/arcanists/willow/)'s Hag's Bane resolve.[^4]
+- In version 2.4, when [Fatutu](/arcanists/fatutu/) and Kakania are both on the field, Shared Shells, Shared Fate overrides the damage that Kakania's Insight 1 takes on for other allies, so the two do not take damage for allies at the same time.[^5]
+- In version 2.4, the healing from [Fatutu](/arcanists/fatutu/)'s Insight 1 when she retrieves Spirit Shell does not trigger the Genesis DMG of Kakania's Insight 3, although the description of Insight 3 says it is dealt when she is healed.[^5]
 
 [^1]: [【重返未来1999】最强攻击辅助！——卡卡尼亚0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-06)](https://www.bilibili.com/video/BV1RD421u7c3/)
-[^2]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
-[^3]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)
+[^2]: [卡卡尼亚机制测试 (NGA, 欧米嘉·风焰, 2024-06-06)](https://bbs.nga.cn/read.php?tid=40438254)
+[^3]: [欧米嘉·风焰's reply in 卡卡尼亚机制测试 (NGA, 2024-06-06)](https://bbs.nga.cn/read.php?pid=763457817)
+[^4]: [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-31)](https://www.bilibili.com/video/BV1cGSEYHEYB/)
+[^5]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)

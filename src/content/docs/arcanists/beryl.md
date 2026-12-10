@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Beryl, revision 97396"
     url: https://reverse1999.fandom.com/wiki/Beryl?oldid=97396
+  - title: "贝丽尔机制测试 (NGA, 欧米嘉·风焰, 2025-10-30)"
+    url: https://bbs.nga.cn/read.php?tid=45468098
 ---
 
 ![Beryl, full-length art](/art/characters/beryl.webp)
@@ -140,6 +142,19 @@ At the end of the round, if there are at least 60 points of \[Lingering Glow\], 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Beryl | 贝丽尔 | 貝麗爾 | ベリル | 베릴 |
+
+## Mechanics in detail
+
+- In version 3.2, the Lingering Glow gained equals (stacks of Burn + stacks of Halo inflicted) × 5 ÷ the number of enemies, and stacks inflicted beyond the Burn or Halo cap give none; the amount that pops up can be off when the values are complex, but the amount gained is correct.[^1]
+- In version 3.2, Lingering Glow itself gives the team Critical Rate (1.7% at 35 points, at most 37.5% at 750 points), after which Lingering Glow is halved and rounded down, as Burn is; this Critical Rate is a Stats Up and replaces a buff of the same name.[^1]
+- In version 3.2, when battle starts, the team's position order decides whether Lingering Glow or Bloodtithe is set up: with a Bloodtithe arcanist ahead of Beryl, Bloodtithe is used and Beryl skips choosing her Emanation crystals.[^1]
+- In version 3.2, Vision is a Pos Status; when Destined Doom consumes a stack of Vision, the stack is removed first and the Incantation Might is counted from the stacks left; Destined Doom · Emanation of Blue consumes no Vision but still gains that Incantation Might.[^1]
+- In version 3.2, Clairvoyant Prism is generated from the round after Beryl chooses her Emanation crystals, not from round 2: a Beryl who enters in round 4 does not get one at once.[^1]
+- In version 3.2, the Halo that Blaze Through the Lens inflicts on its target is applied after that attack's damage.[^1]
+- In version 3.2, Burn that [Noire](/arcanists/noire/) moves from one enemy to another counts as inflicted and accumulates Lingering Glow: with 2 enemies, moving 3 stacks and inflicting 3 more gives (6 × 5) ÷ 2 = 15.[^1]
+- In version 3.2, before its damage A Shimmering Night removes all Halo and inflicts it again, which accumulates Lingering Glow; because this happens before the damage, enemies the attack defeats do not waste that Lingering Glow.[^1]
+
+[^1]: [贝丽尔机制测试 (NGA, 欧米嘉·风焰, 2025-10-30)](https://bbs.nga.cn/read.php?tid=45468098)
 
 ## Edition differences
 

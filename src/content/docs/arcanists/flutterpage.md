@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Flutterpage?oldid=84991
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
+  - title: "纸信圈儿机制测试 (NGA, 欧米嘉·风焰, 2024-11-21)"
+    url: https://bbs.nga.cn/read.php?tid=42514999
   - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)"
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
 ---
@@ -162,7 +164,21 @@ When entering battle, grant Moxie +2 to self, and gain 10 stacks of \[Gust\] for
 - In version 2.3, playing a special card such as [Vila](/arcanists/vila/)'s Song of Inspiration or [Barbara](/arcanists/barbara/)'s Counting Sheep, or using a potion in the roguelike mode, counts as an ally action for "I Can Fly" and gives Flutterpage Gust.[^1]
 - In version 2.3, Flutterpage's Eureka cap is 8 at Insight 3.[^1]
 - In version 2.3, the Regards from the Sky that A Dream That Never Grows Old casts at the end of each round gives Flutterpage 1 Gust.[^1]
-- In version S01, the Critical Rate and Critical DMG that [Kassandra](/arcanists/kassandra/)'s Way of Artemis field grants count toward the DMG Dealt and Genesis DMG bonus of Adieu, Mother Earth, which is based on the character's own Critical Rate and Critical DMG.[^2]
+- In version 2.3, Gust is a Pos Status, and when Flutterpage gains a new Gust Force Field it removes only her own previous Gust Force Field, leaving the Force Fields of other arcanists in place.[^2]
+- In version 2.3, [Lucy](/arcanists/lucy/)'s Ultimate gives no Gust when it resolves: Flutterpage gains 1 Gust only after the follow-up attack that comes with the Ultimate, and the second at the start of the next round.[^2]
+- In version 2.3, passives such as [Vila](/arcanists/vila/)'s automatic healing at the end of the round and [Tooth Fairy](/arcanists/tooth-fairy/)'s at the start of the round do not count as actions for "I Can Fly".[^2]
+- In version 2.3, at the start of a round Flutterpage's Force Field is chosen from her Gust stacks first, and only then do the Gust stacks whose duration has run out drop off.[^2]
+- In version 2.3, the Reality DMG that the Gust Force Fields add rolls for a critical hit on its own, independently of the attack it joins, and its DEF type and Afflatus advantage are worked out from Flutterpage rather than from the attacker.[^2]
+- In version 2.3, an extra action that finds no Eureka left still triggers the added Reality DMG, at the multiplier of an active action, and the added damage takes the same main target as the attack it joins.[^2]
+- In version 2.3, the per-Gust bonus of Wave of Sheets and the guaranteed critical hit and bonus of Adieu, Mother Earth apply only to extra actions, and they need no Eureka to trigger.[^2]
+- In version 2.3, the bonus of Adieu, Mother Earth uses the attacking arcanist's own Critical Rate and Critical DMG, Critical Rate above 100% and that arcanist's buffs included except those that apply only on attacking, while the target's Critical Resist Rate, Critical DEF and debuffs and any conversion of overflowing Critical Rate into Critical DMG do not count.[^2]
+- In version 2.3, the bonus of Adieu, Mother Earth leaves out the Critical Rate and Critical DMG that the attacker's Critical Technique provides.[^2]
+- In version 2.3, Gust and Continuous Action I cannot be dispelled, so an enemy Ultimate that dispels every buff leaves both in place while it removes [Tooth Fairy](/arcanists/tooth-fairy/)'s Baby Tooth, and gaining Continuous Action I again only resets its duration, adding neither effect nor rounds.[^2]
+- In version 2.3, Regards from the Sky picks its main target at random and has no rank, so it is the same whatever rank the card it was converted from had.[^2]
+- In version 2.3, when [Anjo Nala](/arcanists/anjo-nala/) casts her Ultimate again while her bound Flutterpage is channeling A Dream That Never Grows Old, the channel is not interrupted, gives no end-of-channel Moxie, and its duration starts over.[^2]
+- In version 2.3, the extra actions that A Dream That Never Grows Old fires at the start of a round resolve before buff durations, Gust included, count down, and with [Anjo Nala](/arcanists/anjo-nala/) bound also before both Ultimates, so the Gust they give loses a round at once and seems to last only 2 rounds.[^2]
+- In version S01, the Critical Rate and Critical DMG that [Kassandra](/arcanists/kassandra/)'s Way of Artemis field grants count toward the DMG Dealt and Genesis DMG bonus of Adieu, Mother Earth, which is based on the character's own Critical Rate and Critical DMG.[^3]
 
 [^1]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
-[^2]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)
+[^2]: [纸信圈儿机制测试 (NGA, 欧米嘉·风焰, 2024-11-21)](https://bbs.nga.cn/read.php?tid=42514999)
+[^3]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)

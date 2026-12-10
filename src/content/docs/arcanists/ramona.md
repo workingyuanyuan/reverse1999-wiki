@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
   - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)"
     url: https://www.bilibili.com/video/BV13AXHBLEpW/
+  - title: "拉莫纳机制测试 (NGA, 欧米嘉·风焰, 2026-03-27)"
+    url: https://bbs.nga.cn/read.php?tid=46454377
 ---
 
 ![Ramona, full-length art](/art/characters/ramona.webp)
@@ -136,5 +138,17 @@ All \[Poison\] inflicted by Ramona now deals (the user's ATK x50%) Genesis DMG.
 
 - In version 3.5, the resolve DMG +25% that Expellant gains for each round it has lasted is a separate multiplier, and the bonuses of further rounds add to one another rather than multiplying.[^1]
 - In version 3.5, the additional Genesis DMG that Expellant deals at the end of its duration does not gain the resolve DMG bonus from the rounds it has lasted: at Portrait 0 it is at most a fixed 1050% of the user's ATK.[^1]
+- In version 3.5, a rewrite given at the end of the round comes before rewrites end and cards are dealt, and unlike Arrays a new rewrite cannot take the place of an existing one: a rewrite goes to an eligible card not yet rewritten and fails only when there is none, so while the hand has enough cards Ramona's several stacks of Exorcist-for-Hire never rewrite the same card.[^2]
+- In version 3.5, Possessed rewrites Ramona's skill cards in hand from right to left; when none are left, other debuff skill cards from right to left; and when there are none of those, other skill cards from right to left.[^2]
+- In version 3.5, merging two cards combines rewrites that do not conflict, such as a surface and a frame rewrite, without stacking identical ones; when both cards have a rewrite in the same place, the merged card takes the one of the card on the right.[^2]
+- In version 3.5, only a Possessed card that an ally actively casts triggers Marigold Method; a rewritten card fired passively by another effect does not.[^2]
+- In version 3.5, Expellant, like [Willow](/arcanists/willow/)'s Hag's Bane, converts Poison without dealing damage, taking first the Poison with the fewest rounds left and, among equal ones, the one with the lowest multiplier; Expellant and Hag's Bane do not convert each other, and an enemy immune to Poison is not immune to them, as they are not actually treated as Poison when inflicted.[^2]
+- In version 3.5, Ramona's round-start Exorcist-for-Hire from Insight 1 comes before Precognition removes it to rewrite cards, so from round 1 at least one card in hand is rewritten; when a new enemy enters, only that enemy gets the 2 Poison.[^2]
+- In version 3.5, Spirit Repellent is a Neg Status; the stacks Insight 3 inflicts come after replacement enemies have entered, so the new enemies get them too, and stacks given this way can exceed the cap: defeating 7 enemies in one round gives 7 stacks the next round.[^2]
+- In version 3.5, Purifying Incense inflicts its Poison only after its damage hits, so that Poison does not count for the same attack, as for [Blasphemer of Night](/psychubes/blasphemer-of-night/), and a dodged attack inflicts none.[^2]
+- In version 3.5, Ghost-Be-Gone resolves in the order damage, Poison, settlement, so the Poison it inflicts is settled at once; the Poison needs the hit, but the settlement happens even when the attack misses.[^2]
+- In version 3.5, the Precast Incantation of Efficient Exorcist is dealt earlier than ordinary Precast Incantations and before status durations count down, so 2 rounds of Efficient Exorcist give two rank 3 Ghost-Be-Gone, rather than falling short by one as [Vila](/arcanists/vila/)'s does.[^2]
+- In version 3.5, the end-of-duration damage of Expellant counts as Poison DMG and gains Poison DMG bonuses, but when it ends together with [Tuesday](/arcanists/tuesday/)'s Array, Expellant, Hag's Bane and Poison are settled and the Array removed before it, so it misses the Poison DMG bonuses from Hag's Bane and [And the Maid Says](/psychubes/and-the-maid-says/) and usually keeps only the one from In Mother's Arms.[^2]
 
 [^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)](https://www.bilibili.com/video/BV13AXHBLEpW/)
+[^2]: [拉莫纳机制测试 (NGA, 欧米嘉·风焰, 2026-03-27)](https://bbs.nga.cn/read.php?tid=46454377)

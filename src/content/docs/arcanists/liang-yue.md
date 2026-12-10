@@ -23,6 +23,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Liang_Yue?oldid=85011
   - title: "【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)"
     url: https://www.bilibili.com/video/BV1HAwVeKEAG/
+  - title: "梁月机制测试 (NGA, 欧米嘉·风焰, 2025-01-16)"
+    url: https://bbs.nga.cn/read.php?tid=43039033
+  - title: "欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-17)"
+    url: https://bbs.nga.cn/read.php?pid=805145184
 ---
 
 ![Liang Yue, full-length art](/art/characters/liang-yue.webp)
@@ -224,5 +228,19 @@ At 8 stacks of \[Ritual Dance\], the Reality DMG bonus of \[Ritual Dance\] is do
 - In version 2.5, an Ultimate played from the 3 leftmost slots of the Spelldock during Arise, Qiangliang! also adds the extra round to the round-based statuses it applies, while statuses applied by an Insight effect that playing a card triggers are not extended.[^1]
 - In version 2.5, the Spelldock sections of Arise, Qiangliang! do not take effect in the round Liang Yue casts her Ultimate, so incantations played after it in that round gain neither bonus; the sections cover that round only when [Anjo Nala](/arcanists/anjo-nala/) has the Ultimate cast before the team plays its incantations.[^1]
 - In version 2.5, Guardian's Blessing I, II and III are three separate Pos Statuses that one character can hold at the same time without any of them replacing another; when that character triggers them, each kind it holds resolves, so Liang Yue casts Banish Evil once for each.[^1]
+- In version 2.5, half talons count as 0.5 toward the bonuses of Bane of All Evil, and a total ending in .5 is rounded down, so 3.5 Peace Talons give 3 Poison, 9 stacks of Burn, 30% more damage and Penetration Rate +27%.[^2]
+- In version 2.5, Guardian's Resolve is a Stats Up, not a Pos Status, and neither it nor Immunity is protected from dispels: an enemy dispel removes both.[^2]
+- In version 2.5, the 1-round extension of Guardian's Resolve from Banish Evil comes from active casts and from follow-up or riposte casts alike, and playing Banish Evil from the leftmost slots does not raise it to 2 rounds, since effects that extend a duration, [Barcarola](/arcanists/barcarola/)'s Ultimate among them, are not enhanced there.[^2]
+- In version 2.5, Guardian's Blessing loses a round only when it makes Liang Yue cast Banish Evil; otherwise it stays on its holder and does not tick down as rounds pass.[^2]
+- In version 2.5, Guardian's Blessings held together add up their DMG bonuses, and the Banish Evil casts they set off come in the order the Blessings were granted: granting ranks 3, 2 and 1 in turn gives casts at rank 3, 2 and 1 with 75%, 50% and 25%.[^2]
+- In version 2.5, the Banish Evil that Guardian's Blessing sets off after its holder attacks, or at the end of the round, meaning the end of the enemy's round, is a follow-up attack, while the one set off when the holder is attacked is a riposte, and only the riposte receives the riposte DMG bonus of [Ms. NewBabel](/arcanists/ms-newbabel/)'s Euphoria.[^2]
+- In version 2.5, Arise, Qiangliang! is a Special status, which the leftmost slots do not extend, and the Qiangliang who casts Bane of All Evil is not a separate unit, so Liang Yue with Qiangliang does not meet the condition of [Getian](/arcanists/getian/)'s Insight that gives Moxie.[^2]
+- In version 2.5, the Guardian's Resolve that each Swift Resolve turns into when Arise, Qiangliang! ends lasts 2 rounds, and casting the Ultimate again while Arise, Qiangliang! is still on does not count as its end, so the talons and Swift Resolve are kept.[^2]
+- In version 2.5, special cards such as [Vila](/arcanists/vila/)'s Song of Inspiration and the potion items of the roguelike mode always appear in the leftmost slots and are played without AP, so each one played during Arise, Qiangliang! earns a Peace Talon.[^2]
+- In version 2.5, the leftmost slots of Arise, Qiangliang! do not extend channels such as those of [Flutterpage](/arcanists/flutterpage/) and [Anjo Nala](/arcanists/anjo-nala/), Arrays such as those of [Tuesday](/arcanists/tuesday/), [Semmelweis](/arcanists/semmelweis/) and [Getian](/arcanists/getian/), or Special statuses such as [Vila](/arcanists/vila/)'s.[^2]
+- In version 2.5, the Mapping that [Windsong](/arcanists/windsong/) gains for the current round actually lasts 1 round and is extended to 2 from the leftmost slots, Confusion can likewise reach 2 rounds, and [Vila](/arcanists/vila/)'s Ultimate, which turns Song of Generosity into Song of Passion by removing one and granting the other, is extended to 3 rounds.[^2]
+- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/), bound to Liang Yue, casts her Ultimate in the last round of Arise, Qiangliang!, the status runs out before the two Ultimates fire, because the round-start countdown of durations comes before channels resolve, so the talons and Swift Resolve are lost.[^3]
 
 [^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)](https://www.bilibili.com/video/BV1HAwVeKEAG/)
+[^2]: [梁月机制测试 (NGA, 欧米嘉·风焰, 2025-01-16)](https://bbs.nga.cn/read.php?tid=43039033)
+[^3]: [欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-17)](https://bbs.nga.cn/read.php?pid=805145184)

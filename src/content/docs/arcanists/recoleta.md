@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Recoleta?oldid=92845
   - title: "【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)"
     url: https://www.bilibili.com/video/BV1Ab9cYHEC6/
+  - title: "虚构集机制测试 (NGA, 欧米嘉·风焰, 2025-02-27)"
+    url: https://bbs.nga.cn/read.php?tid=43392532
   - title: "【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)"
     url: https://www.bilibili.com/video/BV1evTHzWErW/
 ---
@@ -137,10 +139,21 @@ New Effect: Ultimates cast via \[Flood of Fiction\] grant double the number of \
 - In version 2.6, without Euphoria, Flood of Fiction can pick [Recoleta](/arcanists/recoleta/) herself as the ally with the highest Moxie; the text of her Euphoria Epiphany 1, level 1 changes the target to the ally with the highest Moxie other than her.[^1]
 - In version 2.6, when Flood of Fiction picks an ally who cannot act because of a Control status or a Channel effect, that ally casts no Ultimate.[^1]
 - In version 2.6, when Maze of Visceral Realism spends at least 5 extra Moxie, the doubling applies to all Ultimate Might on the attack: besides the bonus from the extra Moxie, it covers Ultimate Might from teammates' buffs and other sources.[^1]
-- In version 2.8, the Moxie that [Recoleta](/arcanists/recoleta/)'s Ultimate hands out to other allies goes first to allies in earlier team positions.[^2]
+- In version 2.6, the Moxie +1 of Insight 1 goes to Recoleta, not to the ally who casts, and only when that Ultimate is actually cast, not when Control stops it; each cast counts, so [Noire](/arcanists/noire/)'s repeated casts give it more than once, and a bound [Anjo Nala](/arcanists/anjo-nala/) gives 3 in all: once for her channel and twice for the two Ultimates of the next round.[^2]
+- In version 2.6, Monomythic and Ensemble Narrative come only from a cast that actually spends Moxie: an Ultimate that spends none gives no stacks, only the first of [Noire](/arcanists/noire/)'s repeated Ultimates gives Ensemble Narrative, and [Anjo Nala](/arcanists/anjo-nala/) gives only 8 stacks of Monomythic Narrative.[^2]
+- In version 2.6, effects on entering battle resolve before the round-start effects of round 1, so the Preparation · Recoleta from Insight 3 already yields Flood of Fiction at the start of round 1.[^2]
+- In version 2.6, playing Flood of Fiction counts as an action but not an extra action, and so does the Ultimate it casts: it gives [37](/arcanists/37/) no Eureka but does give [Flutterpage](/arcanists/flutterpage/) Gust.[^2]
+- In version 2.6, Flood of Fiction spends Moxie only up to what the picked ally's Ultimate costs and then restores the same amount: [Anjo Nala](/arcanists/anjo-nala/) at 10 Moxie spends and gets back 8, and at 6 Moxie spends and gets back 6.[^2]
+- In version 2.6, the Moxie that Flood of Fiction spends and restores counts as Moxie lost and gained, so it triggers effects such as [The Carat of a Heart](/psychubes/the-carat-of-a-heart/), whose effect is granted at the end of the round.[^2]
+- In version 2.6, Passion Drain has no duration in rounds, and any attack on the holder uses a stack, even an attack that has no ally to receive the Moxie, so such stacks are wasted.[^2]
+- In version 2.6, a repeat cast of [Noire](/arcanists/noire/)'s Ultimate spends 0 Moxie: each of her casts uses a stack of Passion Drain and gives her 1 Moxie, so she has 2 Moxie after casting it twice in a row.[^2]
+- In version 2.6, whether Literary Imagery gives Monomythic or Ensemble Narrative depends on how many targets it attacks, not how many it damages: if one of two targets dodges, it still gives Ensemble Narrative.[^2]
+- In version 2.6, the Moxie that Maze of Visceral Realism hands out for each Moxie spent above 5 goes one point at a time to whichever other ally has the least Moxie at that moment: with one ally at 0 and another at 3, 5 extra Moxie gives 4 to the first and 1 to the second.[^2]
+- In version 2.8, the Moxie that [Recoleta](/arcanists/recoleta/)'s Ultimate hands out to other allies goes first to allies in earlier team positions.[^3]
 
 [^1]: [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)](https://www.bilibili.com/video/BV1Ab9cYHEC6/)
-[^2]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
+[^2]: [虚构集机制测试 (NGA, 欧米嘉·风焰, 2025-02-27)](https://bbs.nga.cn/read.php?tid=43392532)
+[^3]: [【重返未来1999】仪式体系的更高可能性？莫莉德尔0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-06-05)](https://www.bilibili.com/video/BV1evTHzWErW/)
 
 ## Edition differences
 

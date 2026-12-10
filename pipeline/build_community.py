@@ -137,6 +137,7 @@ DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{
 INDEX_ALIASES = ['社群攻略', 'Reverse: 1999 guides', '重返未來攻略', '重返未来攻略', '1999攻略']
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '春风满马': {'zh-tw': '春風滿馬'},
+    '欧米嘉·风焰': {'zh-tw': '歐米嘉·風焰'},
 }
 KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
 PH = r'\{(arc|psy):([^}]+)\}'

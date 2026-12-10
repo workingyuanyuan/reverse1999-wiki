@@ -24,6 +24,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
   - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)"
     url: https://www.bilibili.com/video/BV1ER2TYGEP3/
+  - title: "洛佩拉机制测试 (NGA, 欧米嘉·风焰, 2024-10-10)"
+    url: https://bbs.nga.cn/read.php?tid=42002124
   - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
     url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
@@ -130,7 +132,17 @@ Self buff. Creates array \[Crucible Arsenal\] for 3 rounds.
 - In version 2.2, Right on Target uses Lopera's Critical DMG at the moment of Bull's Eye, so Critical DMG increases she receives before it, such as from [Vila](/arcanists/vila/), [Mercuria](/arcanists/mercuria/) or [Lorelei](/arcanists/lorelei/), raise what it gives the team, while Critical DEF reductions on the enemy, such as from [Tooth Fairy](/arcanists/tooth-fairy/) or [Argus](/arcanists/argus/), are not counted: only Critical DMG increases given to Lopera herself count.[^1]
 - In version 2.2, while Crucible Arsenal lasts, Double Backups still gives Bullets to every ally even when Lopera holds only 1 Flaming Bullet.[^1]
 - In version 2.2, Crucible Arsenal disappears if Lopera is defeated.[^1]
-- In version 2.4, [Lopera](/arcanists/lopera/)'s Bullets do not boost Impromptu Incantation.[^2]
+- In version 2.2, Diverse Expertise responds only to bullets that Lopera's own attacks trigger, not to those triggered by allies, and since the Bull's Eye at the end of the round also triggers a bullet, it sets off Diverse Expertise too.[^2]
+- In version 2.2, an attack that triggers several kinds of bullets at once still gives Lopera only 1 Moxie through Diverse Expertise, and the healing of Diverse Expertise can be a critical hit.[^2]
+- In version 2.2, Double Backups first resolves its damage and the 1 Flaming Bullet it uses, then hands bullets to allies from front to back, so when Crucible Arsenal is not in place and bullets run short, the allies furthest back can receive none.[^2]
+- In version 2.2, Flaming Bullet, Incantation Bullet and Ritual Bullet are all Pos Statuses, and Flaming Bullet loses 1 stack with each attack.[^2]
+- In version 2.2, the Ready to Shoot channel is not interrupted by an enemy's Ultimate, but a Control that stops Lopera from acting removes it.[^2]
+- In version 2.2, Right on Target is a Stats Up, not a Pos Status.[^2]
+- In version 2.2, Right on Target is computed from Lopera's Critical DMG without the share that her Critical Technique adds to it.[^2]
+- In version 2.2, the value of Right on Target for the next round is set at the end of the round before Bull's Eye fires, so Critical DMG from the effect of [The Third Commitment](/psychubes/the-third-commitment/) reaches Right on Target only in the round after next when Bull's Eye triggers it, and in the next round when Double Backups triggers it.[^2]
+- In version 2.2, Crucible Arsenal keeps the last stack of each kind of bullet, not one bullet in total.[^2]
+- In version 2.4, [Lopera](/arcanists/lopera/)'s Bullets do not boost Impromptu Incantation.[^3]
 
 [^1]: [【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)](https://www.bilibili.com/video/BV1ER2TYGEP3/)
-[^2]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)
+[^2]: [洛佩拉机制测试 (NGA, 欧米嘉·风焰, 2024-10-10)](https://bbs.nga.cn/read.php?tid=42002124)
+[^3]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

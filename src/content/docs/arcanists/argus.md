@@ -25,6 +25,12 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Argus?oldid=84951
   - title: "【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)"
     url: https://www.bilibili.com/video/BV1Rw4m1k7eL/
+  - title: "阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 欧米嘉·风焰, 2024-08-29)"
+    url: https://bbs.nga.cn/read.php?tid=41462414
+  - title: "欧米嘉·风焰's reply in 阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 2024-08-29)"
+    url: https://bbs.nga.cn/read.php?pid=779674081
+  - title: "欧米嘉·风焰's reply in 阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 2024-08-29)"
+    url: https://bbs.nga.cn/read.php?pid=779778373
 ---
 
 ![Argus, full-length art](/art/characters/argus.webp)
@@ -130,5 +136,20 @@ sources:
 
 - In version 2.1, a target with Pinpointed shows a crosshair-like icon with two numbers to its right: the upper one is Pinpointed's duration in rounds and the lower one is its stacks.[^1]
 - In version 2.1, the rankless attacks that add 1 stack of Pinpointed are, in general, each arcanist's Ultimate and extra attacks such as [37](/arcanists/37/)'s Supplementary Formula, [Isolde](/arcanists/isolde/)'s Intermezzo and [J](/arcanists/j/)'s Tempering.[^1]
+- In version 2.1, the DMG bonus of Miracle of a Hundred Eyes is a Stats Up that is applied only after Argus's action resolves, so it does not raise the damage of the incantation that triggers it.[^2]
+- In version 2.1, Miracle of a Hundred Eyes needs only a ranked incantation to be used, not actively cast, so Grave Digger triggers it, while the Ultimate, which has no rank, does not.[^2]
+- In version 2.1, when Miracle of a Hundred Eyes is triggered again, the higher bonus is kept first and the longer duration second, so a rank 1 Grave Digger cannot refresh the 15% bonus that a rank 2 one granted.[^2]
+- In version 2.1, Grave Digger is never actively cast, so it earns no Moxie for being played and gives Moxie only through the +1 Moxie of its rank 2 and rank 3 effects.[^2]
+- In version 2.1, Grave Digger counts among the incantations that raise the extra multiplier of [Mercuria](/arcanists/mercuria/)'s Restless Souls.[^2]
+- In version 2.1, Grave Digger attacks a random enemy when no enemy is Pinpointed, and its preference for a Pinpointed target overrides Taunt.[^2]
+- In version 2.1, [Vila](/arcanists/vila/)'s Precast Incantation Song of Inspiration shows as rank 3 but does not count toward the total rank that decides Grave Digger.[^2]
+- In version 2.1, effects that convert overflowing Critical Rate into Critical DMG do not apply to the rank 3 Grave Digger, although its hit is a guaranteed critical.[^2]
+- In version 2.1, Pinpointed is a Neg Status that can be dispelled; casting Penetrating Eye on a target that already has it resets the duration but keeps the stacks, and a rank 1 cast adds 1 stack to the 1 stack a target shows when it first gains Pinpointed.[^2]
+- In version 2.1, 1 stack of Pinpointed lowers DMG Taken Reduction and Critical DEF by the base 15% only, not 17%, and 15 stacks lower DMG Taken Reduction by 43%, not 45%.[^2]
+- In version 2.1, [Vila](/arcanists/vila/)'s Song of Passion works on Grave Digger, raising the multiplier of a rank 1 Grave Digger from 100% to 150%.[^3]
+- In version 2.1, the rank of Grave Digger is fixed the moment it joins the spell queue at the start of the action, so ranks that [Mercuria](/arcanists/mercuria/)'s Rank Up raises later in that same queue do not count toward it.[^4]
 
 [^1]: [【重返未来1999】马库斯与水星的连接桥梁？——阿尔古斯0塑造全面评测丨机制详解 技能解析 配队 心相＆共鸣 (Bilibili, 春风满马, 2024-08-29)](https://www.bilibili.com/video/BV1Rw4m1k7eL/)
+[^2]: [阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 欧米嘉·风焰, 2024-08-29)](https://bbs.nga.cn/read.php?tid=41462414)
+[^3]: [欧米嘉·风焰's reply in 阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 2024-08-29)](https://bbs.nga.cn/read.php?pid=779674081)
+[^4]: [欧米嘉·风焰's reply in 阿尔古斯机制测试(3星追击无法被暴击溢出转暴击创伤影响) (NGA, 2024-08-29)](https://bbs.nga.cn/read.php?pid=779778373)

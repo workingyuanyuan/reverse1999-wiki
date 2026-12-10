@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Kiperina?oldid=85007
   - title: "【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)"
     url: https://www.bilibili.com/video/BV1BLLYzLEML/
+  - title: "库珀花环机制测试(洞悉三是否发动与回合开始时控制顺序相关) (NGA, 欧米嘉·风焰, 2025-04-30)"
+    url: https://bbs.nga.cn/read.php?tid=43960517
 ---
 
 ![Kiperina, full-length art](/art/characters/kiperina.webp)
@@ -121,5 +123,17 @@ Mass Debuff. Inflicts \[Cosmic Radiation\] on all enemies for 3 rounds. Dispels 
 
 - In version 2.7, the 10% DMG Bonus that Auroral Corona at 1 or more stacks gives all allies is a Stats Up buff, and a buff with the same name overrides it.[^1]
 - In version 2.7, the 1 Inspiration that Auroral Corona at 8 or more stacks gives each basic incantation is added after the round-start random distribution of Inspiration, so one basic incantation can hold more than the 5-point cap.[^1]
+- In version 2.7, the critical hit count of Insight 1 carries over between rounds, and the Eureka it gives arrives after the damage resolves: with 1 Eureka and 1 critical hit counted, a critical Colors From Space does not spend 2 Eureka at once.[^2]
+- In version 2.7, Insight 1 counts critical hits from every named incantation and Ultimate of an action or extra action, even the half incantation of [Jiu Niangzi](/arcanists/jiu-niangzi/) with Euphoria: a mass attack counts once if any target is hit critically, critical heals count, the heals of [Vila](/arcanists/vila/) and [Yenisei](/arcanists/yenisei/) count as several single-target incantations, and the Mental DMG and Genesis DMG of [37](/arcanists/37/) and [Ezra](/arcanists/ezra/) count once each.[^2]
+- In version 2.7, Insight 1 counts only the direct-damage critical hit of [Hissabeth](/arcanists/hissabeth/)'s Hiss!, not its Genesis DMG, counts an Impromptu Incantation split by [Voyager](/arcanists/voyager/) once if any target is hit critically, and does not count critical Added Damage from [Flutterpage](/arcanists/flutterpage/); Poison normally neither counts as an incantation nor crits when it resolves, but when [Tuesday](/arcanists/tuesday/)'s Horror Story Night ends and resolves every Poison early, those critical hits do count.[^2]
+- In version 2.7, Auroral Corona for Eureka spent is given at the end of the allies' round, so Eureka that Kiperina spends in the enemy's turn, for example through the counterattack of [Ms. NewBabel](/arcanists/ms-newbabel/) holding [Barcarola](/arcanists/barcarola/)'s Quartet, gives no stacks; neither does Eureka spent in a round that is skipped because a channel attack at the start of the round defeats every enemy of the wave, as that round has no end phase.[^2]
+- In version 2.7, the 1 Inspiration from Auroral Corona at 8 or more stacks goes only to basic incantation cards in hand: Ultimate cards, special cards and cards that join the queue without entering the hand, such as those of [Argus](/arcanists/argus/), get none, and it does not raise the DMG Bonus of [Barcarola](/arcanists/barcarola/)'s Insight 3.[^2]
+- In version 2.7, after a channel or a counterattack defeats every enemy of a wave, moving cards in the next wave casts an Impromptu Incantation: three moves cast one with 4 Inspiration.[^2]
+- In version 2.7, the For Everyone cast by Insight 3 is an extra action, so it gives [37](/arcanists/37/) Eureka; it is affected by [Mercuria](/arcanists/mercuria/)'s Rank Up, and each such cast gives [Mercuria](/arcanists/mercuria/) 3 stacks of Cosmic Energy.[^2]
+- In version 2.7, whether Insight 3 still casts when a Control is applied at the start of the round depends on whether that Control is applied before or after Insight 3 resolves.[^2]
+- In version 2.7, in round 1 Insight 3 turns the 4 Eureka from entering battle into 2 casts of For Everyone before cards are dealt and Inspiration is distributed, so the 4 Eureka also count as 4 Inspiration on entering battle; it even comes before many battle-start effects, such as the binding of [Anjo Nala](/arcanists/anjo-nala/), which is chosen only after both casts.[^2]
+- In version 2.7, the cap of 650% of Kiperina's ATK for For Everyone covers the first shield and the added amounts together, and ATK buffs gained during battle raise it: after an active rank 3 cast gives a shield of 450% of ATK, another rank 3 cast adds only 200%.[^2]
+- In version 2.7, when several allies grant special shields, the first shield applied stays and later ones only add value within their own limits: on a shield from [J](/arcanists/j/), a rank 1 cast of [Ms. NewBabel](/arcanists/ms-newbabel/) can raise it only to double its original value, while Kiperina adds up to her own cap of 650% of her ATK, and the target keeps J's shield, so it can counterattack but gets none of Kiperina's bonuses.[^2]
 
 [^1]: [【重返未来1999】盾拐兼备还能解控！启示队最终拼图！库珀花环0塑角色测评｜技能解析 体系分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-04-24)](https://www.bilibili.com/video/BV1BLLYzLEML/)
+[^2]: [库珀花环机制测试(洞悉三是否发动与回合开始时控制顺序相关) (NGA, 欧米嘉·风焰, 2025-04-30)](https://bbs.nga.cn/read.php?tid=43960517)

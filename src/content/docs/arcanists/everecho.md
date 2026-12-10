@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
   - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)"
     url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
+  - title: "回声谣机制测试 (NGA, 欧米嘉·风焰, 2026-06-14)"
+    url: https://bbs.nga.cn/read.php?tid=46980637
 ---
 
 ![Everecho, full-length art](/art/characters/everecho.webp)
@@ -138,5 +140,18 @@ When entering battle, Everecho gains Harmonization +30.
 - In version 3.8, neither incantation of [Everecho](/arcanists/everecho/) costs Energy.[^1]
 - In version 3.8, each cast of Yesterday's Yearning gives [Everecho](/arcanists/everecho/) 5 Harmonization, and each cast of Tomorrow's Hope gives her 10.[^1]
 - In version 3.8, because Conduits start only at the end of the action order, the Control removal of Tomorrow's Hope comes too late for a non-Conduit ally Controlled in that round, such as [Rhiannon](/arcanists/rhiannon/), whose incantations are placed earlier.[^1]
+- In version 3.8, Soothing Song is granted on entering battle and the maximum of Remembrance is fixed at that moment as 400% of Everecho's ATK at the time, the ATK +5% of Insight 2 included, so ATK gained later in the battle does not raise it.[^2]
+- In version 3.8, the ATK Force Field of [Kassandra](/arcanists/kassandra/) raises the maximum of Remembrance when [Kassandra](/arcanists/kassandra/) is placed before Everecho, so that the field applies before Soothing Song, whereas the ATK buff that [Paper Heron](/arcanists/paper-heron/) grants on entering battle does not raise it.[^2]
+- In version 3.8, Remembrance follows the HP actually lost, so self-inflicted HP loss also grants it while damage absorbed by a Shield grants none, and with Everecho placed before [Nautika](/arcanists/nautika/) the HP that [Nautika](/arcanists/nautika/) deducts on entering battle also turns into Remembrance; a Shield and Remembrance take effect together.[^2]
+- In version 3.8, when a character holding Soothing Song takes a hit, HP falls first, down to 1, Remembrance then absorbs the excess, and only after that is Remembrance granted for the HP that hit removed, so the Remembrance a hit grants cannot absorb that same hit, and a hit whose excess is more than the Remembrance already held defeats the character.[^2]
+- In version 3.8, 4 stacks of Mend reactivate the Conduit only after it has come back to Yesterday's Yearning and cast it, and Energy that allies spend while Mend is already at 4, for example while the Conduit is on Tomorrow's Hope, adds no stacks.[^2]
+- In version 3.8, Mend stacks follow the original Energy cost of the Conduit incantations allies cast, so a cost cut by Conduit Calibration does not lower them: an attack of [Regulus](/arcanists/regulus/) cast for 0 Energy still adds a stack.[^2]
+- In version 3.8, the healing of Insight 1 at the start of the round cannot be a critical hit.[^2]
+- In version 3.8, the DMG Taken -30% of Insight 3 is a permanent Stats Up buff granted only once, on entering battle, so an ally who enters the battle later does not get it, it does not come back once dispelled, and an ally's DMG Taken reduction buff of 30% or more replaces it, even one that lasts only 2 rounds.[^2]
+- In version 3.8, playing a Light's Might switches Everecho's Conduit to Tomorrow's Hope unless the Conduit is on her Ultimate.[^2]
+- In version 3.8, Past Shadows is a Pos Status that can be dispelled, and its DMG Bonus takes Everecho's ATK at the moment it is granted.[^2]
+- In version 3.8, while Everecho is Silenced or under other Control that stops her acting, her Energy cards can still be played but her Conduit does not cast Tomorrow's Hope, so she removes allies' Control only when she is not Controlled herself.[^2]
+- In version 3.8, Rekindled Memory gives Critical DMG by the stacks of Past Shadows held at each attack, not by the stacks held when the Ultimate was cast.[^2]
 
 [^1]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点 (Bilibili, 春风满马, 2026-06-11)](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)
+[^2]: [回声谣机制测试 (NGA, 欧米嘉·风焰, 2026-06-14)](https://bbs.nga.cn/read.php?tid=46980637)

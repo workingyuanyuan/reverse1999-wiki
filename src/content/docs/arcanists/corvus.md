@@ -23,6 +23,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Corvus, revision 84975"
     url: https://reverse1999.fandom.com/wiki/Corvus?oldid=84975
+  - title: "告死鸟机制测试及告死鸟电能队行动轴 (NGA, 欧米嘉·风焰, 2025-10-09)"
+    url: https://bbs.nga.cn/read.php?tid=45302553
+  - title: "欧米嘉·风焰's reply in 告死鸟机制测试及告死鸟电能队行动轴 (NGA, 2025-10-09)"
+    url: https://bbs.nga.cn/read.php?pid=843270633
 ---
 
 ![Corvus, full-length art](/art/characters/corvus.webp)
@@ -129,3 +133,17 @@ Ultimate does not take up the allied Incantation Draw Limit.
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Corvus | 告死鸟 | 告死鳥 | コルヴス | 코르부스 |
+
+## Mechanics in detail
+
+- In version 3.1, on entering Pulsing Field Lv.3 Corvus's Max Moxie +5 applies before the Moxie +3 of Amplified Surge, so none of it is wasted; when the field leaves Lv.3, any Moxie above 5 is lost.[^1]
+- In version 3.1, the immunity to Control from Amplified Surge also removes Control that Corvus already has when she gains it, unlike Immunity, which does not remove effects already inflicted; it is a hidden status with no icon, and Control that a stage effect inflicts on the team at the start of the round is removed from her when the field then upgrades to Lv.3.[^1]
+- In version 3.1, Insight 1 converts Electric Arc whenever Pulsing Field Lv.3 ends by any means, including at once when another Array such as [Semmelweis](/arcanists/semmelweis/)'s replaces it, and the Dynamo is rounded down: 31 stacks of Electric Arc give 15 Dynamo.[^1]
+- In version 3.1, Welding's Mental DEF reduction starts at 0% rather than at 1%; moving Welding to another enemy, by Insight 3 or by casting Rosy Cracks on a new target, resets its stacks, while Breaking Point moved by Insight 3 adds to the stacks the new target already has; once the current wave is cleared, Insight 3 cannot move Welding to the next wave.[^1]
+- In version 3.1, the Electric Arc that Welding grants for an attack requires the target to survive it: Sew It All Up under Pulsing Field Lv.1 against a Welding target gives 5 stacks if the target survives and 3 if it dies.[^1]
+- In version 3.1, Sew It All Up is Corvus's only way of transferring Dynamo into the field, and the 10 Dynamo Precognition gives her after she casts her Ultimate arrive before the Ultimate's Sew It All Up transfers up to 20: at 30 Dynamo those 10 are lost to the cap, the Ultimate's attack transfers 20 and the end-of-round attack the remaining 10.[^1]
+- In version 3.1, the Ultimate's own hit and the Sew It All Up it triggers each count as a separate attack for Welding.[^1]
+- In version 3.1, Welding grants Electric Arc per attack, not per instance of damage, so additional damage added to an attack, such as [Flutterpage](/arcanists/flutterpage/)'s, grants no more even when it is Mental.[^2]
+
+[^1]: [告死鸟机制测试及告死鸟电能队行动轴 (NGA, 欧米嘉·风焰, 2025-10-09)](https://bbs.nga.cn/read.php?tid=45302553)
+[^2]: [欧米嘉·风焰's reply in 告死鸟机制测试及告死鸟电能队行动轴 (NGA, 2025-10-09)](https://bbs.nga.cn/read.php?pid=843270633)

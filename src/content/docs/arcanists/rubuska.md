@@ -25,6 +25,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
     url: https://www.bilibili.com/video/BV1eKWgzaEdC/
+  - title: "野树莓机制测试 (NGA, 欧米嘉·风焰, 2025-09-19)"
+    url: https://bbs.nga.cn/read.php?tid=45155007
+  - title: "欧米嘉·风焰's reply in 野树莓机制测试 (NGA, 2025-09-19)"
+    url: https://bbs.nga.cn/read.php?pid=840948700
 ---
 
 ![Rubuska, full-length art](/art/characters/rubuska.webp)
@@ -135,8 +139,23 @@ After an ally is attacked, Rubuska restores (own Max HP x12%) HP to all allies, 
 ## Mechanics in detail
 
 - In version 3.1, Rubuska's Insight 3 healing of all allies after an ally is attacked still triggers while she is under Control.[^1]
+- In version 3.1, Shadow Friend is a status with no category, not a Special status, so it does not count toward the two Special statuses [Steps Forward](/psychubes/steps-forward/) checks for; while Rubuska is present, allies who enter later as substitutes also receive it.[^2]
+- In version 3.1, when battle starts, percentage Max HP increases apply first and flat Max HP bonuses from allies such as [Semmelweis](/arcanists/semmelweis/) after them, and only then is the cap of Shadow Cloak set at 15% of Rubuska's resulting Max HP: 10000 Max HP becomes 10500 with Insight 2 and 12000 with a 1500 bonus, for a cap of 1800; Max HP gained later in battle, her own Shadow Cloak included, does not change the cap.[^2]
+- In version 3.1, Shadow Cloak gained during battle raises only Max HP, not current HP: an ally at 10000/10000 HP who gains 1000 points is at 10000/11000.[^2]
+- In version 3.1, Rubuska's Moxie reserve works like those of [Tuesday](/arcanists/tuesday/) and [Melania](/arcanists/melania/) but brings no hidden Force Field, so [One with the Flow](/psychubes/one-with-the-flow/) gives her no extra Moxie through it; with either of them also present, her reserve cap rises to 5 whatever their positions, and it does not add up to 8.[^2]
+- In version 3.1, Grace of Rubuska I is a Pos Status given only once, when battle starts, so allies who enter later as substitutes do not get it; it can coexist with other effects that keep an ally from retreating, and [Nautika](/arcanists/nautika/)'s always triggers before it.[^2]
+- In version 3.1, the healing of Grace of Rubuska I uses Rubuska's Max HP including temporary bonuses such as Shadow Cloak, and her Healing Done; if she has already retreated, it uses the values she had when she retreated, and it cannot crit.[^2]
+- In version 3.1, the Insight 3 healing triggers on being attacked even when the ally dodges the attack, and an enemy attack that hits several allies at once triggers it only once.[^2]
+- In version 3.1, Shadow Sentry adds its two healing parts into one heal and counts as one action and one incantation; missing HP is taken first, so the heal is always at its full amount, and the Shadow Cloak it grants is calculated from Rubuska's current HP after the heal.[^2]
+- In version 3.1, an effect that prevents crits takes priority over a guaranteed crit: Shadow Sentry cast as an extra action through [Brimley](/arcanists/brimley/) while [Flutterpage](/arcanists/flutterpage/)'s Adieu, Mother Earth is active still does not crit.[^2]
+- In version 3.1, a 1-round Shadow Feast ends at the start of the next round later than the round-start effects of [Eternity](/arcanists/eternity/)'s Epiphany 2 and [A Knight](/arcanists/a-knight/)'s Euphoria but earlier than those of [Anjo Nala](/arcanists/anjo-nala/) and [Ezio Auditore](/arcanists/ezio-auditore/), so [Ezio Auditore](/arcanists/ezio-auditore/) never benefits from a 1-round Shadow Feast.[^2]
+- In version 3.1, the extra Shadow Cloak from Shadow Feast does not count as the target's own Shadow Cloak: when the target's own Shadow Cloak is not full, it does not trigger the Moxie of Insight 1.[^2]
+- In version 3.1, an ally can hold only one Shadow Feast, and the one with the longer duration always replaces the shorter one, even when the shorter one carries more Shadow Cloak.[^2]
+- In version 3.1, damage an ally takes as a share of the team's damage counts as taking damage for [The Wandering Improviser](/psychubes/the-wandering-improviser/), so it also adds to the Psychube's Ultimate Might stacks.[^3]
 
 [^1]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
+[^2]: [野树莓机制测试 (NGA, 欧米嘉·风焰, 2025-09-19)](https://bbs.nga.cn/read.php?tid=45155007)
+[^3]: [欧米嘉·风焰's reply in 野树莓机制测试 (NGA, 2025-09-19)](https://bbs.nga.cn/read.php?pid=840948700)
 
 ## Edition differences
 

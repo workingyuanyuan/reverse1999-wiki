@@ -52,12 +52,20 @@ sources:
     url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
   - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
     url: https://www.bilibili.com/video/BV1yA9hBFEXp/
+  - title: "次时代体系队的基石——术具队能量盒机制 (NGA, 欧米嘉·风焰, 2026-05-04)"
+    url: https://bbs.nga.cn/read.php?tid=46704868
+  - title: "欧米嘉·风焰's reply in 次时代体系队的基石——术具队能量盒机制 (NGA, 2026-05-13)"
+    url: https://bbs.nga.cn/read.php?pid=867932254
+  - title: "风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)"
+    url: https://bbs.nga.cn/read.php?tid=46855976
+  - title: "掌控命运：三人/四人术具队能量盒循环初探 (NGA, 欧米嘉·风焰, 2026-06-16)"
+    url: https://bbs.nga.cn/read.php?tid=46992716
+  - title: "春风满马's comment under 【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 2026-07-23)"
+    url: https://www.bilibili.com/video/BV13xgD69E6p/#reply310492337776
   - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)"
     url: https://www.bilibili.com/video/BV1srtX6AE1b/
   - title: "【重返未来1999】贯星长矛 「洞」穿一切 ！洞知体系玩法解析 狩勋红弩箭0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-24)"
     url: https://www.bilibili.com/video/BV1Eeac6DEeu/
-  - title: "春风满马's comment under 【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 2026-07-23)"
-    url: https://www.bilibili.com/video/BV13xgD69E6p/#reply310492337776
 ---
 ## Rounds
 
@@ -153,10 +161,34 @@ An arcanist gains Moxie, the resource the Ultimate spends, by casting and moving
 - In version 2.1, Critical DMG has a floor of 110%, so while [Tuesday](/arcanists/tuesday/)'s Fear's Cradle is in effect, Poison damage that crits is at least 10% higher.[^10]
 - In version 2.7, the damage that DMG Heal heals from includes damage over time such as Burn, Poison and Pollution, besides the damage enemies deal with their attacks.[^11]
 - In version 3.7, Conduit Might adds to Incantation Might and Ultimate Might in one multiplier rather than forming a separate one: a Conduit's incantation takes Conduit Might plus Incantation Might, and a Conduit's Ultimate takes Conduit Might plus Ultimate Might.[^12]
-- In version 3.9, cards are dealt twice a round, in the standard deal after the team's actions end and in a refill at the start of the next round, after the round-start effects resolve, which needs a free slot in the hand; so an arcanist whose Moxie fills after the standard deal, such as [Moldir](/arcanists/moldir/) with Euphoria regaining Moxie by counterattacking during the enemy's actions or [Noire](/arcanists/noire/) with Euphoria regaining it at the start of the round, gets the Ultimate card only at the refill and, with a full hand, misses it there, unless Ultimates do not take up the Incantation Limit, as under [Narcissus](/arcanists/narcissus/)'s Insight 3.[^13]
-- In version 4.0, a 洞知 attack is not an Extra Action, gains nothing from Incantation Might or Ultimate Might, and does not count as an incantation or Ultimate attack.[^14]
-- In version 4.0, 洞知 DMG Bonus is a separate multiplier that multiplies with the ordinary DMG Bonus, whereas Riposte DMG Bonus and Extra Action DMG Bonus add to the ordinary DMG Bonus.[^14]
-- In version S02, an incantation cast through a Conduit gains Incantation Might if it is an incantation or Ultimate Might if it is an Ultimate, and Conduit Might adds to that Might in the same multiplier instead of forming a separate one.[^15]
+- In version 3.7, playing an Energy card gives a Conduit arcanist no Harmonization: apart from the passive gain each round, Harmonization comes when the Conduit actually casts its incantation.[^13]
+- In version 3.7, a Conduit incantation resolves in this order: the energy is consumed and Energy Accumulation rises, then the effect resolves, then Conduit Activation rises by 1, so the round's first Conduit incantation that consumes energy already counts it in its damage; when [Coppélia](/arcanists/coppelia/)'s Conduit Calibration I lowers the cost, Energy Accumulation still counts the original cost.[^13]
+- In version 3.7, each Conduit arcanist puts 5 Energy cards into the Energy Box, three worth 1 Energy, one worth 2 and one worth 2 with an effect of its own for that arcanist, and when the arcanist leaves battle, their Energy cards in the box and in the hand are removed.[^13]
+- In version 3.7, the Energy cards of a starting hand are drawn from the Energy Box and leave fewer cards in it, whereas ordinary starting incantations are created without drawing from the Spellbox.[^13]
+- In version 3.7, the Energy Box resets only when it is empty and an Energy card is about to be drawn, and it takes back only the Energy cards then in the discard pile, not those in the hand, so with every Energy card in the hand no more can be drawn; the ordinary Spellbox instead refills with every arcanist's incantations when it runs empty, whatever is still in the hand.[^13]
+- In version 3.7, Tuning Incantation 1 that discards one Energy card and generates one puts the chosen card into the discard pile first and then draws from the Energy Box, resetting the box first if it is empty, and used on the Precast Energy card Chaotic Energy II it destroys that card and draws one from the box.[^13]
+- In version 3.7, in a team that mixes Conduit and other arcanists, each draw first decides between the Spellbox and the Energy Box by the share of Conduit arcanists in the team, Ultimate cards aside, and the starting hand follows the same share: with one Conduit arcanist in four it always holds 2 Energy cards and 6 incantations, the Energy cards on the left.[^13]
+- In version 3.7, Energy cards are unaffected by reshuffle effects but can be Rewritten: [Lorentz Butterfly](/arcanists/lorentz-butterfly/)'s rewrite cannot target them, and an Energy card that [Ramona](/arcanists/ramona/) rewrites does nothing when played.[^13]
+- In version 3.7, playing an Energy card is not an active action, so it triggers neither [Tooth Fairy](/arcanists/tooth-fairy/) without Euphoria nor [Flutterpage](/arcanists/flutterpage/), while the Conduit incantation or Ultimate it powers counts as casting an incantation and as an active action and gives Baby Tooth and Gust as usual.[^13]
+- In version 3.7, Conduit arcanists never take Extra Actions, [Regulus](/arcanists/regulus/)'s Ultimate followed by three Conduit incantations counts as 4 active actions, and [Anjo Nala](/arcanists/anjo-nala/), [Recoleta](/arcanists/recoleta/) and [Brimley](/arcanists/brimley/) cannot make a Conduit arcanist cast its Ultimate or incantations.[^14]
+- In version 3.7, the ATK-versus-DEF part of damage is ATK − DEF × the DEF modifier × (1 − the attacker's Penetration Rate), where the DEF modifier starts at 1 and the Penetration factor ignores the target's own Penetration Rate, each with a floor of 0, and the whole part has a floor of 10% of the attacker's ATK.[^15]
+- In version 3.7, percentage ATK buffs gained in battle add together in one term and flat ATK buffs are added after them without raising one another, so [Barcarola](/arcanists/barcarola/)'s Quartet on [Rhiannon](/arcanists/rhiannon/) does not raise the ATK that her Adar Llwch Gwin gives others; when a skill uses another stat in place of ATK, such as [Nautika](/arcanists/nautika/)'s Max HP, neither kind of ATK buff applies.[^15]
+- In version 3.7, the DMG term is 1 + DMG Bonus − DMG Taken Reduction with a floor of 0.3, and every skill wording of damage up or down, damage taken up or down, DMG Bonus up or down and DMG Taken Reduction up or down resolves to one of those two stats, so pushing an enemy's DMG Taken Reduction below 0 acts as extra DMG Bonus.[^15]
+- In version 3.7, the Might term has a floor of 0, and a hit with no Ultimate animation takes Incantation Might even as part of an Ultimate, such as the attack at the end of [Willow](/arcanists/willow/)'s Ultimate, while [Rhiannon](/arcanists/rhiannon/)'s Feast Call takes Incantation Might despite an Ultimate-grade animation and [Ulrich](/arcanists/ulrich/)'s Surge Spike takes both Incantation Might and Ultimate Might.[^15]
+- In version 3.7, the critical term is 1.3 + extra Critical DMG − Critical DEF, where Critical Technique adds Critical Technique ÷ 2000 to the extra Critical DMG and an enemy's Critical DEF pushed below 0 acts as extra Critical DMG.[^15]
+- In version 3.7, the Afflatus advantage multiplier is 1.3, and effects that raise the Stronger Afflatus Damage Multiplier and the special mechanics of [Lucy](/arcanists/lucy/) and [Rhiannon](/arcanists/rhiannon/) take it higher, all added together, whereas damage up on advantage attacks is DMG Bonus; bosses with a weak point never have the advantage over arcanists, and the Afflatus they show is the one that has the advantage over them.[^15]
+- In version 3.7, [Lucy](/arcanists/lucy/)'s Ultimate buff changes the Afflatus relation itself, whereas [Rhiannon](/arcanists/rhiannon/)'s Feast Call only applies the advantage multiplier, so against an enemy that her Beast Afflatus does not counter it gets no damage bonus that a stage grants to advantage attacks.[^15]
+- In version 3.7, the final term is (1 + Final DMG Bonus) × (1 − Final DMG Reduction) × the Impromptu Incantation factor × the assassination factor, with a floor of 0.1%: the Impromptu Incantation factor is 0.3 on secondary targets when [Voyager](/arcanists/voyager/) with Euphoria or [Paper Heron](/arcanists/paper-heron/) splits it, and the assassination factor, which only the Assassin's Creed collaboration arcanists have, depends on the absolute gap in Critical Technique between the two sides, so it works even when the arcanist's is lower.[^15]
+- In version 3.7, Added Damage uses the same formula as ordinary damage but with the stats of the arcanist who provides it, and it is a separate instance, so an enemy whose damage taken is fixed at 1 takes 1 from the hit and 1 from its Added Damage.[^15]
+- In version 3.7, Genesis DMG is ATK × multiplier, rounded down, then × Poison DMG Bonus × Might × critical term × Genesis DMG Up, rounded down again: Poison DMG Bonus counts only for Poison, the Might term only under [Hissabeth](/arcanists/hissabeth/)'s special mechanic, the critical term only under the special mechanics of [37](/arcanists/37/), [Ezra](/arcanists/ezra/), [Tuesday](/arcanists/tuesday/) and [Hissabeth](/arcanists/hissabeth/), and Genesis DMG Up, to which Genesis DMG reductions also add, has a floor of 0.[^15]
+- In version 3.7, when several arcanists in a team can give a special Shield, the one applied first stays, and a later Shield can at most add to its value, by as much as the later caster's own effect allows.[^15]
+- In version 3.7, [Enigma](/arcanists/enigma/) is the only arcanist with Bastion, and Bastion does not count as a special Shield.[^15]
+- In version 3.8, when the Energy Box runs out partway through a draw, the last cards of the old box are drawn first, then the discard pile becomes the new box and the rest of the draw comes from it, so the Energy cards still in the hand at that moment stay out of the new box.[^16]
+- In version S02, an incantation cast through a Conduit gains Incantation Might if it is an incantation or Ultimate Might if it is an Ultimate, and Conduit Might adds to that Might in the same multiplier instead of forming a separate one.[^17]
+- In version S02, the Energy Box resets from the discard pile at whichever moment it is empty and a card must be drawn: when the swap of an Energy card triggers the reset before the round's cards are played, the new box holds fewer cards than in the usual cycle, and when the box is already empty before the cards are played, the reset at the next draw takes in the cards just played and the new box holds more.[^16]
+- In version 3.9, cards are dealt twice a round, in the standard deal after the team's actions end and in a refill at the start of the next round, after the round-start effects resolve, which needs a free slot in the hand; so an arcanist whose Moxie fills after the standard deal, such as [Moldir](/arcanists/moldir/) with Euphoria regaining Moxie by counterattacking during the enemy's actions or [Noire](/arcanists/noire/) with Euphoria regaining it at the start of the round, gets the Ultimate card only at the refill and, with a full hand, misses it there, unless Ultimates do not take up the Incantation Limit, as under [Narcissus](/arcanists/narcissus/)'s Insight 3.[^18]
+- In version 4.0, a 洞知 attack is not an Extra Action, gains nothing from Incantation Might or Ultimate Might, and does not count as an incantation or Ultimate attack.[^19]
+- In version 4.0, 洞知 DMG Bonus is a separate multiplier that multiplies with the ordinary DMG Bonus, whereas Riposte DMG Bonus and Extra Action DMG Bonus add to the ordinary DMG Bonus.[^19]
 
 [^1]: [春风满马's comment under 【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 2023-06-12)](https://www.bilibili.com/video/BV1Yh4y1R7aN/#reply179336141872)
 [^2]: [【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-27)](https://www.bilibili.com/video/BV1ch4y157hN/)
@@ -170,6 +202,10 @@ An arcanist gains Moxie, the resource the Ultimate spends, by casting and moving
 [^10]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)](https://www.bilibili.com/video/BV1BE421w7Z4/)
 [^11]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)](https://www.bilibili.com/video/BV1dwdoYPEJ2/)
 [^12]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
-[^13]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)](https://www.bilibili.com/video/BV1srtX6AE1b/)
-[^14]: [【重返未来1999】贯星长矛 「洞」穿一切 ！洞知体系玩法解析 狩勋红弩箭0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-24)](https://www.bilibili.com/video/BV1Eeac6DEeu/)
-[^15]: [春风满马's comment under 【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 2026-07-23)](https://www.bilibili.com/video/BV13xgD69E6p/#reply310492337776)
+[^13]: [次时代体系队的基石——术具队能量盒机制 (NGA, 欧米嘉·风焰, 2026-05-04)](https://bbs.nga.cn/read.php?tid=46704868)
+[^14]: [欧米嘉·风焰's reply in 次时代体系队的基石——术具队能量盒机制 (NGA, 2026-05-13)](https://bbs.nga.cn/read.php?pid=867932254)
+[^15]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)](https://bbs.nga.cn/read.php?tid=46855976)
+[^16]: [掌控命运：三人/四人术具队能量盒循环初探 (NGA, 欧米嘉·风焰, 2026-06-16)](https://bbs.nga.cn/read.php?tid=46992716)
+[^17]: [春风满马's comment under 【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 2026-07-23)](https://www.bilibili.com/video/BV13xgD69E6p/#reply310492337776)
+[^18]: [【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-03)](https://www.bilibili.com/video/BV1srtX6AE1b/)
+[^19]: [【重返未来1999】贯星长矛 「洞」穿一切 ！洞知体系玩法解析 狩勋红弩箭0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-09-24)](https://www.bilibili.com/video/BV1Eeac6DEeu/)

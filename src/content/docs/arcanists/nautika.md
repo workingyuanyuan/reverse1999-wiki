@@ -25,6 +25,12 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)"
     url: https://www.bilibili.com/video/BV1zFE1zRE5m/
+  - title: "诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)"
+    url: https://bbs.nga.cn/read.php?tid=44094290
+  - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)"
+    url: https://bbs.nga.cn/read.php?pid=827332808
+  - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)"
+    url: https://bbs.nga.cn/read.php?pid=827364265
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
     url: https://www.bilibili.com/video/BV1uEKdzgEHx/
 ---
@@ -174,10 +180,25 @@ Each stack of \[Higge\] now grants an additional DMG Bonus +1%.
 - In version 2.8, the attack of Nautika's Ultimate, Divine Yoik, comes through its channel, counts as an extra action and still receives Ultimate Might bonuses.[^1]
 - In version 2.8, an enemy killed by a spear of A Thousand Scars is not picked by the remaining spears and its exit or revive effects do not trigger at once; the spears cannot be dodged, do not trigger Damage Share and do not trigger the added damage of [Flutterpage](/arcanists/flutterpage/)'s Force Fields.[^1]
 - In version 2.8, all the spears of A Thousand Scars count as a single attack, so they cannot trigger extra-action effects more than once, and a buff counted in uses, such as Bullet or Discernment, is used once for all of them.[^1]
-- In version 3.0, the damage of Nautika's Ultimate does not trigger Added Damage, so a Dread Bullet she holds adds nothing to it.[^2]
+- In version 2.8, the HP that each arcanist loses on entering battle is settled toward Bloodtithe separately in team order, carrying the remainder: if [Semmelweis](/arcanists/semmelweis/) loses 500 and Nautika 5500, with [Semmelweis](/arcanists/semmelweis/) first Bloodtithe rises once by 2, giving 1 Faith, and with Nautika first it rises twice by 1, giving 2 Faith.[^2]
+- In version 2.8, effects tied to Moxie do not work with Faith: moving cards gains Nautika nothing, while bound to [Anjo Nala](/arcanists/anjo-nala/) her actions give [Anjo Nala](/arcanists/anjo-nala/) no Moxie and she cannot get her Ultimate even at full Faith, and [Recoleta](/arcanists/recoleta/)'s Flood of Fiction does not pick her for having more Faith than the others have Moxie.[^2]
+- In version 2.8, Mouth of the Mother is a follow-up attack, an extra action, and its Bloodtithe count builds up without loss; while Nautika channels her Ultimate she casts no follow-ups, so the count can pass 16, and the follow-ups held back are all cast at once after the Ultimate resolves, two in a row in that case.[^2]
+- In version 2.8, the Max HP-based added damage of Nautika's attacks stacks with [Flutterpage](/arcanists/flutterpage/)'s Added Damage, for 3 damage in all on an enemy that takes 1, shown as 1 base and 2 added; a target that dodges still dodges the whole attack, and the base and added parts each roll their own critical hit and use 2 stacks of a stack-based buff or debuff.[^2]
+- In version 2.8, Reborn is checked after Insight 2 in round 1, so Nautika holds it from the first round; its healing is raised by Healing Taken, reaching 45% of Max HP while Mother Spirit's Guidance lasts, cannot crit, and does not remove debuffs that are undispellable.[^2]
+- In version 2.8, the Gates of Horn and Ivory card itself is not stopped by Disarm or Silence, but the incantation chosen is: Martyr of the Abyss cannot be cast under Disarm, and Weaver of Light cannot be cast under Silence.[^2]
+- In version 2.8, the HP that Martyr of the Abyss takes from every unit is pure HP loss: Incantation Might, DMG Bonus, critical hits, final damage reduction and Genesis DMG increases do not affect it, it cannot be dodged and it goes through Shields; the attack after it counts the units of both sides for its multiplier, ignores the enemies' Dodge and Damage Share without using their stacks, and does not trigger [Flutterpage](/arcanists/flutterpage/)'s Added Damage.[^2]
+- In version 2.8, Healing Taken multiplies with the healer's healing bonus: a heal of 100 with a 20% healing bonus gives 120, and 180 on a target with Healing Taken +50%.[^2]
+- In version 2.8, Nautika's Ultimate is affected by DMG Bonus and can crit but takes no Incantation Might, and the healing of A Thousand Scars and A Thousand Springs cannot crit; Blood Sacrifice leaves any Bloodtithe short of a full 8, so at 22 Bloodtithe it spends 16 and keeps 6.[^2]
+- In version 2.8, [Embrace the Past](/psychubes/embrace-the-past/) can trigger more than once per round, but the HP Nautika loses to her own Insights does not trigger it.[^2]
+- In version 2.8, the HP Nautika takes from herself does not trigger the Damage Share of [Kakania](/arcanists/kakania/) or [Fatutu](/arcanists/fatutu/), while the HP her Martyr of the Abyss takes from allies does trigger that of [Fatutu](/arcanists/fatutu/).[^3]
+- In version 2.8, a guaranteed critical hit does not add 100% Critical Rate but applies Critical DMG whatever the Critical Rate, so it adds nothing to the conversion of excess Critical Rate or to [Flutterpage](/arcanists/flutterpage/)'s Adieu, Mother Earth.[^4]
+- In version 3.0, the damage of Nautika's Ultimate does not trigger Added Damage, so a Dread Bullet she holds adds nothing to it.[^5]
 
 [^1]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)](https://www.bilibili.com/video/BV1zFE1zRE5m/)
-[^2]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
+[^2]: [诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)](https://bbs.nga.cn/read.php?tid=44094290)
+[^3]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)](https://bbs.nga.cn/read.php?pid=827332808)
+[^4]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)](https://bbs.nga.cn/read.php?pid=827364265)
+[^5]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 
 ## Edition differences
 

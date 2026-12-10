@@ -26,6 +26,8 @@ sources:
     url: https://re.bluepoch.com/
   - title: "【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)"
     url: https://www.bilibili.com/video/BV117JC6EEAr/
+  - title: "德雷克机制测试 (NGA, 欧米嘉·风焰, 2026-10-15)"
+    url: https://bbs.nga.cn/read.php?tid=47722642
 ---
 
 ![Drake, full-length art](/art/characters/drake.webp)
@@ -61,5 +63,17 @@ sources:
 - In version 4.0, since only one 蝰蛇之火 can exist at a time, the Lingering Glow from the Burn it adds falls as the number of enemies grows, while the number of enemies reduces neither the 100 Lingering Glow of Insight 3 for breaking 灵感耐受度, which goes straight into the counter, nor the 4 per Burn converted at the start of a round under 叛逆之行.[^1]
 - In version 4.0, the 真实意志 that 所向唯真 grants takes its value from [Drake](/arcanists/drake/)'s own stats at the moment he casts the card; it does not update in real time or periodically as his stats change, and casting the card again only adds to its duration without updating the value.[^1]
 - In version 4.0, [Drake](/arcanists/drake/)'s own cards count as a Lingering Glow arcanist's active actions for his Insight 1 passive: casting his Ultimate gives him 35 进度值 (20 from the Ultimate, 15 from the passive), and each incantation he casts outside 叛逆之心 gives him 2 Moxie in total.[^1]
+- In version 4.0, when several enemies tie for the most Burn, [Drake](/arcanists/drake/) gains only the Burn that one of them loses at the end of the round: with two enemies at 6 Burn each, he gains 3.[^2]
+- In version 4.0, under Immunity [Drake](/arcanists/drake/)'s Precognition cannot give him Burn when he has none, as with [J](/arcanists/j/), but keeps adding stacks once he has some, whereas 所向唯真 gives him no Burn under Immunity whether he has Burn or not.[^2]
+- In version 4.0, the Lingering Glow converted from Burn at the start of a round under 叛逆之行 is gained directly, without an action, and is multiplied by [Marsha](/arcanists/marsha/)'s 1.08 coefficient, so 140 at Portrait 0 becomes 151.2.[^2]
+- In version 4.0, the switch from 叛逆之心 to 叛逆之行 at the start of a round counts as an Ultimate action, and 心火不可囚 is checked after it, before the Lingering Glow converted from Burn is gained: at 250 Lingering Glow he follows up once and then gains 150 to reach 400, which brings no follow-up until another action.[^2]
+- In version 4.0, when [Recoleta](/arcanists/recoleta/)'s special card triggers [Drake](/arcanists/drake/)'s Ultimate, it is not his active action, so he gets only the 20 进度值 of the Ultimate.[^2]
+- In version 4.0, the Burn that 蝰蛇之火 adds when its target is attacked is applied after the attack resolves, so a follow-up attack of [Beryl](/arcanists/beryl/) or [Drake](/arcanists/drake/) gains nothing from it in that hit, and it is added whenever the target is attacked, even when the attack is dodged; likewise the 4 Burn in all that a 心火不可囚 hitting a 蝰蛇之火 target adds, its own 3 and the 1 of 蝰蛇之火, come after that hit.[^2]
+- In version 4.0, recasting 一瞬野火 first removes the current 蝰蛇之火, which lowers both the Burn cap and the current Burn, and then applies the new one, which restores the cap: a target at 70 Burn drops to 55 and keeps 55 once the cap is back at 70.[^2]
+- In version 4.0, the 16% DMG Bonus of [To Choose Against Fate](/psychubes/to-choose-against-fate/) is a lasting buff from entering battle and counts toward the DMG Bonus that 真实意志 takes from [Drake](/arcanists/drake/), while the 16% of [Shadows in the Subconscious](/psychubes/shadows-in-the-subconscious/) is gained only at the moment of attacking and does not.[^2]
+- In version 4.0, the Lingering Glow cap rises from 750 to 1000 in a round under 叛逆之行, and at the start of the next round the cap first returns to 750, then the Lingering Glow buffs are settled, then it decays: 1000 at the end of the round gives 37.5% Critical Rate, not 50%, and decays to 375.[^2]
+- In version 4.0, when [Drake](/arcanists/drake/) and [Beryl](/arcanists/beryl/) are in one team, the one placed earlier follows up first, each uses up all its current follow-ups before the other takes its turn, and then the first is checked again for new ones, so with [Beryl](/arcanists/beryl/) first a chain can run AAAABBAB, A being [Beryl](/arcanists/beryl/) and B [Drake](/arcanists/drake/).[^2]
+- In version 4.0, the extra damage that 心火不可囚 gains from Lingering Glow rises only in steps of 10, so at 25 Lingering Glow its multiplier is 640%, not 645%.[^2]
 
 [^1]: [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)](https://www.bilibili.com/video/BV117JC6EEAr/)
+[^2]: [德雷克机制测试 (NGA, 欧米嘉·风焰, 2026-10-15)](https://bbs.nga.cn/read.php?tid=47722642)

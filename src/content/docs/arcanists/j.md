@@ -20,6 +20,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/J?oldid=94458
   - title: "【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)"
     url: https://www.bilibili.com/video/BV14n4y1X7DE/
+  - title: "J机制测试 (NGA, 欧米嘉·风焰, 2024-06-27)"
+    url: https://bbs.nga.cn/read.php?tid=40683186
+  - title: "狂想J机制测试及护盾生存位横向对比 (NGA, 欧米嘉·风焰, 2026-06-12)"
+    url: https://bbs.nga.cn/read.php?tid=46968110
 ---
 
 ![J, full-length art](/art/characters/j.webp)
@@ -135,8 +139,32 @@ At 30 stacks of \[Burn\] or above, grants Riposte DMG Bonus +1% per stack of \[B
 
 - In version 2.0, an enemy attack that hits a Shield from Heat Treating sets off [J](/arcanists/j/)'s Tempering riposte even when the attack breaks that Shield.[^1]
 - In version 2.0, when one enemy mass attack hits the Heat Treating Shields of several allies, [J](/arcanists/j/) ripostes with Tempering once per ally hit (twice for 2, three times for 3, four times for 4), and each Tempering counts as an Extra Action.[^1]
+- In version 2.0, the ATK increase of Bodily Furnace applies to the damage of the attack and is gone before Insight 1 resolves J's own Burn, so that Burn damage is calculated from his ATK without the increase.[^2]
+- In version 2.0, the Burn damage that Insight 1 resolves on J is not absorbed by a Shield, while the Burn that resolves at the end of the round is, even when J is below 15% HP.[^2]
+- In version 2.0, Preignition on J adds no Burn stacks to the ATK increase of the attack it comes with, but Insight 1 still turns the Burn it inflicts into Burn stacks on J.[^2]
+- In version 2.0, Bodily Furnace III raises J's Critical Rate by 20% at the start of every round in which his HP is below 50%, whether or not there is anything to dispel.[^2]
+- In version 2.0, the DMG Dealt increase of Hardness Testing is a Stats Up and conflicts with other DMG Bonus Stats Up; as with other buffs of the same name, the higher value is kept, and of equal values the one with more rounds left.[^2]
+- In version 2.0, Hardness Testing counts J's Burn stacks for its DMG Dealt increase before Insight 1 and Preignition add the stacks from that attack: with 8 stacks before the cast it gives 8%, not 10%.[^2]
+- In version 2.0, Tempering is triggered only while the ally holds J's own Shield; J's Shield cannot coexist with another Shield, and once another arcanist's Shield replaces it, attacks on that ally no longer trigger Tempering.[^2]
+- In version 2.0, damage that [Kakania](/arcanists/kakania/) takes on for an ally holding J's Shield does not trigger Tempering, since sharing damage does not count as being attacked.[^2]
+- In version 2.0, an attack that an ally holding J's Shield dodges through Riot and Roll from [Regulus](/arcanists/regulus/)'s Ultimate leaves the Shield intact but still triggers Tempering; since Tempering is an action, J's own Riot and Roll ends when he ripostes.[^2]
+- In version 2.0, Over the Haight Street! counts only the excess Burn stacks on the main target, but the added damage applies to every target hit, and Preignition stacks on J count as excess too: with the target at 30 Burn stacks, 60 Preignition stacks on J added the full 600%.[^2]
+- In version 2.0, enemy counterattacks on J's Shields do not trigger Tempering, and enemy attacks in the allied round, such as a boss's passive Ultimate, trigger no riposte at once: those ripostes are held and resolve together in the enemy round, after an enemy acts.[^2]
+- In version 2.0, J cannot riposte with Tempering while Silenced, but can while Disarmed.[^2]
+- In version 3.8, with Euphoria, the ATK increase of Bodily Furnace raises only the damage of the attack: it does not raise the Shield that Tempering grants or the Shield cap, and the Shield multiplier counts the Burn stacks J had before that attack.[^3]
+- In version 3.8, the ATK from Bodily Furnace is one of the percentage ATK bonuses gained after entering battle and adds to the others of that kind, such as the 12% from a fully amplified [The Unbearable Lightness](/psychubes/the-unbearable-lightness/).[^3]
+- In version 3.8, immunity such as that from [Liang Yue](/arcanists/liang-yue/) keeps J from gaining Burn, but stacks he already has remain when the immunity comes later.[^3]
+- In version 3.8, with Euphoria, J still gains Burn when he attacks a target already at its Burn stack limit, which he could not do before Euphoria, but in that version he gains none while the target holds more than 35 stacks, a bug.[^3]
+- In version 3.8, J's Burn is applied before the debuff that [An-an Lee](/arcanists/an-an-lee/) with Euphoria adds to his attack, and Burn from her does not add to the Burn J gains, unlike Preignition: when the target went from 2 to 11 Burn stacks in one attack, J still gained only 6.[^3]
+- In version 3.8, the DMG Taken Reduction that Bodily Furnace III grants with Euphoria is a Stats Up that takes effect together with the usual DMG Taken Reduction increases instead of conflicting with them.[^3]
+- In version 3.8, with Euphoria, Hardness Testing counts as a riposte and so as an Extra Action, which lets it trigger every skill and Psychube effect tied to Extra Actions.[^3]
+- In version 3.8, Tempering extends the allies' Shields to 3 rounds during the enemy round, so after the next round starts they show 2 rounds left by the time the allies act.[^3]
+- In version 3.8, a bug doubles the extra damage that Over the Haight Street! gains from excess Burn stacks.[^3]
+- In version 3.8, the DMG Dealt increase that Over the Haight Street! grants with Euphoria is an ordinary DMG Bonus Stats Up that does not stack with others of its kind, and its fraction counts: 87.5% at 35 Burn stacks.[^3]
 
 [^1]: [【重返未来1999】燃烧新宠？烧血新宠？——Joe 0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-06-27)](https://www.bilibili.com/video/BV14n4y1X7DE/)
+[^2]: [J机制测试 (NGA, 欧米嘉·风焰, 2024-06-27)](https://bbs.nga.cn/read.php?tid=40683186)
+[^3]: [狂想J机制测试及护盾生存位横向对比 (NGA, 欧米嘉·风焰, 2026-06-12)](https://bbs.nga.cn/read.php?tid=46968110)
 
 ## Edition differences
 

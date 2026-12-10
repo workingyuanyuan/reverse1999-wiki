@@ -25,6 +25,8 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Kassandra?oldid=85006
   - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)"
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
+  - title: "卡珊德拉机制测试 (NGA, 欧米嘉·风焰, 2025-08-28)"
+    url: https://bbs.nga.cn/read.php?tid=44948183
 ---
 
 ![Kassandra, full-length art](/art/characters/kassandra.webp)
@@ -167,5 +169,18 @@ sources:
 - In version S01, with Assassin as her main path, Kassandra gains 1 Adrenaline each time anyone on her team triggers an Assassination or casts an Ultimate.[^1]
 - In version S01, with 3 points in Assassin, when Kassandra's Rush Assassination lands a critical hit she gets a Rush Assassination - Combo card in the next round, and playing that card costs no AP.[^1]
 - In version S01, 2 points in Assassin make Kassandra's Fury of Ares and Advent of Artemis count as Assassinations, and she then no longer gets Sparta Kick or Rain of Destruction from Adrenaline.[^1]
+- In version S01, Rush Assassination - Combo is a precast extra card that disappears at the end of the round if unused, and although extra incantations are not blocked by Disarm or Silence, this card counts as an Ultimate and is blocked by Seal.[^2]
+- In version S01, Rush Assassination enters the hand even when the hand is full, going past the hand limit, but then counts toward that limit: with a limit of 8 the hand holds 9 cards, and if only Rush Assassination is played that round, no card is dealt at the end of the round.[^2]
+- In version S01, the Adrenaline that Insight 1 gives on entering battle and at the start of round 1 arrives before the precast cards are dealt, so Kassandra has Sparta Kick in round 1; at the start of a round its point is also added before the check for Rush Assassination, so at full Adrenaline that point is wasted.[^2]
+- In version S01, Insight 3 has no effect until a Force Field has been taken in Kassandra's ability paths, and Guidance of Three Gods is itself a Force Field that coexists with the path's Force Field, so one arcanist can hold more than one.[^2]
+- In version S01, Insight 3 counts only whether an Assassination was triggered, not its bonus or how many Lethal Injury stacks it used, and its Assassination arcanists are [Ezio Auditore](/arcanists/ezio-auditore/) and [Alexios](/arcanists/alexios/): having both still gives only 1 extra stack.[^2]
+- In version S01, merging Kassandra's cards or casting her incantations gives her no Adrenaline, unlike other arcanists, who gain Moxie that way; she gains only the amounts her cards state.[^2]
+- In version S01, with 1 point in Hunter, Advent of Artemis against a target with at least 2 Lethal Injury stacks uses 1 stack to become an Assassination and the second stack raises its bonus from 5% to 6% per 100 Critical Technique; when the attack is already an Assassination, it uses no stack and each of the 2 stacks raises the bonus by 1%.[^2]
+- In version S01, the damage that Sixth Sense adds when an ally triggers an Assassination is computed from the stats of the attacking ally, not from Kassandra's.[^2]
+- In version S01, the Extra Action DMG Bonus +20% from 1 point in Warrior applies to Kassandra alone.[^2]
+- In version S01, Kick Gash, Arrow Gash and Assassination Gash can all be on one target at once, and so can several Gashes of the same name, each with its own duration and each adding its own Genesis DMG whenever the target is attacked.[^2]
+- In version S01, 2 points in Assassin do not stop the Sparta Kick follow-up attacks that the Warrior path triggers on its own.[^2]
+- In version S01, with Assassin as her main path, triggering an Assassination and casting an Ultimate each give Adrenaline on their own, so Kassandra's own Rush Assassination and a Rush Assassination - Combo each give her at least 2 Adrenaline.[^2]
 
 [^1]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)
+[^2]: [卡珊德拉机制测试 (NGA, 欧米嘉·风焰, 2025-08-28)](https://bbs.nga.cn/read.php?tid=44948183)

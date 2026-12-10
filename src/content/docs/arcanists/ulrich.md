@@ -25,6 +25,10 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Ulrich?oldid=85071
   - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)"
     url: https://www.bilibili.com/video/BV1yNE9zWEF4/
+  - title: "乌尔里希机制测试及电能队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)"
+    url: https://bbs.nga.cn/read.php?tid=44096912
+  - title: "欧米嘉·风焰's reply in 乌尔里希机制测试及电能队行动轴 (NGA, 2025-05-19)"
+    url: https://bbs.nga.cn/read.php?pid=823764597
 ---
 
 ![Ulrich, full-length art](/art/characters/ulrich.webp)
@@ -131,8 +135,20 @@ Ultimate does not take up the allied Incantation Draw Limit.
 - In version 2.8, a Decryption Key is not a buff of any type but a counter inside an Analysis status, with no display of its own; the number held shows when the Analysis icon is opened.[^1]
 - In version 2.8, Ulrich cannot gain the Decryption Keys of an Analysis before he enters it: Keys gained count toward an Analysis only once its icon is in his status bar.[^1]
 - In version 2.8, Decryption Keys have no duration of their own but disappear when their Analysis ends, so they cannot be kept and are built up again from the next Analysis.[^1]
+- In version 2.8, at the start of a round the level of Pulsing Field is updated first, then Amplified Surge is checked for Ulrich's Moxie, and the change of the field also comes before Structure Analysis and Frequency Analysis apply their effects.[^2]
+- In version 2.8, Hyper Analysis can still be active when Pulsing Field levels up at the start of a round: with [Anjo Nala](/arcanists/anjo-nala/) bound to Ulrich and 90 Dynamo in the field, his Ultimate channel starts at the next round and adds 30, then her Ultimate defeats the wave; that round has no end phase, so the channel stays, and when the field levels up at the start of the next wave the channel gains the 5 Decryption Keys of Amplified Surge.[^2]
+- In version 2.8, the Pulsing Field of the start of a round is always set up by the leftmost Dynamo arcanist in the team.[^2]
+- In version 2.8, at the end of a round Ulrich resolves Insight 1 (gain 5 Dynamo, then inject up to 15), then Insight 3 (Keys and Dynamo for the round's injections), then the Ultimate channel, then Surge Spike; starting from 5 Dynamo, Insight 1 brings him to 10 and injects 10, so even when no one acts he injects at least 10 each round.[^2]
+- In version 2.8, Surge Spike is a follow-up attack, an extra action, and takes both Incantation Might and Ultimate Might, added together.[^2]
+- In version 2.8, the DMG Taken Reduction cut of Structure Analysis is a Stats Down debuff and the Ultimate Might of Frequency Analysis a Stats Up buff that stays on the allies, so [Lucy](/arcanists/lucy/) also benefits from it, while Ceremonious: Ultimate Might raises only Ultimates and does nothing for [Lucy](/arcanists/lucy/).[^2]
+- In version 2.8, the channels of Scanning Mode, Brown Noise and the Ultimate are all broken by a Control that stops the holder from acting.[^2]
+- In version 2.8, at Pulsing Field Lv.3 the per-Key bonus of Amplified Surge and the Ultimate's own per-Key damage add up: at Portrait 0 with 10 Decryption Keys, Hyper Analysis deals 2600% at Lv.3 and 1600% otherwise.[^2]
+- In version 2.8, the Ultimate's extension of Structure Analysis and Frequency Analysis has no limit on rounds, so with an Ultimate every round the two channels could be extended without end.[^2]
+- In version 2.8, Ulrich's end-of-round follow-up counts as a mass incantation, and [Luxurious Leisure](/psychubes/luxurious-leisure/) is triggered only by a single-target attack Ultimate.[^3]
 
 [^1]: [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-19)](https://www.bilibili.com/video/BV1yNE9zWEF4/)
+[^2]: [乌尔里希机制测试及电能队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)](https://bbs.nga.cn/read.php?tid=44096912)
+[^3]: [欧米嘉·风焰's reply in 乌尔里希机制测试及电能队行动轴 (NGA, 2025-05-19)](https://bbs.nga.cn/read.php?pid=823764597)
 
 ## Edition differences
 

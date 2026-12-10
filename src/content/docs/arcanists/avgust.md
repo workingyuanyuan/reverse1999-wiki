@@ -25,6 +25,12 @@ sources:
     url: https://reverse1999.fandom.com/wiki/Avgust?oldid=84952
   - title: "春风满马's comment under 【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 2024-04-12)"
     url: https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248
+  - title: "阿夫西维机制测试 (NGA, 欧米嘉·风焰, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?tid=39831598
+  - title: "欧米嘉·风焰's reply in 阿夫西维机制测试 (NGA, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?pid=752843369
+  - title: "欧米嘉·风焰's reply in 阿夫西维机制测试 (NGA, 2024-04-12)"
+    url: https://bbs.nga.cn/read.php?pid=753108146
 ---
 
 ![Avgust, full-length art](/art/characters/avgust.webp)
@@ -105,5 +111,17 @@ Mass attack. Deals 300% Mental DMG to all enemies; then grants 1 stack of \[Rous
 ## Mechanics in detail
 
 - In version 1.8, the DMG Dealt increase that Avgust's Insight 1 grants to the allies in front of him does not end when he retreats.[^1]
+- In version 1.8, Avgust's Insight 1 has no effect on NPC allies, and his Insight 3 does not count them, so an NPC behind him adds no DMG Taken reduction.[^2]
+- In version 1.8, Insight 3 is not affected when other allies retreat: with the ally in position 1 gone and no one taking the place, Avgust in position 3 keeps his ATK +10%.[^2]
+- In version 1.8, Greetings! deals its damage before it checks the dispel, unlike dispelling skills that dispel first, so it cannot damage an enemy that has Dodge.[^2]
+- In version 1.8, Greetings! grants its DMG Dealt increase, a Stats Up, only after its damage and dispel resolve, so the cast that grants it does not benefit from it.[^2]
+- In version 1.8, a rank 1 Wish You Good Health cast after [Sotheby](/arcanists/sotheby/)'s rank 1 Concentrated Essence! wrongly grants 2 rounds of Cure instead of 1 and replaces her Cure, which then heals by 50% of Avgust's ATK; casting Avgust's own rank 2 or 3 Wish You Good Health before his rank 1 causes the same error.[^2]
+- In version 1.8, the Cure of a rank 3 Wish You Good Health (3 rounds at 50%) does not replace the Cure of [Sotheby](/arcanists/sotheby/)'s rank 2 Concentrated Essence! (2 rounds at 75%), since a buff with a stronger effect takes precedence before a longer duration is considered.[^2]
+- In version 1.8, the DMG Heal increase that Wish You Good Health grants is a Stats Up.[^2]
+- In version 1.8, a buff of the same kind, such as the DMG Dealt increase of Greetings!, does not overwrite the DMG Dealt increase of Insight 1.[^3]
+- In version 1.8, Insight 1 raises the DMG Dealt of every ally in front of Avgust, not only of one.[^4]
 
 [^1]: [春风满马's comment under 【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测 (Bilibili, 2024-04-12)](https://www.bilibili.com/video/BV1dD421n7ro/#reply216498879248)
+[^2]: [阿夫西维机制测试 (NGA, 欧米嘉·风焰, 2024-04-11)](https://bbs.nga.cn/read.php?tid=39831598)
+[^3]: [欧米嘉·风焰's reply in 阿夫西维机制测试 (NGA, 2024-04-11)](https://bbs.nga.cn/read.php?pid=752843369)
+[^4]: [欧米嘉·风焰's reply in 阿夫西维机制测试 (NGA, 2024-04-12)](https://bbs.nga.cn/read.php?pid=753108146)
