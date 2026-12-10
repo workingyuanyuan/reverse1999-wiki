@@ -26,6 +26,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ER2TYGEP3/
   - title: "洛佩拉机制测试 (NGA, 欧米嘉·风焰, 2024-10-10)"
     url: https://bbs.nga.cn/read.php?tid=42002124
+  - title: "欧米嘉·风焰's reply in 洛佩拉机制测试 (NGA, 2024-10-19)"
+    url: https://bbs.nga.cn/read.php?pid=789678573
   - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)"
     url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
 ---
@@ -125,7 +127,7 @@ Self buff. Creates array \[Crucible Arsenal\] for 3 rounds.
 ## Mechanics in detail
 
 - In version 2.2, the Critical Rate +40% of Crucible Arsenal, as an Array effect, neither overwrites nor is overwritten by any other effect that raises Critical Rate.[^1]
-- In version 2.2, the excess Critical Rate conversion of Crucible Arsenal stacks with the similar conversions of [Shamane](/arcanists/shamane/) and [Windsong](/arcanists/windsong/), but not with those of [Regulus](/arcanists/regulus/) or [Eagle](/arcanists/eagle/).[^1]
+- In version 2.2, the excess Critical Rate conversion of Crucible Arsenal stacks with the similar conversion of [Shamane](/arcanists/shamane/) and not with those of [Regulus](/arcanists/regulus/) or [Eagle](/arcanists/eagle/). For [Windsong](/arcanists/windsong/)'s, 春风满马's guide video has the two stacking, while 欧米嘉·风焰's test thread lists it with those where only the larger conversion applies.[^1][^2]
 - In version 2.2, the Bullet types that raise the conversion rate of Crucible Arsenal are counted on the attacking arcanist alone; Bullets on other allies do not count, and an attacker holding no Bullet gets no conversion.[^1]
 - In version 2.2, each Bull's Eye spends 1 Flaming Bullet, and Bull's Eye counts as an extra action, for the effects of [37](/arcanists/37/) as well.[^1]
 - In version 2.2, Bull's Eye by default targets the enemy with the most Burn stacks at that moment.[^1]
@@ -141,8 +143,10 @@ Self buff. Creates array \[Crucible Arsenal\] for 3 rounds.
 - In version 2.2, Right on Target is computed from Lopera's Critical DMG without the share that her Critical Technique adds to it.[^2]
 - In version 2.2, the value of Right on Target for the next round is set at the end of the round before Bull's Eye fires, so Critical DMG from the effect of [The Third Commitment](/psychubes/the-third-commitment/) reaches Right on Target only in the round after next when Bull's Eye triggers it, and in the next round when Double Backups triggers it.[^2]
 - In version 2.2, Crucible Arsenal keeps the last stack of each kind of bullet, not one bullet in total.[^2]
-- In version 2.4, [Lopera](/arcanists/lopera/)'s Bullets do not boost Impromptu Incantation.[^3]
+- In version 2.2, after a change announced in October 2024, the excess Critical Rate conversion of Crucible Arsenal no longer stacks with any similar conversion, [Shamane](/arcanists/shamane/)'s included.[^3]
+- In version 2.4, [Lopera](/arcanists/lopera/)'s Bullets do not boost Impromptu Incantation.[^4]
 
 [^1]: [【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)](https://www.bilibili.com/video/BV1ER2TYGEP3/)
 [^2]: [洛佩拉机制测试 (NGA, 欧米嘉·风焰, 2024-10-10)](https://bbs.nga.cn/read.php?tid=42002124)
-[^3]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)
+[^3]: [欧米嘉·风焰's reply in 洛佩拉机制测试 (NGA, 2024-10-19)](https://bbs.nga.cn/read.php?pid=789678573)
+[^4]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-12)](https://www.bilibili.com/video/BV1Y4qbYBEQH/)

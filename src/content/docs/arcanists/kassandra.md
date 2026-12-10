@@ -161,7 +161,7 @@ sources:
 ## Mechanics in detail
 
 - In version S01, Kassandra's Rush Assassination works as other arcanists' Ultimates do: playing it costs AP, it takes up a slot in her hand, and it does not disappear at the end of the round.[^1]
-- In version S01, while a Rush Assassination card is in Kassandra's hand, reaching 10 Adrenaline again does not generate a second one, and those 10 Adrenaline go to waste.[^1]
+- In version S01, while a Rush Assassination card is in Kassandra's hand, reaching 10 Adrenaline again does not generate a second one. 春风满马's guide video has those 10 Adrenaline go to waste; 欧米嘉·风焰's test thread has her keep gaining Adrenaline meanwhile and get no new Rush Assassination until the one in hand is played.[^1][^2]
 - In version S01, Kassandra has an Ability Points system of three paths, Hunter, Warrior and Assassin, with three abilities each, and at Insight 3 she has 5 Ability Points.[^1]
 - In version S01, Kassandra's Ability Points must first take all three abilities of one path, which becomes her main path, and only then can the remaining 2 points go to the other paths, lowest ability first.[^1]
 - In version S01, each of Kassandra's paths has its own Force Field (Hunter: Way of Artemis, Warrior: Way of Ares, Assassin: Way of Nyx); the three cannot exist at the same time, and her main path decides which one she has.[^1]

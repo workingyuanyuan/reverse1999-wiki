@@ -1507,10 +1507,14 @@
    "source": "chunfeng-enigma",
    "at": 499,
    "text": {
-    "en": "In version 3.6, at the end of the round {arc:灰调蓝}'s Precognition transfers 15 Dynamo into the Pulsing Field before her Prismatic Power channel releases Cost of the Roadside View, so when she holds 50 Dynamo under the limit raised to 50 by {arc:哑谜}'s Insight 3, those attacks under Pulsing Field Lv.3 get the Incantation Might of {arc:哑谜}'s Amplified Surge for 35 Dynamo, 28%, and her Dynamo rises only a little while they hit.",
-    "zh-tw": "3.6 版中，回合結束時{arc:灰调蓝}的先覺會先將 15 層電能注入湧動電場，寶石蓄能的吟誦才釋放風景的代價；因此在{arc:哑谜}的洞悉 3 把電能上限提高到 50 層、她持有 50 層電能時，這些攻擊在湧動電場lv3 下從{arc:哑谜}的電湧增幅得到的是 35 層電能對應的術法威力，即 28%，攻擊期間她的電能也只會再增加一點。",
-    "ja": "バージョン 3.6 では、ターン終了時に{arc:灰调蓝}の予察が泳動電場へ電力を 15 点注入してから、宝石チャージのチャネルが寄り道の代償を発動する。そのため{arc:哑谜}の洞察 3 で電力の上限が 50 点に上がり、彼女が電力を 50 点持っている時、泳動電場Lv.3 中のこれらの攻撃が{arc:哑谜}の泳動増幅から得るのは電力 35 点分のスペル威力、つまり 28% で、攻撃の間に彼女の電力はわずかしか増えない。",
-    "ko": "3.6 버전에서 턴 종료 시 {arc:灰调蓝}의 선각이 전력 15를 전기장 폭주에 먼저 주입한 뒤에 보석 차징 음송이 풍경의 대가를 시전한다. 따라서 {arc:哑谜}의 통찰 3으로 전력 상한이 50으로 오르고 그녀가 전력 50을 보유한 경우, 전기장 폭주 Lv.3 상태에서 이 공격들이 {arc:哑谜}의 서지 증폭에서 받는 것은 전력 35에 해당하는 마법 위력, 즉 28%이며, 공격하는 동안 그녀의 전력은 조금밖에 늘지 않는다."
+    "en": "In version 3.6, when {arc:哑谜}'s Insight 3 raises the Dynamo limit to 50 and {arc:灰调蓝} holds 50, the end-of-round order of her Precognition charge and her Prismatic Power attacks sets how much of {arc:哑谜}'s Amplified Surge those attacks get. 春风满马's guide video has Precognition transfer 15 Dynamo into the Pulsing Field first, so Cost of the Roadside View under Pulsing Field Lv.3 gets the Incantation Might for 35 Dynamo, 28%; in 欧米嘉·风焰's test the attacks came first and the charge after, the damage matching 15 Dynamo where charging first would have left 5, so they get the bonus for all 50.",
+    "zh-tw": "3.6 版中，{arc:哑谜}的洞悉 3 把電能上限提高到 50 層、{arc:灰调蓝}持有 50 層電能時，回合結束時她先覺的充能與寶石蓄能的攻擊孰先孰後，決定這些攻擊從{arc:哑谜}的電湧增幅得到多少。春風滿馬的評測影片是先覺先將 15 層電能注入湧動電場，因此湧動電場lv3 下的風景的代價得到 35 層電能對應的術法威力，即 28%；歐米嘉·風焰的實測則是先攻擊、後充能：傷害吻合 15 層電能，而先充能只會剩 5 層，因此能吃滿 50 層的加成。",
+    "ja": "バージョン 3.6 では、{arc:哑谜}の洞察 3 で電力の上限が 50 点に上がり、{arc:灰调蓝}が電力を 50 点持っている時、ターン終了時の予察のチャージと宝石チャージの攻撃の順番が、これらの攻撃が{arc:哑谜}の泳動増幅から得る量を決める。春风满马の解説動画では予察が先に泳動電場へ電力を 15 点注入するため、泳動電場Lv.3 中の寄り道の代償が得るのは電力 35 点分のスペル威力、つまり 28% となる。欧米嘉·风焰の検証では攻撃が先、チャージが後で、ダメージは電力 15 点分と一致し（先にチャージすれば 5 点になる）、50 点分の効果をすべて得る。",
+    "ko": "3.6 버전에서 {arc:哑谜}의 통찰 3으로 전력 상한이 50으로 오르고 {arc:灰调蓝}가 전력 50을 보유한 경우, 턴 종료 시 그녀의 선각 차징과 보석 차징 공격의 순서가 이 공격들이 {arc:哑谜}의 서지 증폭에서 받는 양을 정한다. 春风满马의 평가 영상에서는 선각이 먼저 전력 15를 전기장 폭주에 주입하므로 전기장 폭주 Lv.3 상태의 풍경의 대가는 전력 35에 해당하는 마법 위력, 즉 28%를 받는다. 欧米嘉·风焰의 테스트에서는 공격이 먼저, 차징이 나중이었고, 피해는 전력 15에 해당했으며(먼저 차징했다면 5), 따라서 50 전부의 효과를 받는다."
+   },
+   "also": {
+    "source": "nga-46546281",
+    "post": 0
    }
   },
   {
@@ -2765,6 +2769,17 @@
    "source": "nga-42514999",
    "post": 0,
    "text": {
+    "en": "In version 2.3, a buff on Flutterpage that raises ATK at all times and loses stacks only when she attacks, such as that of {arc:37}'s Ultimate, raises the Reality DMG her Gust Force Fields add without losing a stack, while one that raises DMG Bonus only when she attacks, such as Power Burst from {arc:维拉}, does not raise it.",
+    "zh-tw": "2.3 版中，紙信圈兒身上持續提升攻擊、只在她攻擊時減少層數的增益（如{arc:37}至終的儀式給的增益）會提高風速力場附加的現實創傷，且不消耗層數；只在她攻擊時才提升創傷加成的增益（如{arc:维拉}給的爆發力）則不會提高它。",
+    "ja": "バージョン 2.3 では、パタパタペーパーにかかったバフのうち、攻撃力を常に上げ、彼女の攻撃時にだけスタックが減るもの（{arc:37}のアルティメットのバフなど）は、風速力場が追加するリアルダメージをスタックを消費せずに高めるが、彼女の攻撃時にだけダメージボーナスを上げるもの（{arc:维拉}の瞬発力など）は高めない。",
+    "ko": "2.3 버전에서 플러터 페이지에게 걸린 버프 중 공격력을 항상 올리고 그녀가 공격할 때만 스택이 줄어드는 것({arc:37}의 최종 술식 버프 등)은 풍속 역장이 더하는 현실 피해를 스택 소모 없이 높이지만, 그녀가 공격할 때만 피해 보너스를 올리는 것({arc:维拉}의 폭발력 등)은 높이지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/flutterpage",
+   "source": "nga-42514999",
+   "post": 0,
+   "text": {
     "en": "In version 2.3, an extra action that finds no Eureka left still triggers the added Reality DMG, at the multiplier of an active action, and the added damage takes the same main target as the attack it joins.",
     "zh-tw": "2.3 版中，沒有靈光時的額外行動仍會觸發附加的現實創傷，倍率與主動行動相同；附加傷害打的主目標就是原攻擊的主目標。",
     "ja": "バージョン 2.3 では、ひらめきがないときの追加行動でもリアルダメージの追加は発生し、倍率は自ら行動したときと同じで、追加ダメージのメインターゲットは元の攻撃と同じである。",
@@ -3888,10 +3903,14 @@
    "source": "chunfeng-kassandra",
    "at": 296,
    "text": {
-    "en": "In version S01, while a Rush Assassination card is in Kassandra's hand, reaching 10 Adrenaline again does not generate a second one, and those 10 Adrenaline go to waste.",
-    "zh-tw": "S01 版中，卡珊卓手牌中已有急速刺殺時，腎上腺素再次達到10也不會生成第二張，這10點腎上腺素就此白費。",
-    "ja": "バージョン S01 では、カサンドラの手札にラッシュアサシンがある間は、アドレナリンが再び10に達しても2枚目は生成されず、その10のアドレナリンは無駄になる。",
-    "ko": "S01 버전에서 카산드라의 손패에 돌진 암살이 있는 동안에는 아드레날린이 다시 10에 도달해도 두 번째 카드가 생성되지 않으며, 그 아드레날린 10은 그대로 낭비된다."
+    "en": "In version S01, while a Rush Assassination card is in Kassandra's hand, reaching 10 Adrenaline again does not generate a second one. 春风满马's guide video has those 10 Adrenaline go to waste; 欧米嘉·风焰's test thread has her keep gaining Adrenaline meanwhile and get no new Rush Assassination until the one in hand is played.",
+    "zh-tw": "S01 版中，卡珊卓手牌中已有急速刺殺時，腎上腺素再次達到10也不會生成第二張。春風滿馬的評測影片是這10點腎上腺素就此白費；歐米嘉·風焰的測試帖則是這期間她仍照常獲得腎上腺素，要等手中那張急速刺殺打出後才會再發新的。",
+    "ja": "バージョン S01 では、カサンドラの手札にラッシュアサシンがある間は、アドレナリンが再び10に達しても2枚目は生成されない。春风满马の解説動画ではその10のアドレナリンは無駄になるとし、欧米嘉·风焰の検証スレッドではその間もアドレナリンは通常どおり増え、手札のラッシュアサシンを使うまで新しい1枚は来ないとしている。",
+    "ko": "S01 버전에서 카산드라의 손패에 돌진 암살이 있는 동안에는 아드레날린이 다시 10에 도달해도 두 번째 카드가 생성되지 않는다. 春风满马의 평가 영상에서는 그 아드레날린 10이 그대로 낭비된다고 하고, 欧米嘉·风焰의 테스트 글에서는 그동안에도 아드레날린은 평소대로 쌓이며 손패의 돌진 암살을 사용해야 새 카드가 온다고 한다."
+   },
+   "also": {
+    "source": "nga-44948183",
+    "post": 0
    }
   },
   {
@@ -4505,10 +4524,14 @@
    "source": "chunfeng-lopera",
    "at": 227,
    "text": {
-    "en": "In version 2.2, the excess Critical Rate conversion of Crucible Arsenal stacks with the similar conversions of {arc:鬃毛沙砾} and {arc:北方哨歌}, but not with those of {arc:星锑} or {arc:小春雀儿}.",
-    "zh-tw": "2.2 版中，坩堝軍火庫的溢出暴擊率轉化可與{arc:鬃毛沙砾}、{arc:北方哨歌}的同類轉化疊加，但不能與{arc:星锑}、{arc:小春雀儿}的同類轉化疊加。",
-    "ja": "バージョン 2.2 では、るつぼの武器庫による上限超過分のクリティカル率の変換は、{arc:鬃毛沙砾}と{arc:北方哨歌}の同種の変換とは重なるが、{arc:星锑}と{arc:小春雀儿}の同種の変換とは重ならない。",
-    "ko": "2.2 버전에서 도가니 화약고의 초과 치명타율 전환은 {arc:鬃毛沙砾}, {arc:北方哨歌}의 같은 종류의 전환과 중첩되지만, {arc:星锑}, {arc:小春雀儿}의 같은 종류의 전환과는 중첩되지 않는다."
+    "en": "In version 2.2, the excess Critical Rate conversion of Crucible Arsenal stacks with the similar conversion of {arc:鬃毛沙砾} and not with those of {arc:星锑} or {arc:小春雀儿}. For {arc:北方哨歌}'s, 春风满马's guide video has the two stacking, while 欧米嘉·风焰's test thread lists it with those where only the larger conversion applies.",
+    "zh-tw": "2.2 版中，坩堝軍火庫的溢出暴擊率轉化可與{arc:鬃毛沙砾}的同類轉化疊加，不能與{arc:星锑}、{arc:小春雀儿}的同類轉化疊加。{arc:北方哨歌}的同類轉化，春風滿馬的評測影片是可以疊加，歐米嘉·風焰的測試帖則把它列在只取較大轉化的一類。",
+    "ja": "バージョン 2.2 では、るつぼの武器庫による上限超過分のクリティカル率の変換は、{arc:鬃毛沙砾}の同種の変換とは重なり、{arc:星锑}と{arc:小春雀儿}の同種の変換とは重ならない。{arc:北方哨歌}の変換については、春风满马の解説動画では重なるとし、欧米嘉·风焰の検証スレッドでは大きい方の変換だけが適用されるものに含めている。",
+    "ko": "2.2 버전에서 도가니 화약고의 초과 치명타율 전환은 {arc:鬃毛沙砾}의 같은 종류의 전환과 중첩되고, {arc:星锑}, {arc:小春雀儿}의 같은 종류의 전환과는 중첩되지 않는다. {arc:北方哨歌}의 전환은 春风满马의 평가 영상에서는 중첩된다고 하고, 欧米嘉·风焰의 테스트 글에서는 더 큰 전환만 적용되는 쪽에 넣었다."
+   },
+   "also": {
+    "source": "nga-42002124",
+    "post": 0
    }
   },
   {
@@ -4674,6 +4697,18 @@
     "zh-tw": "2.2 版中，坩堝軍火庫讓每一種子彈各自保留最後 1 層，而不是所有子彈合計保留 1 層。",
     "ja": "バージョン 2.2 では、るつぼの武器庫はバレットの種類ごとに最後の1スタックを残し、全種類合わせて1つだけ残すわけではない。",
     "ko": "2.2 버전에서 도가니 화약고는 탄환 종류마다 마지막 1스택을 남기며, 모든 탄환을 합쳐 1개만 남기는 것이 아니다."
+   }
+  },
+  {
+   "page": "arcanists/lopera",
+   "source": "nga-42002124",
+   "post": 789678573,
+   "date": "2024-10-19",
+   "text": {
+    "en": "In version 2.2, after a change announced in October 2024, the excess Critical Rate conversion of Crucible Arsenal no longer stacks with any similar conversion, {arc:鬃毛沙砾}'s included.",
+    "zh-tw": "2.2 版中，2024 年 10 月公告的調整之後，坩堝軍火庫的溢出暴擊率轉化不再與任何同類轉化疊加，{arc:鬃毛沙砾}的也不例外。",
+    "ja": "バージョン 2.2 では、2024年10月に告知された調整の後、るつぼの武器庫による上限超過分のクリティカル率の変換は、{arc:鬃毛沙砾}のものも含め、どの同種の変換とも重ならなくなった。",
+    "ko": "2.2 버전에서 2024년 10월에 공지된 조정 이후, 도가니 화약고의 초과 치명타율 전환은 {arc:鬃毛沙砾}의 것을 포함해 어떤 같은 종류의 전환과도 더 이상 중첩되지 않는다."
    }
   },
   {
@@ -7760,10 +7795,14 @@
    "source": "chunfeng-windsong",
    "at": 361,
    "text": {
-    "en": "In version 1.8, almost any ally action that deals damage to enemies or heals allies gives her Measure when it scores a critical hit, 1 stack per action.",
-    "zh-tw": "1.8 版中，己方幾乎任何對敵方造成傷害或為己方回復生命的行動，觸發暴擊時都會讓她獲得尺度，每次行動 1 層。",
-    "ja": "バージョン 1.8 では、敵にダメージを与えるか味方を回復する味方の行動は、ほぼすべてクリティカル発生時に彼女に尺度を与え、1回の行動につき1スタックとなる。",
-    "ko": "1.8 버전에서 적에게 피해를 주거나 아군을 회복하는 아군의 행동은 거의 모두 치명타가 발생하면 그녀에게 척도를 주며, 행동 1회당 1스택이다."
+    "en": "In version 1.8, almost any ally action that deals damage to enemies or heals allies gives her Measure when it scores a critical hit. 春风满马's guide video gives 1 stack per action; in 欧米嘉·风焰's test a mass attack or mass heal gives 1 stack however many targets it crits, but a multi-hit heal gives 1 stack for each hit that crits: up to 3 from {arc:维拉}'s Wordless Song under her Ultimate's buff, and up to 2 from {arc:小叶尼塞}'s Words of Water.",
+    "zh-tw": "1.8 版中，己方幾乎任何對敵方造成傷害或為己方回復生命的行動，觸發暴擊時都會讓她獲得尺度。春風滿馬的評測影片是每次行動 1 層；歐米嘉·風焰的實測中，群體攻擊或群體治療不論暴擊了幾個目標都只給 1 層，多段治療則每段暴擊各給 1 層：{arc:维拉}在至終的儀式增益下的無言的歌至多 3 層，{arc:小叶尼塞}的水的話語至多 2 層。",
+    "ja": "バージョン 1.8 では、敵にダメージを与えるか味方を回復する味方の行動は、ほぼすべてクリティカル発生時に彼女に尺度を与える。春风满马の解説動画では1回の行動につき1スタック。欧米嘉·风焰の検証では、範囲攻撃や範囲回復は何体にクリティカルが出ても1スタックだが、多段回復はクリティカルが出た段ごとに1スタックで、アルティメットのバフ下の{arc:维拉}の無言の歌で最大3スタック、{arc:小叶尼塞}の水の言葉で最大2スタックとなる。",
+    "ko": "1.8 버전에서 적에게 피해를 주거나 아군을 회복하는 아군의 행동은 거의 모두 치명타가 발생하면 그녀에게 척도를 준다. 春风满马의 평가 영상에서는 행동 1회당 1스택이다. 欧米嘉·风焰의 테스트에서는 광역 공격이나 광역 치료는 몇 명에게 치명타가 나도 1스택이지만, 다단 치료는 치명타가 난 타마다 1스택씩 주어 최종 술식 버프 아래 {arc:维拉}의 무언의 노래로 최대 3스택, {arc:小叶尼塞}의 물의 언어로 최대 2스택이다."
+   },
+   "also": {
+    "source": "nga-39968668",
+    "post": 0
    }
   },
   {

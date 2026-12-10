@@ -17,7 +17,9 @@ threads), `at` (the second of the Bilibili video, the copy read) or `reply` (the
 creator's comment) for a video, `post` for a thread (0, its opening post; else the pid of a reply
 by its author, with `date`), an optional `version` where the post dates the paragraph to a later
 version than the thread's, and `text` per language with {arc:简中名} and {psy:简中名}
-placeholders. Each text names the game version of its source, since a later version can change
+placeholders. Where two sources disagree, one fact states both readings and names both creators
+(../AGENTS.md, Research and provenance), and `also` cites the second document the same way
+(`source` with `at`, `reply` or `post`), so the line carries both footnotes. Each text names the game version of its source, since a later version can change
 the mechanic. Run it after the scripts that
 write those pages (write_systems.py rewrites the system pages whole) and before scripts/to-zh-cn.py,
 which gives zh-cn pages the section when it converts the zh-tw page.
@@ -99,15 +101,25 @@ def validate(facts, names, fill):
 		kind, _, slug = f.get('page', '').partition('/')
 		if kind not in KINDS or not (DOCS / kind / f'{slug}.md').exists():
 			die(f'{where}: no page {f.get("page")!r}')
-		if f.get('source') not in SOURCES:
-			die(f'{where}: unknown source {f.get("source")!r}')
-		if SOURCES[f['source']]['platform'] == 'NGA':
-			if not isinstance(f.get('post'), int) or 'at' in f or 'reply' in f:
-				die(f'{where}: a thread is cited by `post` (0 or the pid of a reply), not `at` or `reply`')
-			if f['post'] and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', f.get('date', '')):
-				die(f'{where}: a reply needs its `date`')
-		elif ('at' in f) == ('reply' in f) or 'post' in f:
-			die(f'{where}: give `at` or `reply`, not both or neither')
+		cites = [f] + ([f['also']] if 'also' in f else [])
+		for c in cites:
+			if c.get('source') not in SOURCES:
+				die(f'{where}: unknown source {c.get("source")!r}')
+			if SOURCES[c['source']]['platform'] == 'NGA':
+				if not isinstance(c.get('post'), int) or 'at' in c or 'reply' in c:
+					die(f'{where}: a thread is cited by `post` (0 or the pid of a reply), not `at` or `reply`')
+				if c['post'] and not re.fullmatch(r'\d{4}-\d{2}-\d{2}', c.get('date', '')):
+					die(f'{where}: a reply needs its `date`')
+			elif ('at' in c) == ('reply' in c) or 'post' in c:
+				die(f'{where}: give `at` or `reply`, not both or neither')
+		if 'also' in f:
+			if doc(f['source'], f)['url'] == doc(f['also']['source'], f['also'])['url']:
+				die(f'{where}: `also` cites the same document')
+			for lang, x in f.get('text', {}).items():
+				for c in cites:
+					name = bc.creator(SOURCES[c['source']]['creator'], lang)
+					if name not in x:
+						die(f'{where}: a disagreement names both creators; the {lang} text lacks {name}')
 		if set(f.get('text', {})) != set(LANGS):
 			die(f'{where}: text not in en, zh-tw, ja and ko')
 		v = version_of(f['source'], f)
@@ -132,11 +144,13 @@ def rewrite(path, page, lang, facts, fill, urls):
 	if mine:
 		order, lines = [], []
 		for f in mine:
-			d = doc(f['source'], f)
-			if d['url'] not in [x['url'] for x in order]:
-				order.append(d)
-			n = [x['url'] for x in order].index(d['url']) + 1
-			lines.append(f"- {fill(f['text'][lang], lang)}[^{n}]")
+			marks = ''
+			for c in [f] + ([f['also']] if 'also' in f else []):
+				d = doc(c['source'], c)
+				if d['url'] not in [x['url'] for x in order]:
+					order.append(d)
+				marks += f"[^{[x['url'] for x in order].index(d['url']) + 1}]"
+			lines.append(f"- {fill(f['text'][lang], lang)}{marks}")
 		section = f'\n## {HEAD[lang]}\n\n' + '\n'.join(lines) + '\n\n'
 		section += '\n'.join(f"[^{i}]: [{note(d, lang)}]({d['url']})" for i, d in enumerate(order, 1)) + '\n'
 		m = re.search(rf'\n## {re.escape(EDITION[lang])}\n', body)
@@ -169,7 +183,7 @@ def main(argv):
 	if argv[0] == 'check':
 		print(f'facts valid: {len(facts)}')
 		return 0
-	urls = {doc(f['source'], f)['url'] for f in facts}
+	urls = {doc(c['source'], c)['url'] for f in facts for c in [f] + ([f['also']] if 'also' in f else [])}
 	for s in SOURCES.values():
 		urls |= {s['url'], (s.get('mirror') or {}).get('url')}
 	n = 0

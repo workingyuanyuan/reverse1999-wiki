@@ -126,7 +126,7 @@ After casting an Ultimate, gain 1 stack of \[Preparation - Windsong\].
 
 ## Mechanics in detail
 
-- In version 1.8, almost any ally action that deals damage to enemies or heals allies gives her Measure when it scores a critical hit, 1 stack per action.[^1]
+- In version 1.8, almost any ally action that deals damage to enemies or heals allies gives her Measure when it scores a critical hit. 春风满马's guide video gives 1 stack per action; in 欧米嘉·风焰's test a mass attack or mass heal gives 1 stack however many targets it crits, but a multi-hit heal gives 1 stack for each hit that crits: up to 3 from [Vila](/arcanists/vila/)'s Wordless Song under her Ultimate's buff, and up to 2 from [Yenisei](/arcanists/yenisei/)'s Words of Water.[^1][^2]
 - In version 1.8, one hit of the crit-capable Genesis DMG dealt by [37](/arcanists/37/) or [Ezra](/arcanists/ezra/) gives her 2 stacks of Measure, while the description of Interdisciplinary Research gives 1 stack per critical hit of an incantation.[^1]
 - In version 1.8, the follow-up attacks of [Lilya](/arcanists/lilya/) and [Jiu Niangzi](/arcanists/jiu-niangzi/) and the Riposte of [Ms. NewBabel](/arcanists/ms-newbabel/) also give her Measure, although they are not incantations and the description of Interdisciplinary Research counts only incantations.[^1]
 - In version 1.8, Long Long Journey casts Rehabilitation with no limit on the count and stops once every enemy of the current wave is defeated, even when another wave follows; the precast Rehabilitation cards then left in hand disappear, while Rehabilitation cards that are not precast stay in hand.[^1]

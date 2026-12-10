@@ -29,6 +29,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=45625994
   - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)"
     url: https://www.bilibili.com/video/BV1BiDpB9EEJ/
+  - title: "哑谜机制测试 (NGA, 欧米嘉·风焰, 2026-04-10)"
+    url: https://bbs.nga.cn/read.php?tid=46546281
 ---
 
 ![Brume, full-length art](/art/characters/brume.webp)
@@ -172,8 +174,9 @@ If at least 40 stacks of \[Thermoelectric Conversion\] are consumed during one c
 - In version 3.2, Insight 1 counts Dynamo transferred into the field even beyond what the field needs, but not Burn stacks inflicted beyond the cap; unlike Lingering Glow, Burn inflicted on several enemies counts in full for each: 6 stacks on each of 2 enemies give 8 Thermoelectric Conversion.[^2]
 - In version 3.2, the Prismatic Power channel first consumes as much Thermoelectric Conversion as it can in steps of 10 and only then sets the number of Cost of the Roadside View attacks and their multipliers, which are set for each attack and do not rise from one to the next: with 30 stacks consumed, the first hits at 400% and the second at 300%.[^2]
 - In version 3.2, without a Freeloader target, Cost of the Roadside View attacks random enemies.[^2]
-- In version 3.6, at the end of the round [Brume](/arcanists/brume/)'s Precognition transfers 15 Dynamo into the Pulsing Field before her Prismatic Power channel releases Cost of the Roadside View, so when she holds 50 Dynamo under the limit raised to 50 by [Enigma](/arcanists/enigma/)'s Insight 3, those attacks under Pulsing Field Lv.3 get the Incantation Might of [Enigma](/arcanists/enigma/)'s Amplified Surge for 35 Dynamo, 28%, and her Dynamo rises only a little while they hit.[^3]
+- In version 3.6, when [Enigma](/arcanists/enigma/)'s Insight 3 raises the Dynamo limit to 50 and [Brume](/arcanists/brume/) holds 50, the end-of-round order of her Precognition charge and her Prismatic Power attacks sets how much of [Enigma](/arcanists/enigma/)'s Amplified Surge those attacks get. 春风满马's guide video has Precognition transfer 15 Dynamo into the Pulsing Field first, so Cost of the Roadside View under Pulsing Field Lv.3 gets the Incantation Might for 35 Dynamo, 28%; in 欧米嘉·风焰's test the attacks came first and the charge after, the damage matching 15 Dynamo where charging first would have left 5, so they get the bonus for all 50.[^3][^4]
 
 [^1]: [【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)](https://www.bilibili.com/video/BV18FyFBbEzr/)
 [^2]: [灰调蓝机制测试及灰调蓝电能队行动轴 (NGA, 欧米嘉·风焰, 2025-11-20)](https://bbs.nga.cn/read.php?tid=45625994)
 [^3]: [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-09)](https://www.bilibili.com/video/BV1BiDpB9EEJ/)
+[^4]: [哑谜机制测试 (NGA, 欧米嘉·风焰, 2026-04-10)](https://bbs.nga.cn/read.php?tid=46546281)
