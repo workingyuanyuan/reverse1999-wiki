@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [世界多喧闹](/zh-cn/psychubes/drown-out-the-hustle/) |
 | 中国大陆版上线 | 2026-03-26 |
 | 国际版上线 | 2026-06-18 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ramona/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ramona/profile/) |
 
 ## 咒语
 

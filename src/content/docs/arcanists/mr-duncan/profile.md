@@ -1,6 +1,6 @@
 ---
 title: "Mr. Duncan profile"
-description: "Mr. Duncan has 2 skins and 34 voice lines in the global client."
+description: "Mr. Duncan has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -103,7 +103,7 @@ Mr. Duncan: Hey, are you just trying to trick me into blabbing on about my old s
 
 Pandora Wilson: Apologies, it's just part of the interview process.
 
-## Skins
+## Garments
 
 ### Default Skin
 

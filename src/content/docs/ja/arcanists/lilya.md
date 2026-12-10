@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [四方城の外にて](/ja/psychubes/outside-the-city/)、[万雷の拍手](/ja/psychubes/thunderous-applause/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [ジオメトリックテクニック](/ja/garments/store/)、[遅れることのない正義](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/lilya/profile/) |
 
 ## スペル

@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)、[現象の中に落ちて](/ja/psychubes/falling-for-a-sweet-phenomenon/) |
 | 中国本土版の実装 | 2023-08-17 |
 | グローバル版の実装 | 2023-12-28 |
+| コスチューム | [真夜中の航海](/ja/garments/store/)、[楽園の声](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/jessica/profile/) |
 
 ## スペル

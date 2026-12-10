@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [황혼의 종소리](/ko/psychubes/as-the-bell-tolls/) |
 | 중국 본토 출시 | 2025-08-07 |
 | 글로벌 출시 | 2025-08-07 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/ezio-auditore/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/ezio-auditore/profile/) |
 
 ## 주문
 

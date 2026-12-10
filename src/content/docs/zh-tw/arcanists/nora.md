@@ -38,7 +38,7 @@ sources:
 | 遊戲內推薦的心相 | [請保持平衡](/zh-tw/psychubes/balance-please/) |
 | 中國大陸版上線 | 2026-07-23 |
 | 國際版上線 | 2026-07-23 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/nora/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/nora/profile/) |
 
 ## 咒語
 

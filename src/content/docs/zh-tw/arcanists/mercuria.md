@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [迷途以外](/zh-tw/psychubes/one-with-the-flow/)、[漫行如泉流](/zh-tw/psychubes/starlight-wellspring/) |
 | 中國大陸版上線 | 2024-07-18 |
 | 國際版上線 | 2024-10-31 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/mercuria/profile/) |
+| 衣著 | [午夜曼波](/zh-tw/garments/pass/)、[驚魂夜頌歌](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/mercuria/profile/) |
 
 ## 咒語
 

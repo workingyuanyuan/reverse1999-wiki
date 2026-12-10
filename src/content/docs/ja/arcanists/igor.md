@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [アケロンを渡りて](/ja/psychubes/across-the-acheron/) |
 | 中国本土版の実装 | 2026-01-01 |
 | グローバル版の実装 | 2026-03-26 |
+| コスチューム | [帰らざる幽冥](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/igor/profile/) |
 
 ## スペル

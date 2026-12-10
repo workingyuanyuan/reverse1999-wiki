@@ -41,7 +41,8 @@ sources:
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/), [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/druvis-iii/profile/) |
+| Garments | [Lady With Nao'E](/garments/store/), [Shrouded in Thorns](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/druvis-iii/profile/) |
 
 ## Incantations
 

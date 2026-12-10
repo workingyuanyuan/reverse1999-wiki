@@ -41,7 +41,8 @@ sources:
 | 游戏内推荐的心相 | [第三次信任](/zh-cn/psychubes/the-third-commitment/)、[家庭指导员](/zh-cn/psychubes/family-mentor/)、[寻入夜深处](/zh-cn/psychubes/stray-off-the-path/) |
 | 中国大陆版上线 | 2024-10-10 |
 | 国际版上线 | 2025-01-30 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/lopera/profile/) |
+| 衣着 | [与风暴同行](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/lopera/profile/) |
 
 ## 咒语
 

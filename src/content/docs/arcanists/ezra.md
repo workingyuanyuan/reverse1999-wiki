@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Beyond Wonderland](/psychubes/beyond-wonderland/), [Melodies Old and New](/psychubes/melodies-old-and-new/), [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/) |
 | Mainland release | 2023-12-21 |
 | Global release | 2024-05-09 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ezra/profile/) |
+| Garments | [Yee-Haw!](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ezra/profile/) |
 
 ## Incantations
 

@@ -44,7 +44,8 @@ sources:
 | 게임 내 추천 의지 | [새벽이 다가온다](/ko/psychubes/dawn-is-coming/), [올드앤뉴 멜로디](/ko/psychubes/melodies-old-and-new/), [장면 메모](/ko/psychubes/off-the-scene/) |
 | 중국 본토 출시 | 2024-04-11 |
 | 글로벌 출시 | 2024-08-15 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/vila/profile/) |
+| 의상 | [멀리서 본 색채](/ko/garments/store/), [와인 색 바다의 딸](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/vila/profile/) |
 
 ## 주문
 

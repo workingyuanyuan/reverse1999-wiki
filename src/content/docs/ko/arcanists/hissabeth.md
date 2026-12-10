@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [네버엔딩 Q&A](/ko/psychubes/never-ending-q-a/), [오락 지상주의](/ko/psychubes/luxurious-leisure/) |
 | 중국 본토 출시 | 2025-04-10 |
 | 글로벌 출시 | 2025-07-03 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/hissabeth/profile/) |
+| 의상 | [꿈틀대는 봄](/ko/garments/store/), [혜성을 어루만지는 노래](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/hissabeth/profile/) |
 
 ## 주문
 

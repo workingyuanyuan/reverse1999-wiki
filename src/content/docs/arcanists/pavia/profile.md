@@ -1,6 +1,6 @@
 ---
 title: "Pavia profile"
-description: "Pavia has 3 skins and 34 voice lines in the global client."
+description: "Pavia has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,7 +109,7 @@ Pavia: Attention—quick question: I'm gonna repeat something I just said. What 
 
 Pavia: Time's up. The answer is ... I don't f\*\*king care.
 
-## Skins
+## Garments
 
 ### Default Skin
 

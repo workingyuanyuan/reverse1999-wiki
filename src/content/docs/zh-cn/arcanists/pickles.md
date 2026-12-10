@@ -39,7 +39,8 @@ sources:
 | 游戏内推荐的心相 | [无韵律跳步](/zh-cn/psychubes/offbeat-strides/)、[敲响这窄门](/zh-cn/psychubes/knock-on-the-door/)、[另一个故事](/zh-cn/psychubes/another-story/) |
 | 中国大陆版上线 | 2023-07-05 |
 | 国际版上线 | 2023-11-23 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/pickles/profile/) |
+| 衣着 | [狗狗与海](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/pickles/profile/) |
 
 ## 咒语
 

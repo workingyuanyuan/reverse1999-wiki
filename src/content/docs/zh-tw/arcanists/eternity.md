@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [勇敢者贈言](/zh-tw/psychubes/the-fighters-best-wishes/)、[食足餮滿](/zh-tw/psychubes/a-satisfied-eater/)、[夜夜亦然](/zh-tw/psychubes/night-after-night/)、[匯入涓流中](/zh-tw/psychubes/into-the-gentle-current/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/eternity/profile/) |
+| 衣著 | [極地遠望](/zh-tw/garments/store/)、[以黃金哺育](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/eternity/profile/) |
 
 ## 咒語
 

@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [이별 변주곡](/ko/psychubes/addio-coda/), [열정의 노래](/ko/psychubes/belt-it-out/) |
 | 중국 본토 출시 | 2024-12-12 |
 | 글로벌 출시 | 2025-03-27 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/barcarola/profile/) |
+| 의상 | [소행성 알레그로](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/barcarola/profile/) |
 
 ## 주문
 

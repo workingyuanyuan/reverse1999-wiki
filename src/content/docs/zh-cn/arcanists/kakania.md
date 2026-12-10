@@ -44,7 +44,8 @@ sources:
 | 游戏内推荐的心相 | [勇敢者赠言](/zh-cn/psychubes/the-fighters-best-wishes/) |
 | 中国大陆版上线 | 2024-06-06 |
 | 国际版上线 | 2024-10-10 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/kakania/profile/) |
+| 衣着 | [心曲沙龙](/zh-cn/garments/store/)、[时代病陪护](/zh-cn/garments/pass/)、[镜中上校](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/kakania/profile/) |
 
 ## 咒语
 

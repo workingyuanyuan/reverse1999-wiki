@@ -44,7 +44,8 @@ sources:
 | 게임 내 추천 의지 | [용자의 충고](/ko/psychubes/the-fighters-best-wishes/) |
 | 중국 본토 출시 | 2024-06-06 |
 | 글로벌 출시 | 2024-10-10 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/kakania/profile/) |
+| 의상 | [심금의 살롱](/ko/garments/store/), [시대병의 간병인](/ko/garments/pass/), [镜中上校](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/kakania/profile/) |
 
 ## 주문
 

@@ -37,7 +37,8 @@ sources:
 | 游戏内推荐的心相 | [惶然的贝壳](/zh-cn/psychubes/cracks-in-the-shell/)、[新旧歌谣](/zh-cn/psychubes/melodies-old-and-new/)、[自食苦果](/zh-cn/psychubes/you-deserve-it/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/medicine-pocket/profile/) |
+| 衣着 | [宇宙写真者](/zh-cn/garments/store/)、[永生苦短](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/medicine-pocket/profile/) |
 
 ## 咒语
 

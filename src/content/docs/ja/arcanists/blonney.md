@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [生気に満ちた物語](/ja/psychubes/spinning-yarns/) |
 | 中国本土版の実装 | 2023-07-27 |
 | グローバル版の実装 | 2023-12-07 |
+| コスチューム | [ジャッロ・ミル](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/blonney/profile/) |
 
 ## スペル

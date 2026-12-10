@@ -1,8 +1,8 @@
 ---
 title: "Tuesday profile"
-description: "Tuesday has 4 skins and 49 voice lines in the global client."
+description: "Tuesday has 4 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Tuesday wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Tuesday wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "藍手帕 檔案"
@@ -109,7 +109,7 @@ Tuesday: Oh, I'm just describing a motel, or a stage, or maybe a cute little sui
 
 Tuesday: To me, it is just a tiny little dollhouse, a dollhouse that you could pick up with one hand.
 
-## Skins
+## Garments
 
 ### Default Skin
 

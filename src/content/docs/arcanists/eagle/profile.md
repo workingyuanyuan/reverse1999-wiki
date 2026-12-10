@@ -1,6 +1,6 @@
 ---
 title: "Eagle profile"
-description: "Eagle has 3 skins and 34 voice lines in the global client."
+description: "Eagle has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -95,7 +95,7 @@ Eagle: I ... I'd like to excel in what I'm doing now.
 
 Pandora Wilson: ... Maybe you can try and relax first, just like the other children do.
 
-## Skins
+## Garments
 
 ### Default Skin
 

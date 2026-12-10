@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2024-04-11 |
 | Global release | 2024-08-15 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/avgust/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/avgust/profile/) |
 
 ## Incantations
 

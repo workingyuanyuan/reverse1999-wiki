@@ -37,7 +37,8 @@ sources:
 | 게임 내 추천 의지 | [무색](/ko/psychubes/her-mournful-face/) |
 | 중국 본토 출시 | 2023-09-07 |
 | 글로벌 출시 | 2024-01-18 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/kanjira/profile/) |
+| 의상 | [한밤의 손님](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/kanjira/profile/) |
 
 ## 주문
 

@@ -1,8 +1,8 @@
 ---
 title: "Jiu Niangzi profile"
-description: "Jiu Niangzi has 3 skins and 68 voice lines in the global client."
+description: "Jiu Niangzi has 3 garments and 68 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Jiu Niangzi wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Jiu Niangzi wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "曲娘 檔案"
@@ -111,7 +111,7 @@ Jiu Niangzi: I don't know how I feel about those answers. But I feel good to see
 
 Jiu Niangzi: It is always good to see a friend again.
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [苦しい旅の途中](/ja/psychubes/take-the-hard-journey/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [上向きのやり](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/dikke/profile/) |
 
 ## スペル

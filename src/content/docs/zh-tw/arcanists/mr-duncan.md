@@ -40,7 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [家庭指導員](/zh-tw/psychubes/family-mentor/) |
 | 中國大陸版上線 | 2024-09-19 |
 | 國際版上線 | 2025-01-09 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/mr-duncan/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/mr-duncan/profile/) |
 
 ## 咒語
 

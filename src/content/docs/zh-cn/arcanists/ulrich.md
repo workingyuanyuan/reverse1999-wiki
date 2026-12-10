@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [思维一激灵](/zh-cn/psychubes/a-tingle-of-a-thought/)、[秒针栖息地](/zh-cn/psychubes/on-the-hand-of-time/) |
 | 中国大陆版上线 | 2025-05-15 |
 | 国际版上线 | 2025-09-19 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ulrich/profile/) |
+| 衣着 | [叩响天宇一角](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ulrich/profile/) |
 
 ## 咒语
 

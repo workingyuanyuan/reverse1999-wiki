@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [빛 너머의 꿈](/ko/psychubes/a-dream-beyond-light/) |
 | 중국 본토 출시 | 2026-06-11 |
 | 글로벌 출시 | 2026-09-24 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/everecho/profile/) |
+| 의상 | [영혼에 바치는 노래](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/everecho/profile/) |
 
 ## 주문
 

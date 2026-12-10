@@ -1,8 +1,8 @@
 ---
 title: "Lucy profile"
-description: "Lucy has 3 skins and 68 voice lines in the global client."
+description: "Lucy has 3 garments and 68 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Lucy wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Lucy wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "露西 檔案"
@@ -119,7 +119,7 @@ Pandora Wilson: I'm not angry. But ... Why are you making a hand motion that res
 
 Lucy: This is a form of sign language developed by the Department of Mental Health for the hearing impaired, which also has a healing effect. You see, when I make this gesture to you, you quickly stop being angry. It seems that such actions do indeed have a miraculous effect in calming the heart.
 
-## Skins
+## Garments
 
 ### Default Skin
 

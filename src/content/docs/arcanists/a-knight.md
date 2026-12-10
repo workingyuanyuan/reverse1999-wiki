@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Carat of a Heart](/psychubes/the-carat-of-a-heart/), [Balance, Please](/psychubes/balance-please/), [Rehearsal of Dreams](/psychubes/rehearsal-of-dreams/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/a-knight/profile/) |
+| Garments | [Galloping Across Time](/garments/store/), [The Evergreen Soul](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/a-knight/profile/) |
 
 ## Incantations
 

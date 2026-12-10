@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [直ちに応答せよ](/ja/psychubes/ready-on-call/)、[四方城の外にて](/ja/psychubes/outside-the-city/)、[秒針の住み処](/ja/psychubes/on-the-hand-of-time/) |
 | 中国本土版の実装 | 2025-01-16 |
 | グローバル版の実装 | 2025-04-24 |
+| コスチューム | [白刃映雪](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/liang-yue/profile/) |
 
 ## スペル

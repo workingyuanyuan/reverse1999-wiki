@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Cracks in the Shell](/psychubes/cracks-in-the-shell/), [Melodies Old and New](/psychubes/melodies-old-and-new/) |
 | Mainland release | 2024-12-26 |
 | Global release | 2025-04-10 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/fatutu/profile/) |
+| Garments | [Casa of the Curved Lines](/garments/store/), [Fragments of An Old Dream](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/fatutu/profile/) |
 
 ## Incantations
 

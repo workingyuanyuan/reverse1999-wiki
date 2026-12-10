@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/) |
 | 中国大陆版上线 | 2025-01-16 |
 | 国际版上线 | 2025-04-24 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/loggerhead/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/loggerhead/profile/) |
 
 ## 咒语
 

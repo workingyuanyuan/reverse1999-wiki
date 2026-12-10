@@ -37,7 +37,7 @@ sources:
 | 共鸣调频 | [T 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、亢奋、鼓舞、纵情狂想 |
 | 中国大陆版上线 | 2026-02-12 |
 | 国际版上线 | 2026-05-01 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/reed/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/reed/profile/) |
 
 ## 咒语
 

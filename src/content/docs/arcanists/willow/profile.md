@@ -1,8 +1,8 @@
 ---
 title: "Willow profile"
-description: "Willow has 4 skins and 50 voice lines in the global client."
+description: "Willow has 4 garments and 50 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Willow wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Willow wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "篤篤骨 檔案"
@@ -111,7 +111,7 @@ Pandora Wilson: So, this is about proving something to yourself? And to her?
 
 Willow: Who knows? I just want to dedicate this dance to her, and wish her all the best of health.
 
-## Skins
+## Garments
 
 ### Default Skin
 

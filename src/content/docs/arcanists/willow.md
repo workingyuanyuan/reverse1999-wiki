@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Offbeat Strides](/psychubes/offbeat-strides/), [Transcendent Love](/psychubes/transcendent-love/) |
 | Mainland release | 2024-10-31 |
 | Global release | 2025-02-20 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/willow/profile/) |
+| Garments | [The Last Portent](/garments/store/), [Reborn and Restored](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/willow/profile/) |
 
 ## Incantations
 

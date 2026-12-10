@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [四方城の外にて](/ja/psychubes/outside-the-city/)、[夜の奥深くへと](/ja/psychubes/stray-off-the-path/) |
 | 中国本土版の実装 | 2024-01-11 |
 | グローバル版の実装 | 2024-05-30 |
+| コスチューム | [壁上の桃源](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/jiu-niangzi/profile/) |
 
 ## スペル

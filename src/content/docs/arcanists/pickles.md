@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Offbeat Strides](/psychubes/offbeat-strides/), [Knock on the Door](/psychubes/knock-on-the-door/), [Another Story](/psychubes/another-story/) |
 | Mainland release | 2023-07-05 |
 | Global release | 2023-11-23 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/pickles/profile/) |
+| Garments | [The Young Dog and The Sea](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/pickles/profile/) |
 
 ## Incantations
 

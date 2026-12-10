@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [夜の奥深くへと](/ja/psychubes/stray-off-the-path/)、[四方城の外にて](/ja/psychubes/outside-the-city/)、[万雷の拍手](/ja/psychubes/thunderous-applause/) |
 | 中国本土版の実装 | 2024-08-29 |
 | グローバル版の実装 | 2024-12-26 |
+| コスチューム | [銀河賞金ハンター](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/argus/profile/) |
 
 ## スペル

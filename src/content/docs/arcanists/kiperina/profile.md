@@ -1,8 +1,8 @@
 ---
 title: "Kiperina profile"
-description: "Kiperina has 4 skins and 51 voice lines in the global client."
+description: "Kiperina has 4 garments and 51 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Kiperina wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Kiperina wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "庫珀花環 檔案"
@@ -121,7 +121,7 @@ Kiperina: When I think about it like that, forgetting feels like a gift you can'
 
 Kiperina: At least, I try to see it that way.
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -1,6 +1,6 @@
 ---
 title: "Hedone profile"
-description: "Hedone has 2 skins and 34 voice lines in the global client."
+description: "Hedone has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -141,13 +141,13 @@ Hedone: I'd like to slip in an advertisement. Spicy, smooth, and a great bargain
 
 Hedone: You'll drive up our publicity, and I'll reward you with a sizeable sponsorship fee. Do we have a deal?
 
-## Skins
+## Garments
 
 ### Hedone
 
 > Pleasure and treasure are her dominion.
 
-### Hedone
+### A Cheers to the Past
 
 > With the volcano a-slumber, she bids farewell to her long-haunting past.
 

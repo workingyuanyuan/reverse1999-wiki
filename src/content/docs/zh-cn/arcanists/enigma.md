@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [解答的边界](/zh-cn/psychubes/the-riddles-limit/) |
 | 中国大陆版上线 | 2026-04-09 |
 | 国际版上线 | 2026-07-02 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/enigma/profile/) |
+| 衣着 | [泅与问](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/enigma/profile/) |
 
 ## 咒语
 

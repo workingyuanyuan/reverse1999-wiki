@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [초침의 서식지](/ko/psychubes/on-the-hand-of-time/), [실체 없는 진실](/ko/psychubes/transcendent-love/), [살포시 다가오는 봄날](/ko/psychubes/aurora-after-winter/) |
 | 중국 본토 출시 | 2024-11-21 |
 | 글로벌 출시 | 2025-03-06 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/flutterpage/profile/) |
+| 의상 | [내일을 여는 봄바람](/ko/garments/store/), [아토믹 알람](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/flutterpage/profile/) |
 
 ## 주문
 

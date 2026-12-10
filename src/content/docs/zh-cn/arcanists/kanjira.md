@@ -37,7 +37,8 @@ sources:
 | 游戏内推荐的心相 | [黯然失色](/zh-cn/psychubes/her-mournful-face/) |
 | 中国大陆版上线 | 2023-09-07 |
 | 国际版上线 | 2024-01-18 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/kanjira/profile/) |
+| 衣着 | [午夜来客](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/kanjira/profile/) |
 
 ## 咒语
 

@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [種に囁きかけ](/ja/psychubes/buds-yet-to-bloom/)、[愛の本質](/ja/psychubes/transcendent-love/)、[秒針の住み処](/ja/psychubes/on-the-hand-of-time/) |
 | 中国本土版の実装 | 2025-07-17 |
 | グローバル版の実装 | 2025-11-20 |
+| コスチューム | [亡者の手向け](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/charon/profile/) |
 
 ## スペル

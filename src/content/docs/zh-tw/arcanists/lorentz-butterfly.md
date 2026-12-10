@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [振翅一瞬間](/zh-tw/psychubes/the-fluttering-moment/) |
 | 中國大陸版上線 | 2026-03-05 |
 | 國際版上線 | 2026-05-28 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/lorentz-butterfly/profile/) |
+| 衣著 | [致命銀弦](/zh-tw/garments/store/)、[我之野兽](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/lorentz-butterfly/profile/) |
 
 ## 咒語
 

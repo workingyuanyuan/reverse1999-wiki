@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Going Along Alone](/psychubes/going-along-alone/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/eagle/profile/) |
+| Garments | [The Sixth Sense](/garments/events/), [周末探险小队](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/eagle/profile/) |
 
 ## Incantations
 

@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [大娱乐至上](/zh-cn/psychubes/luxurious-leisure/)、[必要的记录](/zh-cn/psychubes/his-bounden-duty/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/mondlicht/profile/) |
+| 衣着 | [银枪管](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/mondlicht/profile/) |
 
 ## 咒语
 

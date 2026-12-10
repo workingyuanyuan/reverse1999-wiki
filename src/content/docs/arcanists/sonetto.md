@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Her Bright Future](/psychubes/her-bright-future/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/sonetto/profile/) |
+| Garments | [Parade Anthem](/garments/events/), [Emotion in Tranquility](/garments/events/), [诗的礼赞](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/sonetto/profile/) |
 
 ## Incantations
 

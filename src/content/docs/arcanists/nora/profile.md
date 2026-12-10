@@ -1,6 +1,6 @@
 ---
 title: "NORA profile"
-description: "NORA has 2 skins and 34 voice lines in the global client."
+description: "NORA has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -115,13 +115,13 @@ We'd better figure this out before anything gets out of control.
 
 **NORA**: Don't be so nosy; you of all people should know a lady never kisses and tells ...
 
-## Skins
+## Garments
 
 ### NORA
 
 > It gives her a thrill, whether it's to kill or to love.
 
-### NORA
+### Nest of Love
 
 > She just can't help but sing for those caught in her tentacles.
 

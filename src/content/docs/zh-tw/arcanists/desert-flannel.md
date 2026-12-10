@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [家庭指導員](/zh-tw/psychubes/family-mentor/)、[第二次生命](/zh-tw/psychubes/her-second-life/) |
 | 中國大陸版上線 | 2023-12-21 |
 | 國際版上線 | 2024-05-09 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/desert-flannel/profile/) |
+| 衣著 | [野性的傾灑](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/desert-flannel/profile/) |
 
 ## 咒語
 

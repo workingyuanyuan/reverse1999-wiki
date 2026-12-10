@@ -38,7 +38,7 @@ sources:
 | 游戏内推荐的心相 | [成长阵痛](/zh-cn/psychubes/growing-pains/) |
 | 中国大陆版上线 | 2026-04-30 |
 | 国际版上线 | 2026-08-13 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/silverwing-eagle/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/silverwing-eagle/profile/) |
 
 ## 咒语
 

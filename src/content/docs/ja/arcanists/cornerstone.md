@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [光と影の棲家](/ja/psychubes/where-light-and-shadows-rest/) |
 | 中国本土版の実装 | 2026-07-02 |
 | グローバル版の実装 | 2026-10-15 |
+| コスチューム | [生命の館](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/cornerstone/profile/) |
 
 ## スペル

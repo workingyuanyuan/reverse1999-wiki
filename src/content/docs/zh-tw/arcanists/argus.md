@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [尋入夜深處](/zh-tw/psychubes/stray-off-the-path/)、[在四方城外](/zh-tw/psychubes/outside-the-city/)、[掌聲如雷鳴](/zh-tw/psychubes/thunderous-applause/) |
 | 中國大陸版上線 | 2024-08-29 |
 | 國際版上線 | 2024-12-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/argus/profile/) |
+| 衣著 | [星間追獵秀](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/argus/profile/) |
 
 ## 咒語
 

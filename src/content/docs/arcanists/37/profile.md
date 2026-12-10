@@ -1,8 +1,8 @@
 ---
 title: "37 profile"
-description: "37 has 5 skins and 68 voice lines in the global client."
+description: "37 has 5 garments and 68 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while 37 wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while 37 wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "37 檔案"
@@ -107,7 +107,7 @@ Pandora Wilson: Ah—?
 
 Pandora Wilson: ...Thank you.
 
-## Skins
+## Garments
 
 ### Default Skin
 

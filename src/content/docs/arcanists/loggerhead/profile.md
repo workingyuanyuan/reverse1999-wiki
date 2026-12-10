@@ -1,6 +1,6 @@
 ---
 title: "Loggerhead profile"
-description: "Loggerhead has 2 skins and 35 voice lines in the global client."
+description: "Loggerhead has 2 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -121,7 +121,7 @@ Loggerhead: No, that's stored in a memory reel I didn't retrieve.
 
 Pandora Wilson: ... I'm your interviewer.
 
-## Skins
+## Garments
 
 ### Default Skin
 

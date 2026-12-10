@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Singleness of Heart](/psychubes/singleness-of-heart/) |
 | Mainland release | 2025-12-11 |
 | Global release | 2026-03-05 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/marsha/profile/) |
+| Garments | [The Ever-Burning Embrace](/garments/store/), [告慰尘与惘](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/marsha/profile/) |
 
 ## Incantations
 

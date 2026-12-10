@@ -1,8 +1,8 @@
 ---
 title: "Charon profile"
-description: "Charon has 3 skins and 35 voice lines in the global client."
+description: "Charon has 3 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Charon wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Charon wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "卡戎 檔案"
@@ -139,7 +139,7 @@ Charon: But words fade, drowned in artillery and the din of war. Yet names survi
 
 Pandora Wilson: I see. So even meaninglessness itself holds no meaning to you.
 
-## Skins
+## Garments
 
 ### Default Skin
 

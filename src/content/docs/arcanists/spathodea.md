@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Luxurious Leisure](/psychubes/luxurious-leisure/), [Never-Ending Q&A](/psychubes/never-ending-q-a/) |
 | Mainland release | 2023-11-30 |
 | Global release | 2024-04-18 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/spathodea/profile/) |
+| Garments | [Onwards, To Victory!](/garments/store/), [Fire Lotus](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/spathodea/profile/) |
 
 ## Incantations
 

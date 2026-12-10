@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [绘声绘色](/zh-cn/psychubes/spinning-yarns/) |
 | 中国大陆版上线 | 2023-07-27 |
 | 国际版上线 | 2023-12-07 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/blonney/profile/) |
+| 衣着 | [铅黄色磨坊](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/blonney/profile/) |
 
 ## 咒语
 

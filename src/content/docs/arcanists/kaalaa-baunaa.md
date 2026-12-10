@@ -45,7 +45,8 @@ sources:
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Another Story](/psychubes/another-story/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2023-09-28 |
 | Global release | 2024-01-18 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/kaalaa-baunaa/profile/) |
+| Garments | [Swing, Rise, Suspend](/garments/store/), [Till the Sun Falls](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/kaalaa-baunaa/profile/) |
 
 ## Incantations
 

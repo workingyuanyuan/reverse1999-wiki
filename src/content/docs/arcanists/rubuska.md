@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Wandering Improviser](/psychubes/the-wandering-improviser/) |
 | Mainland release | 2025-09-19 |
 | Global release | 2025-12-11 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/rubuska/profile/) |
+| Garments | [Song of the Shadow Dancer](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/rubuska/profile/) |
 
 ## Incantations
 

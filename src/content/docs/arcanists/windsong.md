@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [For Rehabilitation](/psychubes/for-rehabilitation/), [Outside the City](/psychubes/outside-the-city/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2024-04-25 |
 | Global release | 2024-08-29 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/windsong/profile/) |
+| Garments | [Records from the Jade Hunt](/garments/events/), [The Nightmare's Trespasser](/garments/store/), [Silver Isoheight](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/windsong/profile/) |
 
 ## Incantations
 

@@ -35,7 +35,8 @@ sources:
 | 게임 내 추천 의지 | [기나긴 속삭임](/ko/psychubes/long-night-talk/), [고통의 여정](/ko/psychubes/take-the-hard-journey/), [용감한 전진](/ko/psychubes/lets-set-sail/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/apple/profile/) |
+| 의상 | [우드스톡의 메아리](/ko/garments/events/), [지혜의 열매](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/apple/profile/) |
 
 ## 주문
 

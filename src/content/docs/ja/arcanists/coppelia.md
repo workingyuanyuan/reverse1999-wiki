@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [沈黙のアンセム](/ja/psychubes/the-silent-anthem/) |
 | 中国本土版の実装 | 2026-04-30 |
 | グローバル版の実装 | 2026-08-13 |
+| コスチューム | [覚醒を告げる音](/ja/garments/store/)、[窗外新世界](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/coppelia/profile/) |
 
 ## スペル

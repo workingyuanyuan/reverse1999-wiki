@@ -39,7 +39,8 @@ sources:
 | 遊戲內推薦的心相 | [行進的步音](/zh-tw/psychubes/steps-forward/)、[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/) |
 | 中國大陸版上線 | 2024-05-16 |
 | 國際版上線 | 2024-09-19 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/lucy/profile/) |
+| 衣著 | [生如行棋](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/lucy/profile/) |
 
 ## 咒語
 

@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [메이드의 목격](/ko/psychubes/and-the-maid-says/), [미로의 밖](/ko/psychubes/one-with-the-flow/) |
 | 중국 본토 출시 | 2024-08-08 |
 | 글로벌 출시 | 2024-12-05 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/tuesday/profile/) |
+| 의상 | [옥병보감](/ko/garments/store/), [차가운 포대기](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/tuesday/profile/) |
 
 ## 주문
 

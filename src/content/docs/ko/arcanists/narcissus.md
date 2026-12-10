@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [솟구치는 마음을 품고](/ko/psychubes/tides-held-within/) |
 | 중국 본토 출시 | 2026-09-03 |
 | 글로벌 출시 | 글로벌 클라이언트에 있음 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/narcissus/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/narcissus/profile/) |
 
 ## 주문
 

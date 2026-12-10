@@ -36,7 +36,7 @@ sources:
 | 生日 | 10 月 22 日 |
 | 中国大陆版上线 | 未开放为可用角色 |
 | 国际版上线 | 未开放为可用角色 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/schneider/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/schneider/profile/) |
 
 ## 咒语
 

@@ -44,7 +44,8 @@ sources:
 | Psychubes recommended in game | [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/) |
 | Mainland release | 2024-06-06 |
 | Global release | 2024-10-10 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/kakania/profile/) |
+| Garments | [Seminars on Serenity](/garments/store/), [Guardian of the Broken](/garments/pass/), [镜中上校](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/kakania/profile/) |
 
 ## Incantations
 

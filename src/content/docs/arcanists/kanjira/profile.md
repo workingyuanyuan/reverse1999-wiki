@@ -1,6 +1,6 @@
 ---
 title: "Kanjira profile"
-description: "Kanjira has 3 skins and 34 voice lines in the global client."
+description: "Kanjira has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,7 +109,7 @@ Pandora Wilson: ...
 
 Kanjira: Only if you're willing to pay me 30 Sharpodonties per question!
 
-## Skins
+## Garments
 
 ### Default Skin
 

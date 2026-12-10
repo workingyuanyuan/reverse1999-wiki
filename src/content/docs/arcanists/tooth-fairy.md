@@ -41,7 +41,8 @@ sources:
 | Psychubes recommended in game | [Beyond Wonderland](/psychubes/beyond-wonderland/), [Addio Coda](/psychubes/addio-coda/) |
 | Mainland release | 2023-07-27 |
 | Global release | 2023-12-07 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/tooth-fairy/profile/) |
+| Garments | [Ace Through the Bagel](/garments/store/), [Fairies Dancing at Dawn](/garments/store/), [The Woven Legend](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/tooth-fairy/profile/) |
 
 ## Incantations
 

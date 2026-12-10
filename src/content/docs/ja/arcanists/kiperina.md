@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [春の足取り](/ja/psychubes/aurora-after-winter/)、[長い夜話](/ja/psychubes/long-night-talk/) |
 | 中国本土版の実装 | 2025-04-24 |
 | グローバル版の実装 | 2025-07-24 |
+| コスチューム | [星間のルーク](/ja/garments/store/)、[ガラスの上のユートピア](/ja/garments/store/)、[牧于晚星](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/kiperina/profile/) |
 
 ## スペル

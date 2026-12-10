@@ -37,7 +37,7 @@ sources:
 | 공명 변조 | [T자형 그룹](/ko/systems/resonance/): 이해, 정성, 광분, 격려, 제한 없는 상상 |
 | 중국 본토 출시 | — |
 | 글로벌 출시 | 글로벌 클라이언트에 있음 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/lady-by-the-lake/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/lady-by-the-lake/profile/) |
 
 ## 주문
 

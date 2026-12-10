@@ -37,7 +37,8 @@ sources:
 | 遊戲內推薦的心相 | [請保持平衡](/zh-tw/psychubes/balance-please/)、[步此苦旅](/zh-tw/psychubes/take-the-hard-journey/)、[勇往直前](/zh-tw/psychubes/lets-set-sail/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/tennant/profile/) |
+| 衣著 | [德里漫步](/zh-tw/garments/store/)、[鑒賞家之戰](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/tennant/profile/) |
 
 ## 咒語
 

@@ -1,8 +1,8 @@
 ---
 title: "Fatutu profile"
-description: "Fatutu has 4 skins and 50 voice lines in the global client."
+description: "Fatutu has 4 garments and 50 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Fatutu wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Fatutu wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "圖圖石子 檔案"
@@ -103,7 +103,7 @@ Fatutu: Ah, but I noticed that the guests on that ship seemed to love and yearn 
 
 Pandora Wilson: Perhaps it's because they don't have a home like yours.
 
-## Skins
+## Garments
 
 ### Default Skin
 

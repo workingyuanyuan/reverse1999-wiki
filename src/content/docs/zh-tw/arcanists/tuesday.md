@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [女傭看見了](/zh-tw/psychubes/and-the-maid-says/)、[迷途以外](/zh-tw/psychubes/one-with-the-flow/) |
 | 中國大陸版上線 | 2024-08-08 |
 | 國際版上線 | 2024-12-05 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/tuesday/profile/) |
+| 衣著 | [玉瓶寶鑑](/zh-tw/garments/store/)、[冷繈褓](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/tuesday/profile/) |
 
 ## 咒語
 

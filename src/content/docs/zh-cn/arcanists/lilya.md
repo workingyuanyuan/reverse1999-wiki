@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [在四方城外](/zh-cn/psychubes/outside-the-city/)、[掌声如雷鸣](/zh-cn/psychubes/thunderous-applause/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/lilya/profile/) |
+| 衣着 | [几何技艺](/zh-cn/garments/store/)、[永不迟到的公正](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/lilya/profile/) |
 
 ## 咒语
 

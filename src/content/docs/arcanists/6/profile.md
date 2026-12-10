@@ -1,8 +1,8 @@
 ---
 title: "6 profile"
-description: "6 has 5 skins and 69 voice lines in the global client."
+description: "6 has 5 garments and 69 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while 6 wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while 6 wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "6 檔案"
@@ -119,7 +119,7 @@ Pandora Wilson: By the way, the pace at which you entered the room just now seem
 
 Pandora Wilson: My guess is that it was for some rather more interesting reason than out of sheer anticipation for the UTTU interview.
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [歸鄉哀悼詞](/zh-tw/psychubes/homecoming-lament/)、[在四方城外](/zh-tw/psychubes/outside-the-city/) |
 | 中國大陸版上線 | 2025-06-26 |
 | 國際版上線 | 2025-10-30 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/sentinel/profile/) |
+| 衣著 | [鏡廳宣言](/zh-tw/garments/store/)、[稱量罪與理](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/sentinel/profile/) |
 
 ## 咒語
 

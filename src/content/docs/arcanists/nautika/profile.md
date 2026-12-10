@@ -1,8 +1,8 @@
 ---
 title: "Nautika profile"
-description: "Nautika has 3 skins and 76 voice lines in the global client."
+description: "Nautika has 3 garments and 76 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Nautika wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Nautika wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "諾諦卡 檔案"
@@ -121,7 +121,7 @@ Nautika: Try imagining it yourself, Ms. Wilson. A warm spirit of the all-encompa
 
 Pandora Wilson: Huh. That's a novel idea ... perhaps she'd float on the wind on spider silk ...
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -1,8 +1,8 @@
 ---
 title: "Ezra profile"
-description: "Ezra has 3 skins and 36 voice lines in the global client."
+description: "Ezra has 3 garments and 36 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Ezra wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Ezra wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "愛茲拉 檔案"
@@ -117,7 +117,7 @@ Ezra: I believe ... we complement each other, like pieces of a puzzle that mirro
 
 Pandora Wilson: Thank you for your sincerity; it's a very interesting perspective.
 
-## Skins
+## Garments
 
 ### Default Skin
 

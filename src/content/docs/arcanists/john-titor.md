@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/john-titor/profile/) |
+| Garments | [Race to the Finish Line](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/john-titor/profile/) |
 
 ## Incantations
 

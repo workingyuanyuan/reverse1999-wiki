@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [双焦点问答](/zh-cn/psychubes/never-ending-q-a/)、[大娱乐至上](/zh-cn/psychubes/luxurious-leisure/) |
 | 中国大陆版上线 | 2025-04-10 |
 | 国际版上线 | 2025-07-03 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/hissabeth/profile/) |
+| 衣着 | [群蛇的春祭](/zh-cn/garments/store/)、[巫阳抚彗歌](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/hissabeth/profile/) |
 
 ## 咒语
 

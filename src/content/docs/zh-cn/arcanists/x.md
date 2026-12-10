@@ -33,7 +33,8 @@ sources:
 | 游戏内推荐的心相 | [美丽新世界](/zh-cn/psychubes/brave-new-world/)、[跳房子游戏](/zh-cn/psychubes/hopscotch/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/x/profile/) |
+| 衣着 | [沉默的呼吸](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/x/profile/) |
 
 ## 咒语
 

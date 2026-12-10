@@ -36,7 +36,7 @@ sources:
 | Birthday | October 22 |
 | Mainland release | not playable |
 | Global release | not playable |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/schneider/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/schneider/profile/) |
 
 ## Incantations
 

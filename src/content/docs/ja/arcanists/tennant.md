@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [バランスに注意](/ja/psychubes/balance-please/)、[苦しい旅の途中](/ja/psychubes/take-the-hard-journey/)、[いざ出航](/ja/psychubes/lets-set-sail/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [デリー漫歩](/ja/garments/store/)、[鑑定家の戦い](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/tennant/profile/) |
 
 ## スペル

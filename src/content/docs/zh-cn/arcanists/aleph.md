@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [脑室即囚室](/zh-cn/psychubes/mental-cage/)、[漫长悄悄话](/zh-cn/psychubes/long-night-talk/) |
 | 中国大陆版上线 | 2025-03-20 |
 | 国际版上线 | 2025-06-19 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/aleph/profile/) |
+| 衣着 | [意象的欢宴](/zh-cn/garments/store/)、[迷走殿堂](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/aleph/profile/) |
 
 ## 咒语
 

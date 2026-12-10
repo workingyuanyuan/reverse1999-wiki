@@ -40,7 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [鐘響於暮色](/zh-tw/psychubes/as-the-bell-tolls/) |
 | 中國大陸版上線 | 2025-08-07 |
 | 國際版上線 | 2025-08-07 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/ezio-auditore/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/ezio-auditore/profile/) |
 
 ## 咒語
 

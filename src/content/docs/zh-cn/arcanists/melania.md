@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [大娱乐至上](/zh-cn/psychubes/luxurious-leisure/)、[可度量之心](/zh-cn/psychubes/the-carat-of-a-heart/)、[家庭指导员](/zh-cn/psychubes/family-mentor/) |
 | 中国大陆版上线 | 2023-06-15 |
 | 国际版上线 | 2023-11-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/melania/profile/) |
+| 衣着 | [夜晚如此祥和](/zh-cn/garments/store/)、[红与白](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/melania/profile/) |
 
 ## 咒语
 

@@ -41,6 +41,7 @@ sources:
 | ゲーム内のおすすめ心相 | [夢づくりのリハーサル](/ja/psychubes/rehearsal-of-dreams/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2025-02-06 |
 | グローバル版の実装 | 2025-05-08 |
+| コスチューム | [算塵隠逸](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/noire/profile/) |
 
 ## スペル

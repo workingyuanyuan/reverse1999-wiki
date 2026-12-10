@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [運命を跳び越えて](/ja/psychubes/her-willful-leap/) |
 | 中国本土版の実装 | 2025-11-20 |
 | グローバル版の実装 | 2026-02-12 |
+| コスチューム | [シーソルト・スプリント](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/brume/profile/) |
 
 ## スペル

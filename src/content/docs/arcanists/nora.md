@@ -38,7 +38,7 @@ sources:
 | Psychubes recommended in game | [Balance, Please](/psychubes/balance-please/) |
 | Mainland release | 2026-07-23 |
 | Global release | 2026-07-23 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/nora/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/nora/profile/) |
 
 ## Incantations
 

@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [ウォーク・アローン](/ja/psychubes/going-along-alone/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [第六感](/ja/garments/events/)、[周末探险小队](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/eagle/profile/) |
 
 ## スペル

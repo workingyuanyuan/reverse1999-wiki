@@ -45,7 +45,8 @@ sources:
 | 遊戲內推薦的心相 | [在四方城外](/zh-tw/psychubes/outside-the-city/)、[另一個故事](/zh-tw/psychubes/another-story/)、[秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/) |
 | 中國大陸版上線 | 2023-09-28 |
 | 國際版上線 | 2024-01-18 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/kaalaa-baunaa/profile/) |
+| 衣著 | [勾手，起跳，懸停](/zh-tw/garments/store/)、[太陽何時瞑目](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/kaalaa-baunaa/profile/) |
 
 ## 咒語
 

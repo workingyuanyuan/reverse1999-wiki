@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [勇敢者赠言](/zh-cn/psychubes/the-fighters-best-wishes/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/balloon-party/profile/) |
+| 衣着 | [银翅谣](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/balloon-party/profile/) |
 
 ## 咒语
 

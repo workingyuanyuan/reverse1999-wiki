@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [おとぎの国の外](/ja/psychubes/beyond-wonderland/)、[懐かしい歌、新しいメロディー](/ja/psychubes/melodies-old-and-new/)、[勇ましい者の言葉](/ja/psychubes/the-fighters-best-wishes/) |
 | 中国本土版の実装 | 2023-12-21 |
 | グローバル版の実装 | 2024-05-09 |
+| コスチューム | [イーハー！](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/ezra/profile/) |
 
 ## スペル

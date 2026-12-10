@@ -36,7 +36,7 @@ sources:
 | 생일 | 10월 22일 |
 | 중국 본토 출시 | 플레이 불가 |
 | 글로벌 출시 | 플레이 불가 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/schneider/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/schneider/profile/) |
 
 ## 주문
 

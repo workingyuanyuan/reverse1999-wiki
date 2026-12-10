@@ -40,6 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [立於風暴脊（非官方）](/zh-tw/psychubes/atop-the-tempest/) |
 | 中國大陸版上線 | 2026-09-24 |
 | 國際版上線 | 尚未上線 |
+| 衣著 | [虹色冠冕](/zh-tw/garments/store/) |
 
 ## 傳承
 

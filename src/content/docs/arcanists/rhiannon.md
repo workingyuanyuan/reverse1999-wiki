@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [The Soft Rain of Yesterday](/psychubes/the-soft-rain-of-yesterday/) |
 | Mainland release | 2026-04-30 |
 | Global release | 2026-08-13 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/rhiannon/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/rhiannon/profile/) |
 
 ## Incantations
 

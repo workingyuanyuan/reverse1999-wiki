@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Tiny Wish](/psychubes/tiny-wish/) |
 | Mainland release | 2024-05-30 |
 | Global release | 2024-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lorelei/profile/) |
+| Garments | [礁骨回响](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lorelei/profile/) |
 
 ## Incantations
 

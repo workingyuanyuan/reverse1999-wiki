@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [On the Hand of Time](/psychubes/on-the-hand-of-time/), [Transcendent Love](/psychubes/transcendent-love/), [Aurora After Winter](/psychubes/aurora-after-winter/) |
 | Mainland release | 2024-11-21 |
 | Global release | 2025-03-06 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/flutterpage/profile/) |
+| Garments | [Gently Comes the Thawing Breeze](/garments/store/), [Atomic Alarm](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/flutterpage/profile/) |
 
 ## Incantations
 

@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Third Commitment](/psychubes/the-third-commitment/), [In the Shadow](/psychubes/in-the-shadow/), [From the Depths](/psychubes/from-the-depths/) |
 | Mainland release | 2024-05-16 |
 | Global release | 2024-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/semmelweis/profile/) |
+| Garments | [A Knock on the Door](/garments/store/), [The Wax and Wane of the Heart](/garments/pass/), [塞梅尔维斯的往日](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/semmelweis/profile/) |
 
 ## Incantations
 

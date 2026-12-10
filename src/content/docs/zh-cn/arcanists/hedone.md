@@ -39,7 +39,7 @@ sources:
 | 游戏内推荐的心相 | [宣告以弦鸣](/zh-cn/psychubes/arrow-of-verdict/) |
 | 中国大陆版上线 | 2026-08-13 |
 | 国际版上线 | 2026-11-05 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/hedone/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/hedone/profile/) |
 
 ## 咒语
 

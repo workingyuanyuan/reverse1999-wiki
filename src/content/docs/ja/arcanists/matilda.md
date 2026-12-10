@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [別れの変奏曲](/ja/psychubes/addio-coda/)、[ベルト・イット・アウト](/ja/psychubes/belt-it-out/)、[「投影」が指し示すもの](/ja/psychubes/in-their-figures/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [天才の休日](/ja/garments/pass/)、[尝鲜调查员](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/matilda/profile/) |
 
 ## スペル

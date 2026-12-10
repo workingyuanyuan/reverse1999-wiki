@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/), [Her Mournful Face](/psychubes/her-mournful-face/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/sotheby/profile/) |
+| Garments | [Deep in the Curtains](/garments/store/), [The Red Thread of Fate](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/sotheby/profile/) |
 
 ## Incantations
 

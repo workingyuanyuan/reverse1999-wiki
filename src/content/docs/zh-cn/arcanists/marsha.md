@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [我心如赤焰](/zh-cn/psychubes/singleness-of-heart/) |
 | 中国大陆版上线 | 2025-12-11 |
 | 国际版上线 | 2026-03-05 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/marsha/profile/) |
+| 衣着 | [不熄的怀抱](/zh-cn/garments/store/)、[告慰尘与惘](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/marsha/profile/) |
 
 ## 咒语
 

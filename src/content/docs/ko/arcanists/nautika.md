@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [마음의 묘비명](/ko/psychubes/embrace-the-past/) |
 | 중국 본토 출시 | 2025-05-15 |
 | 글로벌 출시 | 2025-09-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/nautika/profile/) |
+| 의상 | [빛의 이름으로](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/nautika/profile/) |
 
 ## 주문
 

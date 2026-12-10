@@ -37,7 +37,8 @@ sources:
 | Psychubes recommended in game | [A Satisfied Eater](/psychubes/a-satisfied-eater/), [Luxurious Leisure](/psychubes/luxurious-leisure/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/pavia/profile/) |
+| Garments | [The Leap of a Wolf](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/pavia/profile/) |
 
 ## Incantations
 

@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [艺术原子能](/zh-cn/psychubes/the-art-of-atoms/)、[科学编舞法](/zh-cn/psychubes/the-dance-of-science/) |
 | 中国大陆版上线 | 2026-07-23 |
 | 国际版上线 | 2026-07-23 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/the-twins/profile/) |
+| 衣着 | [可编程挽歌](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/the-twins/profile/) |
 
 ## 咒语
 

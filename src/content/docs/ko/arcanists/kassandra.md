@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [서사시의 끝](/ko/psychubes/an-epics-end/) |
 | 중국 본토 출시 | 2025-08-28 |
 | 글로벌 출시 | 2025-08-28 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/kassandra/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/kassandra/profile/) |
 
 ## 주문
 

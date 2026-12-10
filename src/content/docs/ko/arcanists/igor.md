@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [아케론을 건너](/ko/psychubes/across-the-acheron/) |
 | 중국 본토 출시 | 2026-01-01 |
 | 글로벌 출시 | 2026-03-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/igor/profile/) |
+| 의상 | [돌아올 길 없는 명계](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/igor/profile/) |
 
 ## 주문
 

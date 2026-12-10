@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [可度量之心](/zh-cn/psychubes/the-carat-of-a-heart/)、[请保持平衡](/zh-cn/psychubes/balance-please/)、[造梦的预演](/zh-cn/psychubes/rehearsal-of-dreams/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/a-knight/profile/) |
+| 衣着 | [策马行山河](/zh-cn/garments/store/)、[魂灵长青](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/a-knight/profile/) |
 
 ## 咒语
 

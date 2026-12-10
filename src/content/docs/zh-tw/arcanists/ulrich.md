@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [思維一激靈](/zh-tw/psychubes/a-tingle-of-a-thought/)、[秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/) |
 | 中國大陸版上線 | 2025-05-15 |
 | 國際版上線 | 2025-09-19 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/ulrich/profile/) |
+| 衣著 | [叩響天宇一角](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/ulrich/profile/) |
 
 ## 咒語
 

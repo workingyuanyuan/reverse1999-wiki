@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [長い夜話](/ja/psychubes/long-night-talk/)、[苦しい旅の途中](/ja/psychubes/take-the-hard-journey/)、[いざ出航](/ja/psychubes/lets-set-sail/) |
 | 中国本土版の実装 | 2023-08-17 |
 | グローバル版の実装 | 2023-12-28 |
+| コスチューム | [陰陽道人](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/horropedia/profile/) |
 
 ## スペル

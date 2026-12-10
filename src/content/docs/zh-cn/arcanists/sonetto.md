@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [远大前程](/zh-cn/psychubes/her-bright-future/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/sonetto/profile/) |
+| 衣着 | [巡礼颂](/zh-cn/garments/events/)、[重叠的词句](/zh-cn/garments/events/)、[诗的礼赞](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/sonetto/profile/) |
 
 ## 咒语
 

@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [날갯짓의 순간](/ko/psychubes/the-fluttering-moment/) |
 | 중국 본토 출시 | 2026-03-05 |
 | 글로벌 출시 | 2026-05-28 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/lorentz-butterfly/profile/) |
+| 의상 | [은빛 피날레](/ko/garments/store/), [我之野兽](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/lorentz-butterfly/profile/) |
 
 ## 주문
 

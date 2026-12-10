@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Bitter March of the Living](/psychubes/bitter-march-of-the-living/) |
 | Mainland release | 2025-10-09 |
 | Global release | 2026-01-01 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/corvus/profile/) |
+| Garments | [Burning Away Tears](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/corvus/profile/) |
 
 ## Incantations
 

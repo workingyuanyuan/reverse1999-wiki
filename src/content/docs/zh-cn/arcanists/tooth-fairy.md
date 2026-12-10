@@ -41,7 +41,8 @@ sources:
 | 游戏内推荐的心相 | [在仙境之外](/zh-cn/psychubes/beyond-wonderland/)、[离别变奏曲](/zh-cn/psychubes/addio-coda/) |
 | 中国大陆版上线 | 2023-07-27 |
 | 国际版上线 | 2023-12-07 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/tooth-fairy/profile/) |
+| 衣着 | [贝果核](/zh-cn/garments/store/)、[妖精蹈足于晨](/zh-cn/garments/store/)、[彩衣曲](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/tooth-fairy/profile/) |
 
 ## 咒语
 

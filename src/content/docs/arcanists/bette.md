@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Off the Scene](/psychubes/off-the-scene/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/bette/profile/) |
+| Garments | [A Life in Frames](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/bette/profile/) |
 
 ## Incantations
 

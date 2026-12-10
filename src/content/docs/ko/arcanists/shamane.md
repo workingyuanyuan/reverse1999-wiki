@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [헤아릴 수 있는 마음](/ko/psychubes/the-carat-of-a-heart/), [멋진 신세계](/ko/psychubes/brave-new-world/), [또 다른 이야기](/ko/psychubes/another-story/) |
 | 중국 본토 출시 | 2023-09-07 |
 | 글로벌 출시 | 글로벌 클라이언트에 있음 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/shamane/profile/) |
+| 의상 | [마나우스의 흔적](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/shamane/profile/) |
 
 ## 주문
 

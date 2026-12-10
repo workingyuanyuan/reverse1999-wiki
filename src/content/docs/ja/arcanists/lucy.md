@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [前進の足音](/ja/psychubes/steps-forward/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2024-05-16 |
 | グローバル版の実装 | 2024-09-19 |
+| コスチューム | [クイーンの覚悟](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/lucy/profile/) |
 
 ## スペル

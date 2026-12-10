@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Family Mentor](/psychubes/family-mentor/), [Never-Ending Q&A](/psychubes/never-ending-q-a/) |
 | Mainland release | 2025-06-05 |
 | Global release | 2025-10-09 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/moldir/profile/) |
+| Garments | [Idyll of the Luberon](/garments/store/), [Repose Amidst the Roses](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/moldir/profile/) |
 
 ## Incantations
 

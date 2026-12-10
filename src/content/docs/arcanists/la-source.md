@@ -37,7 +37,8 @@ sources:
 | Psychubes recommended in game | [You Deserve It](/psychubes/you-deserve-it/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/la-source/profile/) |
+| Garments | [Antinomies](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/la-source/profile/) |
 
 ## Incantations
 

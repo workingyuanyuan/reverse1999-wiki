@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [收到請回答](/zh-tw/psychubes/ready-on-call/)、[在四方城外](/zh-tw/psychubes/outside-the-city/)、[秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/) |
 | 中國大陸版上線 | 2025-01-16 |
 | 國際版上線 | 2025-04-24 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/liang-yue/profile/) |
+| 衣著 | [照雪明](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/liang-yue/profile/) |
 
 ## 咒語
 

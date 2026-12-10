@@ -1,6 +1,6 @@
 ---
 title: "Matilda profile"
-description: "Matilda has 3 skins and 34 voice lines in the global client."
+description: "Matilda has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -105,7 +105,7 @@ Matilda: And I am bound to take the title of No.1 Student from her one day!
 
 Pandora Wilson: ... Good luck.
 
-## Skins
+## Garments
 
 ### Default Skin
 

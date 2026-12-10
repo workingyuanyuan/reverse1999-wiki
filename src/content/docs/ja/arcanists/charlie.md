@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [サティスファイド・イーター](/ja/psychubes/a-satisfied-eater/)、[万雷の拍手](/ja/psychubes/thunderous-applause/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [鏡の中の幕間](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/charlie/profile/) |
 
 ## スペル

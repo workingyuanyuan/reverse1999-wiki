@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [另一个故事](/zh-cn/psychubes/another-story/)、[最后的投掷](/zh-cn/psychubes/the-final-roll/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/centurion/profile/) |
+| 衣着 | [环球之星](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/centurion/profile/) |
 
 ## 咒语
 

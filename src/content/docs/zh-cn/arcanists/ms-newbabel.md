@@ -44,7 +44,8 @@ sources:
 | 游戏内推荐的心相 | [镜头注脚](/zh-cn/psychubes/off-the-scene/)、[渐近的雨声](/zh-cn/psychubes/approaching-rain/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ms-newbabel/profile/) |
+| 衣着 | [以善意加码](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ms-newbabel/profile/) |
 
 ## 咒语
 

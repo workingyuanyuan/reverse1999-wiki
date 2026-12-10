@@ -51,6 +51,7 @@ sources:
 - [木本源の神秘学家](/ja/afflatus/plant/)
 - [霊本源の神秘学家](/ja/afflatus/spirit/)
 - [知本源の神秘学家](/ja/afflatus/intellect/)
+- [コスチューム](/ja/garments/)
 
 ## 心相
 

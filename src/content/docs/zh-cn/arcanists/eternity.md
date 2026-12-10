@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [勇敢者赠言](/zh-cn/psychubes/the-fighters-best-wishes/)、[食足餮满](/zh-cn/psychubes/a-satisfied-eater/)、[夜夜亦然](/zh-cn/psychubes/night-after-night/)、[汇入涓流中](/zh-cn/psychubes/into-the-gentle-current/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/eternity/profile/) |
+| 衣着 | [极地远望](/zh-cn/garments/store/)、[以黄金哺育](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/eternity/profile/) |
 
 ## 咒语
 

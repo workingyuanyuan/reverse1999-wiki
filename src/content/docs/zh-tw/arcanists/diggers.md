@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [無人問津](/zh-tw/psychubes/the-loner/) |
 | 中國大陸版上線 | 2023-07-06 |
 | 國際版上線 | 2023-11-23 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/diggers/profile/) |
+| 衣著 | [第三種假設](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/diggers/profile/) |
 
 ## 咒語
 

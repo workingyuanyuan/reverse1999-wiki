@@ -9,7 +9,7 @@ Reads the pinned tables in cache/ directly, not through pipeline/profile.py, so 
 the writer's conversions shows here. For each page it removes every string of the arcanist's
 rows in character_data, skin and character_voice (and the labels of the game's file screen)
 from the page text, compared on letters and digits only. What is left must be our own two
-headings (the skins section and the column of lines); anything else is text the game does not
+headings (the garments section and the column of lines); anything else is text the game does not
 have. Strings of the tables that the page lacks are not faults: the writer leaves out
 mainland-only skins and lines, and unlabelled home-screen touches.
 
@@ -31,9 +31,9 @@ LANG_FILE = {'en': 'en', 'zh-tw': 'tw', 'ja': 'jp', 'ko': 'kr', 'zh-cn': 'zh'}
 VOICE = {'en': 'encontent', 'zh-tw': 'twcontent', 'ja': 'jpcontent', 'ko': 'kocontent', 'zh-cn': 'content'}
 UI_KEYS = ['language_10030422', 'language_10030423', 'language_10030424', 'language_10030425',
 	'language_10005329', 'language_10005330']
-# Our own headings: the skins section and the column of lines in the voice table.
-OURS = {'en': ['Skins', 'Line'], 'zh-tw': ['皮膚', '台詞'], 'zh-cn': ['皮肤', '台词'],
-	'ja': ['コスチューム', 'セリフ'], 'ko': ['스킨', '대사']}
+# Our own headings: the garments section and the column of lines in the voice table.
+OURS = {'en': ['Garments', 'Line'], 'zh-tw': ['衣著', '台詞'], 'zh-cn': ['衣着', '台词'],
+	'ja': ['コスチューム', 'セリフ'], 'ko': ['의상', '대사']}
 
 
 def norm(s):
@@ -93,7 +93,7 @@ def main(argv):
 					found += [get(r['title']), get(r['text'])]
 			for r in t['skin']:
 				if r.get('characterId') == hid:
-					found += [get(r.get(f, '')) for f in ('name', 'skinDescription', 'skinStory')]
+					found += [get(r.get(f, '')) for f in ('name', 'characterSkin', 'skinDescription', 'skinStory')]
 			for r in t['character_voice']:
 				if r['heroId'] == hid:
 					found += [get(r['name']), r[VOICE[lang]]]

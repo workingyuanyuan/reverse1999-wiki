@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [測定可能な心](/ja/psychubes/the-carat-of-a-heart/)、[美しい新世界](/ja/psychubes/brave-new-world/)、[もうひとつの物語](/ja/psychubes/another-story/) |
 | 中国本土版の実装 | 2023-09-07 |
 | グローバル版の実装 | グローバル版クライアントに収録 |
+| コスチューム | [マナウスの形跡](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/shamane/profile/) |
 
 ## スペル

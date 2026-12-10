@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Carat of a Heart](/psychubes/the-carat-of-a-heart/), [Brave New World](/psychubes/brave-new-world/), [Another Story](/psychubes/another-story/) |
 | Mainland release | 2023-09-07 |
 | Global release | in the global client |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/shamane/profile/) |
+| Garments | [Beneath the Jungle Canopy](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/shamane/profile/) |
 
 ## Incantations
 

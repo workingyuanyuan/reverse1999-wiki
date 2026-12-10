@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/)、[大娱乐至上](/zh-cn/psychubes/luxurious-leisure/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/bkornblume/profile/) |
+| 衣着 | [铅红的真相](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/bkornblume/profile/) |
 
 ## 咒语
 

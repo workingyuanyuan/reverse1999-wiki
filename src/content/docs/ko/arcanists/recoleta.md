@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [마지막 던지기](/ko/psychubes/the-final-roll/), [헤아릴 수 있는 마음](/ko/psychubes/the-carat-of-a-heart/) |
 | 중국 본토 출시 | 2025-02-27 |
 | 글로벌 출시 | 2025-05-29 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/recoleta/profile/) |
+| 의상 | [나이트 오브 라만차](/ko/garments/store/), [문자, 그 시작과 끝](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/recoleta/profile/) |
 
 ## 주문
 

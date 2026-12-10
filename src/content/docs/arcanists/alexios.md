@@ -38,7 +38,7 @@ sources:
 | Psychubes recommended in game | [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2025-08-28 |
 | Global release | 2025-08-28 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/alexios/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/alexios/profile/) |
 
 ## Incantations
 

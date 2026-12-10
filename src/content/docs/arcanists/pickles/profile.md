@@ -1,8 +1,8 @@
 ---
 title: "Pickles profile"
-description: "Pickles has 3 skins and 35 voice lines in the global client."
+description: "Pickles has 3 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Pickles wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Pickles wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "皮克勒斯 檔案"
@@ -101,7 +101,7 @@ Doggie: The puppy realized the uniqueness and importance of his puppy friends an
 
 \*something is hit to the ground\*
 
-## Skins
+## Garments
 
 ### Default Skin
 

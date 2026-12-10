@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/), [Long Night Talk](/psychubes/long-night-talk/) |
 | Mainland release | 2023-03-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/an-an-lee/profile/) |
+| Garments | [Between Clouds and Pine Trees](/garments/events/), [Symbiotic Lee-ly](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/an-an-lee/profile/) |
 
 ## Incantations
 

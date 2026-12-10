@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [光の彼方にある夢](/ja/psychubes/a-dream-beyond-light/) |
 | 中国本土版の実装 | 2026-06-11 |
 | グローバル版の実装 | 2026-09-24 |
+| コスチューム | [魂に捧ぐ歌](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/everecho/profile/) |
 
 ## スペル

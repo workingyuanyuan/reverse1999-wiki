@@ -109,6 +109,9 @@ def home(lang):
 	cols = HOME[lang][2]
 	table = '\n'.join([f'| {" | ".join(cols)} |', '| --- | --- | --- | --- | --- |'] + rows)
 	links = '\n'.join(f'- [{title(lang, x)}](/{l["dir"]}afflatus/{x.lower()}/)' for x in AFFLATUS)
+	# The garments overview (pipeline/garments.py) follows the Afflatus indexes, as in the sidebar.
+	import garments
+	links += f'\n- [{garments.L[lang]["titles"]["index"]}](/{l["dir"]}garments/)'
 	return table, links
 
 

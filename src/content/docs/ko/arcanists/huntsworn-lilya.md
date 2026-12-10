@@ -40,6 +40,7 @@ sources:
 | 게임 내 추천 의지 | [폭풍의 능선에 서서 (비공식)](/ko/psychubes/atop-the-tempest/) |
 | 중국 본토 출시 | 2026-09-24 |
 | 글로벌 출시 | 출시 전 |
+| 의상 | [虹色冠冕](/ko/garments/store/) |
 
 ## 계승
 

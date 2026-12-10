@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Thunderous Applause](/psychubes/thunderous-applause/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lilya/profile/) |
+| Garments | [The Art of Destreza](/garments/store/), [Justice Cannot Be Delayed](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lilya/profile/) |
 
 ## Incantations
 

@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [長い夜話](/ja/psychubes/long-night-talk/)、[苦しい旅の途中](/ja/psychubes/take-the-hard-journey/)、[いざ出航](/ja/psychubes/lets-set-sail/) |
 | 中国本土版の実装 | 2024-06-27 |
 | グローバル版の実装 | 2024-10-31 |
+| コスチューム | [偶像の美飾](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/pioneer/profile/) |
 
 ## スペル

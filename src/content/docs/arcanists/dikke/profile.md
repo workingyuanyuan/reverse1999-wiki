@@ -1,6 +1,6 @@
 ---
 title: "Dikke profile"
-description: "Dikke has 3 skins and 34 voice lines in the global client."
+description: "Dikke has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -97,7 +97,7 @@ Dikke: By the way, it understands our conversation and is good at taking revenge
 
 Pandora Wilson: ... Then the theme for today is settled: "Meaningless Rumors behind Justice."
 
-## Skins
+## Garments
 
 ### Default Skin
 

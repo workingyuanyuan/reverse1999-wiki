@@ -39,7 +39,8 @@ sources:
 | 게임 내 추천 의지 | [불규칙한 스텝](/ko/psychubes/offbeat-strides/), [좁은 문을 두드려라](/ko/psychubes/knock-on-the-door/), [또 다른 이야기](/ko/psychubes/another-story/) |
 | 중국 본토 출시 | 2023-07-05 |
 | 글로벌 출시 | 2023-11-23 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/pickles/profile/) |
+| 의상 | [개와 바다](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/pickles/profile/) |
 
 ## 주문
 

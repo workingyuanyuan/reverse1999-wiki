@@ -39,7 +39,7 @@ sources:
 | 게임 내 추천 의지 | [활시위의 선포](/ko/psychubes/arrow-of-verdict/) |
 | 중국 본토 출시 | 2026-08-13 |
 | 글로벌 출시 | 2026-11-05 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/hedone/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/hedone/profile/) |
 
 ## 주문
 

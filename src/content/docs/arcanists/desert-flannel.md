@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Family Mentor](/psychubes/family-mentor/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-12-21 |
 | Global release | 2024-05-09 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/desert-flannel/profile/) |
+| Garments | [Call of the Wild](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/desert-flannel/profile/) |
 
 ## Incantations
 

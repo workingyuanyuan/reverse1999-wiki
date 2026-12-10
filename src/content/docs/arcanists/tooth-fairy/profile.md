@@ -1,8 +1,8 @@
 ---
 title: "Tooth Fairy profile"
-description: "Tooth Fairy has 5 skins and 84 voice lines in the global client."
+description: "Tooth Fairy has 5 garments and 84 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Tooth Fairy wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Tooth Fairy wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "牙仙 檔案"
@@ -119,7 +119,7 @@ Tooth Fairy: No offense taken.
 
 Tooth Fairy: I'm well aware of the Campbell family's methodology.
 
-## Skins
+## Garments
 
 ### Default Skin
 

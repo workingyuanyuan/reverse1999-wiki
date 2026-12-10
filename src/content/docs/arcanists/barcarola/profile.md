@@ -1,8 +1,8 @@
 ---
 title: "Barcarola profile"
-description: "Barcarola has 3 skins and 50 voice lines in the global client."
+description: "Barcarola has 3 garments and 50 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Barcarola wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Barcarola wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "芭卡洛兒 檔案"
@@ -103,7 +103,7 @@ Pandora Wilson: I appreciate the encouragement, although I must insist against i
 
 Barcarola: ... Oh, scusami! I didn't mean to be too forward, I just love sharing music!
 
-## Skins
+## Garments
 
 ### Default Skin
 

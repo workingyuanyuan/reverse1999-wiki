@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [另一個故事](/zh-tw/psychubes/another-story/)、[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/) |
 | 中國大陸版上線 | 2024-03-21 |
 | 國際版上線 | 2024-08-01 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/marcus/profile/) |
+| 衣著 | [白沙與風](/zh-tw/garments/store/)、[致冥府的門扉](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/marcus/profile/) |
 
 ## 咒語
 

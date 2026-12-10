@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Aurora After Winter](/psychubes/aurora-after-winter/), [Long Night Talk](/psychubes/long-night-talk/) |
 | Mainland release | 2025-04-24 |
 | Global release | 2025-07-24 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/kiperina/profile/) |
+| Garments | [The Universe in the Rook's Shell](/garments/store/), [A Utopia in Painted Glass](/garments/store/), [牧于晚星](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/kiperina/profile/) |
 
 ## Incantations
 

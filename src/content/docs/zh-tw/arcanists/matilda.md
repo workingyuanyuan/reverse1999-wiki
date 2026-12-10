@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [離別變奏曲](/zh-tw/psychubes/addio-coda/)、[縱情一曲](/zh-tw/psychubes/belt-it-out/)、[“倒影”所指](/zh-tw/psychubes/in-their-figures/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/matilda/profile/) |
+| 衣著 | [天才假日](/zh-tw/garments/pass/)、[尝鲜调查员](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/matilda/profile/) |
 
 ## 咒語
 

@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [불규칙한 스텝](/ko/psychubes/offbeat-strides/), [실체 없는 진실](/ko/psychubes/transcendent-love/) |
 | 중국 본토 출시 | 2024-10-31 |
 | 글로벌 출시 | 2025-02-20 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/willow/profile/) |
+| 의상 | [두 번째 징조](/ko/garments/store/), [봄날의 옷](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/willow/profile/) |
 
 ## 주문
 

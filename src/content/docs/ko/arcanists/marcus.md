@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [또 다른 이야기](/ko/psychubes/another-story/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/) |
 | 중국 본토 출시 | 2024-03-21 |
 | 글로벌 출시 | 2024-08-01 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/marcus/profile/) |
+| 의상 | [흰 모래와 바람](/ko/garments/store/), [지하세계의 문으로](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/marcus/profile/) |
 
 ## 주문
 

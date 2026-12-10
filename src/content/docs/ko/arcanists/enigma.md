@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [해답의 경계](/ko/psychubes/the-riddles-limit/) |
 | 중국 본토 출시 | 2026-04-09 |
 | 글로벌 출시 | 2026-07-02 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/enigma/profile/) |
+| 의상 | [깊은 물음에 잠겨](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/enigma/profile/) |
 
 ## 주문
 

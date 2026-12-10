@@ -37,7 +37,8 @@ sources:
 | 遊戲內推薦的心相 | [食足餮滿](/zh-tw/psychubes/a-satisfied-eater/)、[大娛樂至上](/zh-tw/psychubes/luxurious-leisure/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/pavia/profile/) |
+| 衣著 | [狼之躍](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/pavia/profile/) |
 
 ## 咒語
 

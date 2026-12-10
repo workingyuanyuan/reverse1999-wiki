@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [生者的苦旅](/zh-tw/psychubes/bitter-march-of-the-living/) |
 | 中國大陸版上線 | 2025-10-09 |
 | 國際版上線 | 2026-01-01 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/corvus/profile/) |
+| 衣著 | [將哀啼也燃盡](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/corvus/profile/) |
 
 ## 咒語
 

@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [Tides Held Within](/psychubes/tides-held-within/) |
 | Mainland release | 2026-09-03 |
 | Global release | in the global client |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/narcissus/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/narcissus/profile/) |
 
 ## Incantations
 

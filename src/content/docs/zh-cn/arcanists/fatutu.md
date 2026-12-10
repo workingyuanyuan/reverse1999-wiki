@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [惶然的贝壳](/zh-cn/psychubes/cracks-in-the-shell/)、[新旧歌谣](/zh-cn/psychubes/melodies-old-and-new/) |
 | 中国大陆版上线 | 2024-12-26 |
 | 国际版上线 | 2025-04-10 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/fatutu/profile/) |
+| 衣着 | [曲线的居所](/zh-cn/garments/store/)、[故梦罅隙间](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/fatutu/profile/) |
 
 ## 咒语
 

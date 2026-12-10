@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [The Final Roll](/psychubes/the-final-roll/), [The Carat of a Heart](/psychubes/the-carat-of-a-heart/) |
 | Mainland release | 2025-02-27 |
 | Global release | 2025-05-29 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/recoleta/profile/) |
+| Garments | [The Knight of La Mancha](/garments/store/), [The Weight of Words](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/recoleta/profile/) |
 
 ## Incantations
 

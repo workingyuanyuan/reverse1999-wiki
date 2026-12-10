@@ -37,7 +37,8 @@ sources:
 | 遊戲內推薦的心相 | [食足餮滿](/zh-tw/psychubes/a-satisfied-eater/)、[掌聲如雷鳴](/zh-tw/psychubes/thunderous-applause/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/charlie/profile/) |
+| 衣著 | [鏡中幕間](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/charlie/profile/) |
 
 ## 咒語
 

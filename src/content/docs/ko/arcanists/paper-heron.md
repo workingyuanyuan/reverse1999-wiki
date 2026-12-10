@@ -38,7 +38,7 @@ sources:
 | 게임 내 추천 의지 | [천지 유람](/ko/psychubes/wayfarer-of-the-dao/) |
 | 중국 본토 출시 | 2026-01-20 |
 | 글로벌 출시 | 2026-04-16 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/paper-heron/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/paper-heron/profile/) |
 
 ## 주문
 

@@ -41,6 +41,7 @@ sources:
 | ゲーム内のおすすめ心相 | [三度目の信頼](/ja/psychubes/the-third-commitment/)、[家族の導き手](/ja/psychubes/family-mentor/)、[夜の奥深くへと](/ja/psychubes/stray-off-the-path/) |
 | 中国本土版の実装 | 2024-10-10 |
 | グローバル版の実装 | 2025-01-30 |
+| コスチューム | [スプリントレンジャー](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/lopera/profile/) |
 
 ## スペル

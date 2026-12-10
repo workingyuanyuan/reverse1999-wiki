@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [방랑 즉흥곡](/ko/psychubes/the-wandering-improviser/) |
 | 중국 본토 출시 | 2025-09-19 |
 | 글로벌 출시 | 2025-12-11 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/rubuska/profile/) |
+| 의상 | [답영가](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/rubuska/profile/) |
 
 ## 주문
 

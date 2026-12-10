@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [予言されし千万の運命](/ja/psychubes/the-thousandfold-fate/) |
 | 中国本土版の実装 | 2025-10-30 |
 | グローバル版の実装 | 2026-01-20 |
+| コスチューム | [释命运以弦音](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/beryl/profile/) |
 
 ## スペル

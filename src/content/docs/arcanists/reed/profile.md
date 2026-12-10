@@ -1,6 +1,6 @@
 ---
 title: "Reed profile"
-description: "Reed has 2 skins and 34 voice lines in the global client."
+description: "Reed has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,13 +109,13 @@ Reed: 'Cause even though we're born from the same roots, each Reed has her own u
 
 Reed: I can't wait to find out what else makes me different!
 
-## Skins
+## Garments
 
 ### Reed
 
 > Write it down ... Faster!
 
-### Reed
+### The Everlasting Scribbler
 
 > Recording the distant past in the fleeting present.
 

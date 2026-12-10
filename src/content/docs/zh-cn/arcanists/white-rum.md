@@ -37,7 +37,8 @@ sources:
 | 游戏内推荐的心相 | [请保持平衡](/zh-cn/psychubes/balance-please/) |
 | 中国大陆版上线 | 2024-09-19 |
 | 国际版上线 | 2025-01-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/white-rum/profile/) |
+| 衣着 | [寰宇行舟](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/white-rum/profile/) |
 
 ## 咒语
 

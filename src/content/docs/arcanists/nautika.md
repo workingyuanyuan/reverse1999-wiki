@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Embrace the Past](/psychubes/embrace-the-past/) |
 | Mainland release | 2025-05-15 |
 | Global release | 2025-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/nautika/profile/) |
+| Garments | [From Darkness, Light](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/nautika/profile/) |
 
 ## Incantations
 

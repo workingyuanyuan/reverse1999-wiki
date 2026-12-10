@@ -45,7 +45,8 @@ sources:
 | 游戏内推荐的心相 | [非物质真情](/zh-cn/psychubes/transcendent-love/)、[在四方城外](/zh-cn/psychubes/outside-the-city/)、[夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/) |
 | 中国大陆版上线 | 2024-09-19 |
 | 国际版上线 | 2025-01-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/anjo-nala/profile/) |
+| 衣着 | [恶之果](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/anjo-nala/profile/) |
 
 ## 咒语
 

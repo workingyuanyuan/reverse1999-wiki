@@ -35,7 +35,8 @@ sources:
 | 게임 내 추천 의지 | [말할 수 없는 가벼움](/ko/psychubes/the-unbearable-lightness/), [가정 지도사](/ko/psychubes/family-mentor/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/) |
 | 중국 본토 출시 | 2024-06-27 |
 | 글로벌 출시 | 2024-11-21 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/j/profile/) |
+| 의상 | [늑대의 포효](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/j/profile/) |
 
 ## 주문
 

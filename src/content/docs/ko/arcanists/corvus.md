@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [살아있는 자의 고행](/ko/psychubes/bitter-march-of-the-living/) |
 | 중국 본토 출시 | 2025-10-09 |
 | 글로벌 출시 | 2026-01-01 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/corvus/profile/) |
+| 의상 | [슬픔조차 불태우리](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/corvus/profile/) |
 
 ## 주문
 

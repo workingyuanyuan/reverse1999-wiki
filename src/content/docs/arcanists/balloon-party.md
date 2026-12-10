@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/balloon-party/profile/) |
+| Garments | [Folk Song of the Silver Butterfly](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/balloon-party/profile/) |
 
 ## Incantations
 

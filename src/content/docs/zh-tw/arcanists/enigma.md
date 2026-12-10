@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [解答的邊界](/zh-tw/psychubes/the-riddles-limit/) |
 | 中國大陸版上線 | 2026-04-09 |
 | 國際版上線 | 2026-07-02 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/enigma/profile/) |
+| 衣著 | [泅與問](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/enigma/profile/) |
 
 ## 咒語
 

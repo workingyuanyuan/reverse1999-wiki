@@ -1,6 +1,6 @@
 ---
 title: "Getian profile"
-description: "Getian has 3 skins and 34 voice lines in the global client."
+description: "Getian has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -125,7 +125,7 @@ Pandora Wilson: He could have just denied my request for an interview, but he in
 
 Pandora Wilson: How thoughtful of him.
 
-## Skins
+## Garments
 
 ### Default Skin
 

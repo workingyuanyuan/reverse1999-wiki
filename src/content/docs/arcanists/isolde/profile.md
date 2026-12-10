@@ -1,8 +1,8 @@
 ---
 title: "Isolde profile"
-description: "Isolde has 4 skins and 64 voice lines in the global client."
+description: "Isolde has 4 garments and 64 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Isolde wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Isolde wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "伊索爾德 檔案"
@@ -125,7 +125,7 @@ Pandora Wilson: But every show must come to an end.
 
 Isolde: Not life, life never does.
 
-## Skins
+## Garments
 
 ### Default Skin
 

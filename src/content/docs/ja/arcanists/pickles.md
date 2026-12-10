@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [ノンリズムジャンプ](/ja/psychubes/offbeat-strides/)、[狭いドアをノックして](/ja/psychubes/knock-on-the-door/)、[もうひとつの物語](/ja/psychubes/another-story/) |
 | 中国本土版の実装 | 2023-07-05 |
 | グローバル版の実装 | 2023-11-23 |
+| コスチューム | [名犬と海](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/pickles/profile/) |
 
 ## スペル

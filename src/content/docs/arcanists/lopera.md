@@ -41,7 +41,8 @@ sources:
 | Psychubes recommended in game | [The Third Commitment](/psychubes/the-third-commitment/), [Family Mentor](/psychubes/family-mentor/), [Stray Off the Path](/psychubes/stray-off-the-path/) |
 | Mainland release | 2024-10-10 |
 | Global release | 2025-01-30 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lopera/profile/) |
+| Garments | [Friend of the Splintercat](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lopera/profile/) |
 
 ## Incantations
 

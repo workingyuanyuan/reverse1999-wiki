@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2024-08-08 |
 | Global release | 2024-12-05 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/barbara/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/barbara/profile/) |
 
 ## Incantations
 

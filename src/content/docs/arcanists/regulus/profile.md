@@ -1,8 +1,8 @@
 ---
 title: "Regulus profile"
-description: "Regulus has 4 skins and 69 voice lines in the global client."
+description: "Regulus has 4 garments and 69 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Regulus wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Regulus wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "星銻 檔案"
@@ -109,7 +109,7 @@ Regulus: Listen up. We don't become DJs to get anything. The radio is just a way
 
 Regulus: Radio at sea has never disappeared. The only thing that's changed is how we love and pursue it... ROCK 'N' ROLL!
 
-## Skins
+## Garments
 
 ### Regulus
 

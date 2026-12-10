@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [二度目の人生](/ja/psychubes/her-second-life/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [ドレッサージュ](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/darley-clatter/profile/) |
 
 ## スペル

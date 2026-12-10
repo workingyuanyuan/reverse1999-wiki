@@ -1,8 +1,8 @@
 ---
 title: "Rubuska profile"
-description: "Rubuska has 3 skins and 48 voice lines in the global client."
+description: "Rubuska has 3 garments and 48 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Rubuska wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Rubuska wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "野樹莓 檔案"
@@ -107,7 +107,7 @@ Pandora Wilson: That's quite clever of you, Ms. Rubuska. In chaotic times like t
 
 Rubuska: Well? What do you think, Ma'am? Am I real, or just pretending?
 
-## Skins
+## Garments
 
 ### Default Skin
 

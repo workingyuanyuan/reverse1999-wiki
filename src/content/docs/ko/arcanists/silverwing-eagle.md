@@ -38,7 +38,7 @@ sources:
 | 게임 내 추천 의지 | [성장통](/ko/psychubes/growing-pains/) |
 | 중국 본토 출시 | 2026-04-30 |
 | 글로벌 출시 | 2026-08-13 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/silverwing-eagle/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/silverwing-eagle/profile/) |
 
 ## 주문
 

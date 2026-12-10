@@ -33,7 +33,8 @@ export default defineConfig({
 				{
 					label: 'Arcanists',
 					translations: { 'zh-TW': '神秘學家', 'zh-CN': '神秘学家', ja: 'キャラクター', ko: '캐릭터' },
-					items: arcanistSidebar(),
+					// The Afflatus groups, then the Garments overview (pipeline/garments.py), which links its four pages.
+					items: [...arcanistSidebar(), { slug: 'garments' }],
 				},
 				{
 					label: 'Psychubes',

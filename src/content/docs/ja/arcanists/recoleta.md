@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [最後のダイス](/ja/psychubes/the-final-roll/)、[測定可能な心](/ja/psychubes/the-carat-of-a-heart/) |
 | 中国本土版の実装 | 2025-02-27 |
 | グローバル版の実装 | 2025-05-29 |
+| コスチューム | [ナイト・デ・ラ・マンチャ](/ja/garments/store/)、[言葉の重み](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/recoleta/profile/) |
 
 ## スペル

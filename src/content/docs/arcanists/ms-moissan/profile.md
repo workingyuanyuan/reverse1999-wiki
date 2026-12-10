@@ -1,6 +1,6 @@
 ---
 title: "Ms. Moissan profile"
-description: "Ms. Moissan has 3 skins and 34 voice lines in the global client."
+description: "Ms. Moissan has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -95,7 +95,7 @@ Ms. Moissan: I won't stop her or persuade her to give up on these experiments, b
 
 Ms. Moissan: Let's not forget that she is doing it out of her love for others. Teaching her to love and act out of love is the best education I can think of.
 
-## Skins
+## Garments
 
 ### Default Skin
 

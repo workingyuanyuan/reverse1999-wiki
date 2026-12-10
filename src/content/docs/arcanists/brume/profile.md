@@ -1,8 +1,8 @@
 ---
 title: "Brume profile"
-description: "Brume has 3 skins and 60 voice lines in the global client."
+description: "Brume has 3 garments and 60 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Brume wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Brume wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "灰調藍 檔案"
@@ -133,13 +133,13 @@ Brume: That's why I've started carrying around the backup parts Laplace provided
 
 I'd say my repair skills are getting rather good too. If I ever lose this job, perhaps I might make a living as a mechanic.
 
-## Skins
+## Garments
 
 ### Brume
 
 > From the driver's seat, the afternoon sun presents an invitation for fun and freedom.
 
-### Brume
+### A Wayward Intermission
 
 > A hero may pass you by, but a taxi driver never will.
 

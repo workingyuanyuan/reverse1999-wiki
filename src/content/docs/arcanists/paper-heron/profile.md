@@ -1,8 +1,8 @@
 ---
 title: "Paper Heron profile"
-description: "Paper Heron has 2 skins and 36 voice lines in the global client."
+description: "Paper Heron has 2 garments and 36 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Paper Heron wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Paper Heron wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "鷺鷥剪 檔案"
@@ -135,13 +135,13 @@ Paper Heron: And I can't just leave the fellow behind, can I?
 
 Paper Heron: It's not as though we're in a hurry, anyway. I say it's the best method.
 
-## Skins
+## Garments
 
 ### Paper Heron
 
 > She still knows who she is, even after all this time.
 
-### Paper Heron
+### Downstream of Letting Go
 
 > Lanterns glow in every home as families gather for the holiday, and all she has is a small boat.
 
@@ -184,4 +184,4 @@ Paper Heron: It's not as though we're in a hurry, anyway. I say it's the best me
 | Insight | At last, the veil that once distanced me from the world has lifted. Its sights, its sounds, its tastes ... I feel them all again. |
 | Bottom of Insight | "Be as a humble boat drifting on the world's boundless waters; so shall one find freedom in every land." |
 | Enter | There are two kinds of tales on longevity: one where an immortal is drawn to the world below, and one where a mortal longs for the world above. But I would suggest a third: a tale of one who walks between the two. |
-| Enter (Paper Heron) | There are two kinds of tales on longevity: one where an immortal is drawn to the world below, and one where a mortal longs for the world above. But I would suggest a third: a tale of one who walks between the two. |
+| Enter (Downstream of Letting Go) | There are two kinds of tales on longevity: one where an immortal is drawn to the world below, and one where a mortal longs for the world above. But I would suggest a third: a tale of one who walks between the two. |

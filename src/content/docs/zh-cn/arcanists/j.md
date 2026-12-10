@@ -35,7 +35,8 @@ sources:
 | 游戏内推荐的心相 | [不可诉之轻](/zh-cn/psychubes/the-unbearable-lightness/)、[家庭指导员](/zh-cn/psychubes/family-mentor/)、[夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/) |
 | 中国大陆版上线 | 2024-06-27 |
 | 国际版上线 | 2024-11-21 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/j/profile/) |
+| 衣着 | [野嗥](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/j/profile/) |
 
 ## 咒语
 

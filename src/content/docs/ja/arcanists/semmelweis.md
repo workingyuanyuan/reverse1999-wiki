@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [三度目の信頼](/ja/psychubes/the-third-commitment/)、[影にて](/ja/psychubes/in-the-shadow/)、[最奥より](/ja/psychubes/from-the-depths/) |
 | 中国本土版の実装 | 2024-05-16 |
 | グローバル版の実装 | 2024-09-19 |
+| コスチューム | [ノックのマナー](/ja/garments/store/)、[心の満ち欠け](/ja/garments/pass/)、[塞梅尔维斯的往日](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/semmelweis/profile/) |
 
 ## スペル

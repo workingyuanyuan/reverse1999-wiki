@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Another Story](/psychubes/another-story/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2024-03-21 |
 | Global release | 2024-08-01 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/marcus/profile/) |
+| Garments | [On the White Sand](/garments/store/), [To the Gates of the Underworld](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/marcus/profile/) |
 
 ## Incantations
 

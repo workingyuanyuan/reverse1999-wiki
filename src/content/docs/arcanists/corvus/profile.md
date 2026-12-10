@@ -1,8 +1,8 @@
 ---
 title: "Corvus profile"
-description: "Corvus has 3 skins and 48 voice lines in the global client."
+description: "Corvus has 3 garments and 48 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Corvus wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Corvus wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "告死鳥 檔案"
@@ -109,7 +109,7 @@ Corvus: We don't concern ourselves with such things. Prejudice and fear of the u
 
 Corvus: There has been too much hatred and killing born from differences. All I wish is to save the innocent from the conflict. To bring them a new dawn.
 
-## Skins
+## Garments
 
 ### Default Skin
 

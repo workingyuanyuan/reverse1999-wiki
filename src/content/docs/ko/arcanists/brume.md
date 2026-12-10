@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [운명의 선을 넘어](/ko/psychubes/her-willful-leap/) |
 | 중국 본토 출시 | 2025-11-20 |
 | 글로벌 출시 | 2026-02-12 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/brume/profile/) |
+| 의상 | [씨솔트 레이싱](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/brume/profile/) |
 
 ## 주문
 

@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Brave New World](/psychubes/brave-new-world/), [Hopscotch](/psychubes/hopscotch/), [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/baby-blue/profile/) |
+| Garments | [On the Sparrow Hills](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/baby-blue/profile/) |
 
 ## Incantations
 

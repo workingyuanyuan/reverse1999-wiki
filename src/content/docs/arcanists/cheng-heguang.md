@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [All Honor is but Dust](/psychubes/all-honor-is-but-dust/) |
 | Mainland release | 2026-02-12 |
 | Global release | 2026-05-07 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/cheng-heguang/profile/) |
+| Garments | [第三秒](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/cheng-heguang/profile/) |
 
 ## Incantations
 

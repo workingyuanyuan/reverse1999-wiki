@@ -45,6 +45,7 @@ sources:
 | ゲーム内のおすすめ心相 | [愛の本質](/ja/psychubes/transcendent-love/)、[四方城の外にて](/ja/psychubes/outside-the-city/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2024-09-19 |
 | グローバル版の実装 | 2025-01-09 |
+| コスチューム | [禁断の果実](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/anjo-nala/profile/) |
 
 ## スペル

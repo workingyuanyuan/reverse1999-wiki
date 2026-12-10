@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [家庭指导员](/zh-cn/psychubes/family-mentor/) |
 | 中国大陆版上线 | 2024-09-19 |
 | 国际版上线 | 2025-01-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/mr-duncan/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/mr-duncan/profile/) |
 
 ## 咒语
 

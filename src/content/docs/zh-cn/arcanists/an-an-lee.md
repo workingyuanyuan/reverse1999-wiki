@@ -39,7 +39,8 @@ sources:
 | 游戏内推荐的心相 | [惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/)、[漫长悄悄话](/zh-cn/psychubes/long-night-talk/) |
 | 中国大陆版上线 | 2023-03-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/an-an-lee/profile/) |
+| 衣着 | [松云之间](/zh-cn/garments/events/)、[共生花](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/an-an-lee/profile/) |
 
 ## 咒语
 

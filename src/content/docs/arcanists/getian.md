@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [On the Hand of Time](/psychubes/on-the-hand-of-time/), [The Third Commitment](/psychubes/the-third-commitment/), [Same Old Story](/psychubes/same-old-story/) |
 | Mainland release | 2024-02-01 |
 | Global release | 2024-06-20 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/getian/profile/) |
+| Garments | [Herald of Horus](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/getian/profile/) |
 
 ## Incantations
 

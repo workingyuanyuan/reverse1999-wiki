@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Riddle's Limit](/psychubes/the-riddles-limit/) |
 | Mainland release | 2026-04-09 |
 | Global release | 2026-07-02 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/enigma/profile/) |
+| Garments | [To Fathom the Depths](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/enigma/profile/) |
 
 ## Incantations
 

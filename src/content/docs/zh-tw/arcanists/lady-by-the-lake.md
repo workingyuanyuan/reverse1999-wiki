@@ -37,7 +37,7 @@ sources:
 | 共鳴調頻 | [T 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、亢奮、鼓舞、縱情狂想 |
 | 中國大陸版上線 | — |
 | 國際版上線 | 已在國際版用戶端中 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/lady-by-the-lake/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/lady-by-the-lake/profile/) |
 
 ## 咒語
 

@@ -1,6 +1,6 @@
 ---
 title: "Brimley profile"
-description: "Brimley has 3 skins and 34 voice lines in the global client."
+description: "Brimley has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -95,7 +95,7 @@ Brimley: Bloody oath! Whether I'm out there fighting for the underdog, staring d
 
 Pandora Wilson: I'm glad you're finally speaking off-script. Now, let's get to the heart of who you are as a ranger—no holds barred.
 
-## Skins
+## Garments
 
 ### Default Skin
 

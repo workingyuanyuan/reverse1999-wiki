@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Where Light and Shadows Rest](/psychubes/where-light-and-shadows-rest/) |
 | Mainland release | 2026-07-02 |
 | Global release | 2026-10-15 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/cornerstone/profile/) |
+| Garments | [The Cabinet of Vivification](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/cornerstone/profile/) |
 
 ## Incantations
 

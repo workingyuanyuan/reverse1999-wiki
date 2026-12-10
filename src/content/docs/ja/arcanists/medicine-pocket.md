@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [貝殻のひび割れ](/ja/psychubes/cracks-in-the-shell/)、[懐かしい歌、新しいメロディー](/ja/psychubes/melodies-old-and-new/)、[自業自得](/ja/psychubes/you-deserve-it/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [宇宙のポートレーター](/ja/garments/store/)、[永遠は短し](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/medicine-pocket/profile/) |
 
 ## スペル

@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [離別變奏曲](/zh-tw/psychubes/addio-coda/)、[縱情一曲](/zh-tw/psychubes/belt-it-out/) |
 | 中國大陸版上線 | 2024-12-12 |
 | 國際版上線 | 2025-03-27 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/barcarola/profile/) |
+| 衣著 | [飛越行星帶](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/barcarola/profile/) |
 
 ## 咒語
 

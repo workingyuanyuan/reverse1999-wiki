@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [藝術原子能](/zh-tw/psychubes/the-art-of-atoms/)、[科學編舞法](/zh-tw/psychubes/the-dance-of-science/) |
 | 中國大陸版上線 | 2026-07-23 |
 | 國際版上線 | 2026-07-23 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/the-twins/profile/) |
+| 衣著 | [程式化輓歌](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/the-twins/profile/) |
 
 ## 咒語
 

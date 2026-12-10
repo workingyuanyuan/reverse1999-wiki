@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [もうひとつの物語](/ja/psychubes/another-story/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2024-03-21 |
 | グローバル版の実装 | 2024-08-01 |
+| コスチューム | [白砂と風](/ja/garments/store/)、[冥府の扉へ](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/marcus/profile/) |
 
 ## スペル

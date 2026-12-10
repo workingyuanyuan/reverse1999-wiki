@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [밤의 모독자](/ko/psychubes/blasphemer-of-night/), [현상에 남다](/ko/psychubes/falling-for-a-sweet-phenomenon/) |
 | 중국 본토 출시 | 2023-08-17 |
 | 글로벌 출시 | 2023-12-28 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/jessica/profile/) |
+| 의상 | [오후의 예항](/ko/garments/store/), [낙원의 소리](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/jessica/profile/) |
 
 ## 주문
 

@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/)、[第三次信任](/zh-tw/psychubes/the-third-commitment/)、[此刻無新事](/zh-tw/psychubes/same-old-story/) |
 | 中國大陸版上線 | 2024-02-01 |
 | 國際版上線 | 2024-06-20 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/getian/profile/) |
+| 衣著 | [入埃及記](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/getian/profile/) |
 
 ## 咒語
 

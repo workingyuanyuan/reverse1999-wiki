@@ -1,6 +1,6 @@
 ---
 title: "Rhiannon profile"
-description: "Rhiannon has 2 skins and 35 voice lines in the global client."
+description: "Rhiannon has 2 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -117,13 +117,13 @@ Rhiannon: They are, but I'll keep them safe. I won't let Mam and Glyndŵr down!
 
 Pandora Wilson: I'm certain of that.
 
-## Skins
+## Garments
 
 ### Rhiannon
 
 > In raising fledglings she strengthens herself.
 
-### Rhiannon
+### The Migration of Her Heart
 
 > Fully fledged and ready for an epic journey.
 

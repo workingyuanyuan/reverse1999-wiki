@@ -44,6 +44,7 @@ sources:
 | ゲーム内のおすすめ心相 | [勇ましい者の言葉](/ja/psychubes/the-fighters-best-wishes/) |
 | 中国本土版の実装 | 2024-06-06 |
 | グローバル版の実装 | 2024-10-10 |
+| コスチューム | [ハートソング・サロン](/ja/garments/store/)、[崩壊の傍らで](/ja/garments/pass/)、[镜中上校](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/kakania/profile/) |
 
 ## スペル

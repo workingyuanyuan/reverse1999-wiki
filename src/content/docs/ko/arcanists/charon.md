@@ -39,7 +39,8 @@ sources:
 | 게임 내 추천 의지 | [씨앗을 향한 속삭임](/ko/psychubes/buds-yet-to-bloom/), [실체 없는 진실](/ko/psychubes/transcendent-love/), [초침의 서식지](/ko/psychubes/on-the-hand-of-time/) |
 | 중국 본토 출시 | 2025-07-17 |
 | 글로벌 출시 | 2025-11-20 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/charon/profile/) |
+| 의상 | [망자의 은총](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/charon/profile/) |
 
 ## 주문
 

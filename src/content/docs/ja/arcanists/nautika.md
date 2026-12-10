@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [心の墓碑銘](/ja/psychubes/embrace-the-past/) |
 | 中国本土版の実装 | 2025-05-15 |
 | グローバル版の実装 | 2025-09-19 |
+| コスチューム | [その名は光輝](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/nautika/profile/) |
 
 ## スペル

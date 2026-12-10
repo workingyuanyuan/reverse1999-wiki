@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)、[娯楽至上](/ja/psychubes/luxurious-leisure/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [暗赤色の真相](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/bkornblume/profile/) |
 
 ## スペル

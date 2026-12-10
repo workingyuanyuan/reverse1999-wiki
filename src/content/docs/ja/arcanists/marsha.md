@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [澄みわたる真心](/ja/psychubes/singleness-of-heart/) |
 | 中国本土版の実装 | 2025-12-11 |
 | グローバル版の実装 | 2026-03-05 |
+| コスチューム | [不滅なる抱擁](/ja/garments/store/)、[告慰尘与惘](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/marsha/profile/) |
 
 ## スペル

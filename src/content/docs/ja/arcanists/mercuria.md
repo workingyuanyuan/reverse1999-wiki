@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [迷道の外](/ja/psychubes/one-with-the-flow/)、[流れゆく泉のように](/ja/psychubes/starlight-wellspring/) |
 | 中国本土版の実装 | 2024-07-18 |
 | グローバル版の実装 | 2024-10-31 |
+| コスチューム | [マンボ・イン・ミッドナイト](/ja/garments/pass/)、[ナイトメアー・キャロル](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/mercuria/profile/) |
 
 ## スペル

@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2024-11-21 |
 | 国际版上线 | 2025-03-06 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/brimley/profile/) |
+| 衣着 | [思维驾驶者](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/brimley/profile/) |
 
 ## 咒语
 

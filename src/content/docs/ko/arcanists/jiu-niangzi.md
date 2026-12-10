@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [성 밖의 세상](/ko/psychubes/outside-the-city/), [밤의 깊은 곳](/ko/psychubes/stray-off-the-path/) |
 | 중국 본토 출시 | 2024-01-11 |
 | 글로벌 출시 | 2024-05-30 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/jiu-niangzi/profile/) |
+| 의상 | [담 위의 별천지](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/jiu-niangzi/profile/) |
 
 ## 주문
 

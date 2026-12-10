@@ -41,7 +41,8 @@ sources:
 | Psychubes recommended in game | [Rehearsal of Dreams](/psychubes/rehearsal-of-dreams/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2025-02-06 |
 | Global release | 2025-05-08 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/noire/profile/) |
+| Garments | [The Trapped Trapmaster](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/noire/profile/) |
 
 ## Incantations
 

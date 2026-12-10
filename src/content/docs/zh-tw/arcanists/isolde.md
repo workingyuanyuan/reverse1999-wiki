@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [敲響這窄門](/zh-tw/psychubes/knock-on-the-door/)、[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)、[無意識夢魘](/zh-tw/psychubes/shadows-in-the-subconscious/) |
 | 中國大陸版上線 | 2024-02-22 |
 | 國際版上線 | 已在國際版用戶端中 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/isolde/profile/) |
+| 衣著 | [爵士春秋](/zh-tw/garments/store/)、[若向死振翅](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/isolde/profile/) |
 
 ## 咒語
 

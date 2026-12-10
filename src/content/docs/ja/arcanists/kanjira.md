@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [デプレッション](/ja/psychubes/her-mournful-face/) |
 | 中国本土版の実装 | 2023-09-07 |
 | グローバル版の実装 | 2024-01-18 |
+| コスチューム | [真夜中の来客](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/kanjira/profile/) |
 
 ## スペル

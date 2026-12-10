@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [狭いドアをノックして](/ja/psychubes/knock-on-the-door/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/)、[潜在意識の影](/ja/psychubes/shadows-in-the-subconscious/) |
 | 中国本土版の実装 | 2024-02-22 |
 | グローバル版の実装 | グローバル版クライアントに収録 |
+| コスチューム | [オール・ザット・ジャズ](/ja/garments/store/)、[最期の羽ばたき](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/isolde/profile/) |
 
 ## スペル

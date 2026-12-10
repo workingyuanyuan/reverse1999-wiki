@@ -1,6 +1,6 @@
 ---
 title: "Lady by the Lake profile"
-description: "Lady by the Lake has 2 skins and 34 voice lines in the global client."
+description: "Lady by the Lake has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -127,13 +127,13 @@ Lady by the Lake: Every painting longs to be seen. To have someone to talk to. I
 
 Lady by the Lake: I even have a list of topics! We could talk about art, or the different ways profiles can be combined, or spring ...
 
-## Skins
+## Garments
 
 ### *Lady by the Lake*
 
 > She just wants a room where she won't feel alone.
 
-### *Lady by the Lake*
+### Birth of Spring
 
 > When the lake is only a lake. When she is only herself.
 

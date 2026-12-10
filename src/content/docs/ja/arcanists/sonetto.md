@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [遥かなる前途](/ja/psychubes/her-bright-future/)、[二度目の人生](/ja/psychubes/her-second-life/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [パレード・オード](/ja/garments/events/)、[重なる詩歌](/ja/garments/events/)、[诗的礼赞](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/sonetto/profile/) |
 
 ## スペル

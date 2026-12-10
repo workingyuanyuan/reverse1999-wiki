@@ -39,7 +39,8 @@ sources:
 | 게임 내 추천 의지 | [행진의 걸음 소리](/ko/psychubes/steps-forward/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/) |
 | 중국 본토 출시 | 2024-05-16 |
 | 글로벌 출시 | 2024-09-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/lucy/profile/) |
+| 의상 | [체스라는 삶](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/lucy/profile/) |
 
 ## 주문
 

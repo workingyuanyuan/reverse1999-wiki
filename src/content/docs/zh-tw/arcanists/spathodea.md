@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [漫長悄悄話](/zh-tw/psychubes/long-night-talk/)、[大娛樂至上](/zh-tw/psychubes/luxurious-leisure/)、[雙焦點問答](/zh-tw/psychubes/never-ending-q-a/) |
 | 中國大陸版上線 | 2023-11-30 |
 | 國際版上線 | 2024-04-18 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/spathodea/profile/) |
+| 衣著 | [勝利衝刺](/zh-tw/garments/store/)、[火芙蕖](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/spathodea/profile/) |
 
 ## 咒語
 

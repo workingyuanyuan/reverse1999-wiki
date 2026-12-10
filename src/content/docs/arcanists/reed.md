@@ -37,7 +37,7 @@ sources:
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Mainland release | 2026-02-12 |
 | Global release | 2026-05-01 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/reed/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/reed/profile/) |
 
 ## Incantations
 

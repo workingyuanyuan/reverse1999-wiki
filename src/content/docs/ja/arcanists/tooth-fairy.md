@@ -41,6 +41,7 @@ sources:
 | ゲーム内のおすすめ心相 | [おとぎの国の外](/ja/psychubes/beyond-wonderland/)、[別れの変奏曲](/ja/psychubes/addio-coda/) |
 | 中国本土版の実装 | 2023-07-27 |
 | グローバル版の実装 | 2023-12-07 |
+| コスチューム | [狙えベーグル](/ja/garments/store/)、[暁に舞うフェアリー](/ja/garments/store/)、[彩衣蝶曲](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/tooth-fairy/profile/) |
 
 ## スペル

@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [귀향의 애도사](/ko/psychubes/homecoming-lament/), [성 밖의 세상](/ko/psychubes/outside-the-city/) |
 | 중국 본토 출시 | 2025-06-26 |
 | 글로벌 출시 | 2025-10-30 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/sentinel/profile/) |
+| 의상 | [거울회랑의 선언](/ko/garments/store/), [죄악과 정의의 무게](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/sentinel/profile/) |
 
 ## 주문
 

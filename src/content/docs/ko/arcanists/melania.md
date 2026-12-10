@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [오락 지상주의](/ko/psychubes/luxurious-leisure/), [헤아릴 수 있는 마음](/ko/psychubes/the-carat-of-a-heart/), [가정 지도사](/ko/psychubes/family-mentor/) |
 | 중국 본토 출시 | 2023-06-15 |
 | 글로벌 출시 | 2023-11-09 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/melania/profile/) |
+| 의상 | [이토록 상서로운 밤](/ko/garments/store/), [레드&화이트](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/melania/profile/) |
 
 ## 주문
 

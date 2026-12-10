@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [さすらいの即興曲](/ja/psychubes/the-wandering-improviser/) |
 | 中国本土版の実装 | 2025-09-19 |
 | グローバル版の実装 | 2025-12-11 |
+| コスチューム | [笛影踏唄](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/rubuska/profile/) |
 
 ## スペル

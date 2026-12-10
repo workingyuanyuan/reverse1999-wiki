@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [A Tingle of a Thought](/psychubes/a-tingle-of-a-thought/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2025-05-15 |
 | Global release | 2025-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ulrich/profile/) |
+| Garments | [A Glimpse of the Cosmos](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ulrich/profile/) |
 
 ## Incantations
 

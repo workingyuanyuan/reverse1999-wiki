@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [可度量之心](/zh-cn/psychubes/the-carat-of-a-heart/)、[美丽新世界](/zh-cn/psychubes/brave-new-world/)、[另一个故事](/zh-cn/psychubes/another-story/) |
 | 中国大陆版上线 | 2023-09-07 |
 | 国际版上线 | 已在国际版客户端中 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/shamane/profile/) |
+| 衣着 | [玛瑙斯印迹](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/shamane/profile/) |
 
 ## 咒语
 

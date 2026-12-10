@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [娯楽至上](/ja/psychubes/luxurious-leisure/)、[測定可能な心](/ja/psychubes/the-carat-of-a-heart/)、[家族の導き手](/ja/psychubes/family-mentor/) |
 | 中国本土版の実装 | 2023-06-15 |
 | グローバル版の実装 | 2023-11-09 |
+| コスチューム | [夜色はおだやか](/ja/garments/store/)、[真紅と純白](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/melania/profile/) |
 
 ## スペル

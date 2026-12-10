@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)、[落於現象](/zh-tw/psychubes/falling-for-a-sweet-phenomenon/) |
 | 中國大陸版上線 | 2023-08-17 |
 | 國際版上線 | 2023-12-28 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/jessica/profile/) |
+| 衣著 | [午後曳航](/zh-tw/garments/store/)、[樂園之聲](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/jessica/profile/) |
 
 ## 咒語
 

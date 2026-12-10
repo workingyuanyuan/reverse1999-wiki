@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [終わらないQ&A](/ja/psychubes/never-ending-q-a/)、[娯楽至上](/ja/psychubes/luxurious-leisure/) |
 | 中国本土版の実装 | 2025-04-10 |
 | グローバル版の実装 | 2025-07-03 |
+| コスチューム | [へびたちの春祭り](/ja/garments/store/)、[巫陽撫彗歌](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/hissabeth/profile/) |
 
 ## スペル

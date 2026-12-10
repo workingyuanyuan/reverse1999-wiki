@@ -41,7 +41,8 @@ sources:
 | 게임 내 추천 의지 | [원더랜드 너머](/ko/psychubes/beyond-wonderland/), [이별 변주곡](/ko/psychubes/addio-coda/) |
 | 중국 본토 출시 | 2023-07-27 |
 | 글로벌 출시 | 2023-12-07 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/tooth-fairy/profile/) |
+| 의상 | [베이글 코어](/ko/garments/store/), [새벽 무도회의 요정](/ko/garments/store/), [채의곡](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/tooth-fairy/profile/) |
 
 ## 주문
 

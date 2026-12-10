@@ -1,8 +1,8 @@
 ---
 title: "The Twins profile"
-description: "The Twins has 3 skins and 54 voice lines in the global client."
+description: "The Twins has 3 garments and 54 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while The Twins wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while The Twins wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "雙生舞伶 檔案"
@@ -115,13 +115,13 @@ In a different body.
 
 **Pandora Wilson**:Alright ... I thought you'd yell at me like the other interviewees did. Thanks for being so kind.
 
-## Skins
+## Garments
 
 ### The Twins
 
 > Their dance, a gift from the far-flung future.
 
-### The Twins
+### Visitors from "Utopia"
 
 > With every movement mirrored, their performance strikes a subtle balance between sense and sensibility.
 

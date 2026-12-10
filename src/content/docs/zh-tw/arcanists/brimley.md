@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [第二次生命](/zh-tw/psychubes/her-second-life/) |
 | 中國大陸版上線 | 2024-11-21 |
 | 國際版上線 | 2025-03-06 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/brimley/profile/) |
+| 衣著 | [思維駕駛者](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/brimley/profile/) |
 
 ## 咒語
 

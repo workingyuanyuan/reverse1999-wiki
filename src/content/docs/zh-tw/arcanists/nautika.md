@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [心音墓誌銘](/zh-tw/psychubes/embrace-the-past/) |
 | 中國大陸版上線 | 2025-05-15 |
 | 國際版上線 | 2025-09-19 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/nautika/profile/) |
+| 衣著 | [名以光輝](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/nautika/profile/) |
 
 ## 咒語
 

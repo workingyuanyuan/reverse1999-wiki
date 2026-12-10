@@ -1,8 +1,8 @@
 ---
 title: "Lilya profile"
-description: "Lilya has 4 skins and 49 voice lines in the global client."
+description: "Lilya has 4 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Lilya wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Lilya wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "紅弩箭 檔案"
@@ -101,7 +101,7 @@ Lilya: Look at this crying puppy. It's much funnier to read than the military ne
 
 Pandora Wilson: Now I am quite sure you have misunderstood the title UTTU just like numerous other ignorant folks did.
 
-## Skins
+## Garments
 
 ### Default Skin
 

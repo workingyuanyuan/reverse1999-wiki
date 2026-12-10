@@ -7,7 +7,7 @@
 <lang> is en, zh-tw, ja or ko (zh-cn is written by scripts/to-zh-cn.py).
 
 The skeleton holds everything the records decide: the frontmatter except description and caveat,
-the art line, the profile table (with the Resonance set and its patterns, and the Psychubes the game recommends), the Insight material table, the Ultimate heading and the names
+the art line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments), the Insight material table, the Ultimate heading and the names
 table. The rest is marked <!-- WRITE ... -->: the writer restates the kit in the site's words.
 
 `check` regenerates those blocks and fails when the page lacks one of them word for word, when a
@@ -54,8 +54,8 @@ VERSION_ONLY = {'drake': '4.0', 'glyndwr': '4.0'}
 L = {
 	'en': dict(
 		dir='', stars='{n} stars', head=('Field', 'Value'),
-		rows=('Rarity', 'Afflatus', 'Damage', 'Tags', 'Birthday', 'Resonance Patterns', 'Psychubes recommended in game', 'Mainland release', 'Global release', 'Profile'),
-		prof='[Cover, items, stories, skins and voice lines](/arcanists/{s}/profile/)',
+		rows=('Rarity', 'Afflatus', 'Damage', 'Tags', 'Birthday', 'Resonance Patterns', 'Psychubes recommended in game', 'Mainland release', 'Global release', 'Garments', 'Profile'),
+		prof='[Cover, items, stories, garments and voice lines](/arcanists/{s}/profile/)',
 		res='[{s} set](/systems/resonance/): {p}',
 		afflatus={'Star': 'Star', 'Mineral': 'Mineral', 'Beast': 'Beast', 'Plant': 'Plant', 'Spirit': 'Spirit', 'Intellect': 'Intellect', 101: 'Mineral and Star'},
 		damage={'Reality': 'Reality', 'Mental': 'Mental'}, tagsep=', ',
@@ -81,8 +81,8 @@ L = {
 	),
 	'zh-tw': dict(
 		dir='zh-tw/', stars='{n} 星', head=('項目', '內容'),
-		rows=('稀有度', '靈感', '創傷類型', '標籤', '生日', '共鳴調頻', '遊戲內推薦的心相', '中國大陸版上線', '國際版上線', '檔案'),
-		prof='[封面、單品、文化、皮膚與語音](/zh-tw/arcanists/{s}/profile/)',
+		rows=('稀有度', '靈感', '創傷類型', '標籤', '生日', '共鳴調頻', '遊戲內推薦的心相', '中國大陸版上線', '國際版上線', '衣著', '檔案'),
+		prof='[封面、單品、文化、衣著與語音](/zh-tw/arcanists/{s}/profile/)',
 		res='[{s}組](/zh-tw/systems/resonance/)：{p}',
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獸', 'Plant': '木', 'Spirit': '靈', 'Intellect': '智', 101: '岩與星'},
 		damage={'Reality': '現實', 'Mental': '精神'}, tagsep='、',
@@ -108,7 +108,7 @@ L = {
 	),
 	'ja': dict(
 		dir='ja/', stars='★{n}', head=('項目', '内容'),
-		rows=('レア度', '本源', 'ダメージタイプ', 'タグ', '誕生日', '共鳴の変調', 'ゲーム内のおすすめ心相', '中国本土版の実装', 'グローバル版の実装', 'プロフィール'),
+		rows=('レア度', '本源', 'ダメージタイプ', 'タグ', '誕生日', '共鳴の変調', 'ゲーム内のおすすめ心相', '中国本土版の実装', 'グローバル版の実装', 'コスチューム', 'プロフィール'),
 		prof='[表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/{s}/profile/)',
 		res='[{s}グループ](/ja/systems/resonance/)：{p}',
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獣', 'Plant': '木', 'Spirit': '霊', 'Intellect': '知', 101: '岩と星'},
@@ -135,8 +135,8 @@ L = {
 	),
 	'ko': dict(
 		dir='ko/', stars='{n}성', head=('항목', '내용'),
-		rows=('희귀도', '영감', '피해 유형', '태그', '생일', '공명 변조', '게임 내 추천 의지', '중국 본토 출시', '글로벌 출시', '프로필'),
-		prof='[표지, 물품, 문화, 스킨, 음성](/ko/arcanists/{s}/profile/)',
+		rows=('희귀도', '영감', '피해 유형', '태그', '생일', '공명 변조', '게임 내 추천 의지', '중국 본토 출시', '글로벌 출시', '의상', '프로필'),
+		prof='[표지, 물품, 문화, 의상, 음성](/ko/arcanists/{s}/profile/)',
 		res='[{s} 그룹](/ko/systems/resonance/): {p}',
 		afflatus={'Star': '천체', 'Mineral': '암석', 'Beast': '야수', 'Plant': '나무', 'Spirit': '영혼', 'Intellect': '지능', 101: '암석과 천체'},
 		damage={'Reality': '현실', 'Mental': '정신'}, tagsep=', ',
@@ -230,6 +230,13 @@ def profile_link(slug, lang):
 	return L[lang]['prof'].format(s=slug)
 
 
+def garments(slug, lang):
+	"""The Garments cell: the arcanist's garments besides the default and Insight ones, each linked to the
+	page of its route (pipeline/garments.py), or None."""
+	import garments as gm
+	return gm.garment_row(slug, lang)
+
+
 def resonance(slug, lang):
 	"""The Resonance Patterns cell: the arcanist's set (the shape of the main Idea) and its five patterns besides the default."""
 	import gamedata
@@ -300,7 +307,7 @@ def blocks(slug, lang):
 	tags = t['tagsep'].join(TAGS.get(z, {}).get(lang, z) for z in a['tagsZh']) or None  # Schneider has none
 	mainland, glob = release(a, lang)
 	vals = (t['stars'].format(n=a['stars']), t['afflatus'][a['afflatus']], t['damage'][a['damage']], tags, birthday(a, lang), resonance(slug, lang),
-		psychubes(slug, lang), mainland, glob, profile_link(slug, lang))
+		psychubes(slug, lang), mainland, glob, garments(slug, lang), profile_link(slug, lang))
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 		+ [f'| {k} | {v} |' for k, v in zip(t['rows'], vals) if v is not None])
 	# Insight materials

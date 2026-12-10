@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Luxurious Leisure](/psychubes/luxurious-leisure/), [Family Mentor](/psychubes/family-mentor/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/sweetheart/profile/) |
+| Garments | [The Preaching of Venus](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/sweetheart/profile/) |
 
 ## Incantations
 

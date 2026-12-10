@@ -37,7 +37,8 @@ sources:
 | Psychubes recommended in game | [Balance, Please](/psychubes/balance-please/) |
 | Mainland release | 2024-09-19 |
 | Global release | 2025-01-09 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/white-rum/profile/) |
+| Garments | [Sailing Around the World](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/white-rum/profile/) |
 
 ## Incantations
 

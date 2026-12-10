@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [勇敢者贈言](/zh-tw/psychubes/the-fighters-best-wishes/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/balloon-party/profile/) |
+| 衣著 | [銀翅謠](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/balloon-party/profile/) |
 
 ## 咒語
 

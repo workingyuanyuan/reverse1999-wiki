@@ -1,6 +1,6 @@
 ---
 title: "White Rum profile"
-description: "White Rum has 3 skins and 34 voice lines in the global client."
+description: "White Rum has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -121,7 +121,7 @@ Pandora Wilson: I wouldn't let something like that stop me.
 
 White Rum: Splendid, lass! There's naught more worthy as a pursuit than chasing your dreams!
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [微渺的愿景](/zh-cn/psychubes/tiny-wish/) |
 | 中国大陆版上线 | 2024-05-30 |
 | 国际版上线 | 2024-09-19 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/lorelei/profile/) |
+| 衣着 | [礁骨回响](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/lorelei/profile/) |
 
 ## 咒语
 

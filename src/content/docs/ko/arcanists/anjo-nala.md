@@ -45,7 +45,8 @@ sources:
 | 게임 내 추천 의지 | [실체 없는 진실](/ko/psychubes/transcendent-love/), [성 밖의 세상](/ko/psychubes/outside-the-city/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/) |
 | 중국 본토 출시 | 2024-09-19 |
 | 글로벌 출시 | 2025-01-09 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/anjo-nala/profile/) |
+| 의상 | [금단의 열매](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/anjo-nala/profile/) |
 
 ## 주문
 

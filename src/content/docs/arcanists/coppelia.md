@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [The Silent Anthem](/psychubes/the-silent-anthem/) |
 | Mainland release | 2026-04-30 |
 | Global release | 2026-08-13 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/coppelia/profile/) |
+| Garments | [Sounds that Wake Her](/garments/store/), [窗外新世界](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/coppelia/profile/) |
 
 ## Incantations
 

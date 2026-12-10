@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [친절한 퇴마사](/ko/psychubes/your-friendly-exorcist/), [두 번째 생명](/ko/psychubes/her-second-life/) |
 | 중국 본토 출시 | 2024-04-11 |
 | 글로벌 출시 | 2024-08-15 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/avgust/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/avgust/profile/) |
 
 ## 주문
 

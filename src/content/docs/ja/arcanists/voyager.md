@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [別れの変奏曲](/ja/psychubes/addio-coda/)、[ベルト・イット・アウト](/ja/psychubes/belt-it-out/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [旅路再び](/ja/garments/store/)、[星々のコーラス](/ja/garments/pass/)、[当宇宙潮涌](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/voyager/profile/) |
 
 ## スペル

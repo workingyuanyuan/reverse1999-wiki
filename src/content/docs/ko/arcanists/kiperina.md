@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [살포시 다가오는 봄날](/ko/psychubes/aurora-after-winter/), [기나긴 속삭임](/ko/psychubes/long-night-talk/) |
 | 중국 본토 출시 | 2025-04-24 |
 | 글로벌 출시 | 2025-07-24 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/kiperina/profile/) |
+| 의상 | [룩의 껍데기 속 우주](/ko/garments/store/), [유리 유토피아](/ko/garments/store/), [牧于晚星](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/kiperina/profile/) |
 
 ## 주문
 

@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [漫长悄悄话](/zh-cn/psychubes/long-night-talk/)、[大娱乐至上](/zh-cn/psychubes/luxurious-leisure/)、[双焦点问答](/zh-cn/psychubes/never-ending-q-a/) |
 | 中国大陆版上线 | 2023-11-30 |
 | 国际版上线 | 2024-04-18 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/spathodea/profile/) |
+| 衣着 | [胜利冲刺](/zh-cn/garments/store/)、[火芙蕖](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/spathodea/profile/) |
 
 ## 咒语
 

@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Addio Coda](/psychubes/addio-coda/), [Belt It Out](/psychubes/belt-it-out/) |
 | Mainland release | 2024-12-12 |
 | Global release | 2025-03-27 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/barcarola/profile/) |
+| Garments | [Asteroid Allegro](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/barcarola/profile/) |
 
 ## Incantations
 

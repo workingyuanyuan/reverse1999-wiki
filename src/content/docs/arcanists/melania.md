@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Luxurious Leisure](/psychubes/luxurious-leisure/), [The Carat of a Heart](/psychubes/the-carat-of-a-heart/), [Family Mentor](/psychubes/family-mentor/) |
 | Mainland release | 2023-06-15 |
 | Global release | 2023-11-09 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/melania/profile/) |
+| Garments | [A Peaceful Night](/garments/store/), [Red and White](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/melania/profile/) |
 
 ## Incantations
 

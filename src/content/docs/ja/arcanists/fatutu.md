@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [貝殻のひび割れ](/ja/psychubes/cracks-in-the-shell/)、[懐かしい歌、新しいメロディー](/ja/psychubes/melodies-old-and-new/) |
 | 中国本土版の実装 | 2024-12-26 |
 | グローバル版の実装 | 2025-04-10 |
+| コスチューム | [曲線の住み家](/ja/garments/store/)、[旧き夢の欠片](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/fatutu/profile/) |
 
 ## スペル

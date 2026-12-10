@@ -51,6 +51,7 @@ sources:
 - [나무 영감 마도학자](/ko/afflatus/plant/)
 - [영혼 영감 마도학자](/ko/afflatus/spirit/)
 - [지능 영감 마도학자](/ko/afflatus/intellect/)
+- [의상](/ko/garments/)
 
 ## 의지
 

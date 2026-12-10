@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Until I Am Me](/psychubes/until-i-am-me/) |
 | Mainland release | 2026-05-21 |
 | Global release | 2026-09-03 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ms-stranger/profile/) |
+| Garments | [Waltz of the Depths](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ms-stranger/profile/) |
 
 ## Incantations
 

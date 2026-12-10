@@ -40,7 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [攏於心潮間](/zh-tw/psychubes/tides-held-within/) |
 | 中國大陸版上線 | 2026-09-03 |
 | 國際版上線 | 已在國際版用戶端中 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/narcissus/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/narcissus/profile/) |
 
 ## 咒語
 

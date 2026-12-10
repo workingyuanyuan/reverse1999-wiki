@@ -40,6 +40,7 @@ sources:
 | 游戏内推荐的心相 | [立于风暴脊（非官方）](/zh-cn/psychubes/atop-the-tempest/) |
 | 中国大陆版上线 | 2026-09-24 |
 | 国际版上线 | 尚未上线 |
+| 衣着 | [虹色冠冕](/zh-cn/garments/store/) |
 
 ## 咒语
 

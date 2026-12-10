@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [跃过命运线](/zh-cn/psychubes/her-willful-leap/) |
 | 中国大陆版上线 | 2025-11-20 |
 | 国际版上线 | 2026-02-12 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/brume/profile/) |
+| 衣着 | [海盐急速](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/brume/profile/) |
 
 ## 咒语
 

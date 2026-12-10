@@ -45,7 +45,8 @@ sources:
 | 게임 내 추천 의지 | [성 밖의 세상](/ko/psychubes/outside-the-city/), [또 다른 이야기](/ko/psychubes/another-story/), [초침의 서식지](/ko/psychubes/on-the-hand-of-time/) |
 | 중국 본토 출시 | 2023-09-28 |
 | 글로벌 출시 | 2024-01-18 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/kaalaa-baunaa/profile/) |
+| 의상 | [준비, 도약, 착지](/ko/garments/store/), [태양이 질 때까지](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/kaalaa-baunaa/profile/) |
 
 ## 주문
 

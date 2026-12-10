@@ -37,7 +37,8 @@ sources:
 | 遊戲內推薦的心相 | [惶然的貝殼](/zh-tw/psychubes/cracks-in-the-shell/)、[新舊歌謠](/zh-tw/psychubes/melodies-old-and-new/)、[自食苦果](/zh-tw/psychubes/you-deserve-it/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/medicine-pocket/profile/) |
+| 衣著 | [宇宙寫真者](/zh-tw/garments/store/)、[永生苦短](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/medicine-pocket/profile/) |
 
 ## 咒語
 

@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [초침의 서식지](/ko/psychubes/on-the-hand-of-time/), [세 번째 신뢰](/ko/psychubes/the-third-commitment/), [평범한 순간](/ko/psychubes/same-old-story/) |
 | 중국 본토 출시 | 2024-02-01 |
 | 글로벌 출시 | 2024-06-20 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/getian/profile/) |
+| 의상 | [입애굽기](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/getian/profile/) |
 
 ## 주문
 

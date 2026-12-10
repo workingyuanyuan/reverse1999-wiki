@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [大娛樂至上](/zh-tw/psychubes/luxurious-leisure/)、[必要的記錄](/zh-tw/psychubes/his-bounden-duty/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/mondlicht/profile/) |
+| 衣著 | [銀槍管](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/mondlicht/profile/) |
 
 ## 咒語
 

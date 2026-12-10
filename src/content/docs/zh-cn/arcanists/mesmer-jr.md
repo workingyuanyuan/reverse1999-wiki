@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [留置心底](/zh-cn/psychubes/the-severed-and-the-rest/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/mesmer-jr/profile/) |
+| 衣着 | [休假日](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/mesmer-jr/profile/) |
 
 ## 咒语
 

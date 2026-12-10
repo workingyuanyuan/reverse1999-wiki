@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [娯楽至上](/ja/psychubes/luxurious-leisure/)、[家族の導き手](/ja/psychubes/family-mentor/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [ヴィーナスの伝道者](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/sweetheart/profile/) |
 
 ## スペル

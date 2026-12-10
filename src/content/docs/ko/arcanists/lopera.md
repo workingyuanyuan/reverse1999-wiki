@@ -41,7 +41,8 @@ sources:
 | 게임 내 추천 의지 | [세 번째 신뢰](/ko/psychubes/the-third-commitment/), [가정 지도사](/ko/psychubes/family-mentor/), [밤의 깊은 곳](/ko/psychubes/stray-off-the-path/) |
 | 중국 본토 출시 | 2024-10-10 |
 | 글로벌 출시 | 2025-01-30 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/lopera/profile/) |
+| 의상 | [허리케인 캣의 친구](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/lopera/profile/) |
 
 ## 주문
 

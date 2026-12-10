@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [家庭指导员](/zh-cn/psychubes/family-mentor/)、[双焦点问答](/zh-cn/psychubes/never-ending-q-a/) |
 | 中国大陆版上线 | 2025-06-05 |
 | 国际版上线 | 2025-10-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/moldir/profile/) |
+| 衣着 | [石头城挽歌](/zh-cn/garments/store/)、[玫瑰午睡时](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/moldir/profile/) |
 
 ## 咒语
 

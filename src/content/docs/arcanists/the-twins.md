@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Art of Atoms](/psychubes/the-art-of-atoms/), [The Dance of Science](/psychubes/the-dance-of-science/) |
 | Mainland release | 2026-07-23 |
 | Global release | 2026-07-23 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/the-twins/profile/) |
+| Garments | [Programmed Eulogy](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/the-twins/profile/) |
 
 ## Incantations
 

@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Stray Off the Path](/psychubes/stray-off-the-path/), [Outside the City](/psychubes/outside-the-city/), [Thunderous Applause](/psychubes/thunderous-applause/) |
 | Mainland release | 2024-08-29 |
 | Global release | 2024-12-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/argus/profile/) |
+| Garments | [Starbound Bounty Hunter](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/argus/profile/) |
 
 ## Incantations
 

@@ -39,7 +39,8 @@ sources:
 | 게임 내 추천 의지 | [두 번째 생명](/ko/psychubes/her-second-life/) |
 | 중국 본토 출시 | 2025-04-10 |
 | 글로벌 출시 | 2025-07-03 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/name-day/profile/) |
+| 의상 | [영원한 침묵](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/name-day/profile/) |
 
 ## 주문
 

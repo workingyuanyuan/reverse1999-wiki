@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [秒針の住み処](/ja/psychubes/on-the-hand-of-time/)、[三度目の信頼](/ja/psychubes/the-third-commitment/)、[目下に新事なし](/ja/psychubes/same-old-story/) |
 | 中国本土版の実装 | 2024-02-01 |
 | グローバル版の実装 | 2024-06-20 |
+| コスチューム | [入エジプト記](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/getian/profile/) |
 
 ## スペル

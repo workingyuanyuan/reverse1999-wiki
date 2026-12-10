@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [掌聲如雷鳴](/zh-tw/psychubes/thunderous-applause/)、[另一個故事](/zh-tw/psychubes/another-story/)、[縱情一曲](/zh-tw/psychubes/belt-it-out/)、[故嘗試證明](/zh-tw/psychubes/for-rehabilitation/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/regulus/profile/) |
+| 衣著 | [狂熱分子](/zh-tw/garments/store/)、[啟航！向明日](/zh-tw/garments/store/)、[最强音](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/regulus/profile/) |
 
 ## 咒語
 

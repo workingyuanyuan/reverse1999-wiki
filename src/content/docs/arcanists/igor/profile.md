@@ -1,8 +1,8 @@
 ---
 title: "Igor profile"
-description: "Igor has 3 skins and 50 voice lines in the global client."
+description: "Igor has 3 garments and 50 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Igor wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Igor wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "伊戈爾 檔案"
@@ -129,13 +129,13 @@ Pandora Wilson: ...
 
 Pandora Wilson: You're right. Let's skip that topic.
 
-## Skins
+## Garments
 
 ### Igor
 
 > He carries so much—sins, betrayals, and the names of fallen comrades.
 
-### Igor
+### Where the Banner Points
 
 > The living and the dead charge together beneath an invisible banner.
 

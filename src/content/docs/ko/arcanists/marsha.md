@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [화염 같은 내 심장이여](/ko/psychubes/singleness-of-heart/) |
 | 중국 본토 출시 | 2025-12-11 |
 | 글로벌 출시 | 2026-03-05 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/marsha/profile/) |
+| 의상 | [꺼지지 않는 품속](/ko/garments/store/), [告慰尘与惘](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/marsha/profile/) |
 
 ## 주문
 

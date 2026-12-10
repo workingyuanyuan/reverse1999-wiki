@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [오락 지상주의](/ko/psychubes/luxurious-leisure/), [필요한 기록](/ko/psychubes/his-bounden-duty/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/mondlicht/profile/) |
+| 의상 | [은빛 총신](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/mondlicht/profile/) |
 
 ## 주문
 

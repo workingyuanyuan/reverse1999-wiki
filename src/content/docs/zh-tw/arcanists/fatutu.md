@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [惶然的貝殼](/zh-tw/psychubes/cracks-in-the-shell/)、[新舊歌謠](/zh-tw/psychubes/melodies-old-and-new/) |
 | 中國大陸版上線 | 2024-12-26 |
 | 國際版上線 | 2025-04-10 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/fatutu/profile/) |
+| 衣著 | [曲線的居所](/zh-tw/garments/store/)、[故夢罅隙間](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/fatutu/profile/) |
 
 ## 咒語
 

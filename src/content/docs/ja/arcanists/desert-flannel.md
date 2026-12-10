@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [家族の導き手](/ja/psychubes/family-mentor/)、[二度目の人生](/ja/psychubes/her-second-life/) |
 | 中国本土版の実装 | 2023-12-21 |
 | グローバル版の実装 | 2024-05-09 |
+| コスチューム | [天然の美](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/desert-flannel/profile/) |
 
 ## スペル

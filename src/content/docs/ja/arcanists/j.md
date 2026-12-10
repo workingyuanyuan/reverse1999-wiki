@@ -35,6 +35,7 @@ sources:
 | ゲーム内のおすすめ心相 | [語られざる軽さ](/ja/psychubes/the-unbearable-lightness/)、[家族の導き手](/ja/psychubes/family-mentor/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2024-06-27 |
 | グローバル版の実装 | 2024-11-21 |
+| コスチューム | [孤狼の哮り](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/j/profile/) |
 
 ## スペル

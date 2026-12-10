@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [家庭指导员](/zh-cn/psychubes/family-mentor/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-12-21 |
 | 国际版上线 | 2024-05-09 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/desert-flannel/profile/) |
+| 衣着 | [野性的倾洒](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/desert-flannel/profile/) |
 
 ## 咒语
 

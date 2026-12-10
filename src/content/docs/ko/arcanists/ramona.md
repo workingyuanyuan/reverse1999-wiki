@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [소란스러운 세상](/ko/psychubes/drown-out-the-hustle/) |
 | 중국 본토 출시 | 2026-03-26 |
 | 글로벌 출시 | 2026-06-18 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/ramona/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/ramona/profile/) |
 
 ## 주문
 

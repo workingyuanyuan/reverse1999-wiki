@@ -35,7 +35,8 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/apple/profile/) |
+| Garments | [Echoing to Woodstock](/garments/events/), [The Fruit of Wisdom](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/apple/profile/) |
 
 ## Incantations
 

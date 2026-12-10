@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [証明の試み](/ja/psychubes/for-rehabilitation/)、[四方城の外にて](/ja/psychubes/outside-the-city/)、[夜を冒涜する者](/ja/psychubes/blasphemer-of-night/) |
 | 中国本土版の実装 | 2024-04-25 |
 | グローバル版の実装 | 2024-08-29 |
+| コスチューム | [開山記](/ja/garments/events/)、[闇夜の奥へ](/ja/garments/store/)、[銀の等高線](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/windsong/profile/) |
 
 ## スペル

@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [除霊パートナー](/ja/psychubes/your-friendly-exorcist/)、[デプレッション](/ja/psychubes/her-mournful-face/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [舞台の裏側](/ja/garments/store/)、[縁結びの赤い糸](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/sotheby/profile/) |
 
 ## スペル

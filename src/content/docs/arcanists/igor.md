@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Across the Acheron](/psychubes/across-the-acheron/) |
 | Mainland release | 2026-01-01 |
 | Global release | 2026-03-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/igor/profile/) |
+| Garments | [Returning Nevermore](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/igor/profile/) |
 
 ## Incantations
 

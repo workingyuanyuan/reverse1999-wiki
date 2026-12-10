@@ -1,8 +1,8 @@
 ---
 title: "Ulrich profile"
-description: "Ulrich has 3 skins and 49 voice lines in the global client."
+description: "Ulrich has 3 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Ulrich wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Ulrich wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "烏爾里希 檔案"
@@ -113,7 +113,7 @@ Ulrich: But I always ensure my target isn't another Awakened. After all, we shou
 
 Pandora Wilson: That's very noble of you.
 
-## Skins
+## Garments
 
 ### Default Skin
 

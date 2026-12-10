@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [荒唐余生](/zh-cn/psychubes/remaining-absurdity/)、[跳房子游戏](/zh-cn/psychubes/hopscotch/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/oliver-fog/profile/) |
+| 衣着 | [在俱乐部见](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/oliver-fog/profile/) |
 
 ## 咒语
 

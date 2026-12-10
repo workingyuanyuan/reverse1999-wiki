@@ -41,6 +41,7 @@ TABLES = [
 	'activity', 'activity128_stage', 'activity128_episode', 'activity128_countboss',  # Mane's Bulletin (pipeline/enemy_modes.py)
 	'tower_boss', 'tower_boss_episode', 'tower_boss_time',  # Isle of Echoes
 	'weekwalk', 'weekwalk_scene', 'weekwalk_ver2', 'weekwalk_ver2_scene',  # Artificial Somnambulism: Limbo and Lucidscape
+	'handbook_skin_high', 'handbook_skin_low', 'skin_store_tag', 'store_goods', 'store_entrance',  # garments: gallery, store tags, sales, shop names (pipeline/garments.py)
 ]
 # The client's own HP function for enemies (CharacterDataConfig:getMonsterHp), ported in pipeline/enemies.py.
 LUA = ['data/lua/modules/logic/character/config/CharacterDataConfig.lua']

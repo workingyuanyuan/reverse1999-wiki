@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [功名、塵芥に帰す](/ja/psychubes/all-honor-is-but-dust/) |
 | 中国本土版の実装 | 2026-02-12 |
 | グローバル版の実装 | 2026-05-07 |
+| コスチューム | [第三秒](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/cheng-heguang/profile/) |
 
 ## スペル

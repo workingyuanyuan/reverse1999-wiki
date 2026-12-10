@@ -1,8 +1,8 @@
 ---
 title: "Cornerstone profile"
-description: "Cornerstone has 3 skins and 49 voice lines in the global client."
+description: "Cornerstone has 3 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Cornerstone wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Cornerstone wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "奠基石 檔案"
@@ -107,13 +107,13 @@ Cornerstone: I knew you'd like that one. Clients and business magazines always e
 
 Cornerstone: Oh—you're cutting that last part, right?
 
-## Skins
+## Garments
 
 ### Cornerstone
 
 > Through the quartz glass, she searches for nature's hidden order.
 
-### Cornerstone
+### Grounded in Imagination
 
 > An architect dreams without rules, but builds with discipline.
 

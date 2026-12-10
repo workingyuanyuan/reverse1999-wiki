@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [昨日雨声轻](/zh-cn/psychubes/the-soft-rain-of-yesterday/) |
 | 中国大陆版上线 | 2026-04-30 |
 | 国际版上线 | 2026-08-13 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/rhiannon/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/rhiannon/profile/) |
 
 ## 咒语
 

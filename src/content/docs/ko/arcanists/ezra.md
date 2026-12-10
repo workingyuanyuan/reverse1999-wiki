@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [원더랜드 너머](/ko/psychubes/beyond-wonderland/), [올드앤뉴 멜로디](/ko/psychubes/melodies-old-and-new/), [용자의 충고](/ko/psychubes/the-fighters-best-wishes/) |
 | 중국 본토 출시 | 2023-12-21 |
 | 글로벌 출시 | 2024-05-09 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/ezra/profile/) |
+| 의상 | [Yee-Haw!](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/ezra/profile/) |
 
 ## 주문
 

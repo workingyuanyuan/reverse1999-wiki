@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Another Story](/psychubes/another-story/), [The Final Roll](/psychubes/the-final-roll/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/centurion/profile/) |
+| Garments | [The Universal Star](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/centurion/profile/) |
 
 ## Incantations
 

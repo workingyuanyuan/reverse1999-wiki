@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [One with the Flow](/psychubes/one-with-the-flow/), [Starlight Wellspring](/psychubes/starlight-wellspring/) |
 | Mainland release | 2024-07-18 |
 | Global release | 2024-10-31 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/mercuria/profile/) |
+| Garments | [Midnight Mistmancer](/garments/pass/), [The Nightmare's Carol](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/mercuria/profile/) |
 
 ## Incantations
 

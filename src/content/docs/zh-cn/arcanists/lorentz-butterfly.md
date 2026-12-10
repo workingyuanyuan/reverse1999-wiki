@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [振翅一瞬间](/zh-cn/psychubes/the-fluttering-moment/) |
 | 中国大陆版上线 | 2026-03-05 |
 | 国际版上线 | 2026-05-28 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/lorentz-butterfly/profile/) |
+| 衣着 | [致命银弦](/zh-cn/garments/store/)、[我之野兽](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/lorentz-butterfly/profile/) |
 
 ## 咒语
 

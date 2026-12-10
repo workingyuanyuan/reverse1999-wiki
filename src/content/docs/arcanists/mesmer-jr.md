@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [The Severed and the Rest](/psychubes/the-severed-and-the-rest/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/mesmer-jr/profile/) |
+| Garments | [A Day to Rest](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/mesmer-jr/profile/) |
 
 ## Incantations
 

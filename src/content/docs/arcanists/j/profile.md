@@ -1,8 +1,8 @@
 ---
 title: "J profile"
-description: "J has 3 skins and 49 voice lines in the global client."
+description: "J has 3 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while J wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while J wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "J 檔案"
@@ -101,7 +101,7 @@ J: If you ever need a knife, you know where to find me. I've got plenty of good 
 
 Pandora Wilson: Thank you, but I don't think I'll be needing any of those sharp and dangerous tools.
 
-## Skins
+## Garments
 
 ### Default Skin
 

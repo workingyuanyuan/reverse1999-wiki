@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [最后的投掷](/zh-cn/psychubes/the-final-roll/)、[可度量之心](/zh-cn/psychubes/the-carat-of-a-heart/) |
 | 中国大陆版上线 | 2025-02-27 |
 | 国际版上线 | 2025-05-29 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/recoleta/profile/) |
+| 衣着 | [拉曼却幻想](/zh-cn/garments/store/)、[文字，自始至终](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/recoleta/profile/) |
 
 ## 咒语
 

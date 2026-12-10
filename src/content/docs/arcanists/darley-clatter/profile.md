@@ -1,6 +1,6 @@
 ---
 title: "Darley Clatter profile"
-description: "Darley Clatter has 2 skins and 33 voice lines in the global client."
+description: "Darley Clatter has 2 garments and 33 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -103,7 +103,7 @@ Pandora Wilson: Actually, according to the Arcanum Pet Level Report of Kentucky 
 
 Pandora Wilson: Your registered name is only Clatter.
 
-## Skins
+## Garments
 
 ### Default Skin
 

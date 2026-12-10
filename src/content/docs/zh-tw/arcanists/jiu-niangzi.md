@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [在四方城外](/zh-tw/psychubes/outside-the-city/)、[尋入夜深處](/zh-tw/psychubes/stray-off-the-path/) |
 | 中國大陸版上線 | 2024-01-11 |
 | 國際版上線 | 2024-05-30 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/jiu-niangzi/profile/) |
+| 衣著 | [壁上桃源](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/jiu-niangzi/profile/) |
 
 ## 咒語
 

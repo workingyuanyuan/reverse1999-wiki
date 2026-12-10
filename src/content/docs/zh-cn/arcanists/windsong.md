@@ -39,7 +39,8 @@ sources:
 | 游戏内推荐的心相 | [故尝试证明](/zh-cn/psychubes/for-rehabilitation/)、[在四方城外](/zh-cn/psychubes/outside-the-city/)、[夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/) |
 | 中国大陆版上线 | 2024-04-25 |
 | 国际版上线 | 2024-08-29 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/windsong/profile/) |
+| 衣着 | [凿玉记](/zh-cn/garments/events/)、[魇与夜](/zh-cn/garments/store/)、[银色等高线](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/windsong/profile/) |
 
 ## 咒语
 

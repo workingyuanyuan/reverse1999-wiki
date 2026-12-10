@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [謎の境界線](/ja/psychubes/the-riddles-limit/) |
 | 中国本土版の実装 | 2026-04-09 |
 | グローバル版の実装 | 2026-07-02 |
+| コスチューム | [深淵への問いかけ](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/enigma/profile/) |
 
 ## スペル

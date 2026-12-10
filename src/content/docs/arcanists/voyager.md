@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Addio Coda](/psychubes/addio-coda/), [Belt It Out](/psychubes/belt-it-out/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/voyager/profile/) |
+| Garments | [New Journey](/garments/store/), [Choir of the Stars](/garments/pass/), [当宇宙潮涌](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/voyager/profile/) |
 
 ## Incantations
 

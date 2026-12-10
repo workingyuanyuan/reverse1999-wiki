@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [長い夜話](/ja/psychubes/long-night-talk/)、[娯楽至上](/ja/psychubes/luxurious-leisure/)、[終わらないQ&A](/ja/psychubes/never-ending-q-a/) |
 | 中国本土版の実装 | 2023-11-30 |
 | グローバル版の実装 | 2024-04-18 |
+| コスチューム | [勝利へダッシュ！](/ja/garments/store/)、[紅蓮の花](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/spathodea/profile/) |
 
 ## スペル

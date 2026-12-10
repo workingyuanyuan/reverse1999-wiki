@@ -38,7 +38,7 @@ sources:
 | 游戏内推荐的心相 | [第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2023-11-30 |
 | 国际版上线 | 2024-04-18 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ulu/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ulu/profile/) |
 
 ## 咒语
 

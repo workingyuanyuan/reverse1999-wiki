@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [두려워하는 조개껍데기](/ko/psychubes/cracks-in-the-shell/), [올드앤뉴 멜로디](/ko/psychubes/melodies-old-and-new/) |
 | 중국 본토 출시 | 2024-12-26 |
 | 글로벌 출시 | 2025-04-10 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/fatutu/profile/) |
+| 의상 | [곡선의 집](/ko/garments/store/), [지나간 꿈의 틈새](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/fatutu/profile/) |
 
 ## 주문
 

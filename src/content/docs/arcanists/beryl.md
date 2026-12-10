@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [The Thousandfold Fate](/psychubes/the-thousandfold-fate/) |
 | Mainland release | 2025-10-30 |
 | Global release | 2026-01-20 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/beryl/profile/) |
+| Garments | [释命运以弦音](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/beryl/profile/) |
 
 ## Incantations
 

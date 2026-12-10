@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [미로의 밖](/ko/psychubes/one-with-the-flow/), [샘물처럼 천천히](/ko/psychubes/starlight-wellspring/) |
 | 중국 본토 출시 | 2024-07-18 |
 | 글로벌 출시 | 2024-10-31 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/mercuria/profile/) |
+| 의상 | [한밤의 맘보](/ko/garments/pass/), [호러 나이트의 찬가](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/mercuria/profile/) |
 
 ## 주문
 

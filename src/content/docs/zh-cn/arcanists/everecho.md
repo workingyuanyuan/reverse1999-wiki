@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [光之外的梦](/zh-cn/psychubes/a-dream-beyond-light/) |
 | 中国大陆版上线 | 2026-06-11 |
 | 国际版上线 | 2026-09-24 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/everecho/profile/) |
+| 衣着 | [为魂灵歌](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/everecho/profile/) |
 
 ## 咒语
 

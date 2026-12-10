@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Mental Cage](/psychubes/mental-cage/), [Long Night Talk](/psychubes/long-night-talk/) |
 | Mainland release | 2025-03-20 |
 | Global release | 2025-06-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/aleph/profile/) |
+| Garments | [A Feast of Imagery](/garments/store/), [迷走殿堂](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/aleph/profile/) |
 
 ## Incantations
 

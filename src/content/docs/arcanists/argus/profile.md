@@ -1,6 +1,6 @@
 ---
 title: "Argus profile"
-description: "Argus has 3 skins and 34 voice lines in the global client."
+description: "Argus has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -131,7 +131,7 @@ Argus: Sense of justice wears off, ma'am. Ain't no way the five hundredth time y
 
 Argus: But to a merc, it don't matter. Just do the job and take the reward. I don't think I need to repeat that a fourth time.
 
-## Skins
+## Garments
 
 ### Default Skin
 

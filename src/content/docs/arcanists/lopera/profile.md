@@ -1,8 +1,8 @@
 ---
 title: "Lopera profile"
-description: "Lopera has 3 skins and 35 voice lines in the global client."
+description: "Lopera has 3 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Lopera wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Lopera wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "洛佩拉 檔案"
@@ -103,7 +103,7 @@ Lopera: But nah, I don't really feel like getting into anything that serious. To
 
 Pandora Wilson: Then it seems this is the end of our interview.
 
-## Skins
+## Garments
 
 ### Default Skin
 

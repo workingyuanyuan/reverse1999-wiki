@@ -37,7 +37,8 @@ sources:
 | 게임 내 추천 의지 | [두려워하는 조개껍데기](/ko/psychubes/cracks-in-the-shell/), [올드앤뉴 멜로디](/ko/psychubes/melodies-old-and-new/), [직접 맛본 쓴맛](/ko/psychubes/you-deserve-it/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/medicine-pocket/profile/) |
+| 의상 | [우주를 찍는 자](/ko/garments/store/), [영생은 덧없다](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/medicine-pocket/profile/) |
 
 ## 주문
 

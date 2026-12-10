@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [測定可能な心](/ja/psychubes/the-carat-of-a-heart/)、[バランスに注意](/ja/psychubes/balance-please/)、[夢づくりのリハーサル](/ja/psychubes/rehearsal-of-dreams/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [山河越ゆ](/ja/garments/store/)、[翠緑のナイトソウル](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/a-knight/profile/) |
 
 ## スペル

@@ -39,7 +39,7 @@ sources:
 | Psychubes recommended in game | [Arrow of Verdict](/psychubes/arrow-of-verdict/) |
 | Mainland release | 2026-08-13 |
 | Global release | 2026-11-05 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/hedone/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/hedone/profile/) |
 
 ## Incantations
 

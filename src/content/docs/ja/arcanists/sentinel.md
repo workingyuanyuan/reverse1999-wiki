@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [帰郷の追悼](/ja/psychubes/homecoming-lament/)、[四方城の外にて](/ja/psychubes/outside-the-city/) |
 | 中国本土版の実装 | 2025-06-26 |
 | グローバル版の実装 | 2025-10-30 |
+| コスチューム | [鏡廊の宣誓](/ja/garments/store/)、[罪と正義の秤](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/sentinel/profile/) |
 
 ## スペル

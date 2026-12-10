@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [A Dream Beyond Light](/psychubes/a-dream-beyond-light/) |
 | Mainland release | 2026-06-11 |
 | Global release | 2026-09-24 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/everecho/profile/) |
+| Garments | [A Lullaby for the Spirits](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/everecho/profile/) |
 
 ## Incantations
 

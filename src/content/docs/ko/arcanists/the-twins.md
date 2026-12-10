@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [예술 원자력](/ko/psychubes/the-art-of-atoms/), [과학 안무법](/ko/psychubes/the-dance-of-science/) |
 | 중국 본토 출시 | 2026-07-23 |
 | 글로벌 출시 | 2026-07-23 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/the-twins/profile/) |
+| 의상 | [프로그래머블 추모곡](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/the-twins/profile/) |
 
 ## 주문
 

@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [秒針棲息地](/zh-tw/psychubes/on-the-hand-of-time/)、[非物質真情](/zh-tw/psychubes/transcendent-love/)、[春日輕步至](/zh-tw/psychubes/aurora-after-winter/) |
 | 中國大陸版上線 | 2024-11-21 |
 | 國際版上線 | 2025-03-06 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/flutterpage/profile/) |
+| 衣著 | [明日的春風](/zh-tw/garments/store/)、[原子時報曉](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/flutterpage/profile/) |
 
 ## 咒語
 

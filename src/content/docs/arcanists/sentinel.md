@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Homecoming Lament](/psychubes/homecoming-lament/), [Outside the City](/psychubes/outside-the-city/) |
 | Mainland release | 2025-06-26 |
 | Global release | 2025-10-30 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/sentinel/profile/) |
+| Garments | [By Reflections Witnessed](/garments/store/), [Weighing Sin and Justice](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/sentinel/profile/) |
 
 ## Incantations
 

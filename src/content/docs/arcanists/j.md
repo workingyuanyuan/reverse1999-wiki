@@ -35,7 +35,8 @@ sources:
 | Psychubes recommended in game | [The Unbearable Lightness](/psychubes/the-unbearable-lightness/), [Family Mentor](/psychubes/family-mentor/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2024-06-27 |
 | Global release | 2024-11-21 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/j/profile/) |
+| Garments | [The Lone Wolf's Howl](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/j/profile/) |
 
 ## Incantations
 

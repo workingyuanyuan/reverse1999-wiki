@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [가정 지도사](/ko/psychubes/family-mentor/), [두 번째 생명](/ko/psychubes/her-second-life/) |
 | 중국 본토 출시 | 2023-12-21 |
 | 글로벌 출시 | 2024-05-09 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/desert-flannel/profile/) |
+| 의상 | [야생의 부름](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/desert-flannel/profile/) |
 
 ## 주문
 

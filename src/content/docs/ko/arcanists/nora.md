@@ -38,7 +38,7 @@ sources:
 | 게임 내 추천 의지 | [균형 유지](/ko/psychubes/balance-please/) |
 | 중국 본토 출시 | 2026-07-23 |
 | 글로벌 출시 | 2026-07-23 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/nora/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/nora/profile/) |
 
 ## 주문
 

@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [羽ばたきの刹那](/ja/psychubes/the-fluttering-moment/) |
 | 中国本土版の実装 | 2026-03-05 |
 | グローバル版の実装 | 2026-05-28 |
+| コスチューム | [銀のフィナーレ](/ja/garments/store/)、[我之野兽](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/lorentz-butterfly/profile/) |
 
 ## スペル

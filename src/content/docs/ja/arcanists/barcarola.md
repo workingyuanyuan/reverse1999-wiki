@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [別れの変奏曲](/ja/psychubes/addio-coda/)、[ベルト・イット・アウト](/ja/psychubes/belt-it-out/) |
 | 中国本土版の実装 | 2024-12-12 |
 | グローバル版の実装 | 2025-03-27 |
+| コスチューム | [星帯の輪舞曲](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/barcarola/profile/) |
 
 ## スペル

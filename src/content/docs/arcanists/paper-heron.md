@@ -38,7 +38,7 @@ sources:
 | Psychubes recommended in game | [Wayfarer of the Dao](/psychubes/wayfarer-of-the-dao/) |
 | Mainland release | 2026-01-20 |
 | Global release | 2026-04-16 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/paper-heron/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/paper-heron/profile/) |
 
 ## Incantations
 

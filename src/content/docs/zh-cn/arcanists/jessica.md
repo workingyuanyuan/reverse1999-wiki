@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/)、[落于现象](/zh-cn/psychubes/falling-for-a-sweet-phenomenon/) |
 | 中国大陆版上线 | 2023-08-17 |
 | 国际版上线 | 2023-12-28 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/jessica/profile/) |
+| 衣着 | [午后曳航](/zh-cn/garments/store/)、[乐园之声](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/jessica/profile/) |
 
 ## 咒语
 

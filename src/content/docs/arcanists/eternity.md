@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Fighter's Best Wishes](/psychubes/the-fighters-best-wishes/), [A Satisfied Eater](/psychubes/a-satisfied-eater/), [Night After Night](/psychubes/night-after-night/), [Into the Gentle Current](/psychubes/into-the-gentle-current/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/eternity/profile/) |
+| Garments | [A Visit to the Arctic](/garments/store/), [The Golden Nurturer](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/eternity/profile/) |
 
 ## Incantations
 

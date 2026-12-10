@@ -38,7 +38,7 @@ sources:
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2023-11-30 |
 | Global release | 2024-04-18 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ulu/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ulu/profile/) |
 
 ## Incantations
 

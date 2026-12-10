@@ -44,7 +44,8 @@ sources:
 | 遊戲內推薦的心相 | [鏡頭註腳](/zh-tw/psychubes/off-the-scene/)、[漸近的雨聲](/zh-tw/psychubes/approaching-rain/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/ms-newbabel/profile/) |
+| 衣著 | [以善意加碼](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/ms-newbabel/profile/) |
 
 ## 咒語
 

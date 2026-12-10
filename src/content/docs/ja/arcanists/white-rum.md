@@ -37,6 +37,7 @@ sources:
 | ゲーム内のおすすめ心相 | [バランスに注意](/ja/psychubes/balance-please/) |
 | 中国本土版の実装 | 2024-09-19 |
 | グローバル版の実装 | 2025-01-09 |
+| コスチューム | [宇宙巡航](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/white-rum/profile/) |
 
 ## スペル

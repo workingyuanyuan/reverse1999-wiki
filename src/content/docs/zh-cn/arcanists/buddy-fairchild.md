@@ -39,7 +39,7 @@ sources:
 | 游戏内推荐的心相 | [双焦点问答](/zh-cn/psychubes/never-ending-q-a/)、[惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/) |
 | 中国大陆版上线 | 2025-05-15 |
 | 国际版上线 | 2025-09-19 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/buddy-fairchild/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/buddy-fairchild/profile/) |
 
 ## 咒语
 

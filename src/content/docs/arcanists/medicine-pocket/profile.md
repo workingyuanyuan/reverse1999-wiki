@@ -1,6 +1,6 @@
 ---
 title: "Medicine Pocket profile"
-description: "Medicine Pocket has 4 skins and 34 voice lines in the global client."
+description: "Medicine Pocket has 4 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -133,7 +133,7 @@ Pandora Wilson: But I think it's a marvelous approach to life. You own it, and n
 
 Pandora Wilson: You are paving your own way.
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [女佣看见了](/zh-cn/psychubes/and-the-maid-says/)、[迷途以外](/zh-cn/psychubes/one-with-the-flow/) |
 | 中国大陆版上线 | 2024-08-08 |
 | 国际版上线 | 2024-12-05 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/tuesday/profile/) |
+| 衣着 | [玉瓶宝鉴](/zh-cn/garments/store/)、[冷襁褓](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/tuesday/profile/) |
 
 ## 咒语
 

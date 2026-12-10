@@ -1,6 +1,6 @@
 ---
 title: "Melania profile"
-description: "Melania has 4 skins and 36 voice lines in the global client."
+description: "Melania has 4 garments and 36 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,7 +109,7 @@ Pandora Wilson: I see.
 
 Melania: Goodbye, Ms. Wilson!
 
-## Skins
+## Garments
 
 ### Default Skin
 

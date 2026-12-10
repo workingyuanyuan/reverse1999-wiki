@@ -1,8 +1,8 @@
 ---
 title: "Coppélia profile"
-description: "Coppélia has 3 skins and 68 voice lines in the global client."
+description: "Coppélia has 3 garments and 68 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Coppélia wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Coppélia wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "琺瑯眼 檔案"
@@ -117,13 +117,13 @@ Coppélia: I don't know. I haven't seen them in a long time.
 
 Pandora Wilson: I'm sorry to hear that.  So many of us have lost track of old friends in recent years. Have you considered placing an advert in our magazine?
 
-## Skins
+## Garments
 
 ### Coppélia
 
 > Some call her the Nutcracker, but be sure not to mistake her for the character in the fairy tale.
 
-### Coppélia
+### Song of the Self-Playing Instrument
 
 > Did you hear the instrument singing? It is a song about herself.
 

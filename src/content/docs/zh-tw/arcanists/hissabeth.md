@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [雙焦點問答](/zh-tw/psychubes/never-ending-q-a/)、[大娛樂至上](/zh-tw/psychubes/luxurious-leisure/) |
 | 中國大陸版上線 | 2025-04-10 |
 | 國際版上線 | 2025-07-03 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/hissabeth/profile/) |
+| 衣著 | [群蛇的春祭](/zh-tw/garments/store/)、[巫陽撫彗歌](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/hissabeth/profile/) |
 
 ## 咒語
 

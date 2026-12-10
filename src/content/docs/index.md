@@ -51,6 +51,7 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 - [Plant arcanists](/afflatus/plant/)
 - [Spirit arcanists](/afflatus/spirit/)
 - [Intellect arcanists](/afflatus/intellect/)
+- [Garments](/garments/)
 
 ## Psychubes
 

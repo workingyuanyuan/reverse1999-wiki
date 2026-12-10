@@ -39,7 +39,8 @@ sources:
 | 遊戲內推薦的心相 | [故嘗試證明](/zh-tw/psychubes/for-rehabilitation/)、[在四方城外](/zh-tw/psychubes/outside-the-city/)、[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/) |
 | 中國大陸版上線 | 2024-04-25 |
 | 國際版上線 | 2024-08-29 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/windsong/profile/) |
+| 衣著 | [鑿玉記](/zh-tw/garments/events/)、[魘與夜](/zh-tw/garments/store/)、[銀色等高線](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/windsong/profile/) |
 
 ## 咒語
 

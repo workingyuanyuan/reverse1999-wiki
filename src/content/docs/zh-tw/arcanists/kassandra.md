@@ -40,7 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [史詩的終點](/zh-tw/psychubes/an-epics-end/) |
 | 中國大陸版上線 | 2025-08-28 |
 | 國際版上線 | 2025-08-28 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/kassandra/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/kassandra/profile/) |
 
 ## 咒語
 

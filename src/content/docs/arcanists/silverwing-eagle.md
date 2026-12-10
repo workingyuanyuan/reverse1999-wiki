@@ -38,7 +38,7 @@ sources:
 | Psychubes recommended in game | [Growing Pains](/psychubes/growing-pains/) |
 | Mainland release | 2026-04-30 |
 | Global release | 2026-08-13 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/silverwing-eagle/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/silverwing-eagle/profile/) |
 
 ## Incantations
 

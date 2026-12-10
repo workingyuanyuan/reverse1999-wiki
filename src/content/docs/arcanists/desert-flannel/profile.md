@@ -1,8 +1,8 @@
 ---
 title: "Desert Flannel profile"
-description: "Desert Flannel has 3 skins and 36 voice lines in the global client."
+description: "Desert Flannel has 3 garments and 36 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Desert Flannel wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Desert Flannel wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "沙絲絨 檔案"
@@ -109,7 +109,7 @@ Desert Flannel: Yes, my grandmother's name was also Plappy.
 
 Desert Flannel: Hah, it was always funny at home when I shouted, "Plappy, don't eat bugs off the floor!"
 
-## Skins
+## Garments
 
 ### Default Skin
 

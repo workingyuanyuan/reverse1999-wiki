@@ -37,7 +37,8 @@ sources:
 | 게임 내 추천 의지 | [풍족한 식탁](/ko/psychubes/a-satisfied-eater/), [오락 지상주의](/ko/psychubes/luxurious-leisure/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/pavia/profile/) |
+| 의상 | [늑대의 도약](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/pavia/profile/) |
 
 ## 주문
 

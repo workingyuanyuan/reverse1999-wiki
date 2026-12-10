@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Her Willful Leap](/psychubes/her-willful-leap/) |
 | Mainland release | 2025-11-20 |
 | Global release | 2026-02-12 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/brume/profile/) |
+| Garments | [Full Quack Ahead](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/brume/profile/) |
 
 ## Incantations
 

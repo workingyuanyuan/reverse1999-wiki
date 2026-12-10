@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [蛻至我為我](/zh-tw/psychubes/until-i-am-me/) |
 | 中國大陸版上線 | 2026-05-21 |
 | 國際版上線 | 2026-09-03 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/ms-stranger/profile/) |
+| 衣著 | [沉影探戈](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/ms-stranger/profile/) |
 
 ## 咒語
 

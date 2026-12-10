@@ -40,6 +40,7 @@ sources:
 | Psychubes recommended in game | [Atop the Tempest (not yet official)](/psychubes/atop-the-tempest/) |
 | Mainland release | 2026-09-24 |
 | Global release | not yet |
+| Garments | [虹色冠冕](/garments/store/) |
 
 ## Inheritance
 

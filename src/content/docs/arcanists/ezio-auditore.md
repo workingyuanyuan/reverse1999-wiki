@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [As the Bell Tolls](/psychubes/as-the-bell-tolls/) |
 | Mainland release | 2025-08-07 |
 | Global release | 2025-08-07 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ezio-auditore/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ezio-auditore/profile/) |
 
 ## Incantations
 

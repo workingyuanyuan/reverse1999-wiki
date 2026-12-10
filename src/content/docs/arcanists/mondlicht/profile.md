@@ -1,6 +1,6 @@
 ---
 title: "Mondlicht profile"
-description: "Mondlicht has 3 skins and 34 voice lines in the global client."
+description: "Mondlicht has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -103,7 +103,7 @@ Mondlicht: ... You've never experienced it before. You've never seen how the blo
 
 Mondlicht: A debt of blood must be paid in blood.
 
-## Skins
+## Garments
 
 ### Default Skin
 

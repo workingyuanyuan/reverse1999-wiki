@@ -1,8 +1,8 @@
 ---
 title: "Enigma profile"
-description: "Enigma has 3 skins and 51 voice lines in the global client."
+description: "Enigma has 3 garments and 51 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Enigma wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Enigma wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "啞謎 檔案"
@@ -139,13 +139,13 @@ Pandora Wilson: What do you want most from Laplace right now?
 
 Enigma: A tomorrow untouched by the "Storm."
 
-## Skins
+## Garments
 
 ### Enigma
 
 > First, the world falls apart, followed by reason. And only then do questions begin to surface.
 
-### Enigma
+### Cloze Testing
 
 > The search for an answer about "tomorrow" continues.
 

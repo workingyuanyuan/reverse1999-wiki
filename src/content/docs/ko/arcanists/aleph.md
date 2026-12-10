@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [뇌실은 감옥이다](/ko/psychubes/mental-cage/), [기나긴 속삭임](/ko/psychubes/long-night-talk/) |
 | 중국 본토 출시 | 2025-03-20 |
 | 글로벌 출시 | 2025-06-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/aleph/profile/) |
+| 의상 | [표상의 만찬](/ko/garments/store/), [迷走殿堂](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/aleph/profile/) |
 
 ## 주문
 

@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [千万次应验](/zh-cn/psychubes/the-thousandfold-fate/) |
 | 中国大陆版上线 | 2025-10-30 |
 | 国际版上线 | 2026-01-20 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/beryl/profile/) |
+| 衣着 | [释命运以弦音](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/beryl/profile/) |
 
 ## 咒语
 

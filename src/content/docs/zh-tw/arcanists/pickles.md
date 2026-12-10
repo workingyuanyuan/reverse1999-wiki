@@ -39,7 +39,8 @@ sources:
 | 遊戲內推薦的心相 | [無韻律跳步](/zh-tw/psychubes/offbeat-strides/)、[敲響這窄門](/zh-tw/psychubes/knock-on-the-door/)、[另一個故事](/zh-tw/psychubes/another-story/) |
 | 中國大陸版上線 | 2023-07-05 |
 | 國際版上線 | 2023-11-23 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/pickles/profile/) |
+| 衣著 | [狗狗與海](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/pickles/profile/) |
 
 ## 咒語
 

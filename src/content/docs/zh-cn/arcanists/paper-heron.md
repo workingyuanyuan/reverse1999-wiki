@@ -38,7 +38,7 @@ sources:
 | 游戏内推荐的心相 | [天地一悠游](/zh-cn/psychubes/wayfarer-of-the-dao/) |
 | 中国大陆版上线 | 2026-01-20 |
 | 国际版上线 | 2026-04-16 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/paper-heron/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/paper-heron/profile/) |
 
 ## 咒语
 

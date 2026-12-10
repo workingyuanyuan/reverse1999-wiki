@@ -44,7 +44,8 @@ sources:
 | 遊戲內推薦的心相 | [黎明將到來](/zh-tw/psychubes/dawn-is-coming/)、[新舊歌謠](/zh-tw/psychubes/melodies-old-and-new/)、[鏡頭註腳](/zh-tw/psychubes/off-the-scene/) |
 | 中國大陸版上線 | 2024-04-11 |
 | 國際版上線 | 2024-08-15 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/vila/profile/) |
+| 衣著 | [遠眺色彩](/zh-tw/garments/store/)、[酒色之海的女兒](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/vila/profile/) |
 
 ## 咒語
 

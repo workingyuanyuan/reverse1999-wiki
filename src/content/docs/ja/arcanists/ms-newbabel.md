@@ -44,6 +44,7 @@ sources:
 | ゲーム内のおすすめ心相 | [舞台裏の注釈](/ja/psychubes/off-the-scene/)、[近づく雨の音](/ja/psychubes/approaching-rain/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [善意の値上げ](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/ms-newbabel/profile/) |
 
 ## スペル

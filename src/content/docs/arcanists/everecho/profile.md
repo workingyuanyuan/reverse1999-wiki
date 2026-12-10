@@ -1,8 +1,8 @@
 ---
 title: "Everecho profile"
-description: "Everecho has 3 skins and 51 voice lines in the global client."
+description: "Everecho has 3 garments and 51 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Everecho wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Everecho wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "回聲謠 檔案"
@@ -131,13 +131,13 @@ Everecho: It means that now, they're here too.
 
 Everecho: Nothing will ever be forgotten again.
 
-## Skins
+## Garments
 
 ### Everecho
 
 > A dust-covered puppet, a song, a dream.
 
-### Everecho
+### Silence and Light
 
 > A daisy among the ruins, catching a beam of light. Please take it as a quiet call.
 

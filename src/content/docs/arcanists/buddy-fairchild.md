@@ -39,7 +39,7 @@ sources:
 | Psychubes recommended in game | [Never-Ending Q&A](/psychubes/never-ending-q-a/), [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/) |
 | Mainland release | 2025-05-15 |
 | Global release | 2025-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/buddy-fairchild/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/buddy-fairchild/profile/) |
 
 ## Incantations
 

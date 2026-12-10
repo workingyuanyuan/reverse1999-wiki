@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [圣歌应缄默](/zh-cn/psychubes/the-silent-anthem/) |
 | 中国大陆版上线 | 2026-04-30 |
 | 国际版上线 | 2026-08-13 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/coppelia/profile/) |
+| 衣着 | [醒时声](/zh-cn/garments/store/)、[窗外新世界](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/coppelia/profile/) |
 
 ## 咒语
 

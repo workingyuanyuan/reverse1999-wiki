@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2025-04-10 |
 | Global release | 2025-07-03 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/name-day/profile/) |
+| Garments | [The Deathless Quiet](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/name-day/profile/) |
 
 ## Incantations
 

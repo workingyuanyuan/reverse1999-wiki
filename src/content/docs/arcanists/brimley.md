@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Her Second Life](/psychubes/her-second-life/) |
 | Mainland release | 2024-11-21 |
 | Global release | 2025-03-06 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/brimley/profile/) |
+| Garments | [THOUGHT Ranger](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/brimley/profile/) |
 
 ## Incantations
 

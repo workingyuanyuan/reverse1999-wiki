@@ -1,6 +1,6 @@
 ---
 title: "Narcissus profile"
-description: "Narcissus has 2 skins and 34 voice lines in the global client."
+description: "Narcissus has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -149,13 +149,13 @@ Pandora Wilson: You sound as though you're about to cry.
 
 Narcissus: J-Just wait and see! I'll deliver an even more dazzling performance next time!
 
-## Skins
+## Garments
 
 ### Narcissus
 
 > The first-ever Nymph champion of the Ephaistonos Games! ... Perhaps?
 
-### Narcissus
+### Ripples Yet to Bloom
 
 > On the night before, dew drapes the riverbank.
 

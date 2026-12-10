@@ -1,6 +1,6 @@
 ---
 title: "aliEn T profile"
-description: "aliEn T has 1 skins and 33 voice lines in the global client."
+description: "aliEn T has 1 garments and 33 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -105,7 +105,7 @@ Pandora Wilson: Do you know anything about District 51?
 
 aliEn T: ... No, no, I don't, dear ... Miss ... human friend. I really don't know, okay?! I really don't! I ... I'm not up to anything, nor do I know any secrets! I ... I don't!
 
-## Skins
+## Garments
 
 ### Default Skin
 

@@ -37,7 +37,8 @@ sources:
 | 게임 내 추천 의지 | [풍족한 식탁](/ko/psychubes/a-satisfied-eater/), [우레와 같은 박수](/ko/psychubes/thunderous-applause/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/charlie/profile/) |
+| 의상 | [거울 속 인터루드](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/charlie/profile/) |
 
 ## 주문
 

@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [踽踽獨行](/zh-tw/psychubes/going-along-alone/) |
 | 中國大陸版上線 | 2023-05-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/eagle/profile/) |
+| 衣著 | [第六感](/zh-tw/garments/events/)、[周末探险小队](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/eagle/profile/) |
 
 ## 咒語
 

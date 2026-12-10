@@ -41,7 +41,8 @@ sources:
 | 遊戲內推薦的心相 | [造夢的預演](/zh-tw/psychubes/rehearsal-of-dreams/)、[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/) |
 | 中國大陸版上線 | 2025-02-06 |
 | 國際版上線 | 2025-05-08 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/noire/profile/) |
+| 衣著 | [算塵寰](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/noire/profile/) |
 
 ## 咒語
 

@@ -40,7 +40,7 @@ sources:
 | 게임 내 추천 의지 | [친절한 퇴마사](/ko/psychubes/your-friendly-exorcist/) |
 | 중국 본토 출시 | 2025-01-16 |
 | 글로벌 출시 | 2025-04-24 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/loggerhead/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/loggerhead/profile/) |
 
 ## 주문
 

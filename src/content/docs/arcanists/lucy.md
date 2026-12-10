@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Steps Forward](/psychubes/steps-forward/), [Blasphemer of Night](/psychubes/blasphemer-of-night/) |
 | Mainland release | 2024-05-16 |
 | Global release | 2024-09-19 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lucy/profile/) |
+| Garments | [The Queen's Game](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lucy/profile/) |
 
 ## Incantations
 

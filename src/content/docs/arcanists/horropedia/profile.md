@@ -1,6 +1,6 @@
 ---
 title: "Horropedia profile"
-description: "Horropedia has 3 skins and 34 voice lines in the global client."
+description: "Horropedia has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -99,7 +99,7 @@ Pandora Wilson: Do you believe fear is the root of our problems?
 
 Horropedia: No! But very close! Fear is an instinct, like a catalyst that drives us to find solutions to problems, be it logic, reason, or passion... 80s horror films take this truth and display it plainly to the audience.
 
-## Skins
+## Garments
 
 ### Default Skin
 

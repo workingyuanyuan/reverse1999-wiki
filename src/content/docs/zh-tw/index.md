@@ -51,6 +51,7 @@ sources:
 - [木靈感神秘學家](/zh-tw/afflatus/plant/)
 - [靈靈感神秘學家](/zh-tw/afflatus/spirit/)
 - [智靈感神秘學家](/zh-tw/afflatus/intellect/)
+- [衣著](/zh-tw/garments/)
 
 ## 心相
 

@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [メイドは見た](/ja/psychubes/and-the-maid-says/)、[迷道の外](/ja/psychubes/one-with-the-flow/) |
 | 中国本土版の実装 | 2024-08-08 |
 | グローバル版の実装 | 2024-12-05 |
+| コスチューム | [玉瓶鏡鑑](/ja/garments/store/)、[冷たいおくるみ](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/tuesday/profile/) |
 
 ## スペル

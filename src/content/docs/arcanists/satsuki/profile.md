@@ -1,6 +1,6 @@
 ---
 title: "Satsuki profile"
-description: "Satsuki has 3 skins and 34 voice lines in the global client."
+description: "Satsuki has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -119,7 +119,7 @@ Pandora Wilson: Hmm, I see, and I fully understand how much you don't want to be
 
 Pandora Wilson: By the way, the hares behind you are still holding my camera and recording pen. I'll be very grateful if they can give them back to me.
 
-## Skins
+## Garments
 
 ### Default Skin
 

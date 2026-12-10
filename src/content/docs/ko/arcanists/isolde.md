@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [좁은 문을 두드려라](/ko/psychubes/knock-on-the-door/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/), [무의식의 악몽](/ko/psychubes/shadows-in-the-subconscious/) |
 | 중국 본토 출시 | 2024-02-22 |
 | 글로벌 출시 | 글로벌 클라이언트에 있음 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/isolde/profile/) |
+| 의상 | [올 댓 재즈](/ko/garments/store/), [죽음을 향해 날개짓한다면](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/isolde/profile/) |
 
 ## 주문
 

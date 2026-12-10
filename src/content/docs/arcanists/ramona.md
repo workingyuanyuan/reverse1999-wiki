@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [Drown Out the Hustle](/psychubes/drown-out-the-hustle/) |
 | Mainland release | 2026-03-26 |
 | Global release | 2026-06-18 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/ramona/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/ramona/profile/) |
 
 ## Incantations
 

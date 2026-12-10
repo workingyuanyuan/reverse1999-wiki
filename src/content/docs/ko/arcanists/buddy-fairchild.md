@@ -39,7 +39,7 @@ sources:
 | 게임 내 추천 의지 | [네버엔딩 Q&A](/ko/psychubes/never-ending-q-a/), [친절한 퇴마사](/ko/psychubes/your-friendly-exorcist/) |
 | 중국 본토 출시 | 2025-05-15 |
 | 글로벌 출시 | 2025-09-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/buddy-fairchild/profile/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/buddy-fairchild/profile/) |
 
 ## 주문
 

@@ -1,8 +1,8 @@
 ---
 title: "Bette profile"
-description: "Bette has 2 skins and 35 voice lines in the global client."
+description: "Bette has 2 garments and 35 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Bette wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Bette wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "貝蒂 檔案"
@@ -121,7 +121,7 @@ Pandora Wilson: Do you have a dream?
 
 Bette: ... I believe ... It's just a matter of time until that the dream comes true.
 
-## Skins
+## Garments
 
 ### Default Skin
 

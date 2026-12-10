@@ -42,7 +42,8 @@ sources:
 | 게임 내 추천 의지 | [우레와 같은 박수](/ko/psychubes/thunderous-applause/), [또 다른 이야기](/ko/psychubes/another-story/), [열정의 노래](/ko/psychubes/belt-it-out/), [증명 시도](/ko/psychubes/for-rehabilitation/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/regulus/profile/) |
+| 의상 | [열혈팬](/ko/garments/store/), [출발! 내일로](/ko/garments/store/), [最强音](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/regulus/profile/) |
 
 ## 주문
 

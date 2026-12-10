@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [钟响于暮色](/zh-cn/psychubes/as-the-bell-tolls/) |
 | 中国大陆版上线 | 2025-08-07 |
 | 国际版上线 | 2025-08-07 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ezio-auditore/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ezio-auditore/profile/) |
 
 ## 咒语
 

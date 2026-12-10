@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [春日輕步至](/zh-tw/psychubes/aurora-after-winter/)、[漫長悄悄話](/zh-tw/psychubes/long-night-talk/) |
 | 中國大陸版上線 | 2025-04-24 |
 | 國際版上線 | 2025-07-24 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/kiperina/profile/) |
+| 衣著 | [宇宙之殼](/zh-tw/garments/store/)、[玻璃烏托邦](/zh-tw/garments/store/)、[牧于晚星](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/kiperina/profile/) |
 
 ## 咒語
 

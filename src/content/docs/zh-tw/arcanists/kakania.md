@@ -44,7 +44,8 @@ sources:
 | 遊戲內推薦的心相 | [勇敢者贈言](/zh-tw/psychubes/the-fighters-best-wishes/) |
 | 中國大陸版上線 | 2024-06-06 |
 | 國際版上線 | 2024-10-10 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/kakania/profile/) |
+| 衣著 | [心曲沙龍](/zh-tw/garments/store/)、[時代病看護](/zh-tw/garments/pass/)、[镜中上校](/zh-tw/garments/events/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/kakania/profile/) |
 
 ## 咒語
 

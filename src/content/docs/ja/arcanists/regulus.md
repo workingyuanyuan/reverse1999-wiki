@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [万雷の拍手](/ja/psychubes/thunderous-applause/)、[もうひとつの物語](/ja/psychubes/another-story/)、[ベルト・イット・アウト](/ja/psychubes/belt-it-out/)、[証明の試み](/ja/psychubes/for-rehabilitation/) |
 | 中国本土版の実装 | 2023-05-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [ファナティック](/ja/garments/store/)、[明日への出航！](/ja/garments/store/)、[最强音](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/regulus/profile/) |
 
 ## スペル

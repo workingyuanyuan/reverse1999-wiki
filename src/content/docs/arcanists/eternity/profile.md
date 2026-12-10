@@ -1,6 +1,6 @@
 ---
 title: "Eternity profile"
-description: "Eternity has 4 skins and 34 voice lines in the global client."
+description: "Eternity has 4 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -121,7 +121,7 @@ Eternity: Now that you mention it, I think a Revealing Cloak would be perfect fo
 
 Eternity: As a thank you for this interview, I'll give you a one-of-a-kind deal. What do you say?
 
-## Skins
+## Garments
 
 ### Default Skin
 

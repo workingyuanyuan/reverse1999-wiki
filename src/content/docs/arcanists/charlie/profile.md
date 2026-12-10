@@ -1,6 +1,6 @@
 ---
 title: "Charlie profile"
-description: "Charlie has 3 skins and 34 voice lines in the global client."
+description: "Charlie has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -103,7 +103,7 @@ Pandora Wilson: (Applauds slowly)
 
 Pandora Wilson: Would you like to know my comments? It was marvelous.
 
-## Skins
+## Garments
 
 ### Default Skin
 
@@ -113,7 +113,7 @@ Pandora Wilson: Would you like to know my comments? It was marvelous.
 
 > She stood on the stage. That's her kingdom.
 
-### Charlie
+### Through Mirrors and Curtains
 
 > One person, two figures; like reflection, like shadow.
 

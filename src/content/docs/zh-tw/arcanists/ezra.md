@@ -40,7 +40,8 @@ sources:
 | 遊戲內推薦的心相 | [在仙境之外](/zh-tw/psychubes/beyond-wonderland/)、[新舊歌謠](/zh-tw/psychubes/melodies-old-and-new/)、[勇敢者贈言](/zh-tw/psychubes/the-fighters-best-wishes/) |
 | 中國大陸版上線 | 2023-12-21 |
 | 國際版上線 | 2024-05-09 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/ezra/profile/) |
+| 衣著 | [噫～嗬！](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/ezra/profile/) |
 
 ## 咒語
 

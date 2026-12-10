@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2024-01-11 |
 | Global release | 2024-05-30 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/yenisei/profile/) |
+| Garments | [Around the Riverbend](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/yenisei/profile/) |
 
 ## Incantations
 

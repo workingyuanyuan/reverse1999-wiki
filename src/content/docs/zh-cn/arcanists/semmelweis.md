@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [第三次信任](/zh-cn/psychubes/the-third-commitment/)、[形影相随](/zh-cn/psychubes/in-the-shadow/)、[来自最深处](/zh-cn/psychubes/from-the-depths/) |
 | 中国大陆版上线 | 2024-05-16 |
 | 国际版上线 | 2024-09-19 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/semmelweis/profile/) |
+| 衣着 | [叩门礼仪](/zh-cn/garments/store/)、[心之盈亏](/zh-cn/garments/pass/)、[塞梅尔维斯的往日](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/semmelweis/profile/) |
 
 ## 咒语
 

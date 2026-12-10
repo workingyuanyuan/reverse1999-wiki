@@ -45,6 +45,7 @@ sources:
 | ゲーム内のおすすめ心相 | [四方城の外にて](/ja/psychubes/outside-the-city/)、[もうひとつの物語](/ja/psychubes/another-story/)、[秒針の住み処](/ja/psychubes/on-the-hand-of-time/) |
 | 中国本土版の実装 | 2023-09-28 |
 | グローバル版の実装 | 2024-01-18 |
+| コスチューム | [スタンバイ、ジャンプ、ポーズ](/ja/garments/store/)、[太陽が目を瞑る刻](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/kaalaa-baunaa/profile/) |
 
 ## スペル

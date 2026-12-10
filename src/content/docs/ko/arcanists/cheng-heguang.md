@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [공명이란 티끌과 흙일 뿐](/ko/psychubes/all-honor-is-but-dust/) |
 | 중국 본토 출시 | 2026-02-12 |
 | 글로벌 출시 | 2026-05-07 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/cheng-heguang/profile/) |
+| 의상 | [第三秒](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/cheng-heguang/profile/) |
 
 ## 주문
 

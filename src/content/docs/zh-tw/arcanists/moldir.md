@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [家庭指導員](/zh-tw/psychubes/family-mentor/)、[雙焦點問答](/zh-tw/psychubes/never-ending-q-a/) |
 | 中國大陸版上線 | 2025-06-05 |
 | 國際版上線 | 2025-10-09 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/moldir/profile/) |
+| 衣著 | [石頭城輓歌](/zh-tw/garments/store/)、[玫瑰午睡時](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/moldir/profile/) |
 
 ## 咒語
 

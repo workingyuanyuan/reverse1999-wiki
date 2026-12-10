@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [허물을 벗어 내가 되리라](/ko/psychubes/until-i-am-me/) |
 | 중국 본토 출시 | 2026-05-21 |
 | 글로벌 출시 | 2026-09-03 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/ms-stranger/profile/) |
+| 의상 | [그림자 탱고](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/ms-stranger/profile/) |
 
 ## 주문
 

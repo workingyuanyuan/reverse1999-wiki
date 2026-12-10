@@ -1,8 +1,8 @@
 ---
 title: "Marcus profile"
-description: "Marcus has 4 skins and 64 voice lines in the global client."
+description: "Marcus has 4 garments and 64 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Marcus wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Marcus wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "馬庫斯 檔案"
@@ -111,7 +111,7 @@ Marcus: Sorry ...!
 
 Marcus: ... Perhaps then, for me, the most important thing is a clear selection process.
 
-## Skins
+## Garments
 
 ### Default Skin
 

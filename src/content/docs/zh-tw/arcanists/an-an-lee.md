@@ -39,7 +39,8 @@ sources:
 | 遊戲內推薦的心相 | [驚魂拍檔](/zh-tw/psychubes/your-friendly-exorcist/)、[漫長悄悄話](/zh-tw/psychubes/long-night-talk/) |
 | 中國大陸版上線 | 2023-03-31 |
 | 國際版上線 | 2023-10-26 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/an-an-lee/profile/) |
+| 衣著 | [松雲之間](/zh-tw/garments/events/)、[共生花](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/an-an-lee/profile/) |
 
 ## 咒語
 

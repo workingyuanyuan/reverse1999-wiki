@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [脳の牢獄](/ja/psychubes/mental-cage/)、[長い夜話](/ja/psychubes/long-night-talk/) |
 | 中国本土版の実装 | 2025-03-20 |
 | グローバル版の実装 | 2025-06-19 |
+| コスチューム | [意象の饗宴](/ja/garments/store/)、[迷走殿堂](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/aleph/profile/) |
 
 ## スペル

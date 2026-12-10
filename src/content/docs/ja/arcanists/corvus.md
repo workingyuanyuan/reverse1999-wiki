@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [残された者の旅](/ja/psychubes/bitter-march-of-the-living/) |
 | 中国本土版の実装 | 2025-10-09 |
 | グローバル版の実装 | 2026-01-01 |
+| コスチューム | [哀哭さえも焼き尽くし](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/corvus/profile/) |
 
 ## スペル

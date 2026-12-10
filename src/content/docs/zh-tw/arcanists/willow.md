@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [無韻律跳步](/zh-tw/psychubes/offbeat-strides/)、[非物質真情](/zh-tw/psychubes/transcendent-love/) |
 | 中國大陸版上線 | 2024-10-31 |
 | 國際版上線 | 2025-02-20 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/willow/profile/) |
+| 衣著 | [第二枚預兆](/zh-tw/garments/store/)、[裁春衫](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/willow/profile/) |
 
 ## 咒語
 

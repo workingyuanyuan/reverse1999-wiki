@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [除霊パートナー](/ja/psychubes/your-friendly-exorcist/)、[長い夜話](/ja/psychubes/long-night-talk/) |
 | 中国本土版の実装 | 2023-03-31 |
 | グローバル版の実装 | 2023-10-26 |
+| コスチューム | [松雲の狭間](/ja/garments/events/)、[シンバイオシス・リリー](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/an-an-lee/profile/) |
 
 ## スペル

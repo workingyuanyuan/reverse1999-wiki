@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Blasphemer of Night](/psychubes/blasphemer-of-night/), [Falling for a Sweet Phenomenon](/psychubes/falling-for-a-sweet-phenomenon/) |
 | Mainland release | 2023-08-17 |
 | Global release | 2023-12-28 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/jessica/profile/) |
+| Garments | [Voyage from Your Bed](/garments/store/), [The Sound of Paradise](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/jessica/profile/) |
 
 ## Incantations
 

@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [응답 바람](/ko/psychubes/ready-on-call/), [성 밖의 세상](/ko/psychubes/outside-the-city/), [초침의 서식지](/ko/psychubes/on-the-hand-of-time/) |
 | 중국 본토 출시 | 2025-01-16 |
 | 글로벌 출시 | 2025-04-24 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/liang-yue/profile/) |
+| 의상 | [조설명](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/liang-yue/profile/) |
 
 ## 주문
 

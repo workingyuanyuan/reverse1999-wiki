@@ -42,7 +42,8 @@ sources:
 | 游戏内推荐的心相 | [掌声如雷鸣](/zh-cn/psychubes/thunderous-applause/)、[另一个故事](/zh-cn/psychubes/another-story/)、[纵情一曲](/zh-cn/psychubes/belt-it-out/)、[故尝试证明](/zh-cn/psychubes/for-rehabilitation/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/regulus/profile/) |
+| 衣着 | [狂热分子](/zh-cn/garments/store/)、[启航！向明日](/zh-cn/garments/store/)、[最强音](/zh-cn/garments/events/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/regulus/profile/) |
 
 ## 咒语
 

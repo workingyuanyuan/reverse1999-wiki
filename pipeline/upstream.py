@@ -29,6 +29,9 @@ and compares, page by page, the facts each page rests on:
                      for the endgame modes (pipeline/enemy_modes.py) also the targets of Mane's Bulletin,
                      the layers and round dates of each Isle of Echoes tower, and the issues of Limbo and
                      Lucidscape with the global client's share of each
+  garments/<page>    each garment's route, arcanist and name in both clients, its sale rows (price, window,
+                     shop), the gallery's collections, sets and Coming Soon garments, and the mainland-only
+                     garments (pipeline/garments.py); check() failing (a count or a placement changed)
   community/         a new arcanist in the mainland client: its version's guides are looked for
   story/             the Story Compendium's commit (records/story.json): a newer commit that changes the
                      reading text is a note
@@ -162,6 +165,15 @@ def system_facts(pins):
 			out['enemies'].setdefault('enemies/bosses-story', {})['clients differ'] = d
 	except (AssertionError, KeyError, ValueError, SystemExit) as e:  # the data no longer fits what the pages assume
 		out['enemies'] = {'enemies/bosses-story': {'cannot be written': repr(e)}}
+	import garments
+	garments = importlib.reload(garments)  # its tables are cached per pin
+	try:
+		out['garments'] = garments.facts()
+		errors = garments.check()
+		if errors:
+			out['garments'].setdefault('garments/index', {})['check fails'] = errors
+	except (AssertionError, KeyError, ValueError, SystemExit) as e:  # the data no longer fits what the pages assume
+		out['garments'] = {'garments/index': {'cannot be written': repr(e)}}
 	try:
 		r = write_systems.resonance_data()
 		out['resonance'] = {
@@ -278,6 +290,9 @@ def main():
 			for page in ('statuses', 'insight', 'combat', 'resonance', 'materials', 'resource-stages'):
 				for part in diff_parts(old[page], new[page]):
 					lines.append(f'systems/{page}: {part} changed')
+			for page in diff_parts(old['garments'], new['garments']):
+				parts = diff_parts(old['garments'].get(page, {}), new['garments'].get(page, {}))
+				lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')
 			for page in diff_parts(old['enemies'], new['enemies']):
 				parts = diff_parts(old['enemies'].get(page, {}), new['enemies'].get(page, {}))
 				lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')

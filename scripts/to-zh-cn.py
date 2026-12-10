@@ -107,9 +107,11 @@ def page(src, rel):
 base = os.path.join(root, 'zh-tw')
 files = sorted(glob.glob(base + '/**/*.md', recursive=True))
 # The story and profile pages of zh-cn hold the mainland client's own text: pipeline/story.py
-# and pipeline/profile.py write them. The enemy pages are written below (pipeline/enemies.py).
+# and pipeline/profile.py write them. The enemy and garment pages are written below (pipeline/enemies.py,
+# pipeline/garments.py).
 files = [f for f in files if not os.path.relpath(f, base).startswith('story' + os.sep)
     and not os.path.relpath(f, base).startswith('enemies' + os.sep)
+    and not os.path.relpath(f, base).startswith('garments' + os.sep)
     and not re.match(r'arcanists/[^/]+/profile\.md$', os.path.relpath(f, base).replace(os.sep, '/'))]
 for f in files:
     page(f, os.path.relpath(f, base))
@@ -144,3 +146,9 @@ print('statuses: effects written from the mainland client')
 # client (pipeline/enemies.py).
 import enemies  # noqa: E402
 print(enemies.write_zh_cn(conv), 'enemy pages written from the mainland client')
+
+# The garment pages likewise, and the Garments row of the arcanist pages, whose names are the
+# mainland client's (pipeline/garments.py).
+import garments  # noqa: E402
+pages_written, rows = garments.write_zh_cn(conv)
+print(pages_written, 'garment pages written from the mainland client;', rows, 'arcanist pages given the mainland garment names')

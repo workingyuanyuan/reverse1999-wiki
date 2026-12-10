@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [소리와 색](/ko/psychubes/spinning-yarns/) |
 | 중국 본토 출시 | 2023-07-27 |
 | 글로벌 출시 | 2023-12-07 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/blonney/profile/) |
+| 의상 | [엉성한 지알로 영화](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/blonney/profile/) |
 
 ## 주문
 

@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [寻入夜深处](/zh-cn/psychubes/stray-off-the-path/)、[在四方城外](/zh-cn/psychubes/outside-the-city/)、[掌声如雷鸣](/zh-cn/psychubes/thunderous-applause/) |
 | 中国大陆版上线 | 2024-08-29 |
 | 国际版上线 | 2024-12-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/argus/profile/) |
+| 衣着 | [星间追猎秀](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/argus/profile/) |
 
 ## 咒语
 

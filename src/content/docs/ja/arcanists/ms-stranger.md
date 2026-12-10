@@ -38,6 +38,7 @@ sources:
 | ゲーム内のおすすめ心相 | [私が「私」になるまで](/ja/psychubes/until-i-am-me/) |
 | 中国本土版の実装 | 2026-05-21 |
 | グローバル版の実装 | 2026-09-03 |
+| コスチューム | [沈影のタンゴ](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/ms-stranger/profile/) |
 
 ## スペル

@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [家族の導き手](/ja/psychubes/family-mentor/)、[終わらないQ&A](/ja/psychubes/never-ending-q-a/) |
 | 中国本土版の実装 | 2025-06-05 |
 | グローバル版の実装 | 2025-10-09 |
+| コスチューム | [リュベロンの牧歌](/ja/garments/store/)、[薔薇の微睡み](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/moldir/profile/) |
 
 ## スペル

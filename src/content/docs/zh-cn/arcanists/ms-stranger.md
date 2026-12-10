@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [蜕至我为我](/zh-cn/psychubes/until-i-am-me/) |
 | 中国大陆版上线 | 2026-05-21 |
 | 国际版上线 | 2026-09-03 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/ms-stranger/profile/) |
+| 衣着 | [沉影探戈](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/ms-stranger/profile/) |
 
 ## 咒语
 

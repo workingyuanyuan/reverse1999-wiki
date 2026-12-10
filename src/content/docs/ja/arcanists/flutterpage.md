@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [秒針の住み処](/ja/psychubes/on-the-hand-of-time/)、[愛の本質](/ja/psychubes/transcendent-love/)、[春の足取り](/ja/psychubes/aurora-after-winter/) |
 | 中国本土版の実装 | 2024-11-21 |
 | グローバル版の実装 | 2025-03-06 |
+| コスチューム | [明日へなびく春風](/ja/garments/store/)、[アトミック・アラーム](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/flutterpage/profile/) |
 
 ## スペル

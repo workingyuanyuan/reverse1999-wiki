@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [原子の芸術](/ja/psychubes/the-art-of-atoms/)、[科学の振付](/ja/psychubes/the-dance-of-science/) |
 | 中国本土版の実装 | 2026-07-23 |
 | グローバル版の実装 | 2026-07-23 |
+| コスチューム | [プログラムド・エレジー](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/the-twins/profile/) |
 
 ## スペル

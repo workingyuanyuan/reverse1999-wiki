@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [大娛樂至上](/zh-tw/psychubes/luxurious-leisure/)、[可度量之心](/zh-tw/psychubes/the-carat-of-a-heart/)、[家庭指導員](/zh-tw/psychubes/family-mentor/) |
 | 中國大陸版上線 | 2023-06-15 |
 | 國際版上線 | 2023-11-09 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/melania/profile/) |
+| 衣著 | [夜晚如此祥和](/zh-tw/garments/store/)、[紅與白](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/melania/profile/) |
 
 ## 咒語
 

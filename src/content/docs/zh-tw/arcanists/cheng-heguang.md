@@ -38,7 +38,8 @@ sources:
 | 遊戲內推薦的心相 | [功名塵與土](/zh-tw/psychubes/all-honor-is-but-dust/) |
 | 中國大陸版上線 | 2026-02-12 |
 | 國際版上線 | 2026-05-07 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/cheng-heguang/profile/) |
+| 衣著 | [第三秒](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/cheng-heguang/profile/) |
 
 ## 咒語
 

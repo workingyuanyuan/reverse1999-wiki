@@ -1,8 +1,8 @@
 ---
 title: "Kakania profile"
-description: "Kakania has 4 skins and 50 voice lines in the global client."
+description: "Kakania has 4 garments and 50 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Kakania wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Kakania wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "卡卡尼亞 檔案"
@@ -99,7 +99,7 @@ Kakania: Maybe next time we can sit down and talk?
 
 Pandora Wilson: I'd never give you that opportunity to succeed, Miss Kakania.
 
-## Skins
+## Garments
 
 ### Default Skin
 

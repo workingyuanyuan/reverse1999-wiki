@@ -1,6 +1,6 @@
 ---
 title: "Cheng Heguang profile"
-description: "Cheng Heguang has 2 skins and 34 voice lines in the global client."
+description: "Cheng Heguang has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -93,13 +93,13 @@ Cheng Heguang: That is why I live a disciplined life, rising at dawn to sweep th
 
 Cheng Heguang: Some of the others in the Suitcase have heard tell of my routine, which has led to some strange looks ... I'm not certain why.
 
-## Skins
+## Garments
 
 ### Cheng Heguang
 
 > Swift as a sparrow, proud as a swan.
 
-### Cheng Heguang
+### Breaking Free from a Burning Cage
 
 > Only with the light from the burning cage could he see the sky beyond.
 

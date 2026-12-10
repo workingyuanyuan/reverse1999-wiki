@@ -44,6 +44,7 @@ sources:
 | ゲーム内のおすすめ心相 | [夜は明ける](/ja/psychubes/dawn-is-coming/)、[懐かしい歌、新しいメロディー](/ja/psychubes/melodies-old-and-new/)、[舞台裏の注釈](/ja/psychubes/off-the-scene/) |
 | 中国本土版の実装 | 2024-04-11 |
 | グローバル版の実装 | 2024-08-15 |
+| コスチューム | [遥かな色彩](/ja/garments/store/)、[ブドウ酒色の海にて](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/vila/profile/) |
 
 ## スペル

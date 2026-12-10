@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Ready on Call](/psychubes/ready-on-call/), [Outside the City](/psychubes/outside-the-city/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2025-01-16 |
 | Global release | 2025-04-24 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/liang-yue/profile/) |
+| Garments | [The Moon's Reflection](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/liang-yue/profile/) |
 
 ## Incantations
 

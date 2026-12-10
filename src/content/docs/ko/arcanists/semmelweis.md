@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [세 번째 신뢰](/ko/psychubes/the-third-commitment/), [그림자처럼](/ko/psychubes/in-the-shadow/), [가장 깊은 곳에서](/ko/psychubes/from-the-depths/) |
 | 중국 본토 출시 | 2024-05-16 |
 | 글로벌 출시 | 2024-09-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/semmelweis/profile/) |
+| 의상 | [노크 에티켓](/ko/garments/store/), [마음의 손익](/ko/garments/pass/), [塞梅尔维斯的往日](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/semmelweis/profile/) |
 
 ## 주문
 

@@ -1,6 +1,6 @@
 ---
 title: "Balloon Party profile"
-description: "Balloon Party has 3 skins and 34 voice lines in the global client."
+description: "Balloon Party has 3 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -115,7 +115,7 @@ Pandora Wilson: No, nothing. Please go on. Tell me how you prepare for parties.
 
 Balloon Party: Sure! It's never easy to prepare for a party! But it's what I like to do, so it always makes me happy—
 
-## Skins
+## Garments
 
 ### Default Skin
 

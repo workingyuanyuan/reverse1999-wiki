@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [ささやかな願い](/ja/psychubes/tiny-wish/) |
 | 中国本土版の実装 | 2024-05-30 |
 | グローバル版の実装 | 2024-09-19 |
+| コスチューム | [礁骨回响](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/lorelei/profile/) |
 
 ## スペル

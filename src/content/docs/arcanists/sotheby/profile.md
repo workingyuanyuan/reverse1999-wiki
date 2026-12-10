@@ -1,8 +1,8 @@
 ---
 title: "Sotheby profile"
-description: "Sotheby has 4 skins and 49 voice lines in the global client."
+description: "Sotheby has 4 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Sotheby wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Sotheby wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "蘇芙比 檔案"
@@ -101,7 +101,7 @@ Sotheby: Yes, it is! There is no doubt that it's cute! My dear lady, don't you t
 
 Pandora Wilson: I'm not quite sure if that's a compliment.
 
-## Skins
+## Garments
 
 ### Default Skin
 

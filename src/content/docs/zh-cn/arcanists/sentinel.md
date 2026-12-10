@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [归乡哀悼词](/zh-cn/psychubes/homecoming-lament/)、[在四方城外](/zh-cn/psychubes/outside-the-city/) |
 | 中国大陆版上线 | 2025-06-26 |
 | 国际版上线 | 2025-10-30 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/sentinel/profile/) |
+| 衣着 | [镜廊宣言](/zh-cn/garments/store/)、[称量罪与理](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/sentinel/profile/) |
 
 ## 咒语
 

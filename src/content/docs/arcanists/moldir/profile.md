@@ -1,8 +1,8 @@
 ---
 title: "Moldir profile"
-description: "Moldir has 4 skins and 49 voice lines in the global client."
+description: "Moldir has 4 garments and 49 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Moldir wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Moldir wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "莫莉德爾 檔案"
@@ -105,7 +105,7 @@ Pandora Wilson: That was in our October 19■■ issue ... I see, so one of thos
 
 Moldir: 52 seconds.
 
-## Skins
+## Garments
 
 ### Default Skin
 

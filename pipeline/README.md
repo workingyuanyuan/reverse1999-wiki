@@ -15,6 +15,7 @@ python3 -I pipeline/scaffold.py profile <page.md> ...     # rewrite the profile 
 python3 -I pipeline/write_indexes.py             # the Afflatus index pages and the home page's generated parts
 python3 -I pipeline/write_systems.py [lang ...]  # systems/releases, birthdays, insight, statuses, resonance, materials and resource-stages (materials.py)
 python3 -I pipeline/enemies.py check | write [lang ...]   # enemies/: boss indexes, boss pages, chapter line-ups, the endgame modes from pipeline/enemy_modes.py: Mane's Bulletin, Isle of Echoes, Limbo, Lucidscape (en zh-tw ja ko; zh-cn via to-zh-cn); asserts HP against Fandom and compares the clients first; then write_systems for the Boss column of resource-stages
+python3 -I pipeline/garments.py check | write [lang ...]  # garments/: overview, Garment Shop, Roar Jukebox, events, Garment Gallery (en zh-tw ja ko; zh-cn via to-zh-cn); asserts the counts and each garment's place first; then scaffold.py profile for the Garments row of arcanist pages, and to-zh-cn
 python3 -I pipeline/kit_text.py write <slug> ... # the kit of arcanist pages in the game's text
 python3 -I pipeline/psychube.py text <slug> [lang ...] | write <lang> <slug|all> | check <page.md> ... | indexes | effects | art   # Psychube pages: text for writers, skeletons, check, index pages, effect sections, art lines
 python3 -I pipeline/edition_notes.py write       # the edition differences at the end of arcanist and Psychube pages (then to-zh-cn)
@@ -41,6 +42,16 @@ The page scripts write every language but `zh-cn`; `to-zh-cn.py` writes that one
 - `records/community/`: `sources.json` (one record per guide video; `mirror` the creator's YouTube upload, read and linked first where there is one) and `claims.json` (one record per piece of advice, with the second of the video it rests on, or the creator's comment); the `_about` of each gives the fields and how a source's version is set. `build_community.py` resolves every arcanist and Psychube name in a claim against the records or stops, and writes one page per arcanist (`community/<slug>`), each showing only its newest version's guides, one index of guide pages per Afflatus (`community/<afflatus>`, which the home page links: one list of every guide passes the first 5,000 characters) and the section index. A Psychube or Portrait gain table holds at most 12 rows, so that a readability-style extractor keeps the article. In the sidebar the guide pages appear only on the section's own pages (`src/routeData.ts`). Claims carry en, zh-tw, ja and ko; `to-zh-cn.py` writes the zh-cn pages. Transcripts, frames and pictures of a guide stay out of the repository (`../COMMUNITY.md`).
 - A mechanic a guide states or its creator found by testing goes to `records/mechanics.json`, not to the claims: `mechanics.py` writes it to the section Mechanics in detail (機制細節) of the arcanist, Psychube or system page, after the game's text and before the edition differences, with one footnote per video and the video in `sources`. Each sentence names the game version of its video.
 - Terms in claims are the official strings of each language. A term the global client lacks (洞知, a mainland-only mechanic) stays in Simplified Chinese in the English, Japanese and Korean sentences and is converted in Traditional Chinese, as in the edition notes (agent, 2026-12-01): no translation is made up for a game term.
+
+## Look: decisions (approved 2026-11-22)
+
+The header comment of `src/styles/reverse.css` describes the look and holds its values.
+
+- Taken from the mainland and Taiwan official sites: parchment text, tan secondary text, one orange-brown accent family, serif headings (Noto Serif TC, SC, JP and KR from `@fontsource`, weight 600, each language's cut drawing its Latin letters too), a copper rhombus before section headings and the site name. Body text stays sans-serif. Favicon: a copper rhombus with rain lines.
+- The site opens in the dark theme; a reader's choice of light, dark or auto is kept (`ThemeProvider.astro`, `ThemeSelect.astro`).
+- The dark theme keeps the text column darkest and its links parchment with a copper line (copper small text falls short of contrast on black); the values, the size of character art and the screenshot check for a change of ground are in the next section.
+- Not adopted, as too heavy for a reference site: narrative decoration (floating photos, background big type, catalogue micro text, mirrored titles), paper surfaces, serif body text.
+- Motion: entrances measured from the official site, and rain that keeps rising, as the Storm does in the game's story. A mask keeps it out of the text column only, so it runs behind the sidebar, the table of contents, the margins and the bands outside the centred frame (owner, 2026-11-26).
 
 ## Look: values and checks
 

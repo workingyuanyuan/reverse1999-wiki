@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [천만번의 효험](/ko/psychubes/the-thousandfold-fate/) |
 | 중국 본토 출시 | 2025-10-30 |
 | 글로벌 출시 | 2026-01-20 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/beryl/profile/) |
+| 의상 | [释命运以弦音](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/beryl/profile/) |
 
 ## 주문
 

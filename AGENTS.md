@@ -2,7 +2,7 @@
 
 An unofficial wiki for the game Reverse: 1999 (重返未來：1999 / 重返未来：1999; developer and global publisher Bluepoch 深藍互動), at `https://yuanaruru.com/reverse1999-wiki/`. The rules in `../AGENTS.md` apply; this file holds what is specific to this site.
 
-Read before the work: `SOURCES.md` before fetching a source or reading the game tables (what each allows, the data codes, where each kind of fact is read and how it was checked); `pipeline/README.md` before running a pipeline script (commands, and the official terms per language for writers); `upstream/README.md` when `pnpm upstream` reports a difference; `../COMMUNITY.md` before working on `community/` and when a version lands. The state of the work goes in `reviews/work-log.md`; the questions people ask and the agent test set in `tests/agent-eval/questions.md`.
+Read before the work: `SOURCES.md` before fetching a source (what each allows) and `SOURCES-game-data.md` before reading the game tables (the data codes, where each kind of fact is read and how it was checked); `pipeline/README.md` before running a pipeline script (commands, the official terms per language for writers, the look); `upstream/README.md` when `pnpm upstream` reports a difference; `../COMMUNITY.md` before working on `community/` and when a version lands. The state of the work goes in `reviews/work-log.md`; the questions people ask and the agent test set in `tests/agent-eval/questions.md`.
 
 ## Decisions
 
@@ -26,6 +26,7 @@ By the owner unless marked `agent`; the owner may change an agent's default.
 - Edition differences (agent, 2026-11-24): each page shows one edition of the game's text, so where the editions differ on a value or condition, the last section (`## Edition differences`, from `records/edition-notes.json`) says so in our own words, and lists Epiphanies out on the mainland only. Where the two clients disagree on a value or a target, the page gives the mainland reading and says in one clause what the global client has.
 - Community section 社群攻略 (owner, 2026-12-01): the character evaluations (角色评测) of 春风满马's Bilibili collection, one per arcanist; previews, version and pull advice stay out. Where the creator uploaded the video to YouTube, that copy is read and linked first. `build_community.py` writes `community/` from `records/community/` (`pipeline/README.md`).
 - Enemies (2026-12-09): boss pages, each stage's enemies, and the endgame modes' bosses (`pipeline/enemies.py`); a rotating mode gives its roster and dates, never which is current.
+- Garments (2026-12-10): `garments/` by obtain route and gallery set, each client's latest sale window and price (not a first release) (`pipeline/garments.py`); titles use the global client's term (Garment, 衣著).
 - No answer line on profile pages and story stages (`hidesAnswer` in `src/lib/site.mjs`).
 - Home page key visual: "The Storm Is Coming", the rain scene of the Taiwan official site; the other official sites show only the current version's art.
 - The owner confirms every change before it goes live.
@@ -42,14 +43,12 @@ python3 -I pipeline/lint_page.py <page.md> ...            # one-page check: fron
 uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py     # zh-tw pages -> zh-cn pages (calls kit_text and psychube effects for zh-cn)
 ```
 
-The other pipeline scripts (fetch, records, page writers, art) are in `pipeline/README.md`.
-
 ## Content rules
 
 - Never edit `src/content/docs/zh-cn/`, the story pages, the profile pages or `community/` by hand.
 - Arcanist pages: profile table (rarity, Afflatus, damage type, tags, Resonance set and patterns, recommended Psychubes, mainland and global release), then the kit in the game's own text (Incantations by rank, Ultimate, Inheritance by Insight with the materials table, Portrait, Euphoria, the statuses the kit names), a five-language names table, and the edition differences. Only labels and headings are ours. zh-cn pages take the mainland client's text, cut to the entries the global client has.
 - Psychube pages and the statuses page are written by `psychube.py` and `write_systems.py`; what each holds is in `pipeline/README.md`. On the statuses page the column of arcanists does not claim they apply the status.
-- A fact that neither the tables nor a second source states is left off the page: level costs, the values of Resonance Ideas, which arcanists show Reasoning instead of Resonance, that Spirit and Intellect each have the advantage over the other. `SOURCES.md` lists these with what was read.
+- A fact that neither the tables nor a second source states is left off the page: level costs, the values of Resonance Ideas, which arcanists show Reasoning instead of Resonance, that Spirit and Intellect each have the advantage over the other. `SOURCES-game-data.md` lists these with what was read.
 - A banner's type is the one its rule text names in brackets (【限时角色征集】), not its title. Read the rule text under the key that `const.json` names.
 - Official terms per language come from `cache/glossary.json` (`glossary.py`); the list of core terms is in `pipeline/README.md`. In Traditional Chinese 啟示 is Eureka, a team mechanic; Epiphany is 閃念.
 - Story pages are written by `pipeline/story.py` and never by hand; `check_prose.py` and `to-zh-cn.py` skip `story/`. How names are taken, what the sidebar shows on profile, chapter and stage pages and why stage pages are left out of `llms.txt`: `pipeline/README.md`.
@@ -57,10 +56,4 @@ The other pipeline scripts (fetch, records, page writers, art) are in `pipeline/
 
 ## Look (approved 2026-11-22)
 
-The header comment of `src/styles/reverse.css` describes the look and holds its values.
-
-- Taken from the mainland and Taiwan official sites: parchment text, tan secondary text, one orange-brown accent family, serif headings (Noto Serif TC, SC, JP and KR from `@fontsource`, weight 600, each language's cut drawing its Latin letters too), a copper rhombus before section headings and the site name. Body text stays sans-serif. Favicon: a copper rhombus with rain lines.
-- The site opens in the dark theme; a reader's choice of light, dark or auto is kept (`ThemeProvider.astro`, `ThemeSelect.astro`).
-- The dark theme keeps the text column darkest and its links parchment with a copper line (copper small text falls short of contrast on black); the values, the size of character art and the screenshot check for a change of ground are in `pipeline/README.md` (Look).
-- Not adopted, as too heavy for a reference site: narrative decoration (floating photos, background big type, catalogue micro text, mirrored titles), paper surfaces, serif body text.
-- Motion: entrances measured from the official site, and rain that keeps rising, as the Storm does in the game's story. A mask keeps it out of the text column only, so it runs behind the sidebar, the table of contents, the margins and the bands outside the centred frame (owner, 2026-11-26).
+The decisions on the look are in `pipeline/README.md` (Look): read them before you change the skin, the header, the sidebar or motion.

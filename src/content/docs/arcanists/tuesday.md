@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [And the Maid Says](/psychubes/and-the-maid-says/), [One with the Flow](/psychubes/one-with-the-flow/) |
 | Mainland release | 2024-08-08 |
 | Global release | 2024-12-05 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/tuesday/profile/) |
+| Garments | [Story of the Jade Vase](/garments/store/), [Cold Cradle](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/tuesday/profile/) |
 
 ## Incantations
 

@@ -39,7 +39,8 @@ sources:
 | 游戏内推荐的心相 | [向种子呢喃](/zh-cn/psychubes/buds-yet-to-bloom/)、[非物质真情](/zh-cn/psychubes/transcendent-love/)、[秒针栖息地](/zh-cn/psychubes/on-the-hand-of-time/) |
 | 中国大陆版上线 | 2025-07-17 |
 | 国际版上线 | 2025-11-20 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/charon/profile/) |
+| 衣着 | [亡者的恩赐](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/charon/profile/) |
 
 ## 咒语
 

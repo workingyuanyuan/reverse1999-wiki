@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Outside the City](/psychubes/outside-the-city/), [Stray Off the Path](/psychubes/stray-off-the-path/) |
 | Mainland release | 2024-01-11 |
 | Global release | 2024-05-30 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/jiu-niangzi/profile/) |
+| Garments | [Blossom Spring Fairy](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/jiu-niangzi/profile/) |
 
 ## Incantations
 

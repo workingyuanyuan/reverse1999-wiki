@@ -39,7 +39,8 @@ sources:
 | Psychubes recommended in game | [Buds Yet to Bloom](/psychubes/buds-yet-to-bloom/), [Transcendent Love](/psychubes/transcendent-love/), [On the Hand of Time](/psychubes/on-the-hand-of-time/) |
 | Mainland release | 2025-07-17 |
 | Global release | 2025-11-20 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/charon/profile/) |
+| Garments | [Gift of the Dead](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/charon/profile/) |
 
 ## Incantations
 

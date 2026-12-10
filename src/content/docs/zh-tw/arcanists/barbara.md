@@ -40,7 +40,7 @@ sources:
 | 遊戲內推薦的心相 | [漫長悄悄話](/zh-tw/psychubes/long-night-talk/)、[步此苦旅](/zh-tw/psychubes/take-the-hard-journey/)、[勇往直前](/zh-tw/psychubes/lets-set-sail/) |
 | 中國大陸版上線 | 2024-08-08 |
 | 國際版上線 | 2024-12-05 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/barbara/profile/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/barbara/profile/) |
 
 ## 咒語
 

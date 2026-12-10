@@ -37,7 +37,8 @@ sources:
 | Psychubes recommended in game | [Her Mournful Face](/psychubes/her-mournful-face/) |
 | Mainland release | 2023-09-07 |
 | Global release | 2024-01-18 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/kanjira/profile/) |
+| Garments | [The Night Visitor](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/kanjira/profile/) |
 
 ## Incantations
 

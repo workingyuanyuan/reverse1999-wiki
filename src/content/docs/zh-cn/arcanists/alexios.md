@@ -38,7 +38,7 @@ sources:
 | 游戏内推荐的心相 | [夜色亵渎者](/zh-cn/psychubes/blasphemer-of-night/) |
 | 中国大陆版上线 | 2025-08-28 |
 | 国际版上线 | 2025-08-28 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/alexios/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/alexios/profile/) |
 
 ## 咒语
 

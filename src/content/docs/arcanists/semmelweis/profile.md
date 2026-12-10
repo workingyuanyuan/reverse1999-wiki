@@ -1,6 +1,6 @@
 ---
 title: "Semmelweis profile"
-description: "Semmelweis has 4 skins and 34 voice lines in the global client."
+description: "Semmelweis has 4 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,7 +109,7 @@ Pandora Wilson: I remember hearing that you were quite popular at the Foundation
 
 Semmelweis: The entire Foundation is made up of friendly people, thanks to everyone's hard work. Oh, by the way, I also find UTTU's method of distribution quite fascinating. I wonder what arcane principles are at work here?
 
-## Skins
+## Garments
 
 ### Default Skin
 

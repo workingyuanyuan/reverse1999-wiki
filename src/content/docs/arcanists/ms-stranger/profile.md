@@ -1,8 +1,8 @@
 ---
 title: "Ms. Stranger profile"
-description: "Ms. Stranger has 3 skins and 51 voice lines in the global client."
+description: "Ms. Stranger has 3 garments and 51 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "A voice line with a skin name in brackets after its label plays only while Ms. Stranger wears that skin."
+caveat: "A voice line with a garment name in brackets after its label plays only while Ms. Stranger wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "無名者 檔案"
@@ -107,13 +107,13 @@ Pandora Wilson: I see. When you put it that way, it does seem a little dramatic.
 
 Ms. Stranger: You need a little drama to say anything worth saying, ma'am.
 
-## Skins
+## Garments
 
 ### Ms. Stranger
 
 > Turn off the lights and listen: her wings crack in the dark.
 
-### Ms. Stranger
+### Down a Dark Path
 
 > She still walks that same dark path, but for the first time, she makes her own decisions along the way.
 

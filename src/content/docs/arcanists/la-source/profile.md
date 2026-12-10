@@ -1,6 +1,6 @@
 ---
 title: "La Source profile"
-description: "La Source has 2 skins and 33 voice lines in the global client."
+description: "La Source has 2 garments and 33 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -101,7 +101,7 @@ La Source: I will always "help" them!
 
 Pandora Wilson: I think this is probably not what they wished for. Ahem ... but I sincerely hope to see improvement one day.
 
-## Skins
+## Garments
 
 ### Default Skin
 

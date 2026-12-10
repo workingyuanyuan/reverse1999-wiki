@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [The Loner](/psychubes/the-loner/) |
 | Mainland release | 2023-07-06 |
 | Global release | 2023-11-23 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/diggers/profile/) |
+| Garments | [Another Assumption](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/diggers/profile/) |
 
 ## Incantations
 

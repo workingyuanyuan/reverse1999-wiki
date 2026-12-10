@@ -37,7 +37,7 @@ sources:
 | Resonance Patterns | [T-shaped set](/systems/resonance/): Elucidation, Genuinity, Hyper, Inspire, Delirament |
 | Mainland release | — |
 | Global release | in the global client |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lady-by-the-lake/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lady-by-the-lake/profile/) |
 
 ## Incantations
 

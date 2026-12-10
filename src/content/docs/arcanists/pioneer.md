@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Long Night Talk](/psychubes/long-night-talk/), [Take the Hard Journey](/psychubes/take-the-hard-journey/), [Let's Set Sail](/psychubes/lets-set-sail/) |
 | Mainland release | 2024-06-27 |
 | Global release | 2024-10-31 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/pioneer/profile/) |
+| Garments | [Idol Fascinations](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/pioneer/profile/) |
 
 ## Incantations
 

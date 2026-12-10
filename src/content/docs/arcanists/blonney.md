@@ -38,7 +38,8 @@ sources:
 | Psychubes recommended in game | [Spinning Yarns](/psychubes/spinning-yarns/) |
 | Mainland release | 2023-07-27 |
 | Global release | 2023-12-07 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/blonney/profile/) |
+| Garments | [The Giallo Grind](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/blonney/profile/) |
 
 ## Incantations
 

@@ -38,7 +38,8 @@ sources:
 | 游戏内推荐的心相 | [漫长悄悄话](/zh-cn/psychubes/long-night-talk/)、[步此苦旅](/zh-cn/psychubes/take-the-hard-journey/)、[勇往直前](/zh-cn/psychubes/lets-set-sail/) |
 | 中国大陆版上线 | 2024-01-11 |
 | 国际版上线 | 2024-05-30 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/yenisei/profile/) |
+| 衣着 | [蓝河湾](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/yenisei/profile/) |
 
 ## 咒语
 

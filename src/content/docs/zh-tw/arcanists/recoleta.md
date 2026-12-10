@@ -42,7 +42,8 @@ sources:
 | 遊戲內推薦的心相 | [最後的投擲](/zh-tw/psychubes/the-final-roll/)、[可度量之心](/zh-tw/psychubes/the-carat-of-a-heart/) |
 | 中國大陸版上線 | 2025-02-27 |
 | 國際版上線 | 2025-05-29 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/recoleta/profile/) |
+| 衣著 | [拉曼查幻想](/zh-tw/garments/store/)、[文字，自始至終](/zh-tw/garments/pass/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/recoleta/profile/) |
 
 ## 咒語
 

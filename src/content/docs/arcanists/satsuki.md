@@ -36,7 +36,8 @@ sources:
 | Psychubes recommended in game | [Blasphemer of Night](/psychubes/blasphemer-of-night/), [Luxurious Leisure](/psychubes/luxurious-leisure/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/satsuki/profile/) |
+| Garments | [Silver Rose](/garments/pass/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/satsuki/profile/) |
 
 ## Incantations
 

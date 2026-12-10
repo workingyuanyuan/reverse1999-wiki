@@ -39,6 +39,7 @@ sources:
 | ゲーム内のおすすめ心相 | [二度目の人生](/ja/psychubes/her-second-life/) |
 | 中国本土版の実装 | 2025-04-10 |
 | グローバル版の実装 | 2025-07-03 |
+| コスチューム | [永遠の沈黙](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/name-day/profile/) |
 
 ## スペル

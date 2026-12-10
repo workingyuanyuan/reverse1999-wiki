@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [헤아릴 수 있는 마음](/ko/psychubes/the-carat-of-a-heart/), [균형 유지](/ko/psychubes/balance-please/), [꿈의 리허설](/ko/psychubes/rehearsal-of-dreams/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/a-knight/profile/) |
+| 의상 | [세상을 가로질러](/ko/garments/store/), [늘푸른 영혼](/ko/garments/pass/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/a-knight/profile/) |
 
 ## 주문
 

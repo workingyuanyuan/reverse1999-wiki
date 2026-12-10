@@ -39,7 +39,8 @@ sources:
 | 遊戲內推薦的心相 | [光影的棲所](/zh-tw/psychubes/where-light-and-shadows-rest/) |
 | 中國大陸版上線 | 2026-07-02 |
 | 國際版上線 | 2026-10-15 |
-| 檔案 | [封面、單品、文化、皮膚與語音](/zh-tw/arcanists/cornerstone/profile/) |
+| 衣著 | [生命之屋](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/cornerstone/profile/) |
 
 ## 咒語
 

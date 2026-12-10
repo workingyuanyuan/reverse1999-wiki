@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [离别变奏曲](/zh-cn/psychubes/addio-coda/)、[纵情一曲](/zh-cn/psychubes/belt-it-out/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/voyager/profile/) |
+| 衣着 | [再一次上路](/zh-cn/garments/store/)、[群星齐唱时](/zh-cn/garments/pass/)、[当宇宙潮涌](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/voyager/profile/) |
 
 ## 咒语
 

@@ -42,6 +42,7 @@ sources:
 | ゲーム内のおすすめ心相 | [ノンリズムジャンプ](/ja/psychubes/offbeat-strides/)、[愛の本質](/ja/psychubes/transcendent-love/) |
 | 中国本土版の実装 | 2024-10-31 |
 | グローバル版の実装 | 2025-02-20 |
+| コスチューム | [第二の予見](/ja/garments/store/)、[春粧新裁](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/willow/profile/) |
 
 ## スペル

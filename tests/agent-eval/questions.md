@@ -42,6 +42,9 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - How much HP does Distortion of Faith have in Mane's Bulletin? (T36)
 - Is Mountain Ghost a boss on Isle of Echoes? Which bosses are there? (T37)
 - Which Lucidscape issues are on CN but not on global? (T38)
+- What skins does Kakania have, and how do I get them? (T39)
+- How much is Isolde's And All That Jazz skin in Crystal Drops? (T40)
+- Which skins are CN exclusive? Which outfits are in the Garment Gallery's sets?
 
 ## 繁體中文
 
@@ -60,6 +63,8 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 十四行詩的生日是哪天？哪些神秘學家同一天生日？
 - 未知種根骨在哪裡刷？靈系角色的洞悉材料要打哪個關卡？
 - 格魯托夫的生命有多少？是什麼靈感？
+- 程和光的皮膚「第三秒」國際服有嗎？ (T41)
+- 衣著圖鑒有哪些系列？
 
 ## 简体中文
 
@@ -73,6 +78,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 十四行诗生日是哪天？
 - 合成双头形骨架要什么材料？尘埃运动 6 给多少微尘？
 - 5TH 的意志体有几个？各有多少生命？
+- 吼吼点唱机的衣着后来能在惊奇百货买吗？多少辉光丝？
 
 ## 日本語
 
@@ -88,6 +94,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - ソネットの誕生日はいつ？
 - 知系の神秘学家の洞察素材はどのステージで集める？
 - フロートホフのレベルとHPは？
+- ジュークボックスのコスチュームはミラクルマートでいくらで買える？ (T42)
 
 ## 한국어
 
@@ -104,6 +111,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 소네트 생일은 언제? 리버스 1999 캐릭터 생일 목록
 - 정체불명의 뼈는 어디서 파밍하나요? 먼지 소탕 6은 미세입자를 얼마나 주나요?
 - 1ST 보스는 누구이며 각각 어떤 영감인가요?
+- 스킨 도감 시리즈는 몇 개인가요? 글로벌에도 같나요? (T43)
 
 ## Agent test set
 
@@ -147,3 +155,8 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 | T36 | 100,000,000 HP, Insight III level 60 | Distortion of Faith Type II has 200,000,000 | `/enemies/manes-bulletin/` |
 | T37 | No: Mountain Ghost is a Myth Manifest, an ally the player levels up; the bosses are those of its layers, such as Facao (layer 5, 202,297 HP) | The six Myth Manifests are the towers of the mode; each has its own layers and rounds | `/enemies/isle-of-echoes/` |
 | T38 | Issues 20, 21 and 22 | Limbo issues 62 and 63 are also mainland only | `/enemies/lucidscape/` |
+| T39 | Seminars on Serenity (Garment Shop), Guardian of the Broken (Roar Jukebox) and 镜中上校 (an event, mainland China client only) | 镜中上校 has no global name; the default and Insight garments are not counted | `/garments/` (and `/arcanists/kakania/`) |
+| T40 | Crystal Drop 1,080 in both clients, sale window 2026-07-23 05:00:00 to 2026-08-13 04:59:59 (UTC+8) | That is the latest listing each client holds, not the first release | `/garments/store/` |
+| T41 | 沒有：第三秒只在中國大陸版用戶端（衣著風尚）。Asked from `/zh-tw/` | 名稱是簡體中文的中國大陸版名稱 | `/zh-tw/garments/` |
+| T42 | ニキシーチューブ 1,360（ミラクルマートの未知の新発見）。Asked from `/ja/` | 一部のコスチュームは販売の記録がない；価格は最新の販売のもの | `/ja/garments/pass/` |
+| T43 | 중국 본토 13개(세트 31개), 글로벌 12개(세트 27개). Asked from `/ko/` | 行与思七则 시리즈는 중국 본토에만 있다 | `/ko/garments/` |

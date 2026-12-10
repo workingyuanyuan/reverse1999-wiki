@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [Knock on the Door](/psychubes/knock-on-the-door/), [Blasphemer of Night](/psychubes/blasphemer-of-night/), [Shadows in the Subconscious](/psychubes/shadows-in-the-subconscious/) |
 | Mainland release | 2024-02-22 |
 | Global release | in the global client |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/isolde/profile/) |
+| Garments | [And All That Jazz](/garments/store/), [The Last Fluttering Beat](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/isolde/profile/) |
 
 ## Incantations
 

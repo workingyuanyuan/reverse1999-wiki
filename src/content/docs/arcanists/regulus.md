@@ -42,7 +42,8 @@ sources:
 | Psychubes recommended in game | [Thunderous Applause](/psychubes/thunderous-applause/), [Another Story](/psychubes/another-story/), [Belt It Out](/psychubes/belt-it-out/), [For Rehabilitation](/psychubes/for-rehabilitation/) |
 | Mainland release | 2023-05-31 |
 | Global release | 2023-10-26 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/regulus/profile/) |
+| Garments | [The Fierce Fan](/garments/store/), [Take Off! To the Future](/garments/store/), [最强音](/garments/events/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/regulus/profile/) |
 
 ## Incantations
 

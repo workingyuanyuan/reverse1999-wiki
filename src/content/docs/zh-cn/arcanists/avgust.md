@@ -40,7 +40,7 @@ sources:
 | 游戏内推荐的心相 | [惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/)、[第二次生命](/zh-cn/psychubes/her-second-life/) |
 | 中国大陆版上线 | 2024-04-11 |
 | 国际版上线 | 2024-08-15 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/avgust/profile/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/avgust/profile/) |
 
 ## 咒语
 

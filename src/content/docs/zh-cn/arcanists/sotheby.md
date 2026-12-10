@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [惊魂拍档](/zh-cn/psychubes/your-friendly-exorcist/)、[黯然失色](/zh-cn/psychubes/her-mournful-face/) |
 | 中国大陆版上线 | 2023-05-31 |
 | 国际版上线 | 2023-10-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/sotheby/profile/) |
+| 衣着 | [帷幔深处](/zh-cn/garments/store/)、[红线缘](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/sotheby/profile/) |
 
 ## 咒语
 

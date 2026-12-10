@@ -40,7 +40,8 @@ sources:
 | 게임 내 추천 의지 | [떠오른 생각](/ko/psychubes/a-tingle-of-a-thought/), [초침의 서식지](/ko/psychubes/on-the-hand-of-time/) |
 | 중국 본토 출시 | 2025-05-15 |
 | 글로벌 출시 | 2025-09-19 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/ulrich/profile/) |
+| 의상 | [우주와의 공명](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/ulrich/profile/) |
 
 ## 주문
 

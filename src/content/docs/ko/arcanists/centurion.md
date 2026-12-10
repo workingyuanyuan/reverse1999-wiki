@@ -38,7 +38,8 @@ sources:
 | 게임 내 추천 의지 | [또 다른 이야기](/ko/psychubes/another-story/), [마지막 던지기](/ko/psychubes/the-final-roll/) |
 | 중국 본토 출시 | 2023-05-31 |
 | 글로벌 출시 | 2023-10-26 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/centurion/profile/) |
+| 의상 | [글로벌 스타](/ko/garments/store/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/centurion/profile/) |
 
 ## 주문
 

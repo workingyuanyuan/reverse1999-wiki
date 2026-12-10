@@ -41,7 +41,8 @@ sources:
 | 게임 내 추천 의지 | [꿈의 리허설](/ko/psychubes/rehearsal-of-dreams/), [밤의 모독자](/ko/psychubes/blasphemer-of-night/) |
 | 중국 본토 출시 | 2025-02-06 |
 | 글로벌 출시 | 2025-05-08 |
-| 프로필 | [표지, 물품, 문화, 스킨, 음성](/ko/arcanists/noire/profile/) |
+| 의상 | [속세의 일](/ko/garments/events/) |
+| 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/noire/profile/) |
 
 ## 주문
 

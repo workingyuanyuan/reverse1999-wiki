@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [行至阿刻戎](/zh-cn/psychubes/across-the-acheron/) |
 | 中国大陆版上线 | 2026-01-01 |
 | 国际版上线 | 2026-03-26 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/igor/profile/) |
+| 衣着 | [幽冥无归](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/igor/profile/) |
 
 ## 咒语
 

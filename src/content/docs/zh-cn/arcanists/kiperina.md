@@ -40,7 +40,8 @@ sources:
 | 游戏内推荐的心相 | [春日轻步至](/zh-cn/psychubes/aurora-after-winter/)、[漫长悄悄话](/zh-cn/psychubes/long-night-talk/) |
 | 中国大陆版上线 | 2025-04-24 |
 | 国际版上线 | 2025-07-24 |
-| 档案 | [封面、单品、文化、皮肤与语音](/zh-cn/arcanists/kiperina/profile/) |
+| 衣着 | [宇宙之壳](/zh-cn/garments/store/)、[玻璃乌托邦](/zh-cn/garments/store/)、[牧于晚星](/zh-cn/garments/pass/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/kiperina/profile/) |
 
 ## 咒语
 

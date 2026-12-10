@@ -1,6 +1,6 @@
 ---
 title: "The Fool profile"
-description: "The Fool has 2 skins and 34 voice lines in the global client."
+description: "The Fool has 2 garments and 34 voice lines in the global client."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
@@ -109,7 +109,7 @@ The Fool: Not entirely, my lady, not entirely. Just like the world.
 
 The Fool: (Female) I think this world is also a joke, but within this joke, there is something that isn't quite a joke. (Male) (Horselaugh) But it wouldn't be funny anymore if I were to say it out loud, would it?
 
-## Skins
+## Garments
 
 ### Default Skin
 

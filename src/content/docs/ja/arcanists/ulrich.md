@@ -40,6 +40,7 @@ sources:
 | ゲーム内のおすすめ心相 | [ふとしたきらめき](/ja/psychubes/a-tingle-of-a-thought/)、[秒針の住み処](/ja/psychubes/on-the-hand-of-time/) |
 | 中国本土版の実装 | 2025-05-15 |
 | グローバル版の実装 | 2025-09-19 |
+| コスチューム | [宇宙の片鱗](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/ulrich/profile/) |
 
 ## スペル

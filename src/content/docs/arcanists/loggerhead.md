@@ -40,7 +40,7 @@ sources:
 | Psychubes recommended in game | [Your Friendly Exorcist](/psychubes/your-friendly-exorcist/) |
 | Mainland release | 2025-01-16 |
 | Global release | 2025-04-24 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/loggerhead/profile/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/loggerhead/profile/) |
 
 ## Incantations
 

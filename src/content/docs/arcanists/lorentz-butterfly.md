@@ -40,7 +40,8 @@ sources:
 | Psychubes recommended in game | [The Fluttering Moment](/psychubes/the-fluttering-moment/) |
 | Mainland release | 2026-03-05 |
 | Global release | 2026-05-28 |
-| Profile | [Cover, items, stories, skins and voice lines](/arcanists/lorentz-butterfly/profile/) |
+| Garments | [Finale in Silver](/garments/store/), [我之野兽](/garments/store/) |
+| Profile | [Cover, items, stories, garments and voice lines](/arcanists/lorentz-butterfly/profile/) |
 
 ## Incantations
 
