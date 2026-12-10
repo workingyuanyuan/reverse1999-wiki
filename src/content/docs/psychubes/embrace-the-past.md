@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-14)"
+    url: https://bbs.nga.cn/read.php?pid=827630864
 ---
 
 ![Embrace the Past, Psychube art](/art/psychubes/embrace-the-past.webp)
@@ -75,3 +77,9 @@ When the carrier attacks, if below 80% HP and at no less than 50 Max Bloodtithe 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Embrace the Past | 心音墓志铭 | 心音墓誌銘 | 心の墓碑銘 | 마음의 묘비명 |
+
+## Mechanics in detail
+
+- In version 2.8, damage from enemy attacks also triggers [Embrace the Past](/psychubes/embrace-the-past/), but the Critical Rate it earns is added only once the enemy round is over; damage that a Shield absorbs is not HP lost and does not trigger it.[^1]
+
+[^1]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)

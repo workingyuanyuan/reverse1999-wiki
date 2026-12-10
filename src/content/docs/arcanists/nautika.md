@@ -31,8 +31,12 @@ sources:
     url: https://bbs.nga.cn/read.php?pid=827332808
   - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)"
     url: https://bbs.nga.cn/read.php?pid=827364265
+  - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-20)"
+    url: https://bbs.nga.cn/read.php?pid=828611021
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
     url: https://www.bilibili.com/video/BV1uEKdzgEHx/
+  - title: "风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)"
+    url: https://bbs.nga.cn/read.php?tid=46855976
 ---
 
 ![Nautika, full-length art](/art/characters/nautika.webp)
@@ -192,13 +196,19 @@ Each stack of \[Higge\] now grants an additional DMG Bonus +1%.
 - In version 2.8, [Embrace the Past](/psychubes/embrace-the-past/) can trigger more than once per round, but the HP Nautika loses to her own Insights does not trigger it.[^2]
 - In version 2.8, the HP Nautika takes from herself does not trigger the Damage Share of [Kakania](/arcanists/kakania/) or [Fatutu](/arcanists/fatutu/), while the HP her Martyr of the Abyss takes from allies does trigger that of [Fatutu](/arcanists/fatutu/).[^3]
 - In version 2.8, a guaranteed critical hit does not add 100% Critical Rate but applies Critical DMG whatever the Critical Rate, so it adds nothing to the conversion of excess Critical Rate or to [Flutterpage](/arcanists/flutterpage/)'s Adieu, Mother Earth.[^4]
-- In version 3.0, the damage of Nautika's Ultimate does not trigger Added Damage, so a Dread Bullet she holds adds nothing to it.[^5]
+- In version 2.8, [Vila](/arcanists/vila/)'s Song of Passion raises the multiplier of the attack part of both Haunting Pain and Martyr of the Abyss, a 100% Haunting Pain to 150% and a 250% Martyr of the Abyss attack to 300%, but not the Max HP-based added damage of Haunting Pain.[^5]
+- In version 2.8, the Gates of Horn and Ivory card cannot gain Inspiration, and a shuffle removes any Inspiration that is on it.[^2]
+- In version 2.8, Martyr of the Abyss grants Adversity I before its damage is dealt, even though the animation shows the buff arriving afterwards, whereas the Higge from Haunting Pain comes after that attack's damage and does not raise it.[^2]
+- In version 3.0, the damage of Nautika's Ultimate does not trigger Added Damage, so a Dread Bullet she holds adds nothing to it.[^6]
+- In version 3.7, the HP loss that Nautika causes is not classed as Static Genesis DMG; the two behave much alike, except that HP loss goes through Shields straight to HP.[^7]
 
 [^1]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)](https://www.bilibili.com/video/BV1zFE1zRE5m/)
 [^2]: [诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)](https://bbs.nga.cn/read.php?tid=44094290)
 [^3]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)](https://bbs.nga.cn/read.php?pid=827332808)
 [^4]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-12)](https://bbs.nga.cn/read.php?pid=827364265)
-[^5]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
+[^5]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-20)](https://bbs.nga.cn/read.php?pid=828611021)
+[^6]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
+[^7]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)](https://bbs.nga.cn/read.php?tid=46855976)
 
 ## Edition differences
 

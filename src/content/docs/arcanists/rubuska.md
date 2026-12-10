@@ -152,6 +152,8 @@ After an ally is attacked, Rubuska restores (own Max HP x12%) HP to all allies, 
 - In version 3.1, the extra Shadow Cloak from Shadow Feast does not count as the target's own Shadow Cloak: when the target's own Shadow Cloak is not full, it does not trigger the Moxie of Insight 1.[^2]
 - In version 3.1, an ally can hold only one Shadow Feast, and the one with the longer duration always replaces the shorter one, even when the shorter one carries more Shadow Cloak.[^2]
 - In version 3.1, damage an ally takes as a share of the team's damage counts as taking damage for [The Wandering Improviser](/psychubes/the-wandering-improviser/), so it also adds to the Psychube's Ultimate Might stacks.[^3]
+- In version 3.1, the healing of Rubuska's Insight 3 counts neither as an action nor as an incantation.[^2]
+- In version 3.1, the Critical DMG and Ultimate Might from Shadow Cloak keep their decimals rather than going up in whole percents: 700 points give 3.5% Critical DMG and 2.33% Ultimate Might.[^2]
 
 [^1]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
 [^2]: [野树莓机制测试 (NGA, 欧米嘉·风焰, 2025-09-19)](https://bbs.nga.cn/read.php?tid=45155007)

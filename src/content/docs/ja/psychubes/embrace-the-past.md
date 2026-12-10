@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-14）"
+    url: https://bbs.nga.cn/read.php?pid=827630864
 ---
 
 ![心の墓碑銘の心相イラスト](/art/psychubes/embrace-the-past.webp)
@@ -75,3 +77,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Embrace the Past | 心音墓志铭 | 心音墓誌銘 | 心の墓碑銘 | 마음의 묘비명 |
+
+## 仕様の詳細
+
+- バージョン 2.8 では、敵の攻撃によるダメージでも[心の墓碑銘](/ja/psychubes/embrace-the-past/)は発動するが、それによるクリティカル率が加算されるのは敵のターンが終わった後である。シールドが吸収したダメージはHPの減少に当たらず、発動しない。[^1]
+
+[^1]: [欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)

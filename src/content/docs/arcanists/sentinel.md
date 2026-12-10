@@ -145,6 +145,7 @@ When an ally triggers \[Dread Bullet\], they gain DMG Bonus +(carrier's Max HP x
 - In version 3.0, when the channel of Hour of Repentance ends because Sentinel's Dread Bullets run out, any Locked On she still holds stays; her next Night Watch adds 2 more stacks to it, and all are used up in that round.[^2]
 - In version 3.0, an Expiation that Locked On triggers after an enemy acts is a riposte among Extra Actions and benefits from the Euphoria of [Ms. NewBabel](/arcanists/ms-newbabel/), while one triggered at the end of the enemy round is a follow-up attack among Extra Actions and does not.[^2]
 - In version 3.0, Infernal Mercy heals for each Fresh Wound stack in turn, each time 5% of the HP lost at that moment, so with half her HP lost, 20 stacks bring Sentinel back to 82% rather than to full HP.[^2]
+- In version 3.0, Insight 3 gives Moxie or Fresh Wound strictly by whether Moxie is below 5, whatever the Moxie cap: with the cap and the Ultimate's cost lowered to 4 in the roguelike mode it still gives Moxie at 4 Moxie, and with a cap of 7 it gives Fresh Wound at 5 Moxie.[^2]
 
 [^1]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 [^2]: [玛丽安娜机制测试 (NGA, 欧米嘉·风焰, 2025-06-28)](https://bbs.nga.cn/read.php?tid=44480264)

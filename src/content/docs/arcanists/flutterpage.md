@@ -178,6 +178,7 @@ When entering battle, grant Moxie +2 to self, and gain 10 stacks of \[Gust\] for
 - In version 2.3, Regards from the Sky picks its main target at random and has no rank, so it is the same whatever rank the card it was converted from had.[^2]
 - In version 2.3, when [Anjo Nala](/arcanists/anjo-nala/) casts her Ultimate again while her bound Flutterpage is channeling A Dream That Never Grows Old, the channel is not interrupted, gives no end-of-channel Moxie, and its duration starts over.[^2]
 - In version 2.3, the extra actions that A Dream That Never Grows Old fires at the start of a round resolve before buff durations, Gust included, count down, and with [Anjo Nala](/arcanists/anjo-nala/) bound also before both Ultimates, so the Gust they give loses a round at once and seems to last only 2 rounds.[^2]
+- In version 2.3, the 10 Gust that Insight 3 grants on entering battle arrive before the round-start check that picks Flutterpage's Force Field, so she already gains a Force Field in round 1.[^2]
 - In version S01, the Critical Rate and Critical DMG that [Kassandra](/arcanists/kassandra/)'s Way of Artemis field grants count toward the DMG Dealt and Genesis DMG bonus of Adieu, Mother Earth, which is based on the character's own Critical Rate and Critical DMG.[^3]
 
 [^1]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)

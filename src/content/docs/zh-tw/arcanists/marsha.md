@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Marsha，修訂版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
+  - title: "歐米嘉·風焰在〈回声谣机制测试〉的回覆（NGA，2026-06-19）"
+    url: https://bbs.nga.cn/read.php?pid=872216260
 ---
 
 ![瑪爾紗全身立繪](/art/characters/marsha.webp)
@@ -132,3 +134,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Marsha | 玛尔纱 | 瑪爾紗 | マルシャ | 마샤 |
+
+## 機制細節
+
+- 3.8 版中，瑪爾紗護盾的受創減免 30% 對打破護盾的同一次攻擊整體生效：生命 10000、護盾 5000 的角色受到 14000 傷害時，這 14000 全部受到減免。[^1]
+
+[^1]: [歐米嘉·風焰在〈回声谣机制测试〉的回覆（NGA，2026-06-19）](https://bbs.nga.cn/read.php?pid=872216260)

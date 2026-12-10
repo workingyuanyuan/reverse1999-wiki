@@ -31,6 +31,10 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=39830015
   - title: "欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)"
     url: https://bbs.nga.cn/read.php?pid=752821195
+  - title: "欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?pid=752855034
+  - title: "欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)"
+    url: https://bbs.nga.cn/read.php?pid=752834380
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
     url: https://www.bilibili.com/video/BV1eKWgzaEdC/
 ---
@@ -147,10 +151,15 @@ If in the \[Rusalka\] status at the end of the round, recover (own ATK x60%) HP 
 - In version 1.8, Rusalka withholds only the Ultimate card, not Moxie, and because buff durations count down at the start of a round while cards are normally dealt before its end, two Rusalkas always have a one-round gap between them even with full Moxie, except when the hand is refilled at the start of a round after Rusalka has ended, which deals the Ultimate card at once.[^3]
 - In version 1.8, a Song of Passion does not turn back into Song of Generosity when Rusalka ends.[^3]
 - In version 1.8, the added damage of Song of Passion is part of the same hit as the incantation, which simply gains the extra multiplier, so it gives [37](/arcanists/37/) no Eureka.[^4]
-- In version 3.1, Vila's Euphoria Epiphany 1, level 1 effect, a rank 1 Wordless Song after an ally is attacked, does not trigger while Vila is under Control.[^5]
+- In version 1.8, Song of Inspiration cannot be moved in the hand, so it can stand in the way of some automatic merges.[^3]
+- In version 1.8, Vila can give the Moxie +1 of Song of Inspiration to herself.[^5]
+- In version 1.8, the Critical DMG of Song of Generosity and Song of Passion adds together with the extra Critical DMG that comes from lowering the enemy's Critical DEF, as [Tooth Fairy](/arcanists/tooth-fairy/) does.[^6]
+- In version 3.1, Vila's Euphoria Epiphany 1, level 1 effect, a rank 1 Wordless Song after an ally is attacked, does not trigger while Vila is under Control.[^7]
 
 [^1]: [【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 春风满马, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/)
 [^2]: [春风满马's comment under 【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路 (Bilibili, 2024-04-11)](https://www.bilibili.com/video/BV1uC41157Td/#reply216374357792)
 [^3]: [维拉机制测试 (NGA, 欧米嘉·风焰, 2024-04-11)](https://bbs.nga.cn/read.php?tid=39830015)
 [^4]: [欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)](https://bbs.nga.cn/read.php?pid=752821195)
-[^5]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)
+[^5]: [欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)](https://bbs.nga.cn/read.php?pid=752855034)
+[^6]: [欧米嘉·风焰's reply in 维拉机制测试 (NGA, 2024-04-11)](https://bbs.nga.cn/read.php?pid=752834380)
+[^7]: [【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)](https://www.bilibili.com/video/BV1eKWgzaEdC/)

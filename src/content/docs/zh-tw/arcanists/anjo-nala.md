@@ -30,6 +30,8 @@ sources:
     url: https://bbs.nga.cn/read.php?pid=784463251
   - title: "歐米嘉·風焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回覆（NGA，2024-09-22）"
     url: https://bbs.nga.cn/read.php?pid=784500101
+  - title: "歐米嘉·風焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回覆（NGA，2024-09-19）"
+    url: https://bbs.nga.cn/read.php?pid=783990658
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）"
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春風滿馬，2025-02-06）"
@@ -193,15 +195,17 @@ sources:
 - 2.2 版中，墜入美夢盡頭賦予的減益集合裡，明昧持續 1 回合，憂懼只有 1 層，會被這次至終的儀式本身的傷害消耗，其餘效果都持續 2 回合。[^2]
 - 2.2 版中，追擊的饜足的一餐有階次，因此[維拉](/zh-tw/arcanists/vila/)的熱忱之歌與[環狀水星](/zh-tw/arcanists/mercuria/)的調階都對它有效；天使的邀約沒有階次，兩者都無效。[^3]
 - 2.2 版中，締約者下回合的單體至終的儀式，會攻擊天使娜娜施放墜入美夢盡頭時所選的目標。[^4]
-- 2.3 版中，傾心屬於狀態異常，因此計入[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)要求目標攜帶的狀態異常。[^5]
-- 2.5 版中，[天使娜娜](/zh-tw/arcanists/anjo-nala/)與[菲林士多](/zh-tw/arcanists/noire/)締約時，[菲林士多](/zh-tw/arcanists/noire/)的至終的儀式第一次釋放也算作額外行動。[^6]
-- 3.7 版中，締約者為[琺瑯眼](/zh-tw/arcanists/coppelia/)時，由於[琺瑯眼](/zh-tw/arcanists/coppelia/)沒有激情，打出她的交感能量牌不會讓[天使娜娜](/zh-tw/arcanists/anjo-nala/)獲得激情，也不會觸發[天使娜娜](/zh-tw/arcanists/anjo-nala/)的額外行動追擊。[^7]
-- 3.7 版中，墜入美夢盡頭無法讓締約的[琺瑯眼](/zh-tw/arcanists/coppelia/)釋放她的至終的儀式，儘管該至終的儀式的描述寫明締約者會先於[天使娜娜](/zh-tw/arcanists/anjo-nala/)釋放自身至終的儀式。[^7]
+- 2.2 版中，敵方施放至終的儀式不會中斷歡頌。[^5]
+- 2.3 版中，傾心屬於狀態異常，因此計入[夜色褻瀆者](/zh-tw/psychubes/blasphemer-of-night/)要求目標攜帶的狀態異常。[^6]
+- 2.5 版中，[天使娜娜](/zh-tw/arcanists/anjo-nala/)與[菲林士多](/zh-tw/arcanists/noire/)締約時，[菲林士多](/zh-tw/arcanists/noire/)的至終的儀式第一次釋放也算作額外行動。[^7]
+- 3.7 版中，締約者為[琺瑯眼](/zh-tw/arcanists/coppelia/)時，由於[琺瑯眼](/zh-tw/arcanists/coppelia/)沒有激情，打出她的交感能量牌不會讓[天使娜娜](/zh-tw/arcanists/anjo-nala/)獲得激情，也不會觸發[天使娜娜](/zh-tw/arcanists/anjo-nala/)的額外行動追擊。[^8]
+- 3.7 版中，墜入美夢盡頭無法讓締約的[琺瑯眼](/zh-tw/arcanists/coppelia/)釋放她的至終的儀式，儘管該至終的儀式的描述寫明締約者會先於[天使娜娜](/zh-tw/arcanists/anjo-nala/)釋放自身至終的儀式。[^8]
 
 [^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-09-19）](https://www.bilibili.com/video/BV1qhtXe6EpC/)
 [^2]: [天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)（NGA，歐米嘉·風焰，2024-09-19）](https://bbs.nga.cn/read.php?tid=41718985)
 [^3]: [歐米嘉·風焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回覆（NGA，2024-09-21）](https://bbs.nga.cn/read.php?pid=784463251)
 [^4]: [歐米嘉·風焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回覆（NGA，2024-09-22）](https://bbs.nga.cn/read.php?pid=784500101)
-[^5]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）](https://www.bilibili.com/video/BV1gkUUYJEuY/)
-[^6]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春風滿馬，2025-02-06）](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^7]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^5]: [歐米嘉·風焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回覆（NGA，2024-09-19）](https://bbs.nga.cn/read.php?pid=783990658)
+[^6]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春風滿馬，2024-11-21）](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^7]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春風滿馬，2025-02-06）](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^8]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)

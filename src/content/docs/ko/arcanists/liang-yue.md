@@ -27,6 +27,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=43039033
   - title: "欧米嘉·风焰가 「梁月机制测试」에 단 답글(NGA, 2025-01-17)"
     url: https://bbs.nga.cn/read.php?pid=805145184
+  - title: "欧米嘉·风焰가 「梁月机制测试」에 단 답글(NGA, 2025-01-19)"
+    url: https://bbs.nga.cn/read.php?pid=805577351
 ---
 
 ![양월 전신 일러스트](/art/characters/liang-yue.webp)
@@ -240,7 +242,9 @@ sources:
 - 2.5 버전에서 강량 등장의 가장 좌측 구역은 음송([플러터 페이지](/ko/arcanists/flutterpage/), [안조 날라](/ko/arcanists/anjo-nala/)의 것 등), 술진([튜즈데이](/ko/arcanists/tuesday/), [제멜바이스](/ko/arcanists/semmelweis/), [갈천](/ko/arcanists/getian/)의 것 등), 특수로 분류되는 상태([빌라](/ko/arcanists/vila/)의 것 등)를 연장하지 않는다.[^2]
 - 2.5 버전에서 [윈드송](/ko/arcanists/windsong/)이 '이번 턴' 얻는 측량 제도는 실제로 1턴이며 가장 좌측 구역에서 사용하면 2턴으로 늘어나고, 의식 혼란도 마찬가지로 2턴으로 늘릴 수 있다. [빌라](/ko/arcanists/vila/)의 최종 술식이 관대함의 노래를 열정의 노래로 바꾸는 것은 실제로는 해제한 뒤 다시 부여하는 것이라 3턴으로 연장된다.[^2]
 - 2.5 버전에서 양월과 계약한 [안조 날라](/ko/arcanists/anjo-nala/)가 강량 등장의 마지막 턴에 최종 술식을 시전하면, 턴 시작 시 지속 턴 감소가 음송 처리보다 먼저 이루어지므로 두 사람의 최종 술식이 발동하기 전에 강량 등장이 끝나 선위, 안중, 신행이 사라진다.[^3]
+- 2.5 버전에서 [플러터 페이지](/ko/arcanists/flutterpage/)와 [윈드송](/ko/arcanists/windsong/)의 최종 술식이 손패를 변환해 자동으로 발사하는 주문은 사용 대기열에 들어가지 않고 손패에서 바로 발사되므로, 강량 등장의 구역 보너스를 받지 못하고 선위나 안중도 쌓이지 않는다.[^4]
 
 [^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)](https://www.bilibili.com/video/BV1HAwVeKEAG/)
 [^2]: [梁月机制测试 (NGA, 欧米嘉·风焰, 2025-01-16)](https://bbs.nga.cn/read.php?tid=43039033)
 [^3]: [欧米嘉·风焰가 「梁月机制测试」에 단 답글(NGA, 2025-01-17)](https://bbs.nga.cn/read.php?pid=805145184)
+[^4]: [欧米嘉·风焰가 「梁月机制测试」에 단 답글(NGA, 2025-01-19)](https://bbs.nga.cn/read.php?pid=805577351)

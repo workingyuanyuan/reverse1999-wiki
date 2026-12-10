@@ -30,6 +30,8 @@ sources:
     url: https://bbs.nga.cn/read.php?pid=784463251
   - title: "欧米嘉·风焰가 「天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)」에 단 답글(NGA, 2024-09-22)"
     url: https://bbs.nga.cn/read.php?pid=784500101
+  - title: "欧米嘉·风焰가 「天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)」에 단 답글(NGA, 2024-09-19)"
+    url: https://bbs.nga.cn/read.php?pid=783990658
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
@@ -193,15 +195,17 @@ sources:
 - 2.2 버전에서 꿈의 끝자락으로가 부여하는 디버프 집합 중 의식 혼란은 1턴, 불안은 1스택으로 이 최종 술식 자체의 공격에 소모되며, 나머지는 2턴 지속된다.[^2]
 - 2.2 버전에서 추격으로 나가는 욕망의 향연은 단계가 있어 [빌라](/ko/arcanists/vila/)의 열정의 노래와 [머큐리아](/ko/arcanists/mercuria/)의 진급이 적용되지만, 천사의 초대는 단계가 없어 둘 다 적용되지 않는다.[^3]
 - 2.2 버전에서 계약자가 다음 턴에 시전하는 단일 대상 최종 술식은 안조 날라가 꿈의 끝자락으로를 시전할 때 고른 적을 공격한다.[^4]
-- 2.3 버전에서 매혹은 상태 이상에 속하므로 [밤의 모독자](/ko/psychubes/blasphemer-of-night/)가 대상에게 요구하는 상태 이상 수에 포함된다.[^5]
-- 2.5 버전에서 [안조 날라](/ko/arcanists/anjo-nala/)가 [누아르](/ko/arcanists/noire/)와 계약하면 [누아르](/ko/arcanists/noire/)의 최종 술식 첫 시전도 추가 행동으로 간주된다.[^6]
-- 3.7 버전에서 계약자가 [코펠리아](/ko/arcanists/coppelia/)일 때 [코펠리아](/ko/arcanists/coppelia/)에게는 열정이 없으므로, [코펠리아](/ko/arcanists/coppelia/)의 교감 에너지 카드를 내도 [안조 날라](/ko/arcanists/anjo-nala/)는 열정을 얻지 못하고 [안조 날라](/ko/arcanists/anjo-nala/)의 추가 행동 추격도 발동하지 않는다.[^7]
-- 3.7 버전에서 꿈의 끝자락으로의 설명에는 계약자가 [안조 날라](/ko/arcanists/anjo-nala/)보다 먼저 자신의 최종 술식을 시전한다고 되어 있지만, 계약자인 [코펠리아](/ko/arcanists/coppelia/)의 최종 술식은 시전되지 않는다.[^7]
+- 2.2 버전에서 적이 최종 술식을 시전해도 찬송은 중단되지 않는다.[^5]
+- 2.3 버전에서 매혹은 상태 이상에 속하므로 [밤의 모독자](/ko/psychubes/blasphemer-of-night/)가 대상에게 요구하는 상태 이상 수에 포함된다.[^6]
+- 2.5 버전에서 [안조 날라](/ko/arcanists/anjo-nala/)가 [누아르](/ko/arcanists/noire/)와 계약하면 [누아르](/ko/arcanists/noire/)의 최종 술식 첫 시전도 추가 행동으로 간주된다.[^7]
+- 3.7 버전에서 계약자가 [코펠리아](/ko/arcanists/coppelia/)일 때 [코펠리아](/ko/arcanists/coppelia/)에게는 열정이 없으므로, [코펠리아](/ko/arcanists/coppelia/)의 교감 에너지 카드를 내도 [안조 날라](/ko/arcanists/anjo-nala/)는 열정을 얻지 못하고 [안조 날라](/ko/arcanists/anjo-nala/)의 추가 행동 추격도 발동하지 않는다.[^8]
+- 3.7 버전에서 꿈의 끝자락으로의 설명에는 계약자가 [안조 날라](/ko/arcanists/anjo-nala/)보다 먼저 자신의 최종 술식을 시전한다고 되어 있지만, 계약자인 [코펠리아](/ko/arcanists/coppelia/)의 최종 술식은 시전되지 않는다.[^8]
 
 [^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)](https://www.bilibili.com/video/BV1qhtXe6EpC/)
 [^2]: [天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 欧米嘉·风焰, 2024-09-19)](https://bbs.nga.cn/read.php?tid=41718985)
 [^3]: [欧米嘉·风焰가 「天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)」에 단 답글(NGA, 2024-09-21)](https://bbs.nga.cn/read.php?pid=784463251)
 [^4]: [欧米嘉·风焰가 「天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)」에 단 답글(NGA, 2024-09-22)](https://bbs.nga.cn/read.php?pid=784500101)
-[^5]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
-[^6]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^7]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^5]: [欧米嘉·风焰가 「天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)」에 단 답글(NGA, 2024-09-19)](https://bbs.nga.cn/read.php?pid=783990658)
+[^6]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^7]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^8]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)

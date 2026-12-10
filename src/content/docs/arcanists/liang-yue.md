@@ -27,6 +27,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=43039033
   - title: "欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-17)"
     url: https://bbs.nga.cn/read.php?pid=805145184
+  - title: "欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-19)"
+    url: https://bbs.nga.cn/read.php?pid=805577351
 ---
 
 ![Liang Yue, full-length art](/art/characters/liang-yue.webp)
@@ -240,7 +242,9 @@ At 8 stacks of \[Ritual Dance\], the Reality DMG bonus of \[Ritual Dance\] is do
 - In version 2.5, the leftmost slots of Arise, Qiangliang! do not extend channels such as those of [Flutterpage](/arcanists/flutterpage/) and [Anjo Nala](/arcanists/anjo-nala/), Arrays such as those of [Tuesday](/arcanists/tuesday/), [Semmelweis](/arcanists/semmelweis/) and [Getian](/arcanists/getian/), or Special statuses such as [Vila](/arcanists/vila/)'s.[^2]
 - In version 2.5, the Mapping that [Windsong](/arcanists/windsong/) gains for the current round actually lasts 1 round and is extended to 2 from the leftmost slots, Confusion can likewise reach 2 rounds, and [Vila](/arcanists/vila/)'s Ultimate, which turns Song of Generosity into Song of Passion by removing one and granting the other, is extended to 3 rounds.[^2]
 - In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/), bound to Liang Yue, casts her Ultimate in the last round of Arise, Qiangliang!, the status runs out before the two Ultimates fire, because the round-start countdown of durations comes before channels resolve, so the talons and Swift Resolve are lost.[^3]
+- In version 2.5, the incantations that the Ultimates of [Flutterpage](/arcanists/flutterpage/) and [Windsong](/arcanists/windsong/) convert and then fire on their own are launched straight from the hand without being played into the queue, so they gain no section bonus from Arise, Qiangliang! and earn no talons.[^4]
 
 [^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-01-16)](https://www.bilibili.com/video/BV1HAwVeKEAG/)
 [^2]: [梁月机制测试 (NGA, 欧米嘉·风焰, 2025-01-16)](https://bbs.nga.cn/read.php?tid=43039033)
 [^3]: [欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-17)](https://bbs.nga.cn/read.php?pid=805145184)
+[^4]: [欧米嘉·风焰's reply in 梁月机制测试 (NGA, 2025-01-19)](https://bbs.nga.cn/read.php?pid=805577351)

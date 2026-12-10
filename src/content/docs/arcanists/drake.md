@@ -74,6 +74,7 @@ sources:
 - In version 4.0, the Lingering Glow cap rises from 750 to 1000 in a round under 叛逆之行, and at the start of the next round the cap first returns to 750, then the Lingering Glow buffs are settled, then it decays: 1000 at the end of the round gives 37.5% Critical Rate, not 50%, and decays to 375.[^2]
 - In version 4.0, when [Drake](/arcanists/drake/) and [Beryl](/arcanists/beryl/) are in one team, the one placed earlier follows up first, each uses up all its current follow-ups before the other takes its turn, and then the first is checked again for new ones, so with [Beryl](/arcanists/beryl/) first a chain can run AAAABBAB, A being [Beryl](/arcanists/beryl/) and B [Drake](/arcanists/drake/).[^2]
 - In version 4.0, the extra damage that 心火不可囚 gains from Lingering Glow rises only in steps of 10, so at 25 Lingering Glow its multiplier is 640%, not 645%.[^2]
+- In version 4.0, whether Insight 3 lets [Drake](/arcanists/drake/)'s Ultimate cost no AP is checked only on entering battle, so losing Lingering Glow arcanists later does not take the effect away.[^2]
 
 [^1]: [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)](https://www.bilibili.com/video/BV117JC6EEAr/)
 [^2]: [德雷克机制测试 (NGA, 欧米嘉·风焰, 2026-10-15)](https://bbs.nga.cn/read.php?tid=47722642)

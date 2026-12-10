@@ -29,6 +29,8 @@ sources:
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
     url: https://www.bilibili.com/video/BV1qm411y73g/
+  - title: "风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)"
+    url: https://bbs.nga.cn/read.php?tid=46855976
 ---
 ## How Resonance works
 
@@ -147,6 +149,8 @@ Each pattern other than Placidity costs Sharpodonty and materials that differ by
 
 - In version 1.5, [Ezra](/arcanists/ezra/)'s Resonance is shown as Reasoning because he is human; this is not a bug.[^1]
 - In version 1.8, no Resonance Idea carries Incantation Might.[^2]
+- In version 3.7, the flat ATK of a main Idea is its percentage of the arcanist's panel ATK at the highest Insight and level, rounded down, whatever the arcanist's current level: with [Lilya](/arcanists/lilya/)'s ATK of 1,100 at Insight 3, level 60, a Resonance level 10 main Idea in Placidity at 12.0% always gives 132 ATK.[^3]
 
 [^1]: [春风满马's comment under 【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2023-12-22)](https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720)
 [^2]: [【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)](https://www.bilibili.com/video/BV1qm411y73g/)
+[^3]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)](https://bbs.nga.cn/read.php?tid=46855976)

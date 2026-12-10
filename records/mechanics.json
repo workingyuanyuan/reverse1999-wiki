@@ -829,6 +829,18 @@
   },
   {
    "page": "arcanists/anjo-nala",
+   "source": "nga-41718985",
+   "post": 783990658,
+   "date": "2024-09-19",
+   "text": {
+    "en": "In version 2.2, Hymn is not interrupted when an enemy casts its Ultimate.",
+    "zh-tw": "2.2 版中，敵方施放至終的儀式不會中斷歡頌。",
+    "ja": "バージョン 2.2 では、敵がアルティメットを発動しても聖歌は中断されない。",
+    "ko": "2.2 버전에서 적이 최종 술식을 시전해도 찬송은 중단되지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/anjo-nala",
    "source": "chunfeng-flutterpage",
    "at": 975,
    "text": {
@@ -1947,6 +1959,17 @@
    }
   },
   {
+   "page": "arcanists/drake",
+   "source": "nga-47722642",
+   "post": 0,
+   "text": {
+    "en": "In version 4.0, whether Insight 3 lets {arc:德雷克}'s Ultimate cost no AP is checked only on entering battle, so losing Lingering Glow arcanists later does not take the effect away.",
+    "zh-tw": "4.0 版中，洞悉 3 讓{arc:德雷克}的至終的儀式不消耗行動點，這只在進入戰鬥時判定；之後餘輝角色減員，效果也不會消失。",
+    "ja": "バージョン 4.0 では、洞察 3 で{arc:德雷克}のアルティメットが行動回数を消費しなくなるかはバトル開始時にだけ判定され、その後残光キャラが減ってもこの効果は失われない。",
+    "ko": "4.0 버전에서 통찰 3으로 {arc:德雷克}의 최종 술식이 행동 횟수를 소모하지 않게 되는지는 전투 진입 시에만 판정되므로, 이후 여광 캐릭터가 줄어도 이 효과는 사라지지 않는다."
+   }
+  },
+  {
    "page": "arcanists/druvis-iii",
    "source": "chunfeng-druvis-iii",
    "reply": "174320812048",
@@ -2468,6 +2491,28 @@
    }
   },
   {
+   "page": "arcanists/ezio-auditore",
+   "source": "nga-44791131",
+   "post": 0,
+   "text": {
+    "en": "In version S01, which of Arrow of Faith and Edge of Faith gains its extra 50% Reality DMG during the Ultimate is judged by the target's HP before the Ultimate began.",
+    "zh-tw": "S01 版中，至終的儀式期間由箭矢同心還是鋒刃同心獲得額外 50% 現實創傷，是依目標在至終的儀式開始前的生命判定。",
+    "ja": "バージョン S01 では、アルティメット中に結束の矢と結束の刃のどちらが追加の50%リアルダメージを得るかは、アルティメット開始前の対象のHPで判定される。",
+    "ko": "S01 버전에서 최종 술식 중 신념의 화살과 신념의 칼날 중 어느 쪽이 추가 50% 현실 피해를 얻는지는 최종 술식 시작 전 목표의 HP로 판정된다."
+   }
+  },
+  {
+   "page": "arcanists/ezio-auditore",
+   "source": "nga-44791131",
+   "post": 0,
+   "text": {
+    "en": "In version S01, with the Venetian Falchion each hit of Ezio's Ultimate counts as an Extra Action of its own, so one Ultimate gives 4 Extra Actions, and no other skill resolves partway through the Ultimate.",
+    "zh-tw": "S01 版中，選用威尼斯彎刀時，埃齊歐至終的儀式的每一段攻擊各算一次額外行動，一次至終的儀式提供 4 次額外行動；至終的儀式進行中也不會穿插結算其他技能。",
+    "ja": "バージョン S01 では、ヴェネツィア海賊の剣を選ぶと、エツィオのアルティメットは各段の攻撃がそれぞれ1回の追加行動に数えられ、1回のアルティメットで追加行動4回分になる。アルティメットの途中にほかのスキルが割り込んで処理されることはない。",
+    "ko": "S01 버전에서 베네치아 파르치온을 고르면 에지오의 최종 술식은 각 타격이 각각 추가 행동 1회로 계산되어 최종 술식 1회로 추가 행동 4회가 되며, 최종 술식 도중에 다른 스킬이 끼어들어 처리되지 않는다."
+   }
+  },
+  {
    "page": "arcanists/ezra",
    "source": "chunfeng-ezra",
    "at": 116,
@@ -2652,6 +2697,17 @@
     "zh-tw": "2.4 版中，海風於此告誡即使被閃避仍會賦予貝殼航標並佈設象形貝殼，佈設的只是圖圖石子身上的象形貝殼，已在其他敵人身上的不受影響；貝殼航標屬於狀態異常，可以被驅散。",
     "ja": "バージョン 2.4 では、海風の忠告は回避されてもシェルビーコンとスピリットシェルを付与し、配置されるのはトゥトゥイが持つシェルだけで、ほかの敵にすでにあるシェルは動かない。シェルビーコンは解除可能な状態異常である。",
     "ko": "2.4 버전에서 바닷바람의 경고는 회피되어도 조개 표적과 영혼의 조개껍데기를 부여하며, 배치되는 것은 파투투가 가진 조개껍데기뿐이고 다른 적에게 이미 있는 것은 그대로다. 조개 표적은 해제할 수 있는 상태 이상이다."
+   }
+  },
+  {
+   "page": "arcanists/fatutu",
+   "source": "nga-42849518",
+   "post": 0,
+   "text": {
+    "en": "In version 2.4, Shared Shells, Shared Fate is a Pos Status that can be dispelled, and it does not run out after a number of rounds.",
+    "zh-tw": "2.4 版中，同一串貝殼屬於狀態增益，可以被驅散，也不會因回合數到期而消失。",
+    "ja": "バージョン 2.4 では、シェルチェーンは状態強化に分類され、解除可能で、ターン数の経過で切れることはない。",
+    "ko": "2.4 버전에서 운명을 공유하는 조개는 버프 상태로 분류되며, 해제할 수 있고 턴 수가 지나도 사라지지 않는다."
    }
   },
   {
@@ -2861,6 +2917,17 @@
     "zh-tw": "2.3 版中，長不大的夢想在回合開始時發動的額外行動，會在包括風速在內的增益扣除回合數之前結算（締約{arc:天使娜娜}時也早於兩人的至終的儀式），因此這些額外行動給的風速會立刻被扣掉 1 回合，看起來只持續 2 回合。",
     "ja": "バージョン 2.3 では、大人にならない夢がターン開始時に行う追加行動は、風速を含むバフの持続ターンが減るより前に処理され（{arc:天使娜娜}と契約している場合は2人のアルティメットよりも前）、そのため得た風速はすぐに1ターン減り、2ターンしか続かないように見える。",
     "ko": "2.3 버전에서 네버랜드의 꿈이 턴 시작 시 하는 추가 행동은 풍속을 포함한 버프의 지속 턴이 줄기 전에 처리되며({arc:天使娜娜}와 계약한 경우 두 사람의 최종 술식보다도 먼저), 그래서 이때 얻은 풍속은 바로 1턴이 줄어 2턴만 지속되는 것처럼 보인다."
+   }
+  },
+  {
+   "page": "arcanists/flutterpage",
+   "source": "nga-42514999",
+   "post": 0,
+   "text": {
+    "en": "In version 2.3, the 10 Gust that Insight 3 grants on entering battle arrive before the round-start check that picks Flutterpage's Force Field, so she already gains a Force Field in round 1.",
+    "zh-tw": "2.3 版中，洞悉 3 在進入戰鬥時給予的 10 層風速，早於回合開始時決定力場的判定，因此紙信圈兒在第 1 回合就能獲得力場。",
+    "ja": "バージョン 2.3 では、洞察 3 でバトル開始時に得る風速10スタックは、ターン開始時に力場を決める判定より先に入るため、パタパタペーパーは第1ターンから力場を得る。",
+    "ko": "2.3 버전에서 통찰 3으로 전투 진입 시 얻는 풍속 10스택은 턴 시작 시 역장을 정하는 판정보다 먼저 들어오므로, 플러터 페이지는 1턴부터 역장을 얻는다."
    }
   },
   {
@@ -3103,6 +3170,18 @@
     "zh-tw": "3.9 版中，第十三項壯舉的結算次序與說明文字一致：先打出自身的傷害，再把這次傷害也算進力量美學後結算。",
     "ja": "バージョン 3.9 では、十三番目の偉業は説明文の順に処理され、まず自身のダメージを与え、その後そのダメージも含めて力の美学を精算する。",
     "ko": "3.9 버전에서 열세 번째 업적은 설명의 순서대로 처리되어, 먼저 자신의 피해를 준 뒤 그 피해까지 포함해 힘의 미학을 정산한다."
+   }
+  },
+  {
+   "page": "arcanists/hedone",
+   "source": "nga-47362739",
+   "post": 878719325,
+   "date": "2026-08-17",
+   "text": {
+    "en": "In version 3.9, when Hedone's Ultimate comes after an incantation of {arc:双生舞伶} in the same round, the Energy that incantation spent counts twice toward her Harmonization, so an incantation that spent 3 gave her 6; {arc:双生舞伶}'s Ultimate does not cause this, and it happens only while the Harmonization storage is below its cap.",
+    "zh-tw": "3.9 版中，同一回合裡赫多涅的至終的儀式排在{arc:双生舞伶}的咒語之後時，該咒語消耗的能量會為她重複計入同調值，消耗 3 點的咒語給了她 6 點；{arc:双生舞伶}的至終的儀式不會如此，且只在同調值儲存尚未達到上限的情況下發生。",
+    "ja": "バージョン 3.9 では、同じターンにヘドネのアルティメットが{arc:双生舞伶}のスペルより後にあると、そのスペルが消費したエネルギーが同調値に二重に数えられ、3消費したスペルで6得た。{arc:双生舞伶}のアルティメットではこうならず、同調値の蓄えが上限未満のときにだけ起こる。",
+    "ko": "3.9 버전에서 같은 턴에 헤도네의 최종 술식이 {arc:双生舞伶}의 주문보다 뒤에 있으면 그 주문이 소모한 에너지가 조율 수치에 두 번 계산되어, 3을 소모한 주문으로 6을 얻었다. {arc:双生舞伶}의 최종 술식으로는 이렇게 되지 않으며, 저장된 조율 수치가 상한 미만일 때만 일어난다."
    }
   },
   {
@@ -3378,6 +3457,28 @@
     "zh-tw": "2.0 版中，J處於緘默時無法以高溫回火反擊，處於繳械時則可以。",
     "ja": "バージョン 2.0 では、Jは沈黙状態では高温焼戻しで反撃できないが、武装解除状態では反撃できる。",
     "ko": "2.0 버전에서 J는 침묵 상태에서는 템퍼링으로 반격할 수 없지만, 무장 해제 상태에서는 반격할 수 있다."
+   }
+  },
+  {
+   "page": "arcanists/j",
+   "source": "nga-40683186",
+   "post": 0,
+   "text": {
+    "en": "In version 2.0, Tempering's extra damage for the HP J has lost rises in whole steps of 10% HP: its multiplier is a fixed 30% from 90% to 100% HP, 40% from 80% to 90%, 50% from 70% to 80%, and so on.",
+    "zh-tw": "2.0 版中，高溫回火依J損失生命增加的傷害，按每滿 10% 生命為一段計算：J的生命在 90% 至 100% 之間時倍率為 30%，80% 至 90% 之間為 40%，70% 至 80% 之間為 50%，更低的各段同樣逐段遞增。",
+    "ja": "バージョン 2.0 では、高温焼戻しがJの失ったHPに応じて上がる分はHP10%ごとの段階で決まり、HP90〜100%では倍率が30%、80〜90%では40%、70〜80%では50%と続く。",
+    "ko": "2.0 버전에서 템퍼링이 J가 잃은 HP에 따라 늘어나는 부분은 HP 10% 단위의 단계로 정해져, HP 90~100%에서는 배율이 30%로 고정되고 80~90%에서는 40%, 70~80%에서는 50%와 같이 이어진다."
+   }
+  },
+  {
+   "page": "arcanists/j",
+   "source": "nga-40683186",
+   "post": 0,
+   "text": {
+    "en": "In version 2.0, the HP that J loses through Bodily Furnace triggers Blood Thirst, the hidden buff that raises the follow-up multiplier of {arc:塞梅尔维斯}, also in the enemy round when he loses it along with a riposte.",
+    "zh-tw": "2.0 版中，J因此身為爐膛失去的生命會觸發{arc:塞梅尔维斯}的血食習性，也就是提高她追擊倍率的隱藏增益；在敵方回合隨反擊失去生命時也會觸發。",
+    "ja": "バージョン 2.0 では、この身は鍛造炉によってJが失うHPは、{arc:塞梅尔维斯}の追撃倍率を上げる隠れたバフである血喰いの習性を発動させ、敵ターンに反撃に伴ってHPを失う場合も発動させる。",
+    "ko": "2.0 버전에서 용광로 속에서로 J가 잃는 HP는 {arc:塞梅尔维斯}의 추격 배율을 올리는 숨겨진 버프인 흡혈 습성을 발동시키며, 적군 턴에 반격과 함께 HP를 잃을 때도 발동시킨다."
    }
   },
   {
@@ -4443,6 +4544,18 @@
    }
   },
   {
+   "page": "arcanists/liang-yue",
+   "source": "nga-43039033",
+   "post": 805577351,
+   "date": "2025-01-19",
+   "text": {
+    "en": "In version 2.5, the incantations that the Ultimates of {arc:纸信圈儿} and {arc:北方哨歌} convert and then fire on their own are launched straight from the hand without being played into the queue, so they gain no section bonus from Arise, Qiangliang! and earn no talons.",
+    "zh-tw": "2.5 版中，{arc:纸信圈儿}與{arc:北方哨歌}的至終的儀式將手牌轉化後自動射出的咒語，是直接從手牌區射出、沒有放入出牌序列，因此拿不到【強梁既出】的區域加成，也不會累積宣威或安眾。",
+    "ja": "バージョン 2.5 では、{arc:纸信圈儿}と{arc:北方哨歌}のアルティメットが手札を変換して自動で放つスペルは、使用の列に入らず手札から直接放たれるため、【強梁既出】のエリア効果を得られず、示威や安衆もたまらない。",
+    "ko": "2.5 버전에서 {arc:纸信圈儿}와 {arc:北方哨歌}의 최종 술식이 손패를 변환해 자동으로 발사하는 주문은 사용 대기열에 들어가지 않고 손패에서 바로 발사되므로, 강량 등장의 구역 보너스를 받지 못하고 선위나 안중도 쌓이지 않는다."
+   }
+  },
+  {
    "page": "arcanists/lilya",
    "source": "chunfeng-lilya",
    "at": 141,
@@ -4951,6 +5064,28 @@
     "zh-tw": "3.5 版中，分維的牌移動時會消耗行動點並獲得激情；打出時獲得的激情強制為0，在{arc:笃笃骨}至終的儀式狀態下也一樣，但牌本身的激情效果（如{arc:未锈铠}的2階榮耀）以及打出後經其他途徑獲得的激情（如{arc:马库斯}）仍然有效；它無法與同名牌合成，也無法與調律提供的萬能牌合成。",
     "ja": "バージョン 3.5 では、フラクタルのカードは移動させると行動回数を消費しMPを得る。使用時のMP獲得は強制的に0となり、{arc:笃笃骨}のアルティメット状態でも同じだが、{arc:未锈铠}のランク2栄光のようなカード自体のMP効果や、{arc:马库斯}のように使用後にほかの手段で得るMPは有効である。同名カードとも、調律による万能カードとも合成できない。",
     "ko": "3.5 버전에서 프랙탈 차원 카드는 이동할 때 행동 횟수를 소모하고 열정을 얻는다. 사용할 때 얻는 열정은 강제로 0이 되며 {arc:笃笃骨}의 최종 술식 상태에서도 마찬가지지만, {arc:未锈铠}의 2단계 영광 같은 카드 자체의 열정 효과와 {arc:马库斯}처럼 사용 후 다른 경로로 얻는 열정은 그대로 적용된다. 같은 이름의 카드와도, 튜닝이 주는 만능 카드와도 합성할 수 없다."
+   }
+  },
+  {
+   "page": "arcanists/lorentz-butterfly",
+   "source": "nga-46337593",
+   "post": 0,
+   "text": {
+    "en": "In version 3.5, The Primer's Flutter tallies neither part of the damage of {arc:诺谛卡}'s Martyr of the Abyss: not the percentage HP loss, and not the Reality DMG that follows it either.",
+    "zh-tw": "3.5 版中，底火振翼不統計{arc:诺谛卡}獻身於裂隙的任何一段傷害：按百分比扣除的生命不計，其後的現實創傷也不計。",
+    "ja": "バージョン 3.5 では、引き金の微動は{arc:诺谛卡}の狭間へ身を投じてのダメージをどちらの段も数えず、割合でのHP減少だけでなく、その後のリアルダメージも数えない。",
+    "ko": "3.5 버전에서 입문자의 날갯짓은 {arc:诺谛卡}의 심연의 순교자 피해를 어느 부분도 집계하지 않아, 비율로 깎는 HP뿐 아니라 그 뒤의 현실 피해도 집계하지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/lorentz-butterfly",
+   "source": "nga-46337593",
+   "post": 0,
+   "text": {
+    "en": "In version 3.5, when The Unstable Dynamical System is the last action of the round, the card to copy can still be picked by hand after the Ultimate is placed in the AP Area, but at that point the step can no longer be undone.",
+    "zh-tw": "3.5 版中，動力系統不可預測若是本回合最後一個行動，放進行動區後仍可手動挑選要列印的牌，但此時已無法返回上一步。",
+    "ja": "バージョン 3.5 では、予測不能な力学系がそのターン最後の行動の場合、行動エリアに置いた後でもコピーするカードを手動で選べるが、そこからはもう一つ前の段階に戻せない。",
+    "ko": "3.5 버전에서 불안정한 동역학계가 그 턴의 마지막 행동이면, 행동 구역에 놓은 뒤에도 복제할 카드를 직접 고를 수 있지만 그 시점에는 이전 단계로 되돌릴 수 없다."
    }
   },
   {
@@ -5751,6 +5886,40 @@
   },
   {
    "page": "arcanists/nautika",
+   "source": "nga-44094290",
+   "post": 828611021,
+   "date": "2025-06-20",
+   "text": {
+    "en": "In version 2.8, {arc:维拉}'s Song of Passion raises the multiplier of the attack part of both Haunting Pain and Martyr of the Abyss, a 100% Haunting Pain to 150% and a 250% Martyr of the Abyss attack to 300%, but not the Max HP-based added damage of Haunting Pain.",
+    "zh-tw": "2.8 版中，{arc:维拉}的熱忱之歌對苦痛的盤桓與獻身於裂隙的攻擊部分都會提高倍率，100% 的苦痛的盤桓成為 150%，250% 的獻身於裂隙攻擊成為 300%；苦痛的盤桓依最大生命計算的附加傷害則不受影響。",
+    "ja": "バージョン 2.8 では、{arc:维拉}の真心の歌は苦痛の残響と狭間へ身を投じての攻撃部分の倍率をどちらも上げ、100%の苦痛の残響は150%に、250%の狭間へ身を投じての攻撃は300%になるが、苦痛の残響の最大HP基準の追加ダメージは上げない。",
+    "ko": "2.8 버전에서 {arc:维拉}의 열정의 노래는 고통의 배회와 심연의 순교자의 공격 부분 배율을 모두 올려, 100%인 고통의 배회는 150%로, 250%인 심연의 순교자 공격은 300%로 되지만, 고통의 배회의 최대 HP 기반 추가 피해는 올리지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/nautika",
+   "source": "nga-44094290",
+   "post": 0,
+   "text": {
+    "en": "In version 2.8, the Gates of Horn and Ivory card cannot gain Inspiration, and a shuffle removes any Inspiration that is on it.",
+    "zh-tw": "2.8 版中，象牙或犄角之門這張牌無法獲得啟示，洗牌時牌上已有的啟示也會消失。",
+    "ja": "バージョン 2.8 では、選択の扉のカードは啓示を得られず、シャッフルするとカードに付いていた啓示も消える。",
+    "ko": "2.8 버전에서 상아 혹은 뿔의 문 카드는 계시를 얻을 수 없으며, 셔플하면 카드에 있던 계시도 사라진다."
+   }
+  },
+  {
+   "page": "arcanists/nautika",
+   "source": "nga-44094290",
+   "post": 0,
+   "text": {
+    "en": "In version 2.8, Martyr of the Abyss grants Adversity I before its damage is dealt, even though the animation shows the buff arriving afterwards, whereas the Higge from Haunting Pain comes after that attack's damage and does not raise it.",
+    "zh-tw": "2.8 版中，獻身於裂隙先給予逆境Ⅰ，再結算傷害，儘管動畫看起來是傷害之後才出現；苦痛的盤桓的暖意則在這次攻擊的傷害之後才獲得，不會提高這次傷害。",
+    "ja": "バージョン 2.8 では、狭間へ身を投じては逆境Ⅰを付与してからダメージを計算する（アニメーションでは後から付くように見える）。一方、苦痛の残響の温もりはその攻撃のダメージの後に得られるため、そのダメージを上げない。",
+    "ko": "2.8 버전에서 심연의 순교자는 역경Ⅰ을 먼저 부여한 뒤 피해를 계산하며(연출상으로는 나중에 붙는 것처럼 보임), 고통의 배회의 온기는 그 공격의 피해 이후에 얻으므로 그 피해를 올리지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/nautika",
    "source": "chunfeng-sentinel",
    "at": 444,
    "text": {
@@ -5758,6 +5927,17 @@
     "zh-tw": "3.0 版中，諾諦卡的至終的儀式不會觸發附加傷害，因此她身上的驚懼子彈不會為它附加傷害。",
     "ja": "バージョン 3.0 では、ノーティカのアルティメットは追加ダメージを発生させないため、彼女が持つ戦慄バレットもそのダメージには上乗せされない。",
     "ko": "3.0 버전에서 노티카의 최종 술식은 추가 피해를 발동시키지 않으므로, 그녀가 보유한 공포의 탄환도 그 피해에는 더해지지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/nautika",
+   "source": "nga-46855976",
+   "post": 0,
+   "text": {
+    "en": "In version 3.7, the HP loss that Nautika causes is not classed as Static Genesis DMG; the two behave much alike, except that HP loss goes through Shields straight to HP.",
+    "zh-tw": "3.7 版中，諾諦卡造成的生命流失不屬於穩態本源創傷；兩者表現相近，差別在於生命流失會穿過護盾直接扣除生命。",
+    "ja": "バージョン 3.7 では、ノーティカが引き起こすHPの減少は固定ジェネシスダメージに分類されない。両者の性質はよく似ているが、HPの減少はシールドを貫いてHPを直接削る点が異なる。",
+    "ko": "3.7 버전에서 노티카가 일으키는 HP 손실은 안정 고정 피해로 분류되지 않는다. 둘의 성질은 비슷하지만, HP 손실은 보호막을 뚫고 HP를 직접 깎는다는 점이 다르다."
    }
   },
   {
@@ -6124,6 +6304,17 @@
    }
   },
   {
+   "page": "arcanists/ramona",
+   "source": "nga-46454377",
+   "post": 0,
+   "text": {
+    "en": "In version 3.5, a rewrite that lasts 1 round is removed at the end of the round.",
+    "zh-tw": "3.5 版中，持續 1 回合的改寫在回合結束時消失。",
+    "ja": "バージョン 3.5 では、持続1ターンの変更はターン終了時に消える。",
+    "ko": "3.5 버전에서 1턴 지속되는 덮어쓰기는 턴 종료 시 사라진다."
+   }
+  },
+  {
    "page": "arcanists/recoleta",
    "source": "chunfeng-recoleta",
    "at": 114,
@@ -6286,6 +6477,17 @@
     "zh-tw": "2.6 版中，下現實主義迷宮每額外消耗 1 點激情分給隊友的激情，是逐點分給當下激情最少的其他友方：隊友甲 0 點、乙 3 點時，額外消耗 5 點會給甲 4 點、乙 1 點。",
     "ja": "バージョン 2.6 では、インフラリアリズム迷宮が5を超えて消費したMP1点ごとに配るMPは、1点ずつその都度MPが最も少ない他の味方に渡る。味方AがMP0、BがMP3のとき、追加で5消費するとAに4、Bに1が入る。",
     "ko": "2.6 버전에서 내장사실주의의 미로가 5를 넘겨 소모한 열정 1마다 나눠 주는 열정은 한 포인트씩 그때그때 열정이 가장 적은 다른 아군에게 간다. 아군 A가 0, B가 3일 때 추가로 5를 소모하면 A에게 4, B에게 1이 간다."
+   }
+  },
+  {
+   "page": "arcanists/recoleta",
+   "source": "nga-43392532",
+   "post": 0,
+   "text": {
+    "en": "In version 2.6, when Flood of Fiction casts Recoleta's own Ultimate while she has 10 Moxie, she gets back only 5 Moxie, not 10.",
+    "zh-tw": "2.6 版中，虛構集在 10 點激情時經由虛構故事集施放自己的至終的儀式，只會回復 5 點激情，而不是 10 點。",
+    "ja": "バージョン 2.6 では、レコレータがMP10のときに虚構の物語集で自身のアルティメットを発動すると、回復するMPは10ではなく5だけである。",
+    "ko": "2.6 버전에서 레콜레타가 열정 10일 때 허상의 이야기책으로 자신의 최종 술식을 시전하면 회복하는 열정은 10이 아니라 5뿐이다."
    }
   },
   {
@@ -6551,6 +6753,28 @@
     "zh-tw": "3.1 版中，角色經由分攤承受的傷害也算受到傷害，同樣會為{psy:流浪即兴曲}疊加儀式威力。",
     "ja": "バージョン 3.1 では、ダメージの分担によって受けたダメージもダメージを受けたものとして扱われ、{psy:流浪即兴曲}のアルティメット威力のスタックが増える。",
     "ko": "3.1 버전에서 피해 분담으로 받은 피해도 피해를 받은 것으로 취급되어 {psy:流浪即兴曲}의 술식 위력 스택이 쌓인다."
+   }
+  },
+  {
+   "page": "arcanists/rubuska",
+   "source": "nga-45155007",
+   "post": 0,
+   "text": {
+    "en": "In version 3.1, the healing of Rubuska's Insight 3 counts neither as an action nor as an incantation.",
+    "zh-tw": "3.1 版中，野樹莓洞悉 3 的回血既不算行動，也不算咒語。",
+    "ja": "バージョン 3.1 では、ルブシカの洞察 3 による回復は行動にもスペルにも数えられない。",
+    "ko": "3.1 버전에서 루부스카의 통찰 3 회복은 행동으로도 주문으로도 계산되지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/rubuska",
+   "source": "nga-45155007",
+   "post": 0,
+   "text": {
+    "en": "In version 3.1, the Critical DMG and Ultimate Might from Shadow Cloak keep their decimals rather than going up in whole percents: 700 points give 3.5% Critical DMG and 2.33% Ultimate Might.",
+    "zh-tw": "3.1 版中，影子行頭給予的暴擊創傷與儀式威力保留小數，並非按整數百分比遞增：700 點給予 3.5% 暴擊創傷與 2.33% 儀式威力。",
+    "ja": "バージョン 3.1 では、影の装束によるクリティカルダメージとアルティメット威力は整数の%刻みではなく小数まで反映され、700点でクリティカルダメージ3.5%、アルティメット威力2.33%となる。",
+    "ko": "3.1 버전에서 그림자 옷이 주는 치명타 피해와 술식 위력은 정수 % 단위가 아니라 소수점까지 반영되어, 700으로 치명타 피해 3.5%, 술식 위력 2.33%를 얻는다."
    }
   },
   {
@@ -6870,6 +7094,17 @@
     "zh-tw": "3.0 版中，垂憐之下皆沉默移除新傷時逐層回復，每層以當下已損失生命的 5% 計算，因此損失一半生命時，20 層新傷只會回復到 82%，而非回滿。",
     "ja": "バージョン 3.0 では、地獄からの哀れみは新しい傷を1スタックずつ順に回復に変え、そのつど直前までに失ったHPの5%を回復するため、HPを半分失った状態から20スタックで回復しても全快ではなく82%までになる。",
     "ko": "3.0 버전에서 동정의 침묵은 새로운 상처를 한 스택씩 차례로 회복으로 바꾸며 매번 그때까지 잃은 HP의 5%를 회복하므로, HP를 절반 잃은 상태에서 20스택이면 가득 차지 않고 82%까지 회복된다."
+   }
+  },
+  {
+   "page": "arcanists/sentinel",
+   "source": "nga-44480264",
+   "post": 0,
+   "text": {
+    "en": "In version 3.0, Insight 3 gives Moxie or Fresh Wound strictly by whether Moxie is below 5, whatever the Moxie cap: with the cap and the Ultimate's cost lowered to 4 in the roguelike mode it still gives Moxie at 4 Moxie, and with a cap of 7 it gives Fresh Wound at 5 Moxie.",
+    "zh-tw": "3.0 版中，洞悉 3 給激情還是新傷，只看激情是否少於 5 點，與激情上限無關：Roguelike 模式中激情上限與至終的儀式消耗都降為 4 點時，激情 4 點仍給激情；激情上限為 7 點時，激情 5 點就給新傷。",
+    "ja": "バージョン 3.0 では、洞察 3 がMPと新しい傷のどちらを与えるかはMPが5未満かどうかだけで決まり、MP上限には左右されない。ローグライクモードでMP上限とアルティメットのコストが4に下がっていてもMP4ではMPを与え、MP上限が7のときはMP5で新しい傷を与える。",
+    "ko": "3.0 버전에서 통찰 3이 열정과 새로운 상처 중 무엇을 주는지는 열정이 5 미만인지로만 정해지며 열정 상한과 무관하다. 로그라이크 모드에서 열정 상한과 최종 술식 소모가 4로 낮아져도 열정 4에서 열정을 주고, 열정 상한이 7일 때는 열정 5에서 새로운 상처를 준다."
    }
   },
   {
@@ -7350,6 +7585,17 @@
   },
   {
    "page": "arcanists/tuesday",
+   "source": "nga-41171323",
+   "post": 0,
+   "text": {
+    "en": "In version 2.1, Moxie that Room Service has stored is not affected by Disconcert: it is refilled at the end of the round in which Disconcert runs out, once Disconcert has been removed; when an arcanist with 3 Moxie acts three times, only 2 Moxie are gained and 1 is stored, and {psy:可度量之心} is not triggered at the end of that round.",
+    "zh-tw": "2.1 版中，客房服務已儲存的激情不受心神不寧影響，會在心神不寧到期那一回合的回合結束時、心神不寧移除之後補回；角色在激情為 3 點時再行動 3 次，只增加 2 點、另 1 點存入客房服務，該回合結束時不會觸發{psy:可度量之心}。",
+    "ja": "バージョン 2.1 では、ルームサービスがためたMPは動揺の影響を受けず、動揺が切れるターンの終了時、動揺が消えた後に補充される。MPが3の状態で3回行動したキャラはMPを2獲得して1をためるが、そのターンの終了時に{psy:可度量之心}は発動しない。",
+    "ko": "2.1 버전에서 룸서비스가 저장한 열정은 심란의 영향을 받지 않으며, 심란이 끝나는 턴의 종료 시 심란이 사라진 뒤에 보충된다. 열정 3에서 3번 행동한 캐릭터는 열정 2를 얻고 1을 저장하지만, 그 턴 종료 시 {psy:可度量之心}이 발동하지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/tuesday",
    "source": "chunfeng-willow",
    "at": 305,
    "text": {
@@ -7711,6 +7957,41 @@
     "zh-tw": "1.8 版中，熱忱之歌的追加傷害與原咒語算作同一次傷害，等於直接提高原咒語的倍率，因此不會讓{arc:37}獲得靈光。",
     "ja": "バージョン 1.8 では、真心の歌の追加ダメージは元のスペルと同じ1回のダメージとして扱われ、元のスペルの倍率がそのまま上がる形になるため、{arc:37}のひらめきは増えない。",
     "ko": "1.8 버전에서 열정의 노래의 추가 피해는 원래 주문과 같은 한 번의 피해로 처리되어 원래 주문의 배율이 그대로 올라가는 형태이므로, {arc:37}의 신기한 빛은 늘지 않는다."
+   }
+  },
+  {
+   "page": "arcanists/vila",
+   "source": "nga-39830015",
+   "post": 0,
+   "text": {
+    "en": "In version 1.8, Song of Inspiration cannot be moved in the hand, so it can stand in the way of some automatic merges.",
+    "zh-tw": "1.8 版中，鼓舞之歌在手牌中無法移動，因此可能擋住部分咒語的自動合成。",
+    "ja": "バージョン 1.8 では、励ましの歌は手札の中で移動できないため、一部のスペルの自動合成を妨げることがある。",
+    "ko": "1.8 버전에서 격려의 노래는 손패에서 이동할 수 없어, 일부 주문의 자동 합성을 막을 수 있다."
+   }
+  },
+  {
+   "page": "arcanists/vila",
+   "source": "nga-39830015",
+   "post": 752855034,
+   "date": "2024-04-11",
+   "text": {
+    "en": "In version 1.8, Vila can give the Moxie +1 of Song of Inspiration to herself.",
+    "zh-tw": "1.8 版中，鼓舞之歌的激情 +1 也能給維拉自己。",
+    "ja": "バージョン 1.8 では、励ましの歌のMP+1はヴィラ自身にも与えられる。",
+    "ko": "1.8 버전에서 격려의 노래의 열정 +1은 빌라 자신에게도 줄 수 있다."
+   }
+  },
+  {
+   "page": "arcanists/vila",
+   "source": "nga-39830015",
+   "post": 752834380,
+   "date": "2024-04-11",
+   "text": {
+    "en": "In version 1.8, the Critical DMG of Song of Generosity and Song of Passion adds together with the extra Critical DMG that comes from lowering the enemy's Critical DEF, as {arc:牙仙} does.",
+    "zh-tw": "1.8 版中，慷慨之歌與熱忱之歌的暴擊創傷，可以與降低敵方暴擊防禦（例如{arc:牙仙}）帶來的暴擊創傷提升疊加。",
+    "ja": "バージョン 1.8 では、寛大の歌と真心の歌のクリティカルダメージは、敵のクリティカル防御力を下げること（{arc:牙仙}など）で得られるクリティカルダメージの上昇と重ねて効く。",
+    "ko": "1.8 버전에서 관대함의 노래와 열정의 노래의 치명타 피해는 적의 치명타 방어를 낮춰 얻는 치명타 피해 증가({arc:牙仙} 등)와 중첩된다."
    }
   },
   {
@@ -8204,6 +8485,18 @@
   },
   {
    "page": "systems/combat",
+   "source": "nga-39830015",
+   "post": 752872469,
+   "date": "2024-04-11",
+   "text": {
+    "en": "In version 1.8, Critical Rate is not rounded: 99.5% stays 99.5% rather than becoming 100%, since the game calculates with decimals.",
+    "zh-tw": "1.8 版中，暴擊率不會被四捨五入：99.5% 仍以 99.5% 計算，不會變成 100%，遊戲會保留小數計算。",
+    "ja": "バージョン 1.8 では、クリティカル率は四捨五入されず、99.5%は100%にならずに99.5%のまま計算される。ゲームは小数まで使って計算する。",
+    "ko": "1.8 버전에서 치명타율은 반올림되지 않아 99.5%는 100%가 되지 않고 99.5%로 계산되며, 게임은 소수점까지 계산한다."
+   }
+  },
+  {
+   "page": "systems/combat",
    "source": "chunfeng-tuesday",
    "at": 142,
    "text": {
@@ -8211,6 +8504,19 @@
     "zh-tw": "2.1 版中，暴擊創傷的下限是110%，因此在{arc:蓝手帕}的恐懼繈褓生效時，暴擊的中毒傷害至少提高10%。",
     "ja": "バージョン 2.1 では、クリティカルダメージの下限は110%であり、{arc:蓝手帕}の震えるおくるみが有効な間、クリティカルが発生した中毒のダメージは少なくとも10%増える。",
     "ko": "2.1 버전에서 치명타 피해의 하한은 110%이므로, {arc:蓝手帕}의 공포의 포대기가 적용되는 동안 치명타가 발생한 중독 피해는 최소 10% 늘어난다."
+   }
+  },
+  {
+   "page": "systems/combat",
+   "source": "nga-43039033",
+   "post": 812985435,
+   "date": "2025-03-10",
+   "version": "2.6",
+   "text": {
+    "en": "In version 2.6, at the start of a round the stage's effects, such as a Daze that the stage inflicts, resolve before buff durations drop by 1 round, so an Immunity with 1 round left still blocks that Daze.",
+    "zh-tw": "2.6 版中，回合開始時先結算關卡效果（例如關卡賦予的眩暈），之後增益的持續回合數才減少 1，因此只剩 1 回合的免疫仍能擋下這次眩暈。",
+    "ja": "バージョン 2.6 では、ターン開始時はステージ効果（ステージが付与する気絶など）が先に処理され、その後でバフの持続ターン数が1減るため、残り1ターンの弱体無効でもその気絶を防げる。",
+    "ko": "2.6 버전에서 턴 시작 시 스테이지 효과(스테이지가 부여하는 기절 등)가 먼저 처리되고 그 뒤에 버프의 지속 턴이 1 줄어들므로, 1턴 남은 면역으로도 그 기절을 막을 수 있다."
    }
   },
   {
@@ -8480,6 +8786,28 @@
   },
   {
    "page": "systems/combat",
+   "source": "nga-46855976",
+   "post": 0,
+   "text": {
+    "en": "In version 3.7, a Might coefficient above 1 also multiplies negative extra Might: when {arc:虚构集}'s Ultimate counts Ultimate Might at a 200% coefficient, an extra Ultimate Might of −20% brings the Might term down to 0.6.",
+    "zh-tw": "3.7 版中，威力係數高於 1 時，負值的額外威力同樣會乘上該係數：{arc:虚构集}的至終的儀式以 200% 係數計算儀式威力時，額外儀式威力 −20% 會讓威力項降為 0.6。",
+    "ja": "バージョン 3.7 では、威力の係数が1を超えると、マイナスの追加威力にもその係数が掛かる。{arc:虚构集}のアルティメットがアルティメット威力を200%の係数で計算する場合、追加のアルティメット威力が−20%なら威力項は0.6まで下がる。",
+    "ko": "3.7 버전에서 위력 계수가 1보다 크면 음수인 추가 위력에도 그 계수가 곱해진다. {arc:虚构集}의 최종 술식이 최종 술식 위력을 200% 계수로 계산할 때 추가 최종 술식 위력이 −20%이면 위력 항목은 0.6으로 내려간다."
+   }
+  },
+  {
+   "page": "systems/combat",
+   "source": "nga-46855976",
+   "post": 0,
+   "text": {
+    "en": "In version 3.7, Healing Taken works as (1 + the sum of Healing Taken increases) × (1 − the sum of Healing Taken decreases), and the decreases can reach 100%, at which point the target receives no healing at all.",
+    "zh-tw": "3.7 版中，受治療效果的算法為（1 + 各項受治療效果提升之和）×（1 − 各項受治療效果降低之和），降低的部分最多能到 100%，到達時目標完全得不到治療。",
+    "ja": "バージョン 3.7 では、被回復効果は（1 + 被回復効果上昇の合計）×（1 − 被回復効果低下の合計）で計算され、低下は最大100%に達し、その場合対象はまったく回復を受けない。",
+    "ko": "3.7 버전에서 받는 치료 효과는 (1 + 받는 치료 효과 증가의 합) × (1 − 받는 치료 효과 감소의 합)으로 계산되며, 감소는 최대 100%에 이르고 그때 대상은 치료를 전혀 받지 못한다."
+   }
+  },
+  {
+   "page": "systems/combat",
    "source": "nga-46992716",
    "post": 0,
    "text": {
@@ -8565,6 +8893,17 @@
     "zh-tw": "1.8 版中，共鳴的思緒都沒有術法威力屬性。",
     "ja": "バージョン 1.8 では、共鳴の思念にスペル威力を持つものはない。",
     "ko": "1.8 버전에서 공명의 생각 중 마법 위력을 가진 것은 없다."
+   }
+  },
+  {
+   "page": "systems/resonance",
+   "source": "nga-46855976",
+   "post": 0,
+   "text": {
+    "en": "In version 3.7, the flat ATK of a main Idea is its percentage of the arcanist's panel ATK at the highest Insight and level, rounded down, whatever the arcanist's current level: with {arc:红弩箭}'s ATK of 1,100 at Insight 3, level 60, a Resonance level 10 main Idea in Placidity at 12.0% always gives 132 ATK.",
+    "zh-tw": "3.7 版中，主思緒的固定攻擊，是以它的百分比乘上神秘學家在最高洞悉、最高等級時的面板攻擊再向下取整，與神秘學家當下的等級無關：{arc:红弩箭}洞悉 3、等級 60 的攻擊為 1,100，共鳴 10 級、平和調頻、12.0% 的主思緒一律提供 132 點攻擊。",
+    "ja": "バージョン 3.7 では、メイン思念の固定攻撃力は、その割合に神秘学家の最大洞察・最大レベル時のステータス上の攻撃力を掛けて切り捨てた値で、神秘学家の実際のレベルには左右されない。{arc:红弩箭}の洞察 3・レベル60の攻撃力は1,100なので、共鳴レベル10で平穏の12.0%のメイン思念は常に攻撃力132を与える。",
+    "ko": "3.7 버전에서 주요 생각의 고정 공격은 그 비율에 마도학자의 최대 통찰·최대 레벨 기준 스탯 공격을 곱해 내림한 값이며, 마도학자의 실제 레벨과는 관계없다. {arc:红弩箭}의 통찰 3·레벨 60 공격은 1,100이므로, 공명 레벨 10에서 평화 변조인 12.0% 주요 생각은 항상 공격 132를 준다."
    }
   },
   {
@@ -9248,6 +9587,41 @@
     "zh-tw": "4.0 版中，洞知攻擊可能被閃避。",
     "ja": "バージョン 4.0 では、洞知の攻撃は回避されうる。",
     "ko": "4.0 버전에서 洞知 공격은 회피될 수 있다."
+   }
+  },
+  {
+   "page": "arcanists/marsha",
+   "source": "nga-46980637",
+   "post": 872216260,
+   "date": "2026-06-19",
+   "text": {
+    "en": "In version 3.8, the 30% DMG Taken Reduction of Marsha's Shield applies to the whole of a single attack that breaks the Shield: an ally with 10000 HP and a 5000 Shield who takes 14000 damage has all 14000 reduced.",
+    "zh-tw": "3.8 版中，瑪爾紗護盾的受創減免 30% 對打破護盾的同一次攻擊整體生效：生命 10000、護盾 5000 的角色受到 14000 傷害時，這 14000 全部受到減免。",
+    "ja": "バージョン 3.8 では、マルシャのシールドによるダメージ軽減30%は、シールドを破る1回の攻撃のダメージ全体にかかる。HP10000、シールド5000のキャラが14000のダメージを受けると、14000すべてが軽減される。",
+    "ko": "3.8 버전에서 마샤 보호막의 피해 감면 30%는 보호막을 깨는 한 번의 공격 피해 전체에 적용되어, HP 10000, 보호막 5000인 캐릭터가 14000 피해를 받으면 14000 전부가 감면된다."
+   }
+  },
+  {
+   "page": "arcanists/melania",
+   "source": "nga-44267557",
+   "post": 0,
+   "text": {
+    "en": "In version 2.8, a Melania Ultimate cast through {arc:虚构集}'s Flood of Fiction does not count as the active attack that her Euphoria Epiphany 1 requires, so it inflicts no Passion Drain.",
+    "zh-tw": "2.8 版中，經由{arc:虚构集}的虛構故事集釋放的梅蘭妮至終的儀式，不算狂想閃念 1 所要求的主動攻擊，因此不會賦予激情萃取。",
+    "ja": "バージョン 2.8 では、{arc:虚构集}の虚構の物語集で発動したメラニアのアルティメットは、狂想の瞬想 1 が求める自らの攻撃に数えられず、MPドレインを付与しない。",
+    "ko": "2.8 버전에서 {arc:虚构集}의 허상의 이야기책으로 시전된 멜라니아의 최종 술식은 광상 발상 1이 요구하는 직접 공격으로 계산되지 않아 열정 추출을 부여하지 않는다."
+   }
+  },
+  {
+   "page": "psychubes/embrace-the-past",
+   "source": "nga-44094290",
+   "post": 827630864,
+   "date": "2025-06-14",
+   "text": {
+    "en": "In version 2.8, damage from enemy attacks also triggers {psy:心音墓志铭}, but the Critical Rate it earns is added only once the enemy round is over; damage that a Shield absorbs is not HP lost and does not trigger it.",
+    "zh-tw": "2.8 版中，敵方攻擊造成的傷害同樣會觸發{psy:心音墓志铭}，但由此獲得的暴擊率要等敵方回合結束後才加上；被護盾吸收的傷害不算損失生命，不會觸發它。",
+    "ja": "バージョン 2.8 では、敵の攻撃によるダメージでも{psy:心音墓志铭}は発動するが、それによるクリティカル率が加算されるのは敵のターンが終わった後である。シールドが吸収したダメージはHPの減少に当たらず、発動しない。",
+    "ko": "2.8 버전에서 적의 공격으로 받은 피해도 {psy:心音墓志铭}를 발동시키지만, 그로 인한 치명타율은 적 턴이 끝난 뒤에야 더해진다. 보호막이 흡수한 피해는 HP 감소가 아니므로 발동시키지 않는다."
    }
   }
  ]

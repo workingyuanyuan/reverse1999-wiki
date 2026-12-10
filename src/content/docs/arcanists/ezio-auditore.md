@@ -158,6 +158,8 @@ When any ally triggers \[Assassination\], gain 1 stack of \[Apprentice Assassin\
 - In version S01, with the Captain's Sword and the Sultan's Knife, defeating the last enemy of a wave copies its Poison to the enemies of the next wave, and because the enemy's end of round is skipped, the copies keep the rounds the Poison had left.[^3]
 - In version S01, the Genesis DMG that the Captain's Sword adds to the hits of the Ultimate does land critical hits once the Poison count allows it, although the numbers show no critical-hit effect.[^4]
 - In version S01, against a boss that takes at most a set share of its Max HP per hit, such as the one at Depths of Myth 240M, the four hits of Ezio's Ultimate are checked against that cap as one combined total.[^5]
+- In version S01, which of Arrow of Faith and Edge of Faith gains its extra 50% Reality DMG during the Ultimate is judged by the target's HP before the Ultimate began.[^2]
+- In version S01, with the Venetian Falchion each hit of Ezio's Ultimate counts as an Extra Action of its own, so one Ultimate gives 4 Extra Actions, and no other skill resolves partway through the Ultimate.[^2]
 
 [^1]: [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-08-07)](https://www.bilibili.com/video/BV1qrtvzJEp8/)
 [^2]: [艾吉奥机制测试 (NGA, 欧米嘉·风焰, 2025-08-07)](https://bbs.nga.cn/read.php?tid=44791131)

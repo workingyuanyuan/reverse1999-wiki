@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "歐米嘉·風焰在〈诺谛卡机制测试及薪血队行动轴〉的回覆（NGA，2025-06-14）"
+    url: https://bbs.nga.cn/read.php?pid=827630864
 ---
 
 ![心音墓誌銘心相插圖](/art/psychubes/embrace-the-past.webp)
@@ -75,3 +77,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Embrace the Past | 心音墓志铭 | 心音墓誌銘 | 心の墓碑銘 | 마음의 묘비명 |
+
+## 機制細節
+
+- 2.8 版中，敵方攻擊造成的傷害同樣會觸發[心音墓誌銘](/zh-tw/psychubes/embrace-the-past/)，但由此獲得的暴擊率要等敵方回合結束後才加上；被護盾吸收的傷害不算損失生命，不會觸發它。[^1]
+
+[^1]: [歐米嘉·風焰在〈诺谛卡机制测试及薪血队行动轴〉的回覆（NGA，2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)

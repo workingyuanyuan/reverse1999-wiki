@@ -26,6 +26,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Tign6vEXN/
   - title: "赫多涅机制测试（NGA，欧米嘉·风焰，2026-08-13）"
     url: https://bbs.nga.cn/read.php?tid=47362739
+  - title: "欧米嘉·风焰在〈赫多涅机制测试〉的回复（NGA，2026-08-17）"
+    url: https://bbs.nga.cn/read.php?pid=878719325
 ---
 
 ![赫多涅全身立绘](/art/characters/hedone.webp)
@@ -148,6 +150,8 @@ sources:
 - 3.9 版中，赫多涅的交感能量牌组有 2 张岩交感能量Ⅱ与 3 张岩交感能量Ⅰ，复燃再燃本身也是一张交感能量牌。[^2]
 - 3.9 版中，金镞所向赋予的熔岩伤痕属于状态异常。[^2]
 - 3.9 版中，第十三项壮举的结算次序与说明文字一致：先打出自身的伤害，再把这次伤害也算进力量美学后结算。[^2]
+- 3.9 版中，同一回合里赫多涅的至终的仪式排在[双生舞伶](/zh-cn/arcanists/the-twins/)的咒语之后时，该咒语消耗的能量会为她重复计入同调值，消耗 3 点的咒语给了她 6 点；[双生舞伶](/zh-cn/arcanists/the-twins/)的至终的仪式不会如此，且只在同调值储存尚未达到上限的情况下发生。[^3]
 
 [^1]: [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春风满马，2026-08-13）](https://www.bilibili.com/video/BV1Tign6vEXN/)
 [^2]: [赫多涅机制测试（NGA，欧米嘉·风焰，2026-08-13）](https://bbs.nga.cn/read.php?tid=47362739)
+[^3]: [欧米嘉·风焰在〈赫多涅机制测试〉的回复（NGA，2026-08-17）](https://bbs.nga.cn/read.php?pid=878719325)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Marsha、版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
+  - title: "欧米嘉·风焰による「回声谣机制测试」での返信（NGA、2026-06-19）"
+    url: https://bbs.nga.cn/read.php?pid=872216260
 ---
 
 ![マルシャの全身立ち絵](/art/characters/marsha.webp)
@@ -132,3 +134,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Marsha | 玛尔纱 | 瑪爾紗 | マルシャ | 마샤 |
+
+## 仕様の詳細
+
+- バージョン 3.8 では、マルシャのシールドによるダメージ軽減30%は、シールドを破る1回の攻撃のダメージ全体にかかる。HP10000、シールド5000のキャラが14000のダメージを受けると、14000すべてが軽減される。[^1]
+
+[^1]: [欧米嘉·风焰による「回声谣机制测试」での返信（NGA、2026-06-19）](https://bbs.nga.cn/read.php?pid=872216260)

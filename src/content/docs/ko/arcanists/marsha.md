@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Marsha, 판 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
+  - title: "欧米嘉·风焰가 「回声谣机制测试」에 단 답글(NGA, 2026-06-19)"
+    url: https://bbs.nga.cn/read.php?pid=872216260
 ---
 
 ![마샤 전신 일러스트](/art/characters/marsha.webp)
@@ -132,3 +134,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Marsha | 玛尔纱 | 瑪爾紗 | マルシャ | 마샤 |
+
+## 세부 메커니즘
+
+- 3.8 버전에서 마샤 보호막의 피해 감면 30%는 보호막을 깨는 한 번의 공격 피해 전체에 적용되어, HP 10000, 보호막 5000인 캐릭터가 14000 피해를 받으면 14000 전부가 감면된다.[^1]
+
+[^1]: [欧米嘉·风焰가 「回声谣机制测试」에 단 답글(NGA, 2026-06-19)](https://bbs.nga.cn/read.php?pid=872216260)

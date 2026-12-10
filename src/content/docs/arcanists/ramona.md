@@ -149,6 +149,7 @@ All \[Poison\] inflicted by Ramona now deals (the user's ATK x50%) Genesis DMG.
 - In version 3.5, Ghost-Be-Gone resolves in the order damage, Poison, settlement, so the Poison it inflicts is settled at once; the Poison needs the hit, but the settlement happens even when the attack misses.[^2]
 - In version 3.5, the Precast Incantation of Efficient Exorcist is dealt earlier than ordinary Precast Incantations and before status durations count down, so 2 rounds of Efficient Exorcist give two rank 3 Ghost-Be-Gone, rather than falling short by one as [Vila](/arcanists/vila/)'s does.[^2]
 - In version 3.5, the end-of-duration damage of Expellant counts as Poison DMG and gains Poison DMG bonuses, but when it ends together with [Tuesday](/arcanists/tuesday/)'s Array, Expellant, Hag's Bane and Poison are settled and the Array removed before it, so it misses the Poison DMG bonuses from Hag's Bane and [And the Maid Says](/psychubes/and-the-maid-says/) and usually keeps only the one from In Mother's Arms.[^2]
+- In version 3.5, a rewrite that lasts 1 round is removed at the end of the round.[^2]
 
 [^1]: [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-26)](https://www.bilibili.com/video/BV13AXHBLEpW/)
 [^2]: [拉莫纳机制测试 (NGA, 欧米嘉·风焰, 2026-03-27)](https://bbs.nga.cn/read.php?tid=46454377)

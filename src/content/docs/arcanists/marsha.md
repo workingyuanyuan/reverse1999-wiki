@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Marsha, revision 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
+  - title: "欧米嘉·风焰's reply in 回声谣机制测试 (NGA, 2026-06-19)"
+    url: https://bbs.nga.cn/read.php?pid=872216260
 ---
 
 ![Marsha, full-length art](/art/characters/marsha.webp)
@@ -132,3 +134,9 @@ Marsha can reserve up to 2 excess Moxie (replenished at the end of the round if 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Marsha | 玛尔纱 | 瑪爾紗 | マルシャ | 마샤 |
+
+## Mechanics in detail
+
+- In version 3.8, the 30% DMG Taken Reduction of Marsha's Shield applies to the whole of a single attack that breaks the Shield: an ally with 10000 HP and a 5000 Shield who takes 14000 damage has all 14000 reduced.[^1]
+
+[^1]: [欧米嘉·风焰's reply in 回声谣机制测试 (NGA, 2026-06-19)](https://bbs.nga.cn/read.php?pid=872216260)

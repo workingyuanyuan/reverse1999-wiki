@@ -30,6 +30,8 @@ sources:
     url: https://bbs.nga.cn/read.php?pid=784463251
   - title: "欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-22)"
     url: https://bbs.nga.cn/read.php?pid=784500101
+  - title: "欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-19)"
+    url: https://bbs.nga.cn/read.php?pid=783990658
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)"
@@ -193,15 +195,17 @@ Star/Mineral \[Form and Phantom\]:When attacking with \[Angel's Temptation\], de
 - In version 2.2, of the Collection of Debuffs that Interwoven Dreams inflicts, Confusion lasts 1 round and Scared is a single stack that the Ultimate's own hit uses up, while the rest last 2 rounds.[^2]
 - In version 2.2, the follow-up Feast of Lust has a rank, so [Vila](/arcanists/vila/)'s Song of Passion and [Mercuria](/arcanists/mercuria/)'s Rank Up work on it, while Angel's Temptation has no rank and gets neither.[^3]
 - In version 2.2, the bound ally's single-target Ultimate in the next round hits the enemy that Anjo Nala targeted when she cast Interwoven Dreams.[^4]
-- In version 2.3, Titillated is a Neg Status, so it counts toward the Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) requires on the target.[^5]
-- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/) is Bound with [Noire](/arcanists/noire/), the first cast of [Noire](/arcanists/noire/)'s Ultimate also counts as an Extra Action.[^6]
-- In version 3.7, with [Coppélia](/arcanists/coppelia/) as the bound ally, playing her Energy cards gives [Anjo Nala](/arcanists/anjo-nala/) no Moxie, since [Coppélia](/arcanists/coppelia/) has no Moxie, and does not trigger the Extra Action follow-up attacks of [Anjo Nala](/arcanists/anjo-nala/).[^7]
-- In version 3.7, Interwoven Dreams does not make a bound [Coppélia](/arcanists/coppelia/) cast her Ultimate, although the Ultimate's description has the bound ally cast their Ultimate before [Anjo Nala](/arcanists/anjo-nala/) casts hers.[^7]
+- In version 2.2, Hymn is not interrupted when an enemy casts its Ultimate.[^5]
+- In version 2.3, Titillated is a Neg Status, so it counts toward the Neg Statuses that [Blasphemer of Night](/psychubes/blasphemer-of-night/) requires on the target.[^6]
+- In version 2.5, when [Anjo Nala](/arcanists/anjo-nala/) is Bound with [Noire](/arcanists/noire/), the first cast of [Noire](/arcanists/noire/)'s Ultimate also counts as an Extra Action.[^7]
+- In version 3.7, with [Coppélia](/arcanists/coppelia/) as the bound ally, playing her Energy cards gives [Anjo Nala](/arcanists/anjo-nala/) no Moxie, since [Coppélia](/arcanists/coppelia/) has no Moxie, and does not trigger the Extra Action follow-up attacks of [Anjo Nala](/arcanists/anjo-nala/).[^8]
+- In version 3.7, Interwoven Dreams does not make a bound [Coppélia](/arcanists/coppelia/) cast her Ultimate, although the Ultimate's description has the bound ally cast their Ultimate before [Anjo Nala](/arcanists/anjo-nala/) casts hers.[^8]
 
 [^1]: [【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-09-19)](https://www.bilibili.com/video/BV1qhtXe6EpC/)
 [^2]: [天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 欧米嘉·风焰, 2024-09-19)](https://bbs.nga.cn/read.php?tid=41718985)
 [^3]: [欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-21)](https://bbs.nga.cn/read.php?pid=784463251)
 [^4]: [欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-22)](https://bbs.nga.cn/read.php?pid=784500101)
-[^5]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
-[^6]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^7]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^5]: [欧米嘉·风焰's reply in 天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正) (NGA, 2024-09-19)](https://bbs.nga.cn/read.php?pid=783990658)
+[^6]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)](https://www.bilibili.com/video/BV1gkUUYJEuY/)
+[^7]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣 (Bilibili, 春风满马, 2025-02-06)](https://www.bilibili.com/video/BV1nBNEetExA/)
+[^8]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)](https://www.bilibili.com/video/BV1yA9hBFEXp/)

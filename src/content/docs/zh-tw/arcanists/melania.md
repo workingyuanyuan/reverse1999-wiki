@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Melania，修訂版 85022"
     url: https://reverse1999.fandom.com/wiki/Melania?oldid=85022
+  - title: "莫莉德尔机制测试（NGA，歐米嘉·風焰，2025-06-05）"
+    url: https://bbs.nga.cn/read.php?tid=44267557
 ---
 
 ![梅蘭妮全身立繪](/art/characters/melania.webp)
@@ -110,3 +112,9 @@ sources:
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Melania | 梅兰妮 | 梅蘭妮 | メラニア | 멜라니아 |
+
+## 機制細節
+
+- 2.8 版中，經由[虛構集](/zh-tw/arcanists/recoleta/)的虛構故事集釋放的梅蘭妮至終的儀式，不算狂想閃念 1 所要求的主動攻擊，因此不會賦予激情萃取。[^1]
+
+[^1]: [莫莉德尔机制测试（NGA，歐米嘉·風焰，2025-06-05）](https://bbs.nga.cn/read.php?tid=44267557)

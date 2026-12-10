@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Melania, 판 85022"
     url: https://reverse1999.fandom.com/wiki/Melania?oldid=85022
+  - title: "莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)"
+    url: https://bbs.nga.cn/read.php?tid=44267557
 ---
 
 ![멜라니아 전신 일러스트](/art/characters/melania.webp)
@@ -138,3 +140,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Melania | 梅兰妮 | 梅蘭妮 | メラニア | 멜라니아 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 [레콜레타](/ko/arcanists/recoleta/)의 허상의 이야기책으로 시전된 멜라니아의 최종 술식은 광상 발상 1이 요구하는 직접 공격으로 계산되지 않아 열정 추출을 부여하지 않는다.[^1]
+
+[^1]: [莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)](https://bbs.nga.cn/read.php?tid=44267557)

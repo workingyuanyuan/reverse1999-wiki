@@ -27,6 +27,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=43039033
   - title: "欧米嘉·风焰在〈梁月机制测试〉的回复（NGA，2025-01-17）"
     url: https://bbs.nga.cn/read.php?pid=805145184
+  - title: "欧米嘉·风焰在〈梁月机制测试〉的回复（NGA，2025-01-19）"
+    url: https://bbs.nga.cn/read.php?pid=805577351
 ---
 
 ![梁月全身立绘](/art/characters/liang-yue.webp)
@@ -240,7 +242,9 @@ sources:
 - 2.5 版中，强梁既出的最左侧区域不会延长吟诵（例如[纸信圈儿](/zh-cn/arcanists/flutterpage/)、[天使娜娜](/zh-cn/arcanists/anjo-nala/)的吟诵）、术阵（例如[蓝手帕](/zh-cn/arcanists/tuesday/)、[塞梅尔维斯](/zh-cn/arcanists/semmelweis/)、[葛天](/zh-cn/arcanists/getian/)的术阵）或分类为特殊的状态（例如[维拉](/zh-cn/arcanists/vila/)的）。[^2]
 - 2.5 版中，[北方哨歌](/zh-cn/arcanists/windsong/)的测绘虽然写明只在本回合，其实持续 1 回合，从最左侧区域打出可延长为 2 回合，明昧同样可延长为 2 回合；[维拉](/zh-cn/arcanists/vila/)的至终的仪式把慷慨之歌换成热忱之歌，做法是先驱散再重新赋予，因此可延长为 3 回合。[^2]
 - 2.5 版中，[天使娜娜](/zh-cn/arcanists/anjo-nala/)缔约梁月时，若在强梁既出的最后一回合施放至终的仪式，强梁既出会在两人的至终的仪式发动前结束，因为回合开始时持续回合数的递减先于吟诵的处理，宣威、安众与神行因此清空。[^3]
+- 2.5 版中，[纸信圈儿](/zh-cn/arcanists/flutterpage/)与[北方哨歌](/zh-cn/arcanists/windsong/)的至终的仪式将手牌转化后自动射出的咒语，是直接从手牌区射出、没有放入出牌序列，因此拿不到【强梁既出】的区域加成，也不会累积宣威或安众。[^4]
 
 [^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣（Bilibili，春风满马，2025-01-16）](https://www.bilibili.com/video/BV1HAwVeKEAG/)
 [^2]: [梁月机制测试（NGA，欧米嘉·风焰，2025-01-16）](https://bbs.nga.cn/read.php?tid=43039033)
 [^3]: [欧米嘉·风焰在〈梁月机制测试〉的回复（NGA，2025-01-17）](https://bbs.nga.cn/read.php?pid=805145184)
+[^4]: [欧米嘉·风焰在〈梁月机制测试〉的回复（NGA，2025-01-19）](https://bbs.nga.cn/read.php?pid=805577351)

@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Melania, revision 85022"
     url: https://reverse1999.fandom.com/wiki/Melania?oldid=85022
+  - title: "莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)"
+    url: https://bbs.nga.cn/read.php?tid=44267557
 ---
 
 ![Melania, full-length art](/art/characters/melania.webp)
@@ -110,3 +112,9 @@ sources:
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Melania | 梅兰妮 | 梅蘭妮 | メラニア | 멜라니아 |
+
+## Mechanics in detail
+
+- In version 2.8, a Melania Ultimate cast through [Recoleta](/arcanists/recoleta/)'s Flood of Fiction does not count as the active attack that her Euphoria Epiphany 1 requires, so it inflicts no Passion Drain.[^1]
+
+[^1]: [莫莉德尔机制测试 (NGA, 欧米嘉·风焰, 2025-06-05)](https://bbs.nga.cn/read.php?tid=44267557)

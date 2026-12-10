@@ -153,6 +153,7 @@ Tuesday now gains Moxie +1 after casting **Please, Come On In**.
 - In version 2.1, Moxie stored by Room Service does not count toward Moxie-based bonuses such as those of [Centurion](/arcanists/centurion/)'s Insight 1 and Victorious General: her damage is the same at 5 Moxie with or without 5 more stored.[^3]
 - In version 2.1, increases to Poison damage, such as that of [And the Maid Says](/psychubes/and-the-maid-says/), form a separate damage multiplier.[^4]
 - In version 2.1, the extra Poison that Fear's Cradle adds off Please, Come On In comes only after the Ultimate has resolved.[^5]
+- In version 2.1, Moxie that Room Service has stored is not affected by Disconcert: it is refilled at the end of the round in which Disconcert runs out, once Disconcert has been removed; when an arcanist with 3 Moxie acts three times, only 2 Moxie are gained and 1 is stored, and [The Carat of a Heart](/psychubes/the-carat-of-a-heart/) is not triggered at the end of that round.[^2]
 - In version 2.3, Fear's Cradle triggers on the actions of every ally, [Tuesday](/arcanists/tuesday/) included, and the Poison it inflicts is calculated from the stats of the arcanist whose action triggered it.[^6]
 
 [^1]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-08-08)](https://www.bilibili.com/video/BV1BE421w7Z4/)

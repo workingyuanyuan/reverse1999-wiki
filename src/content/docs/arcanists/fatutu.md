@@ -132,6 +132,7 @@ After Fatutu accumulates a total of 7 deployments and or retrievals of \[Spirit 
 - In version 2.4, a stack of Shared Shells, Shared Fate is used up even by an attack that is dodged; HP that arcanists spend on themselves mostly does not use it, but damage that [Eternity](/arcanists/eternity/) with Euphoria deals to allies does.[^2]
 - In version 2.4, when Shared Shells, Shared Fate and [Kakania](/arcanists/kakania/)'s damage sharing could both apply, Shared Shells, Shared Fate always resolves first and [Kakania](/arcanists/kakania/) takes no share.[^2]
 - In version 2.4, Proverb of the Sea applies Shell Beacon and its shells even when the attack is dodged, moves only the shells Fatutu holds and leaves those already on other enemies where they are, and Shell Beacon is a Neg Status that can be dispelled.[^2]
+- In version 2.4, Shared Shells, Shared Fate is a Pos Status that can be dispelled, and it does not run out after a number of rounds.[^2]
 
 [^1]: [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣 (Bilibili, 春风满马, 2024-12-26)](https://www.bilibili.com/video/BV1PhCqY8EwV/)
 [^2]: [图图石子机制测试 (NGA, 欧米嘉·风焰, 2024-12-27)](https://bbs.nga.cn/read.php?tid=42849518)

@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-14)"
+    url: https://bbs.nga.cn/read.php?pid=827630864
 ---
 
 ![마음의 묘비명 의지 일러스트](/art/psychubes/embrace-the-past.webp)
@@ -75,3 +77,9 @@ sources:
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Embrace the Past | 心音墓志铭 | 心音墓誌銘 | 心の墓碑銘 | 마음의 묘비명 |
+
+## 세부 메커니즘
+
+- 2.8 버전에서 적의 공격으로 받은 피해도 [마음의 묘비명](/ko/psychubes/embrace-the-past/)을 발동시키지만, 그로 인한 치명타율은 적 턴이 끝난 뒤에야 더해진다. 보호막이 흡수한 피해는 HP 감소가 아니므로 발동시키지 않는다.[^1]
+
+[^1]: [欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)

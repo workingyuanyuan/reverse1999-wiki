@@ -27,6 +27,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=43039033
   - title: "欧米嘉·风焰による「梁月机制测试」での返信（NGA、2025-01-17）"
     url: https://bbs.nga.cn/read.php?pid=805145184
+  - title: "欧米嘉·风焰による「梁月机制测试」での返信（NGA、2025-01-19）"
+    url: https://bbs.nga.cn/read.php?pid=805577351
 ---
 
 ![梁月の全身立ち絵](/art/characters/liang-yue.webp)
@@ -240,7 +242,9 @@ sources:
 - バージョン 2.5 では、強梁既出の一番左側のエリアは、チャネル（[パタパタペーパー](/ja/arcanists/flutterpage/)や[アンジョナナ](/ja/arcanists/anjo-nala/)のものなど）、陣法（[チューズデー](/ja/arcanists/tuesday/)、[センメルワイス](/ja/arcanists/semmelweis/)、[葛天](/ja/arcanists/getian/)のものなど）、特殊に分類される状態（[ヴィラ](/ja/arcanists/vila/)のものなど）を延長しない。[^2]
 - バージョン 2.5 では、[スヴィスティ](/ja/arcanists/windsong/)が「このターン」得る測量は実際には1ターンで、一番左側のエリアから使うと2ターンに延び、朦朧も同様に2ターンに延ばせる。[ヴィラ](/ja/arcanists/vila/)のアルティメットによる寛大の歌から真心の歌への切り替えは、実際には解除してから付与し直すもので、3ターンに延長される。[^2]
 - バージョン 2.5 では、梁月と契約した[アンジョナナ](/ja/arcanists/anjo-nala/)が強梁既出の最終ターンにアルティメットを使うと、ターン開始時の持続ターン減少がチャネルの処理より先に行われるため、2人のアルティメットが発動する前に強梁既出が終わり、示威、安衆、神行は失われる。[^3]
+- バージョン 2.5 では、[パタパタペーパー](/ja/arcanists/flutterpage/)と[スヴィスティ](/ja/arcanists/windsong/)のアルティメットが手札を変換して自動で放つスペルは、使用の列に入らず手札から直接放たれるため、【強梁既出】のエリア効果を得られず、示威や安衆もたまらない。[^4]
 
 [^1]: [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣（Bilibili、春风满马、2025-01-16）](https://www.bilibili.com/video/BV1HAwVeKEAG/)
 [^2]: [梁月机制测试（NGA、欧米嘉·风焰、2025-01-16）](https://bbs.nga.cn/read.php?tid=43039033)
 [^3]: [欧米嘉·风焰による「梁月机制测试」での返信（NGA、2025-01-17）](https://bbs.nga.cn/read.php?pid=805145184)
+[^4]: [欧米嘉·风焰による「梁月机制测试」での返信（NGA、2025-01-19）](https://bbs.nga.cn/read.php?pid=805577351)

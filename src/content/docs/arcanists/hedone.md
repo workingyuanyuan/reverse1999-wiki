@@ -26,6 +26,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Tign6vEXN/
   - title: "赫多涅机制测试 (NGA, 欧米嘉·风焰, 2026-08-13)"
     url: https://bbs.nga.cn/read.php?tid=47362739
+  - title: "欧米嘉·风焰's reply in 赫多涅机制测试 (NGA, 2026-08-17)"
+    url: https://bbs.nga.cn/read.php?pid=878719325
 ---
 
 ![Hedone, full-length art](/art/characters/hedone.webp)
@@ -148,6 +150,8 @@ Whenever an ally activates a Conduit, for each Energy consumed by the Conduit, H
 - In version 3.9, Hedone's Energy deck holds 2 Mineral Energy II and 3 Mineral Energy I, and Flame Undying is itself an Energy card.[^2]
 - In version 3.9, Seared, applied by At Full Draw, is a Neg Status.[^2]
 - In version 3.9, The Thirteenth Labor resolves in the order of its text: it deals its own damage first, then settles Absolute Prowess, whose record by then includes that damage.[^2]
+- In version 3.9, when Hedone's Ultimate comes after an incantation of [The Twins](/arcanists/the-twins/) in the same round, the Energy that incantation spent counts twice toward her Harmonization, so an incantation that spent 3 gave her 6; [The Twins](/arcanists/the-twins/)'s Ultimate does not cause this, and it happens only while the Harmonization storage is below its cap.[^3]
 
 [^1]: [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)](https://www.bilibili.com/video/BV1Tign6vEXN/)
 [^2]: [赫多涅机制测试 (NGA, 欧米嘉·风焰, 2026-08-13)](https://bbs.nga.cn/read.php?tid=47362739)
+[^3]: [欧米嘉·风焰's reply in 赫多涅机制测试 (NGA, 2026-08-17)](https://bbs.nga.cn/read.php?pid=878719325)

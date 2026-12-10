@@ -149,6 +149,7 @@ New Effect: Ultimates cast via \[Flood of Fiction\] grant double the number of \
 - In version 2.6, a repeat cast of [Noire](/arcanists/noire/)'s Ultimate spends 0 Moxie: each of her casts uses a stack of Passion Drain and gives her 1 Moxie, so she has 2 Moxie after casting it twice in a row.[^2]
 - In version 2.6, whether Literary Imagery gives Monomythic or Ensemble Narrative depends on how many targets it attacks, not how many it damages: if one of two targets dodges, it still gives Ensemble Narrative.[^2]
 - In version 2.6, the Moxie that Maze of Visceral Realism hands out for each Moxie spent above 5 goes one point at a time to whichever other ally has the least Moxie at that moment: with one ally at 0 and another at 3, 5 extra Moxie gives 4 to the first and 1 to the second.[^2]
+- In version 2.6, when Flood of Fiction casts Recoleta's own Ultimate while she has 10 Moxie, she gets back only 5 Moxie, not 10.[^2]
 - In version 2.8, the Moxie that [Recoleta](/arcanists/recoleta/)'s Ultimate hands out to other allies goes first to allies in earlier team positions.[^3]
 
 [^1]: [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣 (Bilibili, 春风满马, 2025-02-27)](https://www.bilibili.com/video/BV1Ab9cYHEC6/)

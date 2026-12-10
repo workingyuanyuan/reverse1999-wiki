@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)、Melania、版 85022"
     url: https://reverse1999.fandom.com/wiki/Melania?oldid=85022
+  - title: "莫莉德尔机制测试（NGA、欧米嘉·风焰、2025-06-05）"
+    url: https://bbs.nga.cn/read.php?tid=44267557
 ---
 
 ![メラニアの全身立ち絵](/art/characters/melania.webp)
@@ -110,3 +112,9 @@ sources:
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Melania | 梅兰妮 | 梅蘭妮 | メラニア | 멜라니아 |
+
+## 仕様の詳細
+
+- バージョン 2.8 では、[レコレータ](/ja/arcanists/recoleta/)の虚構の物語集で発動したメラニアのアルティメットは、狂想の瞬想 1 が求める自らの攻撃に数えられず、MPドレインを付与しない。[^1]
+
+[^1]: [莫莉德尔机制测试（NGA、欧米嘉·风焰、2025-06-05）](https://bbs.nga.cn/read.php?tid=44267557)
