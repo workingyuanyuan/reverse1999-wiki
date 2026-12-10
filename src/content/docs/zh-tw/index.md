@@ -72,6 +72,16 @@ sources:
 - [生日](/zh-tw/systems/birthdays/)
 - [徵集與保底](/zh-tw/systems/summoning/)
 
+## 敵人
+
+- [主線首領 I](/zh-tw/enemies/bosses-story/)
+- [主線首領 II](/zh-tw/enemies/bosses-story-2/)
+- [資源關卡首領](/zh-tw/enemies/bosses-resource/)
+- [鬃毛郵報首領](/zh-tw/enemies/bosses-manes/)
+- [回聲嶼首領](/zh-tw/enemies/bosses-isle/)
+- [深眠域首領](/zh-tw/enemies/limbo/)
+- [醒夢域首領](/zh-tw/enemies/lucidscape/)
+
 ## 劇情
 
 - [主線](/zh-tw/story/main/)

@@ -72,6 +72,16 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 - [Birthdays](/systems/birthdays/)
 - [Summoning and pity](/systems/summoning/)
 
+## Enemies
+
+- [Main story bosses I](/enemies/bosses-story/)
+- [Main story bosses II](/enemies/bosses-story-2/)
+- [Resource stage bosses](/enemies/bosses-resource/)
+- [Mane's Bulletin bosses](/enemies/bosses-manes/)
+- [Isle of Echoes bosses](/enemies/bosses-isle/)
+- [Limbo bosses](/enemies/limbo/)
+- [Lucidscape bosses](/enemies/lucidscape/)
+
 ## Story
 
 - [Main story](/story/main/)

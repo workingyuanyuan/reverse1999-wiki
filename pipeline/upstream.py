@@ -23,6 +23,12 @@ and compares, page by page, the facts each page rests on:
                      its other sources; whether the two clients still agree (pipeline/materials.py)
   systems/resource-stages  each resource stage's cost, drops, free-clear and first-clear rewards, and the
                      Insight stages of each Afflatus
+  enemies/<page>     each stage's waves (enemies, count, level, HP, Afflatus, damage), each boss's stages,
+                     skills, skill text and description in both clients, which bosses the global client
+                     has, the client's HP function, and whether the two clients still agree (pipeline/enemies.py);
+                     for the endgame modes (pipeline/enemy_modes.py) also the targets of Mane's Bulletin,
+                     the layers and round dates of each Isle of Echoes tower, and the issues of Limbo and
+                     Lucidscape with the global client's share of each
   community/         a new arcanist in the mainland client: its version's guides are looked for
   story/             the Story Compendium's commit (records/story.json): a newer commit that changes the
                      reading text is a note
@@ -145,6 +151,17 @@ def system_facts(pins):
 		materials.check_clients()
 	except AssertionError as e:  # the pages give one value where the clients now differ
 		out['materials']['clients differ'] = out['resource-stages']['clients differ'] = str(e)
+	import enemy_modes
+	import enemies
+	importlib.reload(enemy_modes)  # the mode tables are cached per pin too
+	enemies = importlib.reload(enemies)  # its tables are cached per pin
+	try:
+		out['enemies'] = enemies.facts()
+		d = enemies.check_clients()
+		if d:
+			out['enemies'].setdefault('enemies/bosses-story', {})['clients differ'] = d
+	except (AssertionError, KeyError, ValueError, SystemExit) as e:  # the data no longer fits what the pages assume
+		out['enemies'] = {'enemies/bosses-story': {'cannot be written': repr(e)}}
 	try:
 		r = write_systems.resonance_data()
 		out['resonance'] = {
@@ -261,6 +278,9 @@ def main():
 			for page in ('statuses', 'insight', 'combat', 'resonance', 'materials', 'resource-stages'):
 				for part in diff_parts(old[page], new[page]):
 					lines.append(f'systems/{page}: {part} changed')
+			for page in diff_parts(old['enemies'], new['enemies']):
+				parts = diff_parts(old['enemies'].get(page, {}), new['enemies'].get(page, {}))
+				lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')
 		lines += fandom_notes()
 		lines += story_notes()
 	except Exception as e:  # noqa: BLE001

@@ -48,13 +48,22 @@ export const onRequest = defineRouteMiddleware((context) => {
 	const pid = pageId(route.entry.id);
 	const community = (g: SidebarEntry) => JSON.stringify(g).includes('/community/');
 	const inCommunity = /^community(\/|$)/.test(bareId(pid));
+	// Boss pages (87 in each language) are not in the sidebar either: they keep the Enemies group
+	// whole and every other group's first link, like profile pages. Pages outside enemies/ keep only
+	// the Enemies group's first link: its 25 links would push the answer of the longest arcanist
+	// pages (Nautika) past the first 5,000 characters of the HTML.
+	const isBoss = /^enemies\/bosses\/[^/]+$/.test(bareId(pid));
+	const enemies = (g: SidebarEntry) => JSON.stringify(g).includes('/enemies/');
+	const inEnemies = /^enemies(\/|$)/.test(bareId(pid));
 	const keep = isStoryText(pid)
 		? (g: SidebarEntry) => JSON.stringify(g).includes('/story/')
+		: isBoss
+			? (g: SidebarEntry) => JSON.stringify(g).includes('/enemies/')
 		: isProfile(pid)
 			? (g: SidebarEntry) => JSON.stringify(g).includes(`/${bareId(pid).replace(/\/profile$/, '')}/"`)
 			: inCommunity
 				? community
-				: (g: SidebarEntry) => !community(g);
+				: (g: SidebarEntry) => !community(g) && (inEnemies || !enemies(g));
 	if (keep) {
 		const first = (entries: SidebarEntry[]): SidebarEntry[] => {
 			for (const e of entries) {

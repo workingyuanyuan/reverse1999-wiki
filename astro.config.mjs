@@ -46,6 +46,27 @@ export default defineConfig({
 					items: ['summoning', 'combat', 'statuses', 'insight', 'resonance', 'materials', 'resource-stages', 'releases', 'birthdays'].map((p) => ({ slug: `systems/${p}` })),
 				},
 				{
+					// Boss indexes and the enemy line-ups of each chapter (pipeline/enemies.py: sidebar()).
+					// Boss pages are not listed; each index links them.
+					label: 'Enemies',
+					translations: { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
+					// Short labels (a line-up shows its chapter code alone): every page carries this group, and full
+					// titles push the answer of the longest pages past the first 5,000 characters of their HTML.
+					items: [
+						{ slug: 'enemies/bosses-story', label: 'Bosses I', translations: { 'zh-TW': '首領 I', 'zh-CN': '首领 I', ja: 'ボス I', ko: '보스 I' } },
+						{ slug: 'enemies/bosses-story-2', label: 'Bosses II', translations: { 'zh-TW': '首領 II', 'zh-CN': '首领 II', ja: 'ボス II', ko: '보스 II' } },
+						{ slug: 'enemies/bosses-resource', label: 'Resource bosses', translations: { 'zh-TW': '資源關卡首領', 'zh-CN': '资源关卡首领', ja: '資源ステージのボス', ko: '자원 스테이지 보스' } },
+						...Array.from({ length: 13 }, (_, i) => `${i + 1}${['ST', 'ND', 'RD'][i] ?? 'TH'}`).map((c) => ({ slug: `enemies/${c.toLowerCase()}`, label: c })),
+						{ slug: 'enemies/resource-stages', label: 'Resource stages', translations: { 'zh-TW': '資源關卡', 'zh-CN': '资源关卡', ja: '資源ステージ', ko: '자원 스테이지' } },
+						{ slug: 'enemies/bosses-manes', label: "Mane's bosses", translations: { 'zh-TW': '鬃毛郵報首領', 'zh-CN': '鬃毛邮报首领', ja: 'たてがみ手配書のボス', ko: '갈기의 게시판 보스' } },
+						{ slug: 'enemies/manes-bulletin', label: "Mane's Bulletin", translations: { 'zh-TW': '鬃毛郵報', 'zh-CN': '鬃毛邮报', ja: 'たてがみ手配書', ko: '갈기의 게시판' } },
+						{ slug: 'enemies/bosses-isle', label: 'Isle bosses', translations: { 'zh-TW': '回聲嶼首領', 'zh-CN': '回声屿首领', ja: '残響の島のボス', ko: '메아리의 섬 보스' } },
+						{ slug: 'enemies/isle-of-echoes', label: 'Isle of Echoes', translations: { 'zh-TW': '回聲嶼', 'zh-CN': '回声屿', ja: '残響の島', ko: '메아리의 섬' } },
+						{ slug: 'enemies/limbo', label: 'Limbo', translations: { 'zh-TW': '深眠域', 'zh-CN': '深眠域', ja: '深眠域', ko: '무의식 영역' } },
+						{ slug: 'enemies/lucidscape', label: 'Lucidscape', translations: { 'zh-TW': '醒夢域', 'zh-CN': '醒梦域', ja: '明晰域', ko: '각성 영역' } },
+					],
+				},
+				{
 					label: 'Story',
 					translations: { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' },
 					items: storySidebar(),

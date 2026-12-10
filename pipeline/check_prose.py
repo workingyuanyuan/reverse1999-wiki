@@ -28,9 +28,9 @@ PATTERNS = {
     'SOURCE': [r'Fandom', r'灰[機机]', r'[Hh]uiji', r'BWIKI', r'Prydwen', r'(?<![Bb])kornblume', r're1999-data', r'官方公告', r'公告(稱|只|中|寫|列|提到|未)', r'official notices?',  # Bkornblume is an arcanist
                r'notices? (say|says|name|names|list|lists|use|uses|call|calls)', r'the game data (list|lists|show|shows|give|gives)',
                r'遊戲資料(列|顯示|中|寫)', r'according to', r'根據', r'記載'],
-    'HEDGE': [r'截至', r'目前(?!生命)', r'尚未(公布|公告|確認|證實|说明|說明)', r'未公布', r'沒有公告', r'未說明', r'未提及', r'不明', r'未知(?!種根骨|种根骨)',  # 未知種根骨 is an item (Esoteric Bones); 目前生命, 現在HP, 현재 HP are game stats (current HP)
+    'HEDGE': [r'截至', r'目前(?!生命)', r'尚未(公布|公告|確認|證實|说明|說明)', r'未公布', r'沒有公告', r'未說明', r'未提及', r'不明', r'未知(?!種根骨|种根骨|彼端|の彼方)',  # 未知種根骨 is an item (Esoteric Bones), 未知彼端 an enemy (The Unknown Beyond); 目前生命, 現在HP, 현재 HP are game stats (current HP)
              
-              r'\bas of\b', r'up to 20\d\d', r'not (yet )?(announced|stated|confirmed|known)', r'\bunknown\b',
+              r'\bas of\b', r'up to 20\d\d', r'not (yet )?(announced|stated|confirmed|known)', r'\bunknown\b(?! Beyond)',
               r'no (official )?notice', r'unverified', r'(?<!版)本頁', r'this page'],
     'TIMED': [r'補償', r'預先下載', r'預下載', r'簽到', r'限時', r'登入活動', r'compensation', r'pre-?download',
               r'limited-time', r'sign-in', r'log-in event', r'過期', r'expire'],
@@ -103,6 +103,13 @@ def check(path):
         end = names[0] if names else heads[-1] if heads else 0
         if heads and end > heads[0]:
             lines = lines[:heads[0]] + [''] * (end - heads[0]) + lines[end:]
+    # A boss page (pipeline/enemies.py) holds the game's text from the section after its stages
+    # table (Description, skills, statuses) to its names table.
+    if re.match(r'enemies/bosses/[^/]+\.md$', rel):
+        heads = [k for k, l in enumerate(lines) if l.startswith('## ')]
+        names = [k for k in heads if lines[k][3:].strip() in ('Names', '名稱', '名称', '名前', '이름')]
+        if len(heads) > 1 and names and names[0] > heads[1]:
+            lines = lines[:heads[1]] + [''] * (names[0] - heads[1]) + lines[names[0]:]
     # The effect column of the Statuses page is the game's text (pipeline/write_systems.py): its rows
     # hold the game's names, the game's text and links.
     if rel == 'systems/statuses.md':

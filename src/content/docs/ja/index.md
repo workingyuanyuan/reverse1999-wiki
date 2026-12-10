@@ -72,6 +72,16 @@ sources:
 - [誕生日](/ja/systems/birthdays/)
 - [召喚と天井](/ja/systems/summoning/)
 
+## 敵
+
+- [メインストーリーのボス I](/ja/enemies/bosses-story/)
+- [メインストーリーのボス II](/ja/enemies/bosses-story-2/)
+- [資源ステージのボス](/ja/enemies/bosses-resource/)
+- [たてがみ手配書のボス](/ja/enemies/bosses-manes/)
+- [残響の島のボス](/ja/enemies/bosses-isle/)
+- [深眠域のボス](/ja/enemies/limbo/)
+- [明晰域のボス](/ja/enemies/lucidscape/)
+
 ## ストーリー
 
 - [メインストーリー](/ja/story/main/)

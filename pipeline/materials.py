@@ -369,6 +369,13 @@ def resource_stages(lang, fm):
 			groups.setdefault(p[2], []).append(item(p, len(p) == 4))
 		return t['group'].join(t['colon'].format(f=flag(f, lang), v=t['sep'].join(v)) for f, v in groups.items())
 
+	import enemies
+	bosses = collections.defaultdict(list)  # stage -> boss pages, in wave order (pipeline/enemies.py)
+	for a in enemies.appearances():
+		b = enemies.boss_of(a['monster']) if a['boss'] else None
+		if a['place'][0] == 'resource' and b and b not in bosses[a['episode']]:
+			bosses[a['episode']].append(b)
+	boss_cell = lambda e: t['sep'].join(enemies.boss_link(b, lang) for b in bosses[e]) or '—'  # noqa: E731
 	aff = afflatus_stages()
 	body = [f'## {t["aff"]}', '', f'| {t["affcols"][0]} | {t["affcols"][1]} |', '| --- | --- |']
 	for a in CAREER_ORDER + [k for k in aff if k not in CAREER_ORDER]:
@@ -377,11 +384,11 @@ def resource_stages(lang, fm):
 	for cid in RESOURCE:
 		rows = data[cid]
 		free = any(r['free'] for r in rows)
-		cols = list(t['cols']) + ([t['free']] if free else [])
+		cols = list(t['cols']) + [enemies.word('boss', lang)] + ([t['free']] if free else [])
 		body += [f'## {chap(cid)}', '', '| ' + ' | '.join(cols) + ' |', '|' + ' --- |' * len(cols)]
 		for r in rows:
 			drops = labelled(r['drops']) if r['drops'] else t['sep'].join(item(p, True) for p in r['fixed'])
-			cells = [stage(r['id']), str(r['cost']), drops] + ([labelled(r['free'])] if free else [])
+			cells = [stage(r['id']), str(r['cost']), drops, boss_cell(r['id'])] + ([labelled(r['free'])] if free else [])
 			body.append('| ' + ' | '.join(cells) + ' |')
 		if free:
 			body += ['', t['freeline']]
@@ -398,8 +405,9 @@ def resource_stages(lang, fm):
 	costs = [r['cost'] for c in RESOURCE for r in data[c]]
 	sp, it = (t['and_'].join(chap(c) for c in aff[a]) for a in ('Spirit', 'Intellect'))
 	pn = g.gl_text('chapter', 601, 'name', 'en')
-	srcs = [(t['src'][0].format(cn=s.CN['build'], f=RES_FILES), CN_JSON.rstrip('/')),
-		(t['src'][1].format(gl=s.GL['build'], f=RES_FILES), GL_JSON.rstrip('/'))]
+	files = RES_FILES + ', battle.json, monster_group.json, monster.json, monster_skill_template.json'
+	srcs = [(t['src'][0].format(cn=s.CN['build'], f=files), CN_JSON.rstrip('/')),
+		(t['src'][1].format(gl=s.GL['build'], f=files), GL_JSON.rstrip('/'))]
 	srcs += [(t['fandom'].format(p=p, r=u.rsplit('=', 1)[1]), u) for p, u in FANDOM.items()]
 	note = f'[^1]: [{t["fandom"].format(p=pn, r=FANDOM[pn].rsplit("=", 1)[1])}]({FANDOM[pn]})'
 	desc = t['desc'].format(k=len(RESOURCE), lo=min(counts), hi=max(counts), c0=min(costs), c1=max(costs))

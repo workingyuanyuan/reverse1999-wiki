@@ -41,7 +41,7 @@ import { checkProse } from './prose-review.mjs';
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['afflatus/star', 'psychubes/critical', 'systems/summoning', 'story/main', 'community'];
+const SECTIONS = ['afflatus/star', 'psychubes/critical', 'systems/summoning', 'enemies/bosses-story', 'story/main', 'community'];
 const failures = [];
 const fail = (page, message) => failures.push(`${page}: ${message}`);
 

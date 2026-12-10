@@ -21,3 +21,7 @@ State on 2026-11-23: a page for every released arcanist (138; Evelyn not yet), s
 ## Advisors (2026-11-22)
 
 Fable, Astra and Neon were asked (`~/.local/state/delegation-log/docs-sites/20261122-r1999-plan*`). All three proposed the global service; the owner chose the mainland service (`AGENTS.md`, Decisions: Service).
+
+## Enemies (2026-12-09)
+
+Fable advised on the design (`~/.local/state/delegation-log/reverse1999-wiki/20261209-222056-fable*`); two Claude Opus 5.5 workers wrote `pipeline/enemies.py` (main story, resource stages) and `pipeline/enemy_modes.py` (Mane's Bulletin, Isle of Echoes, Limbo, Lucidscape). HP follows the client's `CharacterDataConfig.getMonsterHp`; 20 monsters match Fandom. Limbo issues 1–24 and the Surface have no battles in the client data, so they have no pages. The prose ledger read 1,114 units: 8 about-page sentences rewritten, none accepted. `dist` is 982.8 MB of the 1 GB GitHub Pages serves; the Pagefind index (126 MB) is the largest part.

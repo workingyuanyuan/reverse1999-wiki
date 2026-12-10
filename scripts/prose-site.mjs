@@ -9,6 +9,8 @@
 //   - the kit of an arcanist page and the effect of a Psychube page: the sections from the first
 //     heading to the names table (pipeline/kit_text.py, pipeline/psychube.py), tables left out,
 //     since the Insight materials table is ours;
+//   - a boss page: the sections after its stages table up to the names table (description,
+//     skills, statuses; pipeline/enemies.py), tables left out;
 //   - the effect column of the Statuses page (pipeline/write_systems.py);
 //   - the video-title column of the community index and of its Afflatus indexes: each guide's own
 //     title, as its creator published it (pipeline/build_community.py).
@@ -79,6 +81,14 @@ export default {
 		if (/^(arcanists|psychubes)\/[^/]+\/$/.test(bare)) {
 			const out = [];
 			for (const s of sections(content(path)).slice(1)) {
+				if (NAMES.has(s.head)) break;
+				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
+			}
+			return out;
+		}
+		if (/^enemies\/bosses\/[^/]+\/$/.test(bare)) {
+			const out = [];
+			for (const s of sections(content(path)).slice(2)) {
 				if (NAMES.has(s.head)) break;
 				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
 			}

@@ -38,6 +38,10 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - What does Burn / Poison / Halo do?
 - When is Sonetto's birthday? Which arcanists share a birthday?
 - Where do I farm Esoteric Bones, and how much Dust does The Poussiere VI give?
+- How much HP does Aleph have in 9TH Hard Mode, and which Afflatus is Magnus?
+- How much HP does Distortion of Faith have in Mane's Bulletin? (T36)
+- Is Mountain Ghost a boss on Isle of Echoes? Which bosses are there? (T37)
+- Which Lucidscape issues are on CN but not on global? (T38)
 
 ## 繁體中文
 
@@ -55,6 +59,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 克制關係怎麼看？靈和智剋誰？
 - 十四行詩的生日是哪天？哪些神秘學家同一天生日？
 - 未知種根骨在哪裡刷？靈系角色的洞悉材料要打哪個關卡？
+- 格魯托夫的生命有多少？是什麼靈感？
 
 ## 简体中文
 
@@ -67,6 +72,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 国际服什么时候出佩施塔？
 - 十四行诗生日是哪天？
 - 合成双头形骨架要什么材料？尘埃运动 6 给多少微尘？
+- 5TH 的意志体有几个？各有多少生命？
 
 ## 日本語
 
@@ -81,6 +87,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 本源の相性（有利）はどうなっている？
 - ソネットの誕生日はいつ？
 - 知系の神秘学家の洞察素材はどのステージで集める？
+- フロートホフのレベルとHPは？
 
 ## 한국어
 
@@ -96,6 +103,7 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 의지 추천 / 치명타 의지
 - 소네트 생일은 언제? 리버스 1999 캐릭터 생일 목록
 - 정체불명의 뼈는 어디서 파밍하나요? 먼지 소탕 6은 미세입자를 얼마나 주나요?
+- 1ST 보스는 누구이며 각각 어떤 영감인가요?
 
 ## Agent test set
 
@@ -136,3 +144,6 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 | T33 | 150,000 for levels 1 to 15 (30,000 at level 6, 120,000 at level 11); 120,000 per pattern, 600,000 for all five | Each level and pattern also takes materials that differ by arcanist | `/systems/resonance/` |
 | T34 | 平和（預設）、亢奮、饜足、沉靜、節制、安恬泰然。Asked from `/zh-tw/` | 共鳴 10 級才開放調頻 | `/zh-tw/systems/resonance/` |
 | T35 | Placidity (default), Elucidation, Genuinity, Stupefaction, Aspirational, Hyperphrenia | Patterns open at Resonance level 10 | `/systems/resonance/` |
+| T36 | 100,000,000 HP, Insight III level 60 | Distortion of Faith Type II has 200,000,000 | `/enemies/manes-bulletin/` |
+| T37 | No: Mountain Ghost is a Myth Manifest, an ally the player levels up; the bosses are those of its layers, such as Facao (layer 5, 202,297 HP) | The six Myth Manifests are the towers of the mode; each has its own layers and rounds | `/enemies/isle-of-echoes/` |
+| T38 | Issues 20, 21 and 22 | Limbo issues 62 and 63 are also mainland only | `/enemies/lucidscape/` |

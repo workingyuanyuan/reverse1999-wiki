@@ -36,9 +36,16 @@ TABLES = [
 	'chapter', 'episode',  # story chapters and stages: codes, names, in-game dates
 	'character_data', 'character_voice', 'skin',  # arcanist profiles: file, items, culture, voice lines, outfits
 	'bonus', 'jump', 'formula', 'formula_showtype', 'language_coder',  # materials and resource stages: rewards, obtain lists, recipes, drop labels
+	'battle', 'monster', 'monster_template', 'monster_skin', 'monster_group', 'monster_skill_template',
+	'monster_instance', 'monster_sub', 'monster_level', 'monster_job', 'fight_monster_unique_index',  # enemies: waves, levels, HP, skills (pipeline/enemies.py)
+	'activity', 'activity128_stage', 'activity128_episode', 'activity128_countboss',  # Mane's Bulletin (pipeline/enemy_modes.py)
+	'tower_boss', 'tower_boss_episode', 'tower_boss_time',  # Isle of Echoes
+	'weekwalk', 'weekwalk_scene', 'weekwalk_ver2', 'weekwalk_ver2_scene',  # Artificial Somnambulism: Limbo and Lucidscape
 ]
+# The client's own HP function for enemies (CharacterDataConfig:getMonsterHp), ported in pipeline/enemies.py.
+LUA = ['data/lua/modules/logic/character/config/CharacterDataConfig.lua']
 FILES = {
-	'cn': ['data/meta.json'] + [f'data/json/{t}.json' for t in TABLES],
+	'cn': ['data/meta.json'] + [f'data/json/{t}.json' for t in TABLES] + LUA,
 	'gl': ['data/meta.json'] + [f'data/json/{t}.json' for t in TABLES]
 	+ [f'data/configs/language/language_{l}.json' for l in ('en', 'jp', 'kr', 'tw', 'zh')],
 }

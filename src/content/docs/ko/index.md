@@ -72,6 +72,16 @@ sources:
 - [생일](/ko/systems/birthdays/)
 - [모집과 천장](/ko/systems/summoning/)
 
+## 적
+
+- [메인 스토리 보스 I](/ko/enemies/bosses-story/)
+- [메인 스토리 보스 II](/ko/enemies/bosses-story-2/)
+- [자원 스테이지 보스](/ko/enemies/bosses-resource/)
+- [갈기의 게시판 보스](/ko/enemies/bosses-manes/)
+- [메아리의 섬 보스](/ko/enemies/bosses-isle/)
+- [무의식 영역 보스](/ko/enemies/limbo/)
+- [각성 영역 보스](/ko/enemies/lucidscape/)
+
 ## 스토리
 
 - [메인 스토리](/ko/story/main/)
