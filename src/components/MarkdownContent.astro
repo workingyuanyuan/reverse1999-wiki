@@ -5,7 +5,7 @@
 // The same frontmatter fields also produce the Markdown twin (src/lib/page-md.mjs)
 // and the JSON-LD (src/routeData.ts).
 import '@astrojs/starlight/style/markdown.css';
-import { SITE, LABELS, LOCALES, pageId, localeOf, mdPath, llmsPath, withBase, isoDate, hidesAnswer } from '../lib/site.mjs';
+import { SITE, LABELS, LOCALES, pageId, localeOf, mdPath, llmsPath, withBase, isoDate, hidesAnswer, isStage } from '../lib/site.mjs';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const id = pageId(Astro.locals.starlightRoute.entry.id);
@@ -26,7 +26,8 @@ const agentNote = hasFacts
 	: '';
 ---
 
-<div class="sl-markdown-content">
+{/* `story-text` marks a story stage, whose game text astro.config.mjs keeps out of the site search. */}
+<div class:list={['sl-markdown-content', { 'story-text': isStage(id) }]}>
 {/* No wrapper around the note, the answer and the page notes: as direct children of
      the article container they make it the element a readability-style extractor
      keeps, together with the body. */}

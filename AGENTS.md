@@ -27,6 +27,7 @@ By the owner unless marked `agent`; the owner may change an agent's default.
 - Community section 社群攻略 (owner, 2026-12-01): the character evaluations (角色评测) of 春风满马's Bilibili collection, one per arcanist; previews, version and pull advice stay out. Where the creator uploaded the video to YouTube, that copy is read and linked first. `build_community.py` writes `community/` from `records/community/` (`pipeline/README.md`).
 - Enemies (2026-12-09): boss pages, each stage's enemies, and the endgame modes' bosses (`pipeline/enemies.py`); a rotating mode gives its roster and dates, never which is current.
 - Garments (2026-12-10): `garments/` by obtain route and gallery set, each client's latest sale window and price (not a first release) (`pipeline/garments.py`); titles use the global client's term (Garment, 衣著).
+- Site search (owner, 2026-12-10): a story stage's game text and the page notes stay out of Pagefind (`pagefind.index.excludeSelectors` in `astro.config.mjs`), which keeps the site under the 1 GB Pages limit; its title, table and headings stay in.
 - No answer line on profile pages and story stages (`hidesAnswer` in `src/lib/site.mjs`).
 - Home page key visual: "The Storm Is Coming", the rain scene of the Taiwan official site; the other official sites show only the current version's art.
 - The owner confirms every change before it goes live.

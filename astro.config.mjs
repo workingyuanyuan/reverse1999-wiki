@@ -29,6 +29,25 @@ export default defineConfig({
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
+			// Left out of the site search: the agent note and the page notes, which repeat on every page
+			// (the other names stay in), and a story stage's game text after its facts table, which was
+			// about three quarters of the index; the whole site must stay under GitHub Pages' 1 GB. The
+			// stage's title, table and headings are still searched. Selectors, not attributes on each
+			// paragraph, which would add about 20 MB of HTML.
+			pagefind: {
+				index: {
+					excludeSelectors: [
+						'.agent-note',
+						'.facts > dt',
+						'.facts > dd:not([translate])',
+						'.story-text > p',
+						'.story-text > ul',
+						'.story-text > ol',
+						'.story-text > blockquote',
+						'.story-text > details',
+					],
+				},
+			},
 			sidebar: [
 				{
 					label: 'Arcanists',
