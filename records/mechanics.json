@@ -4224,6 +4224,17 @@
    }
   },
   {
+   "page": "arcanists/kassandra",
+   "source": "nga-44948183",
+   "post": 0,
+   "text": {
+    "en": "In version S01, 欧米嘉·风焰's test thread has Sparta Kick and Rain of Destruction, as extra cards, not count as active actions when played, so they do not trigger effects that need an ally's active action, such as {arc:艾吉奥·奥迪托雷}'s Assassin Mark; Kassandra's kit text marks both as Sovereign Incantations, whose casting counts as the character actively taking an action.",
+    "zh-tw": "S01 版中，歐米嘉·風焰的測試帖是斯巴達踢擊與毀滅之雨這類額外牌打出時不算主動行動，不會觸發{arc:艾吉奥·奥迪托雷}的刺客印記這類需要友方主動行動的效果；卡珊卓的技能文字則把這兩張牌列為主格特殊咒語，釋放時視為角色主動行動。",
+    "ja": "バージョン S01 では、欧米嘉·风焰の検証スレッドでは、スパルタキックと破壊の雨のような追加カードは使用しても自らによる行動に数えられず、{arc:艾吉奥·奥迪托雷}のアサシンマークのように味方の自らの行動を条件とする効果を発動させないとしている。一方、カサンドラのスキル説明はこの2枚を能動特殊スペルとし、発動すると自らによる行動とみなされるとしている。",
+    "ko": "S01 버전에서 欧米嘉·风焰의 테스트 글에서는 스파르타 킥과 파멸의 비 같은 추가 카드를 사용해도 직접 행동으로 치지 않아, {arc:艾吉奥·奥迪托雷}의 암살자 표식처럼 아군의 직접 행동이 필요한 효과를 발동시키지 않는다고 한다. 반면 카산드라의 스킬 설명은 이 두 카드를 메인 특수 주문으로 두어 시전 시 캐릭터가 직접 행동한 것으로 간주한다."
+   }
+  },
+  {
    "page": "arcanists/kiperina",
    "source": "chunfeng-kiperina",
    "at": 214,

@@ -181,6 +181,7 @@ sources:
 - In version S01, Kick Gash, Arrow Gash and Assassination Gash can all be on one target at once, and so can several Gashes of the same name, each with its own duration and each adding its own Genesis DMG whenever the target is attacked.[^2]
 - In version S01, 2 points in Assassin do not stop the Sparta Kick follow-up attacks that the Warrior path triggers on its own.[^2]
 - In version S01, with Assassin as her main path, triggering an Assassination and casting an Ultimate each give Adrenaline on their own, so Kassandra's own Rush Assassination and a Rush Assassination - Combo each give her at least 2 Adrenaline.[^2]
+- In version S01, 欧米嘉·风焰's test thread has Sparta Kick and Rain of Destruction, as extra cards, not count as active actions when played, so they do not trigger effects that need an ally's active action, such as [Ezio Auditore](/arcanists/ezio-auditore/)'s Assassin Mark; Kassandra's kit text marks both as Sovereign Incantations, whose casting counts as the character actively taking an action.[^2]
 
 [^1]: [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)](https://www.bilibili.com/video/BV1JoeXzXEJ5/)
 [^2]: [卡珊德拉机制测试 (NGA, 欧米嘉·风焰, 2025-08-28)](https://bbs.nga.cn/read.php?tid=44948183)
