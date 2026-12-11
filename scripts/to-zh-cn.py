@@ -38,6 +38,13 @@ if os.path.exists(_names):
 
 FIXES = {}
 
+# Table columns and row labels whose cells are names in another language or script (see page()).
+KEEP_COLUMNS = {'繁體中文', '日文', '日本語', '其他語言'}
+KEEP_ROWS = {'繁體中文', '日文'}
+CELL = re.compile(r'(?<!\\)\|')
+# A Japanese run: kana (not the middle dot ・, which Chinese names use too) with the kanji around it.
+KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\u3041-\u3096\u30a1-\u30fa\u30fc][\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*')
+
 
 def conv(s):
     for a, b in VOC:
@@ -82,22 +89,38 @@ def page(src, rel):
     if '```' in body:
         sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
     # A table whose header names both scripts holds names in each script: its rows stay
-    # as written and only the header is converted.
-    out_lines, keep = [], False
+    # as written and only the header is converted. In other tables, a column of Traditional
+    # Chinese, Japanese or other-language names, and the value of a row labelled with one of
+    # those languages, stay as written. The header cell 日本語 names the language in its own
+    # script, as English and 한국어 do beside it, and stays too.
+    out_lines, keep, keep_cols = [], False, set()
     for l in body.split('\n'):
         if not l.startswith('|'):
-            keep = False
-        elif '繁體中文' in l and '簡體中文' in l:
-            keep = True
+            keep, keep_cols = False, set()
             out_lines.append(conv(l))
             continue
-        out_lines.append(l if keep else conv(l))
+        cells = CELL.split(l)[1:-1]
+        if not out_lines or not out_lines[-1].startswith('|'):
+            keep = '繁體中文' in l and '簡體中文' in l
+            keep_cols = {i for i, c in enumerate(cells) if c.strip() in KEEP_COLUMNS}
+            out_lines.append('|' + '|'.join(c if c.strip() == '日本語' else conv(c) for c in cells) + '|')
+            continue
+        if keep:
+            out_lines.append(l)
+            continue
+        row = cells[0].strip() in KEEP_ROWS
+        out_lines.append('|' + '|'.join(c if i in keep_cols or (row and i > 0) else conv(c)
+                                        for i, c in enumerate(cells)) + '|')
     body = '\n'.join(out_lines)
     for a, b in FIXES.get(rel, []):
         if a not in front + body:
             sys.exit(f'{rel}: FIXES entry no longer matches: {a}')
         front, body = front.replace(a, b), body.replace(a, b)
     body = body.replace('/zh-tw/', '/zh-cn/')
+    # Japanese is never converted: every Japanese run of the zh-tw page is still there.
+    for run in sorted(set(KANA_RUN.findall(m.group(2)))):
+        if run not in body:
+            sys.exit(f'{rel}: the Japanese text "{run}" was converted; add its column to KEEP_COLUMNS or its row to KEEP_ROWS')
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
