@@ -7,11 +7,17 @@
 // twin is built from the content only, so a change to the skin submits nothing. Before the live
 // site has the file, every page counts as changed.
 //
+// The deploy replaces the live hashes, so a change that is not submitted now is never seen again:
+// when the comparison fails, every page counts as changed; and with INDEXNOW_STATE set (the deploy
+// workflow keeps that folder in its cache), the URLs of an earlier deploy that were not submitted
+// (pending.json: the request failed, or they were past the 10,000 of one request) go again, and
+// those past the 10,000 of this request are written to rest.json for the workflow to keep.
+//
 // The key file lives at the root of the domain (served by the user site), which
 // authorizes every URL on the host, project sites included.
 //
 // Usage: node scripts/indexnow.mjs > body.json   (empty output: nothing to submit)
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { SITE as SITE_RAW } from '../src/lib/site.mjs';
@@ -19,6 +25,7 @@ import { SITE as SITE_RAW } from '../src/lib/site.mjs';
 const INDEXNOW_KEY = '633317ad5747c8e6a159c88e888ec920';
 const SITE = SITE_RAW.replace(/\/+$/, '');
 const DIST = 'dist';
+const STATE = process.env.INDEXNOW_STATE;
 const origin = new URL(SITE).origin;
 
 const locs = readdirSync(DIST)
@@ -39,23 +46,46 @@ const hashes = Object.fromEntries(
 		return [loc, createHash('sha256').update(local).digest('hex').slice(0, 16)];
 	})
 );
-// 404: the live site has no hashes yet. Any other failure stops the run: an outage is not a change.
-const res = await fetch(`${SITE}/indexnow.json`, { signal: AbortSignal.timeout(30000) });
-if (!res.ok && res.status !== 404) throw new Error(`indexnow: ${SITE}/indexnow.json returned ${res.status}`);
-const live = res.ok ? await res.json() : {};
-const changed = locs.filter((loc) => live[loc] !== hashes[loc]);
 writeFileSync(join(DIST, 'indexnow.json'), JSON.stringify(hashes) + '\n');
+let changed;
+try {
+	// 404: the live site has no hashes yet.
+	const res = await fetch(`${SITE}/indexnow.json`, { signal: AbortSignal.timeout(30000) });
+	if (!res.ok && res.status !== 404) throw new Error(`${SITE}/indexnow.json returned ${res.status}`);
+	const live = res.ok ? await res.json() : {};
+	changed = locs.filter((loc) => live[loc] !== hashes[loc]);
+} catch (e) {
+	console.error(`indexnow: the comparison failed (${e.message}); every page counts as changed`);
+	changed = [...locs];
+}
 
-console.error(`indexnow: ${changed.length} of ${locs.length} pages changed`);
-for (const url of changed) console.error(`  ${url}`);
-if (changed.length > 0) {
-	console.log(
-		JSON.stringify({
-			host: new URL(SITE).host,
-			key: INDEXNOW_KEY,
-			keyLocation: `${origin}/${INDEXNOW_KEY}.txt`,
-			// IndexNow takes at most 10,000 URLs in one request.
-			urlList: changed.slice(0, 10000),
-		})
-	);
+submit(changed);
+
+/** Prints the body for the changed pages and those still pending, 10,000 at most; keeps the rest. */
+function submit(changed) {
+	const inSitemap = new Set(locs);
+	let pending = [];
+	try {
+		if (STATE && existsSync(join(STATE, 'pending.json'))) pending = JSON.parse(readFileSync(join(STATE, 'pending.json'), 'utf8')).filter((u) => inSitemap.has(u));
+	} catch (e) {
+		console.error(`indexnow: ${join(STATE, 'pending.json')} could not be read (${e.message})`);
+	}
+	const urls = [...new Set([...changed, ...pending])];
+	console.error(`indexnow: ${changed.length} of ${locs.length} pages changed, ${pending.length} waiting from earlier deploys`);
+	for (const url of urls) console.error(`  ${url}`);
+	// IndexNow takes at most 10,000 URLs in one request.
+	if (STATE) {
+		mkdirSync(STATE, { recursive: true });
+		writeFileSync(join(STATE, 'rest.json'), JSON.stringify(urls.slice(10000)) + '\n');
+	}
+	if (urls.length > 0) {
+		console.log(
+			JSON.stringify({
+				host: new URL(SITE).host,
+				key: INDEXNOW_KEY,
+				keyLocation: `${origin}/${INDEXNOW_KEY}.txt`,
+				urlList: urls.slice(0, 10000),
+			})
+		);
+	}
 }
