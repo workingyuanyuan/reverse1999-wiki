@@ -11,17 +11,28 @@
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { JSDOM } from 'jsdom';
+import { createRequire } from 'node:module';
 import { SITE, LOCALES, localeOf, idInLocale, htmlPath, isoDate } from '../src/lib/site.mjs';
+
+/** What check a reads from a page's <head>: title, description, canonical and hreflang links. */
+export function headFacts(head) {
+	return {
+		title: head.querySelector('title')?.textContent.trim(),
+		description: head.querySelector('meta[name="description"]')?.getAttribute('content')?.trim(),
+		canonical: head.querySelector('link[rel="canonical"]')?.getAttribute('href'),
+		hreflang: [...head.querySelectorAll('link[rel="alternate"][hreflang]')].map((link) => [link.getAttribute('hreflang'), link.getAttribute('href')]),
+	};
+}
 
 /**
  * @param {string} DIST the built site
  * @param {{ id: string, data: Record<string, any> }[]} pages every page, as readPages() gives them
  * @param {(page: string, message: string) => void} fail records one problem
- * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean }} [options]
- *   pages whose description another page may repeat (their titles must still differ)
+ * @param {{ mayShareDescription?: (page: { id: string, data: Record<string, any> }) => boolean, heads?: Map<string, ReturnType<typeof headFacts>> }} [options]
+ *   mayShareDescription: pages whose description another page may repeat (their titles must still differ);
+ *   heads: headFacts of pages already parsed, by page id, so they are not parsed again
  */
-export async function checkFound(DIST, pages, fail, { mayShareDescription = () => false } = {}) {
+export async function checkFound(DIST, pages, fail, { mayShareDescription = () => false, heads = new Map() } = {}) {
 	const read = (path) => readFileSync(join(DIST, path), 'utf8');
 	const ids = new Set(pages.map((p) => p.id));
 	/** The languages in which a page exists, as `lang url`, sorted. */
@@ -36,14 +47,18 @@ export async function checkFound(DIST, pages, fail, { mayShareDescription = () =
 		const { id } = page;
 		const file = (htmlPath(id) + 'index.html').slice(1);
 		if (!existsSync(join(DIST, file))) continue; // check-dist.mjs reports the missing page
-		const html = read(file);
-		// jsdom frees a closed window only once the event loop runs: close each and yield.
-		const win = new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window;
-		const head = win.document;
-		const own = {
-			title: head.querySelector('title')?.textContent.trim(),
-			description: head.querySelector('meta[name="description"]')?.getAttribute('content')?.trim(),
-		};
+		let facts = heads.get(id);
+		if (!facts) {
+			// A page not parsed already: its <head> alone. jsdom frees a closed window only once the
+			// event loop runs: close it and yield.
+			const html = read(file);
+			const { JSDOM } = createRequire(import.meta.url)('jsdom');
+			const win = new JSDOM(html.slice(0, html.indexOf('</head>') + '</head>'.length)).window;
+			facts = headFacts(win.document.head);
+			win.close();
+			await new Promise((resolve) => setImmediate(resolve));
+		}
+		const own = { title: facts.title, description: facts.description };
 		for (const [name, text] of Object.entries(own)) {
 			if (!text) {
 				fail(id, `no ${name} in <head>`);
@@ -54,21 +69,19 @@ export async function checkFound(DIST, pages, fail, { mayShareDescription = () =
 			if (seen[name].has(key)) fail(id, `same ${name} as ${seen[name].get(key)}: ${text}`);
 			else seen[name].set(key, id);
 		}
-		if (head.querySelector('link[rel="canonical"]')?.getAttribute('href') !== SITE + htmlPath(id)) {
+		if (facts.canonical !== SITE + htmlPath(id)) {
 			fail(id, 'canonical link missing or not the page itself');
 		}
 		if (LOCALES.length > 1) {
-			const got = [...head.querySelectorAll('link[rel="alternate"][hreflang]')]
-				.filter((link) => link.getAttribute('hreflang') !== 'x-default')
-				.map((link) => `${link.getAttribute('hreflang')} ${link.getAttribute('href')}`)
+			const got = facts.hreflang
+				.filter(([lang]) => lang !== 'x-default')
+				.map(([lang, href]) => `${lang} ${href}`)
 				.sort();
 			const want = versions(id);
 			if (JSON.stringify(got) !== JSON.stringify(want)) {
 				fail(id, `hreflang links do not name exactly the languages in which the page exists\n    want: ${want.join(' | ')}\n    got:  ${got.join(' | ')}`);
 			}
 		}
-		win.close();
-		await new Promise((resolve) => setImmediate(resolve));
 	}
 
 	// b. Sitemap

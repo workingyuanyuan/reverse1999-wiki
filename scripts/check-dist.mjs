@@ -25,44 +25,40 @@
 //     judgment names its source (scripts/check-page-text.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
+//
+// Speed (scripts/check-pool.mjs): the checks that parse a page's HTML run in worker threads, and
+// their result is kept under a hash of the page's files, the records that decide which of its
+// text is the game's and these scripts, so an unchanged page is not parsed again. The checks
+// that compare a page with the rest of the site (llms.txt, index.json, bundles, other languages,
+// links, pending pages) run on every page every time.
+
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { JSDOM } from 'jsdom';
-import { Readability } from '@mozilla/readability';
-import TurndownService from 'turndown';
+import { createRequire } from 'node:module';
 import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase, isStage, isStoryText, isProfile, isGameText, hidesAnswer } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
-import { checkFound } from './check-found.mjs';
+import { checkFound, headFacts } from './check-found.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
+import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
 const SECTIONS = ['afflatus/star', 'psychubes/critical', 'systems/summoning', 'enemies/bosses-story', 'story/main', 'community'];
-const failures = [];
-const fail = (page, message) => failures.push(`${page}: ${message}`);
 
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
-// Arcanists out on the mainland service only: their kit is game text in Simplified Chinese alone, so
-// the zh-cn page has kit headings the other languages lack. The same for Psychubes, below.
-const MAINLAND_ONLY = new Set(JSON.parse(readFileSync(new URL('../records/arcanists.json', import.meta.url), 'utf8'))
-	.arcanists.filter((a) => !a.inGlobal).map((a) => `arcanists/${a.slug}`));
-// Psychubes out on the mainland service only: their effect is game text in Simplified Chinese alone.
-for (const p of JSON.parse(readFileSync(new URL('../records/psychubes.json', import.meta.url), 'utf8')).psychubes) {
-	if (!p.inGlobal) MAINLAND_ONLY.add(`psychubes/${p.slug}`);
-}
-// Pages whose sections between the profile table and the names table are the game's text: the kit
-// of an arcanist (pipeline/kit_text.py) and the effect of a Psychube (pipeline/psychube.py).
-const KIT_PAGES = new Set([
-	...JSON.parse(readFileSync(new URL('../records/arcanists.json', import.meta.url), 'utf8')).arcanists.map((a) => `arcanists/${a.slug}`),
-	...JSON.parse(readFileSync(new URL('../records/psychubes.json', import.meta.url), 'utf8')).psychubes.map((p) => `psychubes/${p.slug}`),
-]);
-/** The page with the game's text of a kit or Psychube page taken out: every section but the last (names). */
-function withoutGameText(doc, id) {
-	if (!KIT_PAGES.has(bareId(id))) return doc;
+const fileOf = (id) => (htmlPath(id) + 'index.html').slice(1);
+const isHome = (id) => id === 'index' || LOCALES.some((l) => l.dir === id);
+const normalize = (text) => text.replace(/\s+/g, ' ').trim();
+
+/** The page with the game's text of a kit or Psychube page taken out: every section but the last (names).
+ * `kit`: whether the page is a kit or Psychube page (records/arcanists.json, records/psychubes.json). */
+function withoutGameText(doc, kit) {
+	if (!kit) return doc;
 	const copy = doc.cloneNode(true);
 	const heads = [...copy.querySelectorAll('.sl-markdown-content > .sl-heading-wrapper.level-h2')];
 	if (heads.length >= 2) {
@@ -78,7 +74,6 @@ function withoutGameText(doc, id) {
 	}
 	return copy;
 }
-const normalize = (text) => text.replace(/\s+/g, ' ').trim();
 
 /** Fenced code blocks of a Markdown string, as trimmed strings. */
 function codeBlocks(markdown) {
@@ -90,65 +85,41 @@ function headings(markdown) {
 	return [...withoutCode.matchAll(/^(#{1,6}) (.+)$/gm)].map((m) => `${m[1].length} ${m[2].trim()}`);
 }
 
-if (!existsSync(DIST)) {
-	console.error('dist/ not found. Run `pnpm build` first.');
-	process.exit(1);
-}
-
-const pages = readPages();
-const byId = new Map(pages.map((p) => [p.id, p]));
-const ids = new Set(pages.map((p) => p.id));
-const english = pages.filter((p) => localeOf(p.id) === LOCALES[0]);
-
-// Partial languages. records/pending.json lists, per content folder, the English pages that
-// language does not have yet. Every other English page must exist in every language.
-const pendingRaw = readPending();
-/** Locale -> set of bare page ids that language lacks. */
-const pending = new Map(LOCALES.map((l) => [l, new Set()]));
-for (const [dir, list] of Object.entries(pendingRaw)) {
-	const locale = LOCALES.find((l) => l.dir && l.dir === dir);
-	if (!locale) {
-		fail('records/pending.json', `"${dir}" is not a language folder of the site`);
-		continue;
+// jsdom, Readability and Turndown load only where a page is parsed: a run whose pages are all
+// cached does without them.
+const require = createRequire(import.meta.url);
+let parser;
+const loadParser = () => {
+	if (!parser) {
+		const TurndownService = require('turndown');
+		parser = {
+			JSDOM: require('jsdom').JSDOM,
+			Readability: require('@mozilla/readability').Readability,
+			turndown: new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced' }),
+		};
 	}
-	for (const bare of list) {
-		if (!ids.has(bare)) fail('records/pending.json', `${dir}: ${bare} is not an English page`);
-		if (ids.has(idInLocale(bare, locale))) fail('records/pending.json', `${dir}: ${bare} is listed as pending, but ${idInLocale(bare, locale)} exists`);
-		pending.get(locale).add(bare);
-	}
-}
-const isPending = (bare, locale) => pending.get(locale).has(bare);
-for (const { id } of english) {
-	for (const locale of LOCALES.slice(1)) {
-		const otherId = idInLocale(id, locale);
-		if (!ids.has(otherId) && !isPending(id, locale)) fail(otherId, `missing: no ${locale.label} version of ${id}, and records/pending.json does not list it`);
-	}
-}
-for (const { id } of pages) {
-	if (!ids.has(bareId(id))) fail(id, `no English page ${bareId(id)}`);
-}
+	return parser;
+};
+// jsdom frees a closed window only once the event loop runs: each page's windows are closed and
+// the loop yields before the next page (scripts/check-pool.mjs yields between pages), or the
+// story pages take the thread past its heap.
+const openWindows = [];
+const jsdom = (html, options) => {
+	const dom = new (loadParser().JSDOM)(html, options);
+	openWindows.push(dom.window);
+	return dom;
+};
+const closeWindows = () => {
+	while (openWindows.length) openWindows.pop().close();
+};
 
-/** Prose of a Markdown body: code blocks removed. */
-const prose = (body) => body.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '');
-/** Whether an internal link names a file (an image) rather than a page. */
-const isFile = (path) => /\.[a-z0-9]+$/i.test(path);
-/** Page id named by an internal link path: `/ja/operators/` -> `ja/operators`, `/` -> `index`. */
-function idFromLink(path) {
-	const trimmed = path.replace(/^\/+|\/+$/g, '');
-	return trimmed === '' ? 'index' : trimmed;
-}
-/** Internal link paths of a body outside code, in order. */
-const internalLinks = (body) => [...prose(body).matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]);
-/** Link targets of a body: pages without their language prefix, files as written. */
-const linkTargets = (body) => new Set(internalLinks(body).map((path) => (isFile(path) ? path : bareId(idFromLink(path)))));
-
-/** The first 5,000 characters a readability-style extractor returns for each page. jsdom frees a
- * closed window only once the event loop runs, so this yields after each page. */
+/** The first 5,000 characters a readability-style extractor returns for each page, by id. Each
+ * window is closed and the loop yields after each page. */
 async function extractHeads(list) {
+	const { JSDOM, Readability, turndown } = loadParser();
 	const heads = [];
-	for (const p of list) {
-		const file = (htmlPath(p.id) + 'index.html').slice(1);
-		const w = new JSDOM(read(file), { url: SITE + htmlPath(p.id) }).window;
+	for (const id of list) {
+		const w = new JSDOM(read(fileOf(id)), { url: SITE + htmlPath(id) }).window;
 		const parsed = new Readability(w.document).parse();
 		w.close();
 		heads.push(turndown.turndown(parsed?.content ?? '').slice(0, LIMIT));
@@ -157,105 +128,29 @@ async function extractHeads(list) {
 	return heads;
 }
 
-/** The bundles, read once: path -> normalized text. */
-const bundles = new Map();
-/** Each language's llms.txt, by locale. */
-const llmsTxt = new Map(LOCALES.map((l) => [l, read(llmsPath(l).slice(1))]));
-const indexJson = JSON.parse(read('index.json'));
-const indexed = new Set(indexJson.pages.map((p) => p.markdown));
-const turndown = new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced' });
-
-// Every HTML file in dist must belong to a known page (or be the 404 page).
-function htmlFiles(dir) {
-	return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-		e.isDirectory()
-			? e.name.startsWith('_') || e.name === 'pagefind'
-				? []
-				: htmlFiles(join(dir, e.name))
-			: e.name.endsWith('.html')
-				? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-				: []
-	);
-}
-const expectedHtml = new Set(pages.map((p) => (htmlPath(p.id) + 'index.html').slice(1)));
-/** Starlight's English fallbacks at the addresses of pending pages: file -> locale page id. */
-const fallbackHtml = new Map(
-	[...pending].flatMap(([locale, set]) => [...set].map((bare) => [(htmlPath(idInLocale(bare, locale)) + 'index.html').slice(1), idInLocale(bare, locale)]))
-);
-for (const file of htmlFiles(DIST)) {
-	if (file === '404.html' || expectedHtml.has(file)) continue;
-	if (!fallbackHtml.has(file)) {
-		fail(file, 'HTML page without a content entry');
-		continue;
-	}
-	// A fallback is not a page of its language: noindex, no hreflang, no JSON-LD, not searched.
-	const head = new JSDOM(read(file)).window.document;
-	if (head.querySelector('meta[name="robots"]')?.getAttribute('content') !== 'noindex') fail(file, 'fallback page without <meta name="robots" content="noindex">');
-	if (head.querySelector('link[hreflang]')) fail(file, 'fallback page with hreflang links');
-	if (head.querySelector('script[type="application/ld+json"]')) fail(file, 'fallback page with JSON-LD');
-	if (head.querySelector('[data-pagefind-body]')) fail(file, 'fallback page in the site search');
-}
-// No output for agents names a fallback address or a twin of one.
-const fallbackUrls = [...fallbackHtml.values()].flatMap((id) => [SITE + htmlPath(id), SITE + mdPath(id)]);
-const outputs = [
-	['index.json', read('index.json')],
-	...LOCALES.flatMap((l) => [llmsPath(l), bundlePath(l, 'full'), bundlePath(l, 'small')].map((path) => [path, read(path.slice(1))])),
-];
-for (const [name, text] of outputs) {
-	for (const url of fallbackUrls) if (text.includes(url + ')') || text.includes(url + '>') || text.includes(url + '"') || text.includes(url + '\n')) fail(name, `names ${url}, a page its language does not have`);
-}
-for (const id of fallbackHtml.values()) {
-	if (existsSync(join(DIST, mdPath(id).slice(1)))) fail(mdPath(id), 'Markdown twin of a page its language does not have');
-}
-
-// Each page opens two DOMs. jsdom frees a closed window only once the event loop runs, so a
-// loop that never yields kept every document and passed Node's 4 GB heap at 700 pages: close
-// the previous page's windows and yield.
-let openWindows = [];
-// scripts/check-dist-parallel.mjs runs this script in several processes, each on every n-th page
-// (CHECK_SHARD=i/n); the checks of the whole site run in the first.
-const [SHARD, SHARDS] = (process.env.CHECK_SHARD ?? '0/1').split('/').map(Number);
-for (const [k, { id, data }] of pages.entries()) {
-	if (k % SHARDS !== SHARD) continue;
-	if (openWindows.length) {
-		for (const w of openWindows) w.close();
-		openWindows = [];
-		await new Promise((resolve) => setImmediate(resolve));
-	}
-	const mdFile = mdPath(id).slice(1);
-	const htmlFile = (htmlPath(id) + 'index.html').slice(1);
-	if (!existsSync(join(DIST, htmlFile))) {
-		fail(id, `missing HTML page ${htmlFile}`);
-		continue;
-	}
-	if (!existsSync(join(DIST, mdFile))) {
-		fail(id, `missing Markdown twin ${mdFile}`);
-		continue;
-	}
-	const md = read(mdFile);
-	const html = read(htmlFile);
-	const dom = new JSDOM(html, { url: SITE + htmlPath(id) });
+/**
+ * The checks of one page that parse its HTML. They read the page's HTML and Markdown twin, its
+ * frontmatter, whether it is a kit or Psychube page and, on a home page, the pages of its
+ * language: the cache key covers exactly these. Returns the problems and the <head> facts for
+ * check-found.
+ */
+async function checkPageHtml({ id, data, kit, mine }) {
+	const out = [];
+	const fail = (page, message) => out.push(`${page}: ${message}`);
+	const { Readability, turndown } = loadParser();
+	const md = read(mdPath(id).slice(1));
+	const html = read(fileOf(id));
+	const dom = jsdom(html, { url: SITE + htmlPath(id) });
 	const doc = dom.window.document;
-	openWindows.push(dom.window);
+	const head = headFacts(doc.head);
 
 	// 1. Pairing
 	const alternate = doc.querySelector('link[rel="alternate"][type="text/markdown"]');
 	if (alternate?.getAttribute('href') !== SITE + mdPath(id)) fail(id, 'missing or wrong <link rel="alternate" type="text/markdown">');
 	if (!doc.querySelector(`main a[href="${withBase(mdPath(id))}"]`)) fail(id, 'no visible link to the Markdown twin inside <main>');
-	// A story stage is listed by its chapter page, not in llms.txt or the bundles (src/lib/llms.mjs).
-	if (!isStage(id) && !llmsTxt.get(localeOf(id)).includes(SITE + mdPath(id))) fail(id, `Markdown twin not listed in ${llmsPath(localeOf(id))}`);
-	if (!indexed.has(SITE + mdPath(id))) fail(id, 'page not listed in index.json');
 	if (!doc.querySelector('script[type="application/ld+json"]')) fail(id, 'missing JSON-LD');
 
-	// 7. Bundles and the pointer for agents
-	for (const set of isStage(id) || isProfile(id) ? [] : ['full', 'small']) {
-		const path = bundlePath(localeOf(id), set);
-		if (!bundles.has(path)) bundles.set(path, normalize(read(path.slice(1))));
-		const bundle = bundles.get(path);
-		for (const text of [data.description, data.caveat]) {
-			if (!bundle.includes(normalize(String(text)))) fail(id, `answer or caveat missing from ${bundlePath(localeOf(id), set)}`);
-		}
-			}
+	// 7. The pointer for agents
 	const note = doc.querySelector('main .agent-note');
 	if (!note?.textContent.includes(SITE + mdPath(id)) || !note.textContent.includes(SITE + llmsPath(localeOf(id)))) fail(id, 'missing hidden pointer to the Markdown twin and the page list');
 	// A profile or stage page shows no answer line; its hidden note carries the description.
@@ -266,39 +161,14 @@ for (const [k, { id, data }] of pages.entries()) {
 		fail(id, 'the pointer for agents must be hidden by CSS class only, or extractors drop it');
 	}
 
-	// 2. Clean Markdown
-	const mdProse = md.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '').replace(/`[^`\n]*`/g, '');
-	if (/(?<!\\)<[A-Z][A-Za-z]*[\s/>]/.test(mdProse)) fail(id, 'JSX component tag in Markdown twin');
-	if (/^import\s.+from\s/m.test(mdProse)) fail(id, 'MDX import in Markdown twin');
-	if (/^:::/m.test(mdProse)) fail(id, '`:::` directive in Markdown twin');
-
-	// The answer under the title is one short sentence: LOCALES gives each language's limit
-	// (English 110, Chinese 70, Japanese 70, Korean 90 characters).
-	const maxAnswer = localeOf(id).maxDescription;
-	// On a page about one thing (a character, a chapter), the answer line does not repeat the game's
-	// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
-	{
-		const loc = localeOf(id);
-		const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
-		const home = pages.find((p) => p.id === (loc.dir || 'index'))?.data;
-		if (home && /^(arcanists|psychubes|story)\/(?!(main|events|characters|characters-2|anecdotes|other|critical|damage-6|damage-5|might|survival)$)./.test(bare)) {
-			const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
-			const hit = names.find((n) => String(data.description).includes(n));
-			if (hit) fail(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
-		}
-	}
-	if (String(data.description).length > maxAnswer) fail(id, `description is ${String(data.description).length} characters; the limit is ${maxAnswer}`);
-
-	// 3. First 5,000 characters
+	// 3. First 5,000 characters of the HTML.
 	const required = [
 		['answer', data.description],
 		['scope', data.appliesTo],
 		['caveat', data.caveat],
 	];
-	const mdHead = normalize(md.slice(0, LIMIT));
-	for (const [name, text] of required) {
-		if (!mdHead.includes(normalize(String(text)))) fail(id, `${name} not within the first ${LIMIT} characters of the Markdown twin`);
-	}
+	// Readability changes the document it reads: it reads a copy made before anything is removed.
+	const pristine = doc.cloneNode(true);
 	// Worst case for HTML: a fetch tool that keeps the whole body, navigation included.
 	for (const el of doc.querySelectorAll('script, style, template, svg')) el.remove();
 	const bodyHead = normalize(doc.body.textContent).slice(0, LIMIT);
@@ -307,15 +177,13 @@ for (const [k, { id, data }] of pages.entries()) {
 	}
 
 	// 4. Equivalence, on the article that a readability-style extractor keeps.
-	const articleDom = new JSDOM(html, { url: SITE + htmlPath(id) });
-	openWindows.push(articleDom.window);
-	const article = new Readability(articleDom.window.document).parse();
+	const article = new Readability(pristine).parse();
 	const mainEl = doc.querySelector('main');
 	const extracted = turndown.turndown(mainEl.innerHTML);
 	const mdBody = md.slice(md.indexOf('\n---\n') + 5);
 	// Starlight curls apostrophes in the HTML (Echoes' Embrace); compare them straight.
 	// The HTML renderer curls quotes and joins three dots.
-	const straight = (h) => h.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/\u2026/g, '...');
+	const straight = (h) => h.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/…/g, '...');
 	// Emphasis marks are dropped on both sides: the twin writes *x* where the extractor writes _x_.
 	// (A bare _ inside a word of the twin is a letter; the extractor escapes it.)
 	const noMarks = (h) => h.replace(/(?<!\\)(\*+|~~)/g, '');
@@ -336,7 +204,7 @@ for (const [k, { id, data }] of pages.entries()) {
 		fail(id, `code blocks differ between HTML (${gotCode.length}) and Markdown twin (${wantCode.length})`);
 		for (let i = 0; i < Math.max(wantCode.length, gotCode.length); i++) {
 			if (wantCode[i] !== gotCode[i]) {
-				failures.push(`    block ${i + 1}\n      md:   ${wantCode[i]}\n      html: ${gotCode[i]}`);
+				out.push(`    block ${i + 1}\n      md:   ${wantCode[i]}\n      html: ${gotCode[i]}`);
 				break;
 			}
 		}
@@ -351,7 +219,7 @@ for (const [k, { id, data }] of pages.entries()) {
 	// The home page reaches every page of its language in at most two steps: it links the
 	// page itself, or an index page that links it, each within the first 5,000 characters
 	// an extractor returns. A page that neither lists is one an agent cannot find.
-	if (id === 'index' || LOCALES.some((l) => l.dir === id)) {
+	if (isHome(id)) {
 		// A game wiki's home page shows an official key visual of the game (root AGENTS.md, Visible page).
 		if (!/<img[^>]+src="[^"]*\/art\/key-visual\.webp"/.test(html)) fail(id, 'the home page shows no key visual (/art/key-visual.webp)');
 		// A game wiki's home page says in its answer line what the game is: its name and when it came out,
@@ -362,24 +230,24 @@ for (const [k, { id, data }] of pages.entries()) {
 				fail(id, `the home page's description does not say what ${game} is (its name and its release date)`);
 		}
 		const head = turndown.turndown(article?.content ?? '').slice(0, LIMIT);
-		const mine = pages.filter((p) => p.id !== id && localeOf(p.id) === localeOf(id));
-		const direct = mine.filter((p) => head.includes(`(${withBase(htmlPath(p.id))})`) || head.includes(`(${SITE}${htmlPath(p.id)})`));
-		const indexHeads = await extractHeads(direct);
-		const linksTo = (heads, p) => [`(${withBase(htmlPath(p.id))})`, `(${SITE}${htmlPath(p.id)})`].some((l) => heads.some((h) => h.includes(l)));
+		const mineSet = new Set(mine);
+		const direct = new Set(mine.filter((other) => head.includes(`(${withBase(htmlPath(other))})`) || head.includes(`(${SITE}${htmlPath(other)})`)));
+		const indexHeads = await extractHeads([...direct]);
+		const linksTo = (heads, other) => [`(${withBase(htmlPath(other))})`, `(${SITE}${htmlPath(other)})`].some((l) => heads.some((h) => h.includes(l)));
 		// The story takes one step more (site AGENTS.md): home page, story index, chapter page,
 		// stage page. A chapter page that a story index lists is an index of its stages.
-		const chapters = mine.filter((p) => /\/story\/[^/]+$/.test('/' + p.id) && !direct.includes(p) && linksTo(indexHeads, p));
+		const chapters = mine.filter((other) => /\/story\/[^/]+$/.test('/' + other) && !direct.has(other) && linksTo(indexHeads, other));
 		const chapterHeads = await extractHeads(chapters);
 		// A profile page takes the same step: home page, Afflatus index, arcanist page, profile page.
-		const arcanists = mine.filter((p) => /\/arcanists\/[^/]+$/.test('/' + p.id) && !direct.includes(p) && linksTo(indexHeads, p));
-		const arcanistHeads = await extractHeads(arcanists.filter((p) => mine.some((o) => o.id === p.id + '/profile')));
+		const arcanists = mine.filter((other) => /\/arcanists\/[^/]+$/.test('/' + other) && !direct.has(other) && linksTo(indexHeads, other));
+		const arcanistHeads = await extractHeads(arcanists.filter((other) => mineSet.has(other + '/profile')));
 		for (const other of mine) {
-			if (direct.includes(other)) continue;
-			const link = [`(${withBase(htmlPath(other.id))})`, `(${SITE}${htmlPath(other.id)})`];
-			if (/\/story\/[^/]+\/[^/]+$/.test('/' + other.id) && linksTo(chapterHeads, other)) continue;
-			if (isProfile(other.id) && linksTo(arcanistHeads, other)) continue;
+			if (direct.has(other)) continue;
+			const link = [`(${withBase(htmlPath(other))})`, `(${SITE}${htmlPath(other)})`];
+			if (/\/story\/[^/]+\/[^/]+$/.test('/' + other) && linksTo(chapterHeads, other)) continue;
+			if (isProfile(other) && linksTo(arcanistHeads, other)) continue;
 			if (!indexHeads.some((h) => link.some((l) => h.includes(l)))) {
-				fail(id, `${htmlPath(other.id)} is linked neither from the home page nor from an index page it links, within the first ${LIMIT} extracted characters`);
+				fail(id, `${htmlPath(other)} is linked neither from the home page nor from an index page it links, within the first ${LIMIT} extracted characters`);
 			}
 		}
 	}
@@ -397,7 +265,7 @@ for (const [k, { id, data }] of pages.entries()) {
 	if (/^community(\/|$)/.test(bareId(id))) checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 	// Chapter and stage pages of the story quote the game's text, in which characters speak of pages.
 	// So do the kit of an arcanist page and the effect of a Psychube page (a passive named 翻閱此頁).
-	if (!isGameText(id)) checkSelfReference(withoutGameText(doc, id), id, fail);
+	if (!isGameText(id)) checkSelfReference(withoutGameText(doc, kit), id, fail);
 	// Profile pages turn the client's <i>, <b> and <s> into *, ** and ~~ (pipeline/profile.py). A
 	// mark that CommonMark does not read shows as a literal character: the page shows exactly as
 	// many asterisks and tildes as the twin escapes.
@@ -416,7 +284,7 @@ for (const [k, { id, data }] of pages.entries()) {
 	}
 
 	// 5. No decoration leak into extracted text.
-	const visible = normalize(withoutGameText(doc, id).body.textContent);
+	const visible = normalize(withoutGameText(doc, kit).body.textContent);
 	for (const [name, pattern] of [
 		['footnote back-link glyph', /↩/],
 		// Add a pattern here for every piece of text the skin draws with CSS `content`. The skin
@@ -431,90 +299,377 @@ for (const [k, { id, data }] of pages.entries()) {
 		if (/^[◆◇♦❖]/.test(h.textContent.trim())) fail(id, `decoration typed into a heading: ${h.textContent.trim().slice(0, 40)}`);
 	}
 
-	// 6. Language parity
-	const mine = localeOf(id);
-	// Links stay inside the page's language and never lead to a page that language lacks.
-	for (const path of internalLinks(byId.get(id).body).filter((path) => !isFile(path))) {
-		if (localeOf(idFromLink(path)) !== mine) fail(id, `link ${path} leaves the page's language`);
-		else if (isPending(bareId(idFromLink(path)), mine)) fail(id, `link ${path} leads to a page ${mine.label} does not have yet (records/pending.json)`);
-		else if (!ids.has(idFromLink(path))) fail(id, `link ${path} leads to no page`);
-	}
-	for (const other of LOCALES) {
-		if (other === mine) continue;
-		const otherId = idInLocale(id, other);
-		if (!ids.has(otherId)) {
-			// Reported once, above, for each English page a language lacks.
-			continue;
-		}
-		const twin = byId.get(otherId).data;
-		const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
-		if (!same(data.lastVerified, twin.lastVerified)) fail(id, `lastVerified differs from ${otherId}`);
-		if (!same(data.effectiveDate, twin.effectiveDate)) fail(id, `effectiveDate differs from ${otherId}`);
-		// The page title in one language is an alias in the other, so compare the whole set of names.
-		const names = (d) => (d.aliases ? [d.title, ...d.aliases].map(String).sort() : null);
-		if (Boolean(data.aliases) !== Boolean(twin.aliases)) fail(id, `aliases present in only one of ${id} and ${otherId}`);
-		else if (data.aliases && !same(names(data), names(twin))) fail(id, `title and aliases do not name the same set as ${otherId}`);
-		if (!same(data.sources?.map((s) => s.url), twin.sources?.map((s) => s.url))) fail(id, `source URLs differ from ${otherId}`);
-		const otherMd = read(mdPath(otherId).slice(1));
-		if (!same(codeBlocks(md), codeBlocks(otherMd))) fail(id, `code blocks differ from ${otherId}`);
-		// A stage's Trails can differ between the mainland text (zh-cn) and the global text.
-		const kitOnlyInZhCn = MAINLAND_ONLY.has(bareId(id)) && (mine.dir === 'zh-cn' || other.dir === 'zh-cn');
-		if (!isStoryText(id) && !kitOnlyInZhCn && headings(md).length !== headings(otherMd).length) fail(id, `number of headings differs from ${otherId}`);
-		// The same link targets, except links to pages that either language lacks.
-		const lacking = (bare) => isPending(bare, mine) || isPending(bare, other);
-		const targets = (pageId) => [...linkTargets(byId.get(pageId).body)].filter((t) => !lacking(t)).sort();
-		const a = targets(id);
-		const b = targets(otherId);
-		if (!same(a, b)) {
-			fail(id, `link targets differ from ${otherId}: only here ${a.filter((t) => !b.includes(t)).join(' ') || '-'}; only there ${b.filter((t) => !a.includes(t)).join(' ') || '-'}`);
-		}
-	}
+	closeWindows();
+	return { failures: out, head };
 }
 
-if (SHARD === 0) {
-// 8. llms.txt: what an agent must know before it answers, the bundles and the other
-// languages all come within the first 5,000 characters, ahead of the page list.
-for (const locale of LOCALES) {
-	const name = llmsPath(locale);
-	const head = llmsTxt.get(locale).slice(0, LIMIT);
-	for (const note of LLMS_NOTES[locale.lang].notes) {
-		if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
-	}
-	const links = [
-		...['full', 'small'].map((set) => bundlePath(locale, set)),
-		'/index.json',
-		...LOCALES.filter((other) => other !== locale).map(llmsPath),
-	];
-	for (const link of links) {
-		if (!head.includes(`${SITE}${link}`)) fail(name, `link to ${link} is not within the first ${LIMIT} characters`);
-	}
-	const listed = pages.filter((p) => localeOf(p.id) === locale);
-	const beyond = listed.filter((p) => !head.includes(SITE + mdPath(p.id))).length;
-	if (beyond) console.warn(`note: ${name} lists ${beyond} of ${listed.length} pages beyond its first ${LIMIT} characters`);
+// A Starlight English fallback at the address of a pending page is not a page of its language:
+// noindex, no hreflang, no JSON-LD, not searched.
+function checkFallback({ file }) {
+	const out = [];
+	const head = jsdom(read(file)).window.document;
+	if (head.querySelector('meta[name="robots"]')?.getAttribute('content') !== 'noindex') out.push(`${file}: fallback page without <meta name="robots" content="noindex">`);
+	if (head.querySelector('link[hreflang]')) out.push(`${file}: fallback page with hreflang links`);
+	if (head.querySelector('script[type="application/ld+json"]')) out.push(`${file}: fallback page with JSON-LD`);
+	if (head.querySelector('[data-pagefind-body]')) out.push(`${file}: fallback page in the site search`);
+	closeWindows();
+	return { failures: out };
 }
 
 // 9. A wrong URL is not a dead end: the 404 page links each language's home and page list.
-const notFound = new JSDOM(read('404.html')).window.document;
-for (const locale of LOCALES) {
-	for (const href of [locale.dir ? `/${locale.dir}/` : '/', llmsPath(locale)].map(withBase)) {
-		if (!notFound.querySelector(`main a[href="${href}"]`)) fail('404.html', `no link to ${href}`);
+function checkNotFound() {
+	const out = [];
+	const notFound = jsdom(read('404.html')).window.document;
+	for (const locale of LOCALES) {
+		for (const href of [locale.dir ? `/${locale.dir}/` : '/', llmsPath(locale)].map(withBase)) {
+			if (!notFound.querySelector(`main a[href="${href}"]`)) out.push(`404.html: no link to ${href}`);
+		}
 	}
+	closeWindows();
+	return { failures: out };
 }
 
-// 10. robots.txt names the sitemap and states how the content may be used.
-const robots = existsSync(join(DIST, 'robots.txt')) ? read('robots.txt') : '';
-if (!robots.includes(`Sitemap: ${SITE}/sitemap-index.xml`)) fail('robots.txt', 'missing or without the sitemap');
-if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal line');
+const TASKS = { page: checkPageHtml, fallback: checkFallback, notFound: checkNotFound };
 
-
-await checkFound(DIST, pages, fail);
-// 11. Every unit of the site's own prose is in the prose ledger (scripts/prose-review.mjs).
-await checkProse(fail, DIST);
+if (poolTask('check-dist')) {
+	await servePool((item) => TASKS[item.task](item));
+} else {
+	await main();
 }
 
-if (failures.length) {
-	console.error(`FAIL: ${failures.filter((f) => !f.startsWith('    ')).length} problem(s) in ${pages.length} pages\n`);
-	for (const f of failures) console.error('- ' + f);
-	process.exit(1);
+async function main() {
+	const failures = [];
+	const fail = (page, message) => failures.push(`${page}: ${message}`);
+
+	if (!existsSync(DIST)) {
+		console.error('dist/ not found. Run `pnpm build` first.');
+		process.exit(1);
+	}
+
+	const cache = new PageCache(ROOT, 'check-dist');
+	const code = codeHash(ROOT);
+	const pages = readPages({ cache, key: (text) => hash(code, text) });
+	const byId = new Map(pages.map((p) => [p.id, p]));
+	const ids = new Set(byId.keys());
+	const english = pages.filter((p) => localeOf(p.id) === LOCALES[0]);
+
+	// 11. The prose ledger reads every page in threads of its own; it runs alongside the checks below.
+	const prose = [];
+	const proseDone = checkProse((page, message) => prose.push(`${page}: ${message}`), DIST).catch((error) => error);
+
+	// Arcanists out on the mainland service only: their kit is game text in Simplified Chinese alone, so
+	// the zh-cn page has kit headings the other languages lack. The same for Psychubes, below.
+	const arcanistsJson = JSON.parse(readFileSync(join(ROOT, 'records/arcanists.json'), 'utf8'));
+	const psychubesJson = JSON.parse(readFileSync(join(ROOT, 'records/psychubes.json'), 'utf8'));
+	const MAINLAND_ONLY = new Set(arcanistsJson.arcanists.filter((a) => !a.inGlobal).map((a) => `arcanists/${a.slug}`));
+	// Psychubes out on the mainland service only: their effect is game text in Simplified Chinese alone.
+	for (const p of psychubesJson.psychubes) {
+		if (!p.inGlobal) MAINLAND_ONLY.add(`psychubes/${p.slug}`);
+	}
+	// Pages whose sections between the profile table and the names table are the game's text: the kit
+	// of an arcanist (pipeline/kit_text.py) and the effect of a Psychube (pipeline/psychube.py).
+	const KIT_PAGES = new Set([...arcanistsJson.arcanists.map((a) => `arcanists/${a.slug}`), ...psychubesJson.psychubes.map((p) => `psychubes/${p.slug}`)]);
+
+	// Partial languages. records/pending.json lists, per content folder, the English pages that
+	// language does not have yet. Every other English page must exist in every language.
+	const pendingRaw = readPending();
+	/** Locale -> set of bare page ids that language lacks. */
+	const pending = new Map(LOCALES.map((l) => [l, new Set()]));
+	for (const [dir, list] of Object.entries(pendingRaw)) {
+		const locale = LOCALES.find((l) => l.dir && l.dir === dir);
+		if (!locale) {
+			fail('records/pending.json', `"${dir}" is not a language folder of the site`);
+			continue;
+		}
+		for (const bare of list) {
+			if (!ids.has(bare)) fail('records/pending.json', `${dir}: ${bare} is not an English page`);
+			if (ids.has(idInLocale(bare, locale))) fail('records/pending.json', `${dir}: ${bare} is listed as pending, but ${idInLocale(bare, locale)} exists`);
+			pending.get(locale).add(bare);
+		}
+	}
+	const isPending = (bare, locale) => pending.get(locale).has(bare);
+	for (const { id } of english) {
+		for (const locale of LOCALES.slice(1)) {
+			const otherId = idInLocale(id, locale);
+			if (!ids.has(otherId) && !isPending(id, locale)) fail(otherId, `missing: no ${locale.label} version of ${id}, and records/pending.json does not list it`);
+		}
+	}
+	for (const { id } of pages) {
+		if (!ids.has(bareId(id))) fail(id, `no English page ${bareId(id)}`);
+	}
+
+	/** Prose of a Markdown body: code blocks removed. */
+	const proseOf = (body) => body.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '');
+	/** Whether an internal link names a file (an image) rather than a page. */
+	const isFile = (path) => /\.[a-z0-9]+$/i.test(path);
+	/** Page id named by an internal link path: `/ja/operators/` -> `ja/operators`, `/` -> `index`. */
+	function idFromLink(path) {
+		const trimmed = path.replace(/^\/+|\/+$/g, '');
+		return trimmed === '' ? 'index' : trimmed;
+	}
+	/** Internal link paths of a body outside code, in order. */
+	const internalLinks = (body) => [...proseOf(body).matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]);
+	/** Link targets of a body: pages without their language prefix, files as written. */
+	const linkTargets = (body) => new Set(internalLinks(body).map((path) => (isFile(path) ? path : bareId(idFromLink(path)))));
+	/** Link targets of each page, computed once. */
+	const targetsOf = new Map();
+	const linkTargetsOf = (pageId) => {
+		if (!targetsOf.has(pageId)) targetsOf.set(pageId, linkTargets(byId.get(pageId).body));
+		return targetsOf.get(pageId);
+	};
+
+	/** Each language's llms.txt, by locale. */
+	const llmsTxt = new Map(LOCALES.map((l) => [l, read(llmsPath(l).slice(1))]));
+	const indexJson = JSON.parse(read('index.json'));
+	const indexed = new Set(indexJson.pages.map((p) => p.markdown));
+	/**
+	 * Whether a bundle, whitespace collapsed, holds a text (whitespace collapsed). The bundle is read
+	 * once. A text found in the bundle as written is found in it collapsed too, since the text has
+	 * no runs of whitespace and neither starts nor ends with any; the bundle is collapsed only for a
+	 * text it does not hold as written. Each search starts where the last one matched, as the
+	 * bundle lists the pages in about the order they are checked; then it searches from the start.
+	 */
+	const bundles = new Map();
+	const inBundle = (path, text) => {
+		if (!bundles.has(path)) bundles.set(path, { raw: read(path.slice(1)), collapsed: null, at: 0 });
+		const b = bundles.get(path);
+		let i = b.raw.indexOf(text, b.at);
+		if (i < 0) i = b.raw.indexOf(text);
+		if (i >= 0) {
+			b.at = i;
+			return true;
+		}
+		b.collapsed ??= normalize(b.raw);
+		return b.collapsed.includes(text);
+	};
+	/** Markdown twins, each read once. */
+	const twins = new Map();
+	const readTwin = (id) => {
+		if (!twins.has(id)) twins.set(id, read(mdPath(id).slice(1)));
+		return twins.get(id);
+	};
+	/** Fenced code blocks and number of headings of each twin, computed once. */
+	const twinFacts = new Map();
+	const factsOf = (id) => {
+		if (!twinFacts.has(id)) {
+			const md = readTwin(id);
+			twinFacts.set(id, { code: JSON.stringify(codeBlocks(md) ?? null), headings: headings(md).length });
+		}
+		return twinFacts.get(id);
+	};
+
+	// Every HTML file in dist must belong to a known page (or be the 404 page).
+	function htmlFiles(dir) {
+		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+			e.isDirectory()
+				? e.name.startsWith('_') || e.name === 'pagefind'
+					? []
+					: htmlFiles(join(dir, e.name))
+				: e.name.endsWith('.html')
+					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
+					: []
+		);
+	}
+	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
+	/** Starlight's English fallbacks at the addresses of pending pages: file -> locale page id. */
+	const fallbackHtml = new Map(
+		[...pending].flatMap(([locale, set]) => [...set].map((bare) => [fileOf(idInLocale(bare, locale)), idInLocale(bare, locale)]))
+	);
+	/** Work for the threads: each item with the key of its cached result. */
+	const work = [];
+	for (const file of htmlFiles(DIST)) {
+		if (file === '404.html' || expectedHtml.has(file)) continue;
+		if (!fallbackHtml.has(file)) {
+			fail(file, 'HTML page without a content entry');
+			continue;
+		}
+		work.push({ item: { task: 'fallback', file }, key: hash(code, 'fallback', file, readFileSync(join(DIST, file))) });
+	}
+	// No output for agents names a fallback address or a twin of one.
+	const fallbackUrls = [...fallbackHtml.values()].flatMap((id) => [SITE + htmlPath(id), SITE + mdPath(id)]);
+	const outputs = [
+		['index.json', read('index.json')],
+		...LOCALES.flatMap((l) => [llmsPath(l), bundlePath(l, 'full'), bundlePath(l, 'small')].map((path) => [path, read(path.slice(1))])),
+	];
+	for (const [name, text] of outputs) {
+		for (const url of fallbackUrls) if (text.includes(url + ')') || text.includes(url + '>') || text.includes(url + '"') || text.includes(url + '\n')) fail(name, `names ${url}, a page its language does not have`);
+	}
+	for (const id of fallbackHtml.values()) {
+		if (existsSync(join(DIST, mdPath(id).slice(1)))) fail(mdPath(id), 'Markdown twin of a page its language does not have');
+	}
+
+	// Per page: the checks against the rest of the site here, every time; the checks that parse
+	// the page's HTML in the threads, unless the cache holds their result.
+	/** Page id -> problems found here; the threads' problems follow each page's. */
+	const own = new Map();
+	const htmlHash = new Map();
+	const present = pages.filter(({ id }) => {
+		if (!existsSync(join(DIST, fileOf(id)))) {
+			fail(id, `missing HTML page ${fileOf(id)}`);
+			return false;
+		}
+		if (!existsSync(join(DIST, mdPath(id).slice(1)))) {
+			fail(id, `missing Markdown twin ${mdPath(id).slice(1)}`);
+			return false;
+		}
+		htmlHash.set(id, fileHash(join(DIST, fileOf(id))));
+		return true;
+	});
+	/** The pages of each language, by locale. */
+	const ofLocale = new Map(LOCALES.map((l) => [l, pages.filter((p) => localeOf(p.id) === l).map((p) => p.id)]));
+	for (const { id, data, body } of present) {
+		const out = [];
+		own.set(id, out);
+		const failHere = (page, message) => out.push(`${page}: ${message}`);
+		const md = readTwin(id);
+
+		// 1. Pairing
+		// A story stage is listed by its chapter page, not in llms.txt or the bundles (src/lib/llms.mjs).
+		if (!isStage(id) && !llmsTxt.get(localeOf(id)).includes(SITE + mdPath(id))) failHere(id, `Markdown twin not listed in ${llmsPath(localeOf(id))}`);
+		if (!indexed.has(SITE + mdPath(id))) failHere(id, 'page not listed in index.json');
+
+		// 7. Bundles
+		for (const set of isStage(id) || isProfile(id) ? [] : ['full', 'small']) {
+			for (const text of [data.description, data.caveat]) {
+				if (!inBundle(bundlePath(localeOf(id), set), normalize(String(text)))) failHere(id, `answer or caveat missing from ${bundlePath(localeOf(id), set)}`);
+			}
+		}
+
+		// 2. Clean Markdown
+		const mdProse = md.replace(/^```[^\n]*\n[\s\S]*?^```/gm, '').replace(/`[^`\n]*`/g, '');
+		if (/(?<!\\)<[A-Z][A-Za-z]*[\s/>]/.test(mdProse)) failHere(id, 'JSX component tag in Markdown twin');
+		if (/^import\s.+from\s/m.test(mdProse)) failHere(id, 'MDX import in Markdown twin');
+		if (/^:::/m.test(mdProse)) failHere(id, '`:::` directive in Markdown twin');
+
+		// The answer under the title is one short sentence: LOCALES gives each language's limit
+		// (English 110, Chinese 70, Japanese 70, Korean 90 characters).
+		const maxAnswer = localeOf(id).maxDescription;
+		// On a page about one thing (a character, a chapter), the answer line does not repeat the game's
+		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
+		{
+			const loc = localeOf(id);
+			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
+			const home = byId.get(loc.dir || 'index')?.data;
+			if (home && /^(arcanists|psychubes|story)\/(?!(main|events|characters|characters-2|anecdotes|other|critical|damage-6|damage-5|might|survival)$)./.test(bare)) {
+				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
+				const hit = names.find((n) => String(data.description).includes(n));
+				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
+			}
+		}
+		if (String(data.description).length > maxAnswer) failHere(id, `description is ${String(data.description).length} characters; the limit is ${maxAnswer}`);
+
+		// 3. First 5,000 characters of the Markdown twin.
+		const mdHead = normalize(md.slice(0, LIMIT));
+		for (const [name, text] of [
+			['answer', data.description],
+			['scope', data.appliesTo],
+			['caveat', data.caveat],
+		]) {
+			if (!mdHead.includes(normalize(String(text)))) failHere(id, `${name} not within the first ${LIMIT} characters of the Markdown twin`);
+		}
+
+		// 6. Language parity
+		const mine = localeOf(id);
+		// Links stay inside the page's language and never lead to a page that language lacks.
+		for (const path of internalLinks(body).filter((path) => !isFile(path))) {
+			if (localeOf(idFromLink(path)) !== mine) failHere(id, `link ${path} leaves the page's language`);
+			else if (isPending(bareId(idFromLink(path)), mine)) failHere(id, `link ${path} leads to a page ${mine.label} does not have yet (records/pending.json)`);
+			else if (!ids.has(idFromLink(path))) failHere(id, `link ${path} leads to no page`);
+		}
+		for (const other of LOCALES) {
+			if (other === mine) continue;
+			const otherId = idInLocale(id, other);
+			if (!ids.has(otherId)) {
+				// Reported once, above, for each English page a language lacks.
+				continue;
+			}
+			const twin = byId.get(otherId).data;
+			const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
+			if (!same(data.lastVerified, twin.lastVerified)) failHere(id, `lastVerified differs from ${otherId}`);
+			if (!same(data.effectiveDate, twin.effectiveDate)) failHere(id, `effectiveDate differs from ${otherId}`);
+			// The page title in one language is an alias in the other, so compare the whole set of names.
+			const names = (d) => (d.aliases ? [d.title, ...d.aliases].map(String).sort() : null);
+			if (Boolean(data.aliases) !== Boolean(twin.aliases)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
+			else if (data.aliases && !same(names(data), names(twin))) failHere(id, `title and aliases do not name the same set as ${otherId}`);
+			if (!same(data.sources?.map((s) => s.url), twin.sources?.map((s) => s.url))) failHere(id, `source URLs differ from ${otherId}`);
+			// The twin of a page in another language; a missing one stops the run, as it did before.
+			const otherFacts = factsOf(otherId);
+			if (factsOf(id).code !== otherFacts.code) failHere(id, `code blocks differ from ${otherId}`);
+			// A stage's Trails can differ between the mainland text (zh-cn) and the global text.
+			const kitOnlyInZhCn = MAINLAND_ONLY.has(bareId(id)) && (mine.dir === 'zh-cn' || other.dir === 'zh-cn');
+			if (!isStoryText(id) && !kitOnlyInZhCn && factsOf(id).headings !== otherFacts.headings) failHere(id, `number of headings differs from ${otherId}`);
+			// The same link targets, except links to pages that either language lacks.
+			const lacking = (bare) => isPending(bare, mine) || isPending(bare, other);
+			const targets = (pageId) => [...linkTargetsOf(pageId)].filter((t) => !lacking(t)).sort();
+			const a = targets(id);
+			const b = targets(otherId);
+			if (!same(a, b)) {
+				failHere(id, `link targets differ from ${otherId}: only here ${a.filter((t) => !b.includes(t)).join(' ') || '-'}; only there ${b.filter((t) => !a.includes(t)).join(' ') || '-'}`);
+			}
+		}
+
+		// A home page's check reads the pages of its language.
+		const mineIds = isHome(id) ? ofLocale.get(mine).filter((other) => other !== id) : [];
+		const kit = KIT_PAGES.has(bareId(id));
+		work.push({
+			item: { task: 'page', id, data, kit, mine: mineIds },
+			key: hash(code, 'page', id, data, kit, htmlHash.get(id), md, mineIds.map((other) => [other, htmlHash.get(other) ?? '-'])),
+		});
+	}
+	work.push({ item: { task: 'notFound' }, key: hash(code, 'notFound', readFileSync(join(DIST, '404.html'))) });
+
+	const todo = work.filter((w) => !cache.has(w.key));
+	const results = await runPool(new URL(import.meta.url), 'check-dist', todo.map((w) => w.item));
+	todo.forEach((w, n) => cache.set(w.key, results[n]));
+	const fresh = new Map(todo.map((w, n) => [w, results[n]]));
+	const resultOf = (w) => (fresh.has(w) ? fresh.get(w) : cache.get(w.key));
+	const heads = new Map();
+	for (const w of work) {
+		const result = resultOf(w);
+		if (w.item.task === 'page') {
+			failures.push(...own.get(w.item.id), ...result.failures);
+			heads.set(w.item.id, result.head);
+		} else failures.push(...result.failures);
+	}
+
+	// 8. llms.txt: what an agent must know before it answers, the bundles and the other
+	// languages all come within the first 5,000 characters, ahead of the page list.
+	for (const locale of LOCALES) {
+		const name = llmsPath(locale);
+		const head = llmsTxt.get(locale).slice(0, LIMIT);
+		for (const note of LLMS_NOTES[locale.lang].notes) {
+			if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
+		}
+		const links = [
+			...['full', 'small'].map((set) => bundlePath(locale, set)),
+			'/index.json',
+			...LOCALES.filter((other) => other !== locale).map(llmsPath),
+		];
+		for (const link of links) {
+			if (!head.includes(`${SITE}${link}`)) fail(name, `link to ${link} is not within the first ${LIMIT} characters`);
+		}
+		const listed = pages.filter((p) => localeOf(p.id) === locale);
+		const beyond = listed.filter((p) => !head.includes(SITE + mdPath(p.id))).length;
+		if (beyond) console.warn(`note: ${name} lists ${beyond} of ${listed.length} pages beyond its first ${LIMIT} characters`);
+	}
+
+	// 10. robots.txt names the sitemap and states how the content may be used.
+	const robots = existsSync(join(DIST, 'robots.txt')) ? read('robots.txt') : '';
+	if (!robots.includes(`Sitemap: ${SITE}/sitemap-index.xml`)) fail('robots.txt', 'missing or without the sitemap');
+	if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal line');
+
+	await checkFound(DIST, pages, fail, { heads });
+	// 11. Every unit of the site's own prose is in the prose ledger (scripts/prose-review.mjs).
+	const proseError = await proseDone;
+	if (proseError) throw proseError;
+	failures.push(...prose);
+	cache.save();
+	console.log(`note: ${work.length - todo.length} of ${work.length} page checks came from the cache (node_modules/.cache/check-dist/; CHECK_CACHE=0 runs them all)`);
+
+	if (failures.length) {
+		console.error(`FAIL: ${failures.filter((f) => !f.startsWith('    ')).length} problem(s) in ${pages.length} pages\n`);
+		for (const f of failures) console.error('- ' + f);
+		process.exit(1);
+	}
+	console.log(`PASS: ${pages.length} pages, each with a Markdown twin; all checks passed.`);
 }
-console.log(`PASS: ${pages.length} pages, each with a Markdown twin; all checks passed.`);
