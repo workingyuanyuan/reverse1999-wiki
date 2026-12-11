@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)"
+    url: https://bbs.nga.cn/read.php?tid=44094290
   - title: "欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-14)"
     url: https://bbs.nga.cn/read.php?pid=827630864
 ---
@@ -80,6 +82,8 @@ When the carrier attacks, if below 80% HP and at no less than 50 Max Bloodtithe 
 
 ## Mechanics in detail
 
-- In version 2.8, damage from enemy attacks also triggers [Embrace the Past](/psychubes/embrace-the-past/), but the Critical Rate it earns is added only once the enemy round is over; damage that a Shield absorbs is not HP lost and does not trigger it.[^1]
+- In version 2.8, [Embrace the Past](/psychubes/embrace-the-past/) can trigger more than once per round, but the HP [Nautika](/arcanists/nautika/) loses to her own Insights does not trigger it.[^1]
+- In version 2.8, damage from enemy attacks also triggers [Embrace the Past](/psychubes/embrace-the-past/), but the Critical Rate it earns is added only once the enemy round is over; damage that a Shield absorbs is not HP lost and does not trigger it.[^2]
 
-[^1]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)
+[^1]: [诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)](https://bbs.nga.cn/read.php?tid=44094290)
+[^2]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)

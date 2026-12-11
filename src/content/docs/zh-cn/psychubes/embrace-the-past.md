@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "诺谛卡机制测试及薪血队行动轴（NGA，欧米嘉·风焰，2025-05-15）"
+    url: https://bbs.nga.cn/read.php?tid=44094290
   - title: "欧米嘉·风焰在〈诺谛卡机制测试及薪血队行动轴〉的回复（NGA，2025-06-14）"
     url: https://bbs.nga.cn/read.php?pid=827630864
 ---
@@ -80,6 +82,8 @@ sources:
 
 ## 机制细节
 
-- 2.8 版中，敌方攻击造成的伤害同样会触发[心音墓志铭](/zh-cn/psychubes/embrace-the-past/)，但由此获得的暴击率要等敌方回合结束后才加上；被护盾吸收的伤害不算损失生命，不会触发它。[^1]
+- 2.8 版中，[心音墓志铭](/zh-cn/psychubes/embrace-the-past/)每回合可触发多次，但[诺谛卡](/zh-cn/arcanists/nautika/)洞悉造成的自身扣血不会触发它。[^1]
+- 2.8 版中，敌方攻击造成的伤害同样会触发[心音墓志铭](/zh-cn/psychubes/embrace-the-past/)，但由此获得的暴击率要等敌方回合结束后才加上；被护盾吸收的伤害不算损失生命，不会触发它。[^2]
 
-[^1]: [欧米嘉·风焰在〈诺谛卡机制测试及薪血队行动轴〉的回复（NGA，2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)
+[^1]: [诺谛卡机制测试及薪血队行动轴（NGA，欧米嘉·风焰，2025-05-15）](https://bbs.nga.cn/read.php?tid=44094290)
+[^2]: [欧米嘉·风焰在〈诺谛卡机制测试及薪血队行动轴〉的回复（NGA，2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)

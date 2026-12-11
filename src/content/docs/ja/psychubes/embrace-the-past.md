@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "诺谛卡机制测试及薪血队行动轴（NGA、欧米嘉·风焰、2025-05-15）"
+    url: https://bbs.nga.cn/read.php?tid=44094290
   - title: "欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-14）"
     url: https://bbs.nga.cn/read.php?pid=827630864
 ---
@@ -80,6 +82,8 @@ sources:
 
 ## 仕様の詳細
 
-- バージョン 2.8 では、敵の攻撃によるダメージでも[心の墓碑銘](/ja/psychubes/embrace-the-past/)は発動するが、それによるクリティカル率が加算されるのは敵のターンが終わった後である。シールドが吸収したダメージはHPの減少に当たらず、発動しない。[^1]
+- バージョン 2.8 では、[心の墓碑銘](/ja/psychubes/embrace-the-past/)は1ターンに複数回発動できるが、[ノーティカ](/ja/arcanists/nautika/)の洞察による自身のHP減少では発動しない。[^1]
+- バージョン 2.8 では、敵の攻撃によるダメージでも[心の墓碑銘](/ja/psychubes/embrace-the-past/)は発動するが、それによるクリティカル率が加算されるのは敵のターンが終わった後である。シールドが吸収したダメージはHPの減少に当たらず、発動しない。[^2]
 
-[^1]: [欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)
+[^1]: [诺谛卡机制测试及薪血队行动轴（NGA、欧米嘉·风焰、2025-05-15）](https://bbs.nga.cn/read.php?tid=44094290)
+[^2]: [欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-14）](https://bbs.nga.cn/read.php?pid=827630864)

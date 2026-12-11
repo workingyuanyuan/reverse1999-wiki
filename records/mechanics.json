@@ -5863,17 +5863,6 @@
   {
    "page": "arcanists/nautika",
    "source": "nga-44094290",
-   "post": 0,
-   "text": {
-    "en": "In version 2.8, {psy:心音墓志铭} can trigger more than once per round, but the HP Nautika loses to her own Insights does not trigger it.",
-    "zh-tw": "2.8 版中，{psy:心音墓志铭}每回合可觸發多次，但諾諦卡洞悉造成的自身扣血不會觸發它。",
-    "ja": "バージョン 2.8 では、{psy:心音墓志铭}は1ターンに複数回発動できるが、ノーティカの洞察による自身のHP減少では発動しない。",
-    "ko": "2.8 버전에서 {psy:心音墓志铭}는 한 턴에 여러 번 발동할 수 있지만, 노티카의 통찰로 인한 자신의 HP 감소로는 발동하지 않는다."
-   }
-  },
-  {
-   "page": "arcanists/nautika",
-   "source": "nga-44094290",
    "post": 827332808,
    "date": "2025-06-12",
    "text": {
@@ -9621,6 +9610,17 @@
     "zh-tw": "2.8 版中，經由{arc:虚构集}的虛構故事集釋放的梅蘭妮至終的儀式，不算狂想閃念 1 所要求的主動攻擊，因此不會賦予激情萃取。",
     "ja": "バージョン 2.8 では、{arc:虚构集}の虚構の物語集で発動したメラニアのアルティメットは、狂想の瞬想 1 が求める自らの攻撃に数えられず、MPドレインを付与しない。",
     "ko": "2.8 버전에서 {arc:虚构集}의 허상의 이야기책으로 시전된 멜라니아의 최종 술식은 광상 발상 1이 요구하는 직접 공격으로 계산되지 않아 열정 추출을 부여하지 않는다."
+   }
+  },
+  {
+   "page": "psychubes/embrace-the-past",
+   "source": "nga-44094290",
+   "post": 0,
+   "text": {
+    "en": "In version 2.8, {psy:心音墓志铭} can trigger more than once per round, but the HP {arc:诺谛卡} loses to her own Insights does not trigger it.",
+    "zh-tw": "2.8 版中，{psy:心音墓志铭}每回合可觸發多次，但{arc:诺谛卡}洞悉造成的自身扣血不會觸發它。",
+    "ja": "バージョン 2.8 では、{psy:心音墓志铭}は1ターンに複数回発動できるが、{arc:诺谛卡}の洞察による自身のHP減少では発動しない。",
+    "ko": "2.8 버전에서 {psy:心音墓志铭}는 한 턴에 여러 번 발동할 수 있지만, {arc:诺谛卡}의 통찰로 인한 자신의 HP 감소로는 발동하지 않는다."
    }
   },
   {

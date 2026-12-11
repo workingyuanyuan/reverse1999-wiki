@@ -21,6 +21,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)"
+    url: https://bbs.nga.cn/read.php?tid=44094290
   - title: "欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-14)"
     url: https://bbs.nga.cn/read.php?pid=827630864
 ---
@@ -80,6 +82,8 @@ sources:
 
 ## 세부 메커니즘
 
-- 2.8 버전에서 적의 공격으로 받은 피해도 [마음의 묘비명](/ko/psychubes/embrace-the-past/)을 발동시키지만, 그로 인한 치명타율은 적 턴이 끝난 뒤에야 더해진다. 보호막이 흡수한 피해는 HP 감소가 아니므로 발동시키지 않는다.[^1]
+- 2.8 버전에서 [마음의 묘비명](/ko/psychubes/embrace-the-past/)은 한 턴에 여러 번 발동할 수 있지만, [노티카](/ko/arcanists/nautika/)의 통찰로 인한 자신의 HP 감소로는 발동하지 않는다.[^1]
+- 2.8 버전에서 적의 공격으로 받은 피해도 [마음의 묘비명](/ko/psychubes/embrace-the-past/)을 발동시키지만, 그로 인한 치명타율은 적 턴이 끝난 뒤에야 더해진다. 보호막이 흡수한 피해는 HP 감소가 아니므로 발동시키지 않는다.[^2]
 
-[^1]: [欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)
+[^1]: [诺谛卡机制测试及薪血队行动轴 (NGA, 欧米嘉·风焰, 2025-05-15)](https://bbs.nga.cn/read.php?tid=44094290)
+[^2]: [欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-14)](https://bbs.nga.cn/read.php?pid=827630864)
