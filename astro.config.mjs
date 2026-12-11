@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { arcanistSidebar, psychubeSidebar, storySidebar, communitySidebar } from './src/lib/sidebar.mjs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 export default defineConfig({
 	site: ORIGIN,
@@ -130,5 +131,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });
