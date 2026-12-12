@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroConfig.lua(레벨업 소모 계산)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(통찰로 오르는 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_rank.json과 재료 이름"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom), Insight, 판 20796"
@@ -69,9 +71,9 @@ sources:
 
 | 통찰 | 해금 |
 | --- | --- |
-| 통찰 1 | 레벨 상한 40, 첫 번째 계승 패시브 |
-| 통찰 2 | 레벨 상한 50, 두 번째 계승 패시브, 4성 이상 마도학자는 의상(소네트 제외) |
-| 통찰 3 | 레벨 상한 60, 세 번째 계승 패시브(5성과 6성만), 광상이 있는 마도학자는 광상 개방 |
+| 통찰 1 | 레벨 상한 40, 기본 능력치가 레벨 1 수치의 13.4%만큼 증가, 첫 번째 계승 패시브 |
+| 통찰 2 | 레벨 상한 50, 기본 능력치가 레벨 1 수치의 13.4%만큼 증가, 두 번째 계승 패시브, 4성 이상 마도학자는 의상(소네트 제외) |
+| 통찰 3 | 레벨 상한 60, 기본 능력치가 레벨 1 수치의 13.4%만큼 증가, 세 번째 계승 패시브(5성과 6성만), 광상이 있는 마도학자는 광상 개방 |
 
 광상은 6성 마도학자는 통찰 3 레벨 30, 5성은 통찰 3 레벨 1에 열린다.
 

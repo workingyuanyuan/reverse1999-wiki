@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Voyager，修訂版 89733"
     url: https://reverse1999.fandom.com/wiki/Voyager?oldid=89733
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春風滿馬，2023-06-27）"
@@ -42,6 +50,18 @@ sources:
 | 國際版上線 | 2023-10-26 |
 | 衣著 | [再一次上路](/zh-tw/garments/store/)、[群星齊唱時](/zh-tw/garments/pass/)、[当宇宙潮涌](/zh-tw/garments/store/) |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/voyager/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,508 | 251 | 116 | 123 | 234 |
+| 0 | 30 | 2,289 | 381 | 176 | 187 | 234 |
+| 1 | 40 | 3,837 | 639 | 294 | 313 | 265 |
+| 2 | 50 | 5,722 | 952 | 438 | 467 | 296 |
+| 3 | 60 | 6,732 | 1,120 | 515 | 549 | 327 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 

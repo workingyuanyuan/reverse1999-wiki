@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Schneider, 판 85053"
     url: https://reverse1999.fandom.com/wiki/Schneider?oldid=85053
   - title: "Reverse: 1999 Story Compendium, commit 32bb097: 5개 언어 읽기용 텍스트. 스토리 텍스트의 권리는 Bluepoch에 있다"
@@ -37,6 +45,18 @@ sources:
 | 중국 본토 출시 | 플레이 불가 |
 | 글로벌 출시 | 플레이 불가 |
 | 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/schneider/profile/) |
+
+## 능력치
+
+| 통찰 | 레벨 | HP | 공격 | 현실 방어 | 정신 방어 | 치명타 기술 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,257 | 241 | 103 | 103 | 356 |
+| 0 | 30 | 1,908 | 367 | 157 | 157 | 356 |
+| 1 | 40 | 3,199 | 614 | 262 | 262 | 403 |
+| 2 | 50 | 4,770 | 916 | 391 | 391 | 450 |
+| 3 | 60 | 5,611 | 1,077 | 459 | 459 | 497 |
+
+통찰마다 레벨 1 수치의 13.4%(소수점 이하 버림)가 더해지며, 표의 수치에 포함되어 있다. 의지와 공명은 이 기본 수치에 따로 더해진다.
 
 ## 주문
 
@@ -75,9 +95,6 @@ sources:
 | 1 | 40 | 톱니 동전 12,000, 야수의 서 낱장 ×6, 은광석 ×5, 액체 전율 ×3 |
 | 2 | 50 | 톱니 동전 30,000, 야수의 서 두루마리 ×8, 고운 소금 ×4, 쌍두골 ×3 |
 | 3 | 60 | 톱니 동전 120,000, 야수의 서 전권 ×12, 은빛 탄환 ×5, 선악과 ×2 |
-
-
-
 
 ## 이름
 

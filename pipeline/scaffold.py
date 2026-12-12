@@ -7,7 +7,8 @@
 <lang> is en, zh-tw, ja or ko (zh-cn is written by scripts/to-zh-cn.py).
 
 The skeleton holds everything the records decide: the frontmatter except description and caveat,
-the art line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments), the Insight material table, the Ultimate heading and the names
+the art line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments), the Stats
+table (stats()), the Insight material table, the Ultimate heading and the names
 table. The rest is marked <!-- WRITE ... -->: the writer restates the kit in the site's words.
 
 `check` regenerates those blocks and fails when the page lacks one of them word for word, when a
@@ -17,6 +18,7 @@ section but the generated tables) is not in the game's text of that arcanist in 
 """
 import functools
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -31,6 +33,8 @@ PINS = json.loads((ROOT / 'records' / 'sources.json').read_text())
 CN, GL = PINS['cn'], PINS['gl']
 CN_TREE = f'https://github.com/St-Pavlov-Foundation/re1999-data/tree/{CN["commit"]}/data/json'
 CN_CHAR = f'https://github.com/St-Pavlov-Foundation/re1999-data/blob/{CN["commit"]}/data/json/character.json'
+CN_JSON = f'https://github.com/St-Pavlov-Foundation/re1999-data/blob/{CN["commit"]}/data/json/'
+CN_LUA = f'https://github.com/St-Pavlov-Foundation/re1999-data/blob/{CN["commit"]}/data/lua/modules/logic/character/'
 GL_TREE = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/{GL["commit"]}/data/json'
 GL_CHAR = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/json/character.json'
 GL_EN = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/configs/language/language_en.json'
@@ -75,6 +79,7 @@ L = {
 			(f're1999-data, mainland client {CN["build"]}: character.json', CN_CHAR),
 			(f're1999-data, mainland client {CN["build"]}: skill.json and skill_effect.json', CN_TREE),
 			(f're1999-data-global, global client {GL["build"]} (no entry for {n})', GL_CHAR)],
+		src_stats=(f're1999-data, mainland client {CN["build"]}: {{f}}', f're1999-data, mainland client {CN["build"]}: SkillConfig.lua (stats by level and Insight)', f're1999-data, mainland client {CN["build"]}: HeroMo.lua (base stats on the stats screen)'),
 		fandom='Reverse: 1999 Wiki (Fandom), {p}, revision {r}',
 		official=('Mainland official site: version 4.1, updated 2026-11-05', 'https://re.bluepoch.com/'),
 		art=('Reverse: 1999 Wiki (Fandom), {f}', 'Image file, uploaded {d}'),
@@ -102,6 +107,7 @@ L = {
 			(f're1999-data，中國大陸版用戶端 {CN["build"]}：character.json', CN_CHAR),
 			(f're1999-data，中國大陸版用戶端 {CN["build"]}：skill.json 與 skill_effect.json', CN_TREE),
 			(f're1999-data-global，國際版用戶端 {GL["build"]}（沒有{n}的條目）', GL_CHAR)],
+		src_stats=(f're1999-data，中國大陸版用戶端 {CN["build"]}：{{f}}', f're1999-data，中國大陸版用戶端 {CN["build"]}：SkillConfig.lua（各等級與洞悉的屬性）', f're1999-data，中國大陸版用戶端 {CN["build"]}：HeroMo.lua（屬性畫面的基礎數值）'),
 		fandom='Reverse: 1999 Wiki (Fandom)，{p}，修訂版 {r}',
 		official=('中國大陸版官方網站：4.1 版，2026-11-05 更新', 'https://re.bluepoch.com/'),
 		art=('Reverse: 1999 Wiki (Fandom)，{f}', '圖片檔，{d} 上傳'),
@@ -129,6 +135,7 @@ L = {
 			(f're1999-data、中国本土版クライアント {CN["build"]}：character.json', CN_CHAR),
 			(f're1999-data、中国本土版クライアント {CN["build"]}：skill.json と skill_effect.json', CN_TREE),
 			(f're1999-data-global、グローバル版クライアント {GL["build"]}（{n}の項目なし）', GL_CHAR)],
+		src_stats=(f're1999-data、中国本土版クライアント {CN["build"]}：{{f}}', f're1999-data、中国本土版クライアント {CN["build"]}：SkillConfig.lua（レベルと洞察ごとのステータス）', f're1999-data、中国本土版クライアント {CN["build"]}：HeroMo.lua（ステータス画面の基礎値）'),
 		fandom='Reverse: 1999 Wiki (Fandom)、{p}、版 {r}',
 		official=('中国本土版公式サイト：バージョン 4.1、2026-11-05 更新', 'https://re.bluepoch.com/'),
 		art=('Reverse: 1999 Wiki (Fandom)、{f}', '画像ファイル、{d} アップロード'),
@@ -156,6 +163,7 @@ L = {
 			(f're1999-data, 중국 본토 클라이언트 {CN["build"]}: character.json', CN_CHAR),
 			(f're1999-data, 중국 본토 클라이언트 {CN["build"]}: skill.json과 skill_effect.json', CN_TREE),
 			(f're1999-data-global, 글로벌 클라이언트 {GL["build"]} ({n} 항목 없음)', GL_CHAR)],
+		src_stats=(f're1999-data, 중국 본토 클라이언트 {CN["build"]}: {{f}}', f're1999-data, 중국 본토 클라이언트 {CN["build"]}: SkillConfig.lua(레벨과 통찰별 능력치)', f're1999-data, 중국 본토 클라이언트 {CN["build"]}: HeroMo.lua(능력치 화면의 기본 수치)'),
 		fandom='Reverse: 1999 Wiki (Fandom), {p}, 판 {r}',
 		official=('중국 본토 공식 사이트: 4.1 버전, 2026-11-05 업데이트', 'https://re.bluepoch.com/'),
 		art=('Reverse: 1999 Wiki (Fandom), {f}', '이미지 파일, {d} 업로드'),
@@ -273,6 +281,75 @@ def _rec_order(slug):
 	return {e: i for i, e in enumerate(ids)}
 
 
+# Stats: our heading and labels; the stat names are the client's (character_attribute.json 101-105).
+STAT_ATTRS = ((101, 'hp'), (102, 'atk'), (103, 'def'), (104, 'mdef'), (105, 'technic'))
+STAT_L = {
+	'en': dict(head='Stats', ins='Insight', lv='Level',
+		note='Each Insight stage adds {p}% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.'),
+	'zh-tw': dict(head='屬性', ins='洞悉', lv='等級',
+		note='每次洞悉增加 1 級數值的 {p}%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。'),
+	'zh-cn': dict(head='属性', ins='洞悉', lv='等级',
+		note='每次洞悉增加 1 级数值的 {p}%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。'),
+	'ja': dict(head='ステータス', ins='洞察', lv='レベル',
+		note='洞察のたびにレベル1の値の{p}%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。'),
+	'ko': dict(head='능력치', ins='통찰', lv='레벨',
+		note='통찰마다 레벨 1 수치의 {p}%(소수점 이하 버림)가 더해지며, 표의 수치에 포함되어 있다. 의지와 공명은 이 기본 수치에 따로 더해진다.'),
+}
+
+
+def stat_rows(hid, server='cn'):
+	"""Base stats at each row of character_level.json, as the game shows them on the stats screen.
+
+	Levels run on across Insight stages: a row's level is shown as Insight n, level L by
+	HeroConfig.getShowLevel with const 49 (30#70#120#180), so 30 is Insight 0 level 30, 70 Insight 1
+	level 40, 120 Insight 2 level 50, 180 Insight 3 level 60. HeroMo.getHeroBaseAttrDict adds to the
+	row SkillConfig.getHeroRankAttribute: for every character_rank row up to the Insight reached, each
+	`4#v` effect adds floor(level-1 stat * v / 1000). Returns (rows, per-Insight bonus in thousandths)
+	with rows [(insight, level, {stat: value})]."""
+	import gamedata
+	tab = gamedata.cn if server == 'cn' else gamedata.gl
+	levels = {r['level']: r for r in tab('character_level') if r['heroId'] == hid}
+	ranks = sorted((r for r in tab('character_rank') if r['heroId'] == hid), key=lambda r: r['rank'])
+	caps = [int(x) for x in next(r['value'] for r in tab('const') if r['id'] == 49).split('#')]
+	bonus = {r['rank']: [int(e.split('#')[1]) for e in (r['effect'] or '').split('|') if e.startswith('4#')] for r in ranks}
+	top = max(int(e.split('#')[1]) for r in ranks for e in (r['effect'] or '').split('|') if e.startswith('1#'))
+	if max(levels) != top:
+		raise SystemExit(f'hero {hid}: character_level ends at {max(levels)}, character_rank caps at {top}')
+	steps = {v for vs in bonus.values() for v in vs}
+	if len(steps) > 1 or any(len(vs) > 1 for vs in bonus.values()):
+		raise SystemExit(f'hero {hid}: Insight stat bonuses differ by stage ({bonus}); the note needs a table')
+	one = levels[1]
+	out = []
+	for lv in sorted(levels):
+		# HeroConfig.getShowLevel: the highest cap below the level names the stage.
+		rank = next((i + 2 for i in range(len(caps) - 1, -1, -1) if caps[i] < lv), 1)
+		shown = lv - caps[rank - 2] if rank > 1 else lv
+		add = {k: sum(math.floor(one[k] * (v / 1000)) for r, vs in bonus.items() if r <= rank for v in vs) for _, k in STAT_ATTRS}
+		out.append((rank - 1, shown, {k: levels[lv][k] + add[k] for _, k in STAT_ATTRS}))
+	return out, (steps.pop() if steps else 0)
+
+
+def stats(slug, lang):
+	"""The Stats section: base stats at each row of character_level.json (stat_rows), mainland values.
+	The two clients agree for every arcanist both have; where they come to differ, the script stops,
+	so that the page gives the mainland value and the edition differences say what the global client has."""
+	import gamedata
+	a, t = REC[slug], STAT_L[lang]
+	rows, step = stat_rows(a['id'])
+	if a['inGlobal'] and stat_rows(a['id'], 'gl') != (rows, step):
+		raise SystemExit(f'{slug}: the two clients differ on stats; give the mainland value and add an edition note')
+	if lang == 'zh-cn':
+		names = [gamedata.cn_row('character_attribute', i)['name'] for i, _ in STAT_ATTRS]
+	else:
+		names = [gamedata.gl_text('character_attribute', i, 'name', KEY[lang]) for i, _ in STAT_ATTRS]
+	head = [t['ins'], t['lv']] + names
+	lines = [f'## {t["head"]}', '', f'| {" | ".join(head)} |', '|' + ' --- |' * len(head)]
+	lines += [f'| {ins} | {lv} | ' + ' | '.join(f'{v[k]:,}' for _, k in STAT_ATTRS) + ' |' for ins, lv, v in rows]
+	if step:
+		lines += ['', t['note'].format(p=f'{step / 10:g}')]
+	return '\n'.join(lines)
+
+
 def blocks(slug, lang):
 	"""The parts of the page the records decide, as {name: text}."""
 	a, t = REC[slug], L[lang]
@@ -291,6 +368,8 @@ def blocks(slug, lang):
 	# No aliases line when every language has the same name (37).
 	out['aliases'] = 'aliases:\n' + '\n'.join(f'  - "{n}"' for n in aliases) if aliases else ''
 	src = t['src_gl'](a['euphoria']) if gl else t['src_cn'](title)
+	src += [(t['src_stats'][0].format(f=f), CN_JSON + f) for f in ('character_level.json', 'character_rank.json')]
+	src += [(t['src_stats'][1], CN_LUA + 'config/SkillConfig.lua'), (t['src_stats'][2], CN_LUA + 'model/HeroMo.lua')]
 	rel = REL.get(slug)
 	if rel:
 		src.append((t['fandom'].format(p=rel['page'], r=rel['revid']),
@@ -321,6 +400,7 @@ def blocks(slug, lang):
 		rows.append(f'| {step["insight"]} | {step["levelCap"] - step["requiresLevel"]} | {t["matsep"].join(mats)} |')
 	if rows:
 		out['materials'] = '\n'.join([f'| {" | ".join(t["mat"])} |', '| --- | --- | --- |'] + rows)
+	out['stats'] = stats(slug, lang)
 	# Ultimate heading (official name where the client has one in this language)
 	ult = ((source(slug).get(key if gl else 'zh-CN') or {}).get('ultimate') or {}).get('name')
 	if gl and ult:
@@ -350,7 +430,7 @@ def skeleton(slug, lang):
 	body = []
 	if 'art line' in b:
 		body += [b['art line'], '']
-	body += [b['profile'], '', '<!-- WRITE: a short paragraph on how the kit works -->', '',
+	body += [b['profile'], '', b['stats'], '', '<!-- WRITE: a short paragraph on how the kit works -->', '',
 		f'## {sec["inc"]}', '', '<!-- WRITE: table of the two incantations by rank, then notes -->', '',
 		b.get('ultimate', f'## {sec["ult"].format(n="<!-- WRITE: name -->")}'), '', '<!-- WRITE: what the Ultimate does; statuses the kit uses -->', '',
 		f'## {sec["inh"]}', '', '<!-- WRITE: table of the Insight passives -->', '']
@@ -363,7 +443,7 @@ def skeleton(slug, lang):
 	return '\n'.join(fm + body)
 
 
-GENERATED = ('profile', 'materials', 'names')
+GENERATED = ('profile', 'stats', 'materials', 'names')
 
 
 def numbers(text):

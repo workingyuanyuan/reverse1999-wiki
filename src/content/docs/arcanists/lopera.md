@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Lopera, revision 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
   - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)"
@@ -47,6 +55,18 @@ sources:
 | Global release | 2025-01-30 |
 | Garments | [Friend of the Splintercat](/garments/store/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/lopera/profile/) |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,419 | 222 | 111 | 111 | 409 |
+| 0 | 30 | 2,154 | 337 | 168 | 168 | 409 |
+| 1 | 40 | 3,611 | 564 | 281 | 281 | 463 |
+| 2 | 50 | 5,385 | 840 | 419 | 419 | 517 |
+| 3 | 60 | 6,336 | 988 | 492 | 492 | 571 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Incantations
 

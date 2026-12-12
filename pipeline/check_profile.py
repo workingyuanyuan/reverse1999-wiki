@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check that the game's text on the site is the game's and nothing in our own words: every profile
 page, the kit of every arcanist page, the effect of every Psychube page and the effect column of
-the Statuses page.
+the Statuses page; and that the Stats table of every arcanist page holds the numbers of the tables
+(check_stats).
 
   python3 -I pipeline/check_profile.py [slug ...]   (with slugs: those arcanists and Psychubes only)
 
@@ -17,6 +18,7 @@ The cache is not in the repository; without it the check prints that it was skip
 Exit 0: every page passes or the cache is missing. 1: a page has text that is not the game's.
 """
 import json
+import math
 import os
 import re
 import sys
@@ -113,7 +115,69 @@ def main(argv):
 	kit_faults = check_kits(argv)
 	cube_faults = check_psychubes(argv, gl, cn)
 	status_faults = 0 if argv else check_statuses(gl, cn)
-	return 1 if faults or kit_faults or cube_faults or status_faults else 0
+	stat_faults = check_stats(argv, gl, cn, arcs)
+	return 1 if faults or kit_faults or cube_faults or status_faults or stat_faults else 0
+
+
+def check_stats(argv, gl, cn, arcs):
+	"""The Stats table of every arcanist page in every language, against the tables read here directly
+	(not through pipeline/scaffold.py): one row per character_level.json row of the arcanist, the level
+	shown as Insight stage and level (const 49 caps, HeroConfig.getShowLevel), each value the row's plus,
+	for each character_rank.json row up to that Insight, floor(level-1 value * v / 1000) per `4#v` effect
+	(SkillConfig.getHeroRankAttribute). Also fails when the global client's rows or effects differ for an
+	arcanist it has, so that the difference reaches the edition notes."""
+	tab = lambda base, t: json.loads((base / 'data' / 'json' / f'{t}.json').read_text())
+	keys = ('hp', 'atk', 'def', 'mdef', 'technic')
+	faults = pages = 0
+	data = {}
+	for srv, base in (('cn', cn), ('gl', gl)):
+		lv, rk = {}, {}
+		for r in tab(base, 'character_level'):
+			lv.setdefault(r['heroId'], {})[r['level']] = tuple(r[k] for k in keys)
+		for r in tab(base, 'character_rank'):
+			rk.setdefault(r['heroId'], {})[r['rank']] = [e for e in (r['effect'] or '').split('|') if e.startswith(('1#', '4#'))]
+		caps = [int(x) for x in next(r['value'] for r in tab(base, 'const') if r['id'] == 49).split('#')]
+		data[srv] = (lv, rk, caps)
+	lv, rk, caps = data['cn']
+	for slug, a in sorted(arcs.items()):
+		if argv and slug not in argv or not (DOCS / 'arcanists' / f'{slug}.md').exists():
+			continue
+		hid = a['id']
+		if a['inGlobal'] and (data['gl'][0].get(hid), data['gl'][1].get(hid)) != (lv.get(hid), rk.get(hid)):
+			faults += 1
+			print(f'arcanists/{slug}: the two clients differ on stats')
+		want = []
+		for level, row in sorted(lv[hid].items()):
+			stage = max([i + 1 for i, c in enumerate(caps) if c < level], default=0)
+			shown = level - caps[stage - 1] if stage else level
+			add = [0] * len(keys)
+			for rank, effs in rk[hid].items():
+				if rank <= stage + 1:
+					for e in effs:
+						if e.startswith('4#'):
+							v = int(e.split('#')[1])
+							add = [x + math.floor(lv[hid][1][i] * (v / 1000)) for i, x in enumerate(add)]
+			want.append([str(stage), str(shown)] + [f'{x + y:,}' for x, y in zip(row, add)])
+		for lang, d in DIRS.items():
+			pages += 1
+			path = DOCS / f'{d}arcanists/{slug}.md'
+			lines = path.read_text().split('\n')
+			# The Stats table: the only table of seven columns, two lines under a section heading.
+			sep = '|' + ' --- |' * 7
+			start = next((i for i in range(2, len(lines) - 1) if lines[i + 1] == sep and lines[i - 2].startswith('## ')), None)
+			got = []
+			if start is not None:
+				for l in lines[start + 2:]:
+					if not l.startswith('|'):
+						break
+					got.append([c.strip() for c in l.strip('|').split('|')])
+			if got != want:
+				faults += 1
+				bad = next((i for i in range(max(len(got), len(want))) if got[i:i + 1] != want[i:i + 1]), 0)
+				print(f'{os.path.relpath(path, ROOT)}: Stats row {bad + 1} differs from character_level and character_rank: '
+					f'{got[bad] if bad < len(got) else "missing"}, expected {want[bad] if bad < len(want) else "no row"}')
+	print(f'check_profile: {pages} Stats tables, {faults} with faults')
+	return faults
 
 
 def check_statuses(gl, cn):

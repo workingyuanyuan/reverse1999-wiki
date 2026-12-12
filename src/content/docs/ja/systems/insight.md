@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroConfig.lua（レベルアップ消費の計算）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（洞察で上がるステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_rank.json と素材名"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)、Insight、版 20796"
@@ -69,9 +71,9 @@ sources:
 
 | 洞察 | 解放 |
 | --- | --- |
-| 洞察1 | レベル上限 40、1つ目の伝承パッシブ |
-| 洞察2 | レベル上限 50、2つ目の伝承パッシブ、★4以上の神秘学家は衣装（ソネット以外） |
-| 洞察3 | レベル上限 60、3つ目の伝承パッシブ（★5と★6のみ）、狂想を持つ神秘学家は狂想が開放 |
+| 洞察1 | レベル上限 40、基礎ステータスがレベル1の値の13.4%上昇、1つ目の伝承パッシブ |
+| 洞察2 | レベル上限 50、基礎ステータスがレベル1の値の13.4%上昇、2つ目の伝承パッシブ、★4以上の神秘学家は衣装（ソネット以外） |
+| 洞察3 | レベル上限 60、基礎ステータスがレベル1の値の13.4%上昇、3つ目の伝承パッシブ（★5と★6のみ）、狂想を持つ神秘学家は狂想が開放 |
 
 狂想は★6の神秘学家では洞察3のレベル30、★5では洞察3のレベル1で開放される。
 

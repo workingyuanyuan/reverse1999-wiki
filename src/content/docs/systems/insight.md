@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
   - title: "re1999-data, mainland client 113.0.1422: HeroConfig.lua (cost of a level-up)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats each Insight adds)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
   - title: "re1999-data-global, global client 111.0.1077: character_rank.json and the names of materials"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom), Insight, revision 20796"
@@ -69,9 +71,9 @@ Level 1 of each stage comes with the Insight itself and costs no Dust or Sharpod
 
 | Insight | Unlocks |
 | --- | --- |
-| Insight I | level cap 40; the first Inheritance passive |
-| Insight II | level cap 50; the second Inheritance passive; for 4-star and higher arcanists, a garment (all but Sonetto) |
-| Insight III | level cap 60; the third Inheritance passive (5 and 6 stars only); opens Euphoria for arcanists that have it |
+| Insight I | level cap 40; base stats +13.4% of their level 1 values; the first Inheritance passive |
+| Insight II | level cap 50; base stats +13.4% of their level 1 values; the second Inheritance passive; for 4-star and higher arcanists, a garment (all but Sonetto) |
+| Insight III | level cap 60; base stats +13.4% of their level 1 values; the third Inheritance passive (5 and 6 stars only); opens Euphoria for arcanists that have it |
 
 Euphoria opens at Insight III level 30 for a 6-star arcanist and at Insight III level 1 for a 5-star.
 

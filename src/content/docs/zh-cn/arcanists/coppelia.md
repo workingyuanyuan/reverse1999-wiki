@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Coppélia，修订版 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
   - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
@@ -44,6 +52,18 @@ sources:
 | 国际版上线 | 2026-08-13 |
 | 衣着 | [醒时声](/zh-cn/garments/store/)、[窗外新世界](/zh-cn/garments/store/) |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/coppelia/profile/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,404 | 271 | 111 | 111 | 409 |
+| 0 | 30 | 2,132 | 411 | 168 | 168 | 409 |
+| 1 | 40 | 3,574 | 689 | 281 | 281 | 463 |
+| 2 | 50 | 5,329 | 1,028 | 419 | 419 | 517 |
+| 3 | 60 | 6,270 | 1,209 | 492 | 492 | 571 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

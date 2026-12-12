@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Marcus、版 85444"
     url: https://reverse1999.fandom.com/wiki/Marcus?oldid=85444
   - title: "春风满马による「【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2024-03-21）"
@@ -44,6 +52,18 @@ sources:
 | グローバル版の実装 | 2024-08-01 |
 | コスチューム | [白砂と風](/ja/garments/store/)、[冥府の扉へ](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/marcus/profile/) |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,419 | 261 | 116 | 116 | 218 |
+| 0 | 30 | 2,154 | 396 | 176 | 176 | 218 |
+| 1 | 40 | 3,611 | 664 | 294 | 294 | 247 |
+| 2 | 50 | 5,385 | 989 | 438 | 438 | 276 |
+| 3 | 60 | 6,336 | 1,163 | 515 | 515 | 305 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## スペル
 

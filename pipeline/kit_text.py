@@ -4,7 +4,8 @@
   python3 -I pipeline/kit_text.py write <slug> ...     rewrite the kit sections of the page in every language
   python3 -I pipeline/kit_text.py show <lang> <slug>   print the kit sections
 
-The kit sections run from the end of the profile table to the names table: the incantations by
+The kit sections run from the end of the profile table to the names table: the base stats by
+Insight (pipeline/scaffold.py stats, our table of the client's numbers), the incantations by
 rank, the Ultimate, the status terms the kit names, the Insight passives with the material
 table, the Portray levels and Euphoria. Every description is the game's text as the client
 gives it (cache/source/<slug>.json, written by build_records.py): English, Japanese, Korean
@@ -185,7 +186,7 @@ def sections(slug, lang):
 		mats = sc.blocks(slug, lang).get('materials')
 		if lang == 'zh-cn' or not mats:
 			raise SystemExit(f'{slug}: the game has no {lang} text')
-		return f'## {SEC[lang]["inh"]}\n\n{mats}'
+		return f'{sc.stats(slug, lang)}\n\n## {SEC[lang]["inh"]}\n\n{mats}'
 	gl = kit_of(slug, 'zh-tw')
 	if lang == 'zh-cn' and gl:
 		try:
@@ -221,7 +222,8 @@ def sections(slug, lang):
 					got += [''] + entry(label, f['desc'])
 		return got
 
-	out = [f'## {sec["inc"]}'] + cards([by_rank(g) for g in kit['incantations']])
+	# Base stats by Insight come first, a table of facts like the profile table (scaffold.stats).
+	out = [sc.stats(slug, lang), '', f'## {sec["inc"]}'] + cards([by_rank(g) for g in kit['incantations']])
 	later = kit.get('afterInsight')
 	if later:
 		out += cards(later['incantations'] + later['cast'], f'{lab["ins"]} {later["insight"]}{dot}')

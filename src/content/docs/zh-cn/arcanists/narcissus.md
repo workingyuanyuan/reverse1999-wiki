@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Narcissus，修订版 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
   - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春风满马，2026-09-03）"
@@ -41,6 +49,18 @@ sources:
 | 中国大陆版上线 | 2026-09-03 |
 | 国际版上线 | 已在国际版客户端中 |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/narcissus/profile/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,567 | 259 | 120 | 120 | 300 |
+| 0 | 30 | 2,379 | 393 | 181 | 181 | 300 |
+| 1 | 40 | 3,987 | 658 | 304 | 304 | 340 |
+| 2 | 50 | 5,945 | 980 | 453 | 453 | 380 |
+| 3 | 60 | 6,993 | 1,153 | 533 | 533 | 420 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

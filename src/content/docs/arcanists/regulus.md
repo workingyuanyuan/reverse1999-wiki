@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Regulus, revision 101958"
     url: https://reverse1999.fandom.com/wiki/Regulus?oldid=101958
   - title: "【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-07)"
@@ -44,6 +52,18 @@ sources:
 | Global release | 2023-10-26 |
 | Garments | [The Fierce Fan](/garments/store/), [Take Off! To the Future](/garments/store/), [最强音](/garments/events/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/regulus/profile/) |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,257 | 266 | 101 | 136 | 368 |
+| 0 | 30 | 1,907 | 404 | 153 | 206 | 368 |
+| 1 | 40 | 3,197 | 677 | 257 | 345 | 417 |
+| 2 | 50 | 4,768 | 1,009 | 382 | 514 | 466 |
+| 3 | 60 | 5,609 | 1,186 | 449 | 605 | 515 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Incantations
 

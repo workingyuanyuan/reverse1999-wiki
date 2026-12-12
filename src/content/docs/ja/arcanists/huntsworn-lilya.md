@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077（狩勲の魔女リーリャの項目なし）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Huntsworn Lilya、版 101270"
     url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=101270
   - title: "中国本土版公式サイト：バージョン 4.1、2026-11-05 更新"
@@ -43,6 +51,18 @@ sources:
 | 中国本土版の実装 | 2026-09-24 |
 | グローバル版の実装 | 未実装 |
 | コスチューム | [虹色冠冕](/ja/garments/store/) |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,331 | 296 | 111 | 111 | 409 |
+| 0 | 30 | 2,020 | 449 | 168 | 168 | 409 |
+| 1 | 40 | 3,386 | 752 | 281 | 281 | 463 |
+| 2 | 50 | 5,049 | 1,121 | 419 | 419 | 517 |
+| 3 | 60 | 5,939 | 1,318 | 492 | 492 | 571 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## 伝承
 

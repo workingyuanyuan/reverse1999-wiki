@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Loggerhead，修訂版 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
   - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣（Bilibili，春風滿馬，2025-01-17）"
@@ -41,6 +49,18 @@ sources:
 | 中國大陸版上線 | 2025-01-16 |
 | 國際版上線 | 2025-04-24 |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/loggerhead/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,381 | 230 | 115 | 115 | 254 |
+| 0 | 30 | 2,097 | 349 | 175 | 175 | 254 |
+| 1 | 40 | 3,515 | 584 | 292 | 292 | 288 |
+| 2 | 50 | 5,242 | 871 | 436 | 436 | 322 |
+| 3 | 60 | 6,167 | 1,024 | 512 | 512 | 356 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 

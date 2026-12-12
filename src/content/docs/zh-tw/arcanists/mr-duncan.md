@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Mr. Duncan，修訂版 85027"
     url: https://reverse1999.fandom.com/wiki/Mr._Duncan?oldid=85027
   - title: "【重返未来1999】5星C能否撑起子弹体系？邓肯先生全面评测丨 技能解析 配队推荐 塑造&心相＆共鸣（Bilibili，春風滿馬，2024-09-20）"
@@ -41,6 +49,18 @@ sources:
 | 中國大陸版上線 | 2024-09-19 |
 | 國際版上線 | 2025-01-09 |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/mr-duncan/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,326 | 235 | 138 | 102 | 305 |
+| 0 | 30 | 2,013 | 356 | 209 | 155 | 305 |
+| 1 | 40 | 3,374 | 596 | 351 | 260 | 345 |
+| 2 | 50 | 5,031 | 889 | 523 | 387 | 385 |
+| 3 | 60 | 5,919 | 1,046 | 615 | 455 | 425 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 

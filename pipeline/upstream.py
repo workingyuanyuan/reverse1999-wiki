@@ -7,7 +7,7 @@ This script reads the current head of each, fetches the same tables at that head
 and compares, page by page, the facts each page rests on:
 
   arcanists/<slug>   the arcanist's record (rarity, Afflatus, damage type, whether the global
-                     client has it, Euphoria, Insight materials) and the game's text of the kit
+                     client has it, Euphoria, Insight materials, base stats by level and Insight) and the game's text of the kit
                      in every language the clients carry
   index              which arcanists are out only on the mainland service
   systems/summoning  the summon rule texts of every banner type, in the mainland client and in
@@ -85,6 +85,10 @@ def facts(pins):
 	gls = {lang: br.Side('gl', lambda s, m=m: m.get(s, s)) for lang, m in maps.items()}
 	items = br.Items(maps)
 	out = {'arcanists': {}, 'mainland-only': {}, 'summoning': {}}
+	# Base stats (the Stats section, pipeline/scaffold.py stats): each level row, and each Insight's bonus.
+	stat_rows = {}
+	for r in table(pins, 'cn', 'character_level'):
+		stat_rows.setdefault(r['heroId'], []).append([r[k] for k in ('level', 'hp', 'atk', 'def', 'mdef', 'technic')])
 	for hid, c in sorted(cn.char.items()):
 		if c['heroType'] == 0:
 			continue
@@ -93,7 +97,8 @@ def facts(pins):
 		ranks = sorted(cn.rank.get(hid, []), key=lambda r: r['rank'])
 		rec = {
 			'record': {'stars': c['rare'] + 1, 'afflatus': c['career'], 'damage': c['dmgType'], 'inGlobal': in_gl,
-				'euphoria': hid in cn.destiny, 'insight': [br.insight_step(r, items) for r in ranks if r['rank'] > 1]},
+				'euphoria': hid in cn.destiny, 'insight': [br.insight_step(r, items) for r in ranks if r['rank'] > 1],
+				'stats': [sorted(stat_rows.get(hid, [])), [[e for e in (r['effect'] or '').split('|') if e.startswith(('1#', '4#'))] for r in ranks]]},
 			'zh-CN': cn.kit(hid),
 		}
 		if in_gl:

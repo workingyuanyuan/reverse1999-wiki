@@ -8,7 +8,8 @@
 //     voice lines (pipeline/profile.py);
 //   - the kit of an arcanist page and the effect of a Psychube page: the sections from the first
 //     heading to the names table (pipeline/kit_text.py, pipeline/psychube.py), tables left out,
-//     since the Insight materials table is ours;
+//     since the Insight materials table is ours, and the Stats section left out, which is ours
+//     (pipeline/scaffold.py stats);
 //   - a boss page: the sections after its stages table up to the names table (description,
 //     skills, statuses; pipeline/enemies.py), tables left out;
 //   - the effect column of the Statuses page (pipeline/write_systems.py);
@@ -24,6 +25,7 @@ import { fileURLToPath } from 'node:url';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const NAMES = new Set(['Names', '名稱', '名称', '名前', '이름']);
+const STATS = new Set(['Stats', '屬性', '属性', 'ステータス', '능력치']);
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
 const decode = (s) =>
@@ -82,6 +84,7 @@ export default {
 			const out = [];
 			for (const s of sections(content(path)).slice(1)) {
 				if (NAMES.has(s.head)) break;
+				if (STATS.has(s.head)) continue;
 				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
 			}
 			return out;

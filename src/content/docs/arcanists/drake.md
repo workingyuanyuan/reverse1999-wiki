@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global, global client 111.0.1077 (no entry for Drake)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Drake, revision 101381"
     url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
   - title: "Mainland official site: version 4.1, updated 2026-11-05"
@@ -43,6 +51,18 @@ sources:
 | Psychubes recommended in game | [To Choose Against Fate (not yet official)](/psychubes/to-choose-against-fate/) |
 | Mainland release | version 4.0 |
 | Global release | not yet |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,552 | 271 | 123 | 123 | 327 |
+| 0 | 30 | 2,356 | 411 | 187 | 187 | 327 |
+| 1 | 40 | 3,949 | 689 | 313 | 313 | 370 |
+| 2 | 50 | 5,889 | 1,028 | 467 | 467 | 413 |
+| 3 | 60 | 6,927 | 1,209 | 549 | 549 | 456 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Inheritance
 

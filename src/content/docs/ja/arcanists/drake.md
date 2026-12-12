@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077（ドレイクの項目なし）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Drake、版 101381"
     url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
   - title: "中国本土版公式サイト：バージョン 4.1、2026-11-05 更新"
@@ -43,6 +51,18 @@ sources:
 | ゲーム内のおすすめ心相 | [宿命に背いて（非公式）](/ja/psychubes/to-choose-against-fate/) |
 | 中国本土版の実装 | バージョン 4.0 |
 | グローバル版の実装 | 未実装 |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,552 | 271 | 123 | 123 | 327 |
+| 0 | 30 | 2,356 | 411 | 187 | 187 | 327 |
+| 1 | 40 | 3,949 | 689 | 313 | 313 | 370 |
+| 2 | 50 | 5,889 | 1,028 | 467 | 467 | 413 |
+| 3 | 60 | 6,927 | 1,209 | 549 | 549 | 456 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## 伝承
 
