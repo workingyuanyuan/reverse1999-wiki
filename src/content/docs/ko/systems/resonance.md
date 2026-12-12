@@ -1,7 +1,7 @@
 ---
 title: "공명"
 description: "리버스: 1999 공명은 통찰 1에 열리며, 5·6성은 최대 레벨 15, 나머지는 10이다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "공명 레벨 11부터 15는 5성과 6성 마도학자에게만 있고 통찰 3이 필요하다. 2, 3, 4성 마도학자는 레벨 10까지다."
 lastVerified: 2026-11-23
 aliases:
@@ -19,10 +19,10 @@ aliases:
   - "察知"
   - "감지"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: talent_style.json과 재료, 변조 이름"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: talent_style.json과 재료, 변조 이름"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
   - title: "春风满马가 「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2023-12-22)"

@@ -1,7 +1,7 @@
 ---
 title: "可燃点"
 description: "可燃点是 6 星兽灵感神秘学家，造成现实创伤，叠加燃烧并藉暴击强化。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的至终的仪式只有对持有 15 层以上燃烧的目标，才会获得第二次暴击创伤加成。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2023-11-30 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/22/Spathodea.png/revision/latest?cb=20231130233804
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Spathodea，修订版 85060"
     url: https://reverse1999.fandom.com/wiki/Spathodea?oldid=85060
   - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2023-11-30）"

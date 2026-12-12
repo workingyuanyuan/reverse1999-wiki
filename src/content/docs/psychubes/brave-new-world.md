@@ -1,7 +1,7 @@
 ---
 title: "Brave New World"
 description: "Brave New World is a 6-star ATK Psychube that raises Incantation Might."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "The bonus applies only to the next incantation the carrier casts after its Ultimate, not to later ones."
 lastVerified: 2026-11-23
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "Image file, uploaded 2023-11-07"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: equip.json and equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 111.0.1080: equip.json and equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
   - title: "春风满马's comment under 【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 2023-08-07)"
     url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
@@ -38,7 +38,7 @@ sources:
 | Reality DEF at max level | 200 |
 | Mental DEF at max level | 150 |
 | Extra stat at max level | Ultimate Might +18% |
-| Recommended in game for | [Baby Blue](/arcanists/baby-blue/), [Bunny Bunny](/arcanists/bunny-bunny/), Evelyn, [Nick Bottom](/arcanists/nick-bottom/), [Shamane](/arcanists/shamane/), [The Fool](/arcanists/the-fool/), [X](/arcanists/x/), [Зима](/arcanists/zima/) |
+| Recommended in game for | [Baby Blue](/arcanists/baby-blue/), [Bunny Bunny](/arcanists/bunny-bunny/), [Nick Bottom](/arcanists/nick-bottom/), [Shamane](/arcanists/shamane/), [The Fool](/arcanists/the-fool/), [X](/arcanists/x/), [Зима](/arcanists/zima/) |
 | Global client | yes |
 
 ## Effect

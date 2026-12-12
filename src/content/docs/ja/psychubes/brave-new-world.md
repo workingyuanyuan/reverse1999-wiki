@@ -1,7 +1,7 @@
 ---
 title: "美しい新世界"
 description: "美しい新世界は★6の攻撃系心相で、スペル威力を上げる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "効果は記憶者がアルティメットの後に使う次のスペル1回にのみ適用され、それ以降のスペルには適用されない。"
 lastVerified: 2026-11-23
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "画像ファイル、2023-11-07 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：equip.json と equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：equip.json と equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
   - title: "春风满马による「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」へのコメント（Bilibili、2023-08-07）"
     url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
@@ -38,7 +38,7 @@ sources:
 | 最大レベルのリアル防御力 | 200 |
 | 最大レベルのメンタル防御力 | 150 |
 | 最大レベルの追加ステータス | アルティメット威力 +18% |
-| ゲーム内のおすすめ神秘学家 | [ベビーブルー](/ja/arcanists/baby-blue/)、[バニーバニー](/ja/arcanists/bunny-bunny/)、エヴリン、[ニック・ボトム](/ja/arcanists/nick-bottom/)、[シャーマィン](/ja/arcanists/shamane/)、[ジェスター](/ja/arcanists/the-fool/)、[X](/ja/arcanists/x/)、[ズィマー](/ja/arcanists/zima/) |
+| ゲーム内のおすすめ神秘学家 | [ベビーブルー](/ja/arcanists/baby-blue/)、[バニーバニー](/ja/arcanists/bunny-bunny/)、[ニック・ボトム](/ja/arcanists/nick-bottom/)、[シャーマィン](/ja/arcanists/shamane/)、[ジェスター](/ja/arcanists/the-fool/)、[X](/ja/arcanists/x/)、[ズィマー](/ja/arcanists/zima/) |
 | グローバル版クライアント | 収録 |
 
 ## 効果

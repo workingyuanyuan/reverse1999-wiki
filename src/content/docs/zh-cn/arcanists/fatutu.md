@@ -1,7 +1,7 @@
 ---
 title: "图图石子"
 description: "图图石子是 6 星岩灵感治疗角色，造成精神创伤，能净化队友并由全队分摊伤害。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "图图石子只能通过回收象形贝壳来治疗，这是洞悉 1 传承的效果：每回收 1 层为我方全体回复相当于她攻击 30% 的生命（塑造 4 起为 40%）。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-02-05 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/b2/Fatutu.png/revision/latest?cb=20260205144935
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Fatutu，修订版 84990"
     url: https://reverse1999.fandom.com/wiki/Fatutu?oldid=84990
   - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-26）"
@@ -81,7 +81,7 @@ sources:
 
 **洞悉 3・贝壳项链Ⅲ**：进入战斗时，额外获得4层【象形贝壳】；
 
-图图石子累计布设或回收7次【象形贝壳】后，对携带【象形贝壳】层数最高的敌人触发一次1阶【致裂痕】
+图图石子累计布设或回收7次【象形贝壳】后，对携带【象形贝壳】层数最高的【状态优先】释放1阶【致裂痕】
 
 | 洞悉 | 等級上限 | 材料 |
 | --- | --- | --- |
@@ -109,6 +109,7 @@ sources:
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
 - **同一串贝壳**：受到攻击时，伤害将由己方全体分摊，并扣除1层；最多叠加30层
 - **贝壳航标**：每次针对该目标回收【象形贝壳】后，布设相同层数【象形贝壳】
+- **状态优先**：优先选择层数最高的敌人释放，其次优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **致裂痕**：单体攻击，造成120%精神创伤；攻击后布设3层【象形贝壳】；驱散己方全体1种【属性削弱】【状态异常】【控制】效果
 
 ## 名称

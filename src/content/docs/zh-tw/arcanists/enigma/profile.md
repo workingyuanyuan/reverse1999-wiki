@@ -1,7 +1,7 @@
 ---
 title: "啞謎 檔案"
-description: "啞謎在國際版用戶端有 3 套衣著、51 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+description: "啞謎在國際版用戶端有 3 套衣著、50 句語音。"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版），繁體中文文本"
 caveat: "標籤後括號內寫有衣著名的語音，只在啞謎換上該衣著時播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "エニグマ プロフィール"
   - "이니그마 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -190,7 +190,6 @@ sources:
 | 信任-朝晨 | 夏農喜歡在黎明時分思考，不少研究者也會在酣夢中被靈感驚醒。世界的確在清晨更容易解讀，海盜的搖滾、占卜師的迪斯可……喜好的秘密一覽無餘——這是我的牆體加固申請與隔音材料採購單，請儘快處理。 |
 | 夜暮 | 晚飯給我留一個麵包就行。報紙刊登的填字遊戲我已累積了一週的份量，相信您也不願箱子變成報紙回收站吧？ |
 | 信任-夜暮 | 夜色裡的岩石，只能看得見輪廓。但手該卡進哪一道縫隙，腳該懸掛於哪顆岩石，已在重複攀爬中得到過驗證。現在，不過是換了一條路線，陌生，也已摸索出了方向，只等一遍遍嘗試。山頂始終在那裡。 |
-| 信任-夜暮（泅與問） | 夜色裡的岩石，只能看得見輪廓。但手該卡進哪一道縫隙，腳該懸掛於哪顆岩石，已在重複攀爬中得到過驗證。現在，不過是換了一條路線，陌生，也已摸索出了方向，只等一遍遍嘗試。山頂始終在那裡。 |
 | 帽檐與髮鬢 | 貼面、握手、擁抱……用於寒暄的方式很多，摸腦袋倒是別有“創新精神”。 |
 | 袖與手 | 世上沒有人不能在手臂和外套上記錄思考過程的規定。皮膚與衣物可比紙張來得便捷，洗淨過後又是一張全新的草稿紙。 |
 | 衣著與身形 | 一台曾被理解為“完美”的密碼機，卻擁有一個幽靈般的缺陷。一個字母永遠無法成為其本身，排己性清除了自指的污染，卻使得這一系統有了根深蒂固的不完備性。呵，人和任何系統一樣，自指才能看清自己。 |

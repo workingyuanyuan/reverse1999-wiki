@@ -1,7 +1,7 @@
 ---
 title: "岩灵感神秘学家"
 description: "重返未来：1999 岩灵感的神秘学家共 29 位。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "国际版上线栏写尚未上线的神秘学家只在中国大陆版推出；中国大陆版的进度约领先两个版本。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "암석 영감 마도학자"
   - "岩靈感神秘學家"
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：上线日期"
     url: https://reverse1999.fandom.com/
 ---
@@ -33,7 +33,7 @@ sources:
 | [无名者](/zh-cn/arcanists/ms-stranger/) | 6 星 | 精神 | 无 | 2026-05-21 | 2026-09-03 |
 | [皮克勒斯](/zh-cn/arcanists/pickles/) | 6 星 | 精神 | 有 | 2023-07-05 | 2023-11-23 |
 | [虚构集](/zh-cn/arcanists/recoleta/) | 6 星 | 现实 | 有 | 2025-02-27 | 2025-05-29 |
-| [野树莓](/zh-cn/arcanists/rubuska/) | 6 星 | 现实 | 无 | 2025-09-19 | 2025-12-11 |
+| [野树莓](/zh-cn/arcanists/rubuska/) | 6 星 | 现实 | 仅中国大陆版 | 2025-09-19 | 2025-12-11 |
 | [塞梅尔维斯](/zh-cn/arcanists/semmelweis/) | 6 星 | 现实 | 有 | 2024-05-16 | 2024-09-19 |
 | [玛丽安娜](/zh-cn/arcanists/sentinel/) | 6 星 | 现实 | 无 | 2025-06-26 | 2025-10-30 |
 | [双生舞伶](/zh-cn/arcanists/the-twins/) | 6 星 | 现实 | 无 | 2026-07-23 | 2026-07-23 |

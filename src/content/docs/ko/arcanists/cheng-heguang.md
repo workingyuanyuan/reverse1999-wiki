@@ -1,7 +1,7 @@
 ---
 title: "정화광"
 description: "정화광은 현실 피해를 주고 아군의 공격마다 추격하는 6성 천체 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "최종 술식을 쓰면 정화광의 주문이 모두 사라지며, 이후 2턴 동안 팀의 주문 획득 수량 최대치가 2 줄고 정화광이 뽑는 주문은 아군의 주문으로 바뀐다."
 lastVerified: 2026-11-22
 aliases:
@@ -13,12 +13,12 @@ art:
   - title: "이미지 파일, 2026-02-09 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/8e/Cheng_Heguang.png/revision/latest?cb=20260209153701
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Cheng Heguang, 판 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
   - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-02-12)"

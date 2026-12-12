@@ -1,7 +1,7 @@
 ---
 title: "伊索尔德"
 description: "伊索尔德是 6 星灵灵感神秘学家，叠加燃烧并触发追击，造成现实创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "伊索尔德只在幕间曲或终曲、燃烧层数最多的敌人有 6 层以上时自行释放间奏曲；在序曲阶段、热度未满 15 时，间奏曲只来自她的至终的仪式。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2024-03-03 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/1/15/Isolde.png/revision/latest?cb=20240303195744
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Isolde，修订版 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
   - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春风满马，2024-02-22）"
@@ -116,8 +116,8 @@ sources:
 ## 状态
 
 - **燃烧**：受到治疗效果降低15%（效果不叠加)；回合结束时受到基于携带者攻击\*4%的本源创伤（效果可叠加，最多可叠加30层，多层燃烧仅视为1个【状态异常】，生效后扣除一半层数)
-- **幕间曲**：回合开始时使己方全体获得3层【预燃】；敌方最高【燃烧】层数大于等于6层时，释放【间奏曲】（不可驱散）
-- **终曲**：回合开始时使己方全体获得3层【预燃】、1层【爆发力】；敌方最高【燃烧】层数大于等于6层时，释放【间奏曲】，且本次攻击术法威力提高15%（不可驱散）
+- **幕间曲**：回合开始时使己方全体获得3层【预燃】；敌方最高【燃烧】层数大于等于6层时，对【首领优先】释放【间奏曲】（不可驱散）
+- **终曲**：回合开始时使己方全体获得3层【预燃】、1层【爆发力】；敌方最高【燃烧】层数大于等于6层时，对【首领优先】释放【间奏曲】，且本次攻击术法威力提高15%（不可驱散）
 - **激昂**：攻击时，创伤加成+50%（生效后减少1层）
 - **间奏曲**：对敌方全体造成50%的现实创伤，若目标陷入【燃烧】状态，则每层【燃烧】状态将额外造成10%现实创伤
 - **序曲**：回合开始时使己方全体获得3层【预燃】（不可驱散）
@@ -128,6 +128,7 @@ sources:
 - **短倚音**：造成伤害提升18%
 - **长倚音**：造成伤害提升18%，每有1点【余辉】额外提升0.3%，最多计入300点【余辉】
 - **预燃**：攻击前每有1层则赋予目标1层【燃烧】（生效后全部移除）
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **薪血**：己方队伍每累计损失3000生命，薪血+1（受到攻击损失的生命仅记录30%）；与【余辉】【洞知眼】无法同时存在
 - **洞知眼**：在使用咒语前，若至少拥有6个【洞知点】，可进入【弱点洞穿】阶段；与【余辉】【薪血】无法同时存在
 - **洞知点**：至多存储15点

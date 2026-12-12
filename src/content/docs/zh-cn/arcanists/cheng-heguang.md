@@ -1,7 +1,7 @@
 ---
 title: "程和光"
 description: "程和光是 6 星星灵感神秘学家，造成现实创伤，能在每名队友攻击后发动追击。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "他的至终的仪式会摧毁自身所有咒语，且其后 2 回合队伍少抽 2 张咒语，他抽到的咒语也会转为队友的咒语。"
 lastVerified: 2026-11-22
 aliases:
@@ -13,12 +13,12 @@ art:
   - title: "图片档，2026-02-09 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/8e/Cheng_Heguang.png/revision/latest?cb=20260209153701
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Cheng Heguang，修订版 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
   - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-02-12）"
@@ -105,12 +105,13 @@ sources:
 
   释放【断金】时，额外造成150%的现实创伤，本次攻击额外提升10%术法威力；
 
-  每回合开始时，对敌方随机一个目标额外追击一次【断金】
+  每回合开始时，对【首领优先】释放【断金】
 - **连续行动Ⅰ**：行动点+1
 - **羽痕**：到达3层时，可使己方全体获得【行空】，持续2回合，随后移除全部【羽痕】，使自身激情+1
 - **行空**：暴击创伤+15%，术法威力+35%
 - **断金**：单体攻击，造成300%现实创伤；攻击后赋予自身1层【羽刃】
 - **力场**：持有者对场上指定角色生效的能力，退场时消失
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

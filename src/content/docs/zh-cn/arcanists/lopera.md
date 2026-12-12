@@ -1,7 +1,7 @@
 ---
 title: "洛佩拉"
 description: "洛佩拉是 6 星兽灵感辅助角色，造成现实创伤、施加燃烧，并为队友装填子弹。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "双重底牌只给洛佩拉前方的队友术法子弹、只给后方的队友仪式子弹，而且这些子弹由她自己的燃烧子弹转成。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2024-11-04 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/be/Lopera.png/revision/latest?cb=20241104102111
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lopera，修订版 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
   - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-10）"
@@ -113,10 +113,11 @@ sources:
 - **燃烧子弹**：攻击后，施加3层燃烧
 - **术法子弹**：攻击时，术法威力提高25%
 - **仪式子弹**：攻击时，仪式威力提高25%
-- **预备开火**：若回合结束时，仍处于该吟诵状态，则释放一次【找准靶心】（若释放后燃烧子弹数量为0，则解除该状态）
+- **预备开火**：若回合结束时，仍处于该吟诵状态，则对【状态优先】释放【找准靶心】（若释放后燃烧子弹数量为0，则解除该状态）
 - **坩埚军火库**：暴击率+40%；子弹触发时：子弹不会耗尽，至少保留一发，溢出暴击率转化为40%数额的暴击创伤，每有一种子弹类型，系数提升10%，最多提升5次；持续3回合
 - **直击要害**：增加相当于洛佩拉暴击创伤\*10%的暴击创伤
 - **找准靶心**：单体攻击，对目标造成150%现实创伤；赋予己方全体【直击要害】，持续2回合；如果目标燃烧大于等于20层，【直击要害】效果提高100%
+- **状态优先**：优先选择层数最高的敌人释放，其次优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

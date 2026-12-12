@@ -1,7 +1,7 @@
 ---
 title: "塞梅尔维斯"
 description: "塞梅尔维斯是 6 星岩灵感神秘学家，消耗生命造成现实创伤并增益全队；她有狂想。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的至终的仪式让每名队友都失去当下生命的 20%，不只她自己；接着她的血红之域把损失的生命转为创伤加成。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2024-06-03 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/0d/Semmelweis.png/revision/latest?cb=20240603154457
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Semmelweis，修订版 89245"
     url: https://reverse1999.fandom.com/wiki/Semmelweis?oldid=89245
   - title: "【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣（Bilibili，春风满马，2024-05-17）"
@@ -115,10 +115,11 @@ sources:
 
 - **新血**：主动使用角色咒语前，失去5%当前生命，使本次行动暴击率提升15%（己方全体仅能同时存在1个）
 - **血红之域**：【术阵】效果：己方角色受创减免+20%，且己方角色攻击时每损失10%最大生命，创伤加成额外+5%（上限为40%）
-- **野性**：若回合结束时仍处于该状态，则释放1次咒语【真实显露】
+- **野性**：若回合结束时仍处于该状态，则对【首领优先】释放【真实显露】
 - **真实显露**：群体攻击，对敌方全体造成80%的现实创伤
 - **薪血**：己方队伍每累计损失3000生命，薪血+1（受到攻击损失的生命仅记录30%）；与【余辉】【洞知眼】无法同时存在
 - **术阵**：战场效果，能够持续影响场上角色（敌我双方同时只能存在1种术阵）
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **余辉**：任意敌方被赋予【燃烧】【光晕】将积累【余辉】，怪物数量越少，积累的【余辉】越多；与【薪血】【洞知眼】无法同时存在
 - **洞知眼**：在使用咒语前，若至少拥有6个【洞知点】，可进入【弱点洞穿】阶段；与【余辉】【薪血】无法同时存在
 - **燃烧**：受到治疗效果降低15%（效果不叠加)；回合结束时受到基于携带者攻击\*4%的本源创伤（效果可叠加，最多可叠加30层，多层燃烧仅视为1个【状态异常】，生效后扣除一半层数)

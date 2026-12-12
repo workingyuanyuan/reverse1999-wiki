@@ -1,7 +1,7 @@
 ---
 title: "資源關卡"
 description: "重返未來：1999 的資源關卡有 8 種，每種 4 到 7 關，消耗 12 到 30 細胞活性。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "靈系神秘學家使用深林之形與荒獸之野的洞悉材料，智系神秘學家使用群山之聲與星隕之所的洞悉材料。"
 lastVerified: 2026-12-09
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "刷微塵"
   - "刷微尘"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json與各語言的名稱"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json與各語言的名稱"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
   - title: "Reverse: 1999 Wiki (Fandom)：The Poussiere，修訂版本 7621"
     url: https://reverse1999.fandom.com/wiki/The_Poussiere?oldid=7621
   - title: "Reverse: 1999 Wiki (Fandom)：Mintage Aesthetics，修訂版本 7620"

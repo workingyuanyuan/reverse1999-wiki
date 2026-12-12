@@ -1,7 +1,7 @@
 ---
 title: "素材"
 description: "リバース：1999 の洞察・共鳴・心相・ウィルダネスの素材は 72 種で、そのうち 41 種は合成できる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "ステージコードにデンジャラスと付くものは、そのメインストーリーステージのデンジャラスモードで、ストーリーとは落ちる素材が違う。"
 lastVerified: 2026-12-09
 aliases:
@@ -19,10 +19,10 @@ aliases:
   - "Craft in the Wilderness"
   - "荒原合成"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.jsonと各言語の名称"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.jsonと各言語の名称"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
   - title: "Reverse: 1999 Story Compendium、commit 32bb097：メインストーリーのステージの順序（ステージコード）"
     url: https://github.com/VioletWilde/Reverse1999-Story-Compendium/tree/32bb0978c14b933df871cfc60f745fd2b5af9d6c
   - title: "Reverse: 1999 Wiki (Fandom)：Trembling Tooth、版 107491"

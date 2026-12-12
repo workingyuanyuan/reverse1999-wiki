@@ -1,7 +1,7 @@
 ---
 title: "灰调蓝"
 description: "灰调蓝是 6 星兽灵感神秘学家，以额外行动攻击、燃烧与涌动电场造成精神创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的群体额外行动攻击「终点结价」只能经由洞悉 3 传承触发，且单次宝石蓄能吟诵必须消耗至少 40 层热电效应。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-01-29 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/24/Brume.png/revision/latest?cb=20260129135128
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Brume，修订版 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
   - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-11-20）"
@@ -143,7 +143,7 @@ sources:
 
 - **晶体压电**：【风景的代价】/【终点结价】攻击时额外造成100%/200%精神创伤（不可驱散）
 - **热电效应**：可通过吟诵消耗（不可驱散）
-- **宝石蓄能**：若回合结束时仍处于该吟诵状态，则释放1次【风景的代价】；尽可能消耗【热电效应】，每消耗10层令单次【风景的代价】额外造成100%精神创伤，每消耗20层会增加1次【风景的代价】释放次数（单次吟诵内至多消耗60层【热电效应】，额外提高2次释放次数，使每次【风景的代价】额外造成200%精神创伤）
+- **宝石蓄能**：若回合结束时仍处于该吟诵状态，则对【状态优先】释放1次【风景的代价】；尽可能消耗【热电效应】，每消耗10层令单次【风景的代价】额外造成100%精神创伤，每消耗20层会增加1次【风景的代价】释放次数（单次吟诵内至多消耗60层【热电效应】，额外提高2次释放次数，使每次【风景的代价】额外造成200%精神创伤）
 - **真实淬炼**：创伤加成提升20%，术法威力提升10%，精神创伤类角色额外提升10%术法威力与40%仪式威力；
 
   每次攻击命中时赋予目标2层【伪装熔解】，持续2回合，若本次攻击为额外行动，额外赋予2层
@@ -163,6 +163,7 @@ sources:
 
   本次攻击为1次额外行动，受到100%仪式威力影响
 - **涌动电场lv3**：己方角色仪式威力+35%，术法威力+25%，创伤加成+15%，持续2回合
+- **状态优先**：优先选择层数最高的敌人释放，其次优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **涌动电场lv2**：己方角色术法威力+25%，创伤加成+15%，持续3回合
 
 ## 名称

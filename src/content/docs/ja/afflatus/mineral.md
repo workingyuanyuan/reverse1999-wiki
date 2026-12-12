@@ -1,7 +1,7 @@
 ---
 title: "岩本源の神秘学家"
 description: "リバース：1999 の岩本源の神秘学家は29人。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "グローバル版の実装が未実装の神秘学家は中国本土版にのみ実装されている。中国本土版はおよそ2バージョン先行している。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "암석 영감 마도학자"
   - "岩灵感神秘学家"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：実装日"
     url: https://reverse1999.fandom.com/
 ---
@@ -33,7 +33,7 @@ sources:
 | [ストレンジャー](/ja/arcanists/ms-stranger/) | ★6 | メンタル | なし | 2026-05-21 | 2026-09-03 |
 | [ピクルス](/ja/arcanists/pickles/) | ★6 | メンタル | あり | 2023-07-05 | 2023-11-23 |
 | [レコレータ](/ja/arcanists/recoleta/) | ★6 | リアル | あり | 2025-02-27 | 2025-05-29 |
-| [ルブシカ](/ja/arcanists/rubuska/) | ★6 | リアル | なし | 2025-09-19 | 2025-12-11 |
+| [ルブシカ](/ja/arcanists/rubuska/) | ★6 | リアル | 中国本土版のみ | 2025-09-19 | 2025-12-11 |
 | [センメルワイス](/ja/arcanists/semmelweis/) | ★6 | リアル | あり | 2024-05-16 | 2024-09-19 |
 | [センティネル](/ja/arcanists/sentinel/) | ★6 | リアル | なし | 2025-06-26 | 2025-10-30 |
 | [双子](/ja/arcanists/the-twins/) | ★6 | リアル | なし | 2026-07-23 | 2026-07-23 |

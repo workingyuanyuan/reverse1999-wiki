@@ -1,7 +1,7 @@
 ---
 title: "笃笃骨"
 description: "笃笃骨是 6 星木灵感神秘学家，以中毒与毒咒造成精神创伤；她有狂想。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "古老祭祀每多持续一回合消耗的激情就越多；激情不足时，笃笃骨施放以狂舞谢幕，吟诵结束。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2024-11-02 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/b2/Willow.png/revision/latest?cb=20241102054710
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Willow，修订版 85076"
     url: https://reverse1999.fandom.com/wiki/Willow?oldid=85076
   - title: "【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣（Bilibili，春风满马，2024-10-31）"
@@ -111,8 +111,9 @@ sources:
 - **毒咒**：视为中毒；回合结束时受到使用者攻击\*20%的本源创伤，持续2回合；每次【毒咒】结算后使目标本回合受到的毒咒结算伤害提高40%，最多4次（可以叠加，最多叠加10层）
 - **古老祭祀**：处于该吟诵状态下时，敌方视为本回合已额外触发若干次【毒咒】，数值等于1+持续回合数；
 
-  回合结束时扣除等于2+2\*持续回合数的激情，并对敌方全体施加扣除激情值/2层数的【毒咒】，若当前激情不足则扣除所有剩余激情并释放【以狂舞谢幕】结束吟诵；第一回合不扣除激情，施加1层【毒咒】
+  回合结束时扣除等于2+2\*持续回合数的激情，并对敌方全体施加扣除激情值/2层数的【毒咒】，若当前激情不足则扣除所有剩余激情并对【首领优先】释放【以狂舞谢幕】结束吟诵；第一回合不扣除激情，施加1层【毒咒】
 - **以狂舞谢幕**：群体攻击，对敌方全体造成200%精神创伤，攻击后目标身上每持有1层【毒咒】，将会额外对目标附加自身攻击\*50%的本源创伤
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

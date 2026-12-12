@@ -1,7 +1,7 @@
 ---
 title: "共鸣"
 description: "重返未来：1999 的共鸣在洞悉一开放，5、6 星最高 15 级，其他最高 10 级。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "共鸣 11 到 15 级只有 5、6 星神秘学家有，且需要洞悉三；2、3、4 星神秘学家最高 10 级。"
 lastVerified: 2026-11-23
 aliases:
@@ -19,10 +19,10 @@ aliases:
   - "察知"
   - "감지"
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：talent_style.json 与材料、调频名称"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：talent_style.json 与材料、调频名称"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/talent_style.json
   - title: "BWIKI，十四行诗，修订版 26647（共鸣与调频材料）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
   - title: "春风满马在〈【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-12-22）"

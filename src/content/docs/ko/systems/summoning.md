@@ -1,7 +1,7 @@
 ---
 title: "모집과 천장"
 description: "리버스: 1999 모집 확률과 천장: 6성 기본 확률 1.5%, 60회 연속 미획득 시 상승, 70회 이내 6성 확정."
-appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1422(4.1 버전)와 글로벌 클라이언트 111.0.1077(3.9 버전). 모집 규칙은 양쪽 모두 같다"
+appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전)와 글로벌 클라이언트 111.0.1080(3.9 버전). 모집 규칙은 양쪽 모두 같다"
 caveat: "한정 캐릭터 모집만 확정 횟수를 공유하고 다음 한정 캐릭터 모집으로 이월한다. 이 규칙은 횟수와 오른 확률을 명시하며, 픽뚫 후 확정은 해당 모집의 픽업 캐릭터를 가리킨다."
 lastVerified: 2026-11-22
 aliases:
@@ -19,12 +19,12 @@ aliases:
   - "모집"
   - "천장"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -37,7 +37,7 @@ sources:
 | 3성 | 45% |
 | 2성 | 5% |
 
-호수의 약속을 제외한 모든 모집이 이 확률을 쓰며, 모든 모집에서 10회 모집마다 4성 이상 마도학자 1명 이상이 나온다.
+호수의 약속과 湖的礼遇를 제외한 모든 모집이 이 확률을 쓰며, 모든 모집에서 10회 모집마다 4성 이상 마도학자 1명 이상이 나온다.
 
 ## 천장
 
@@ -61,7 +61,7 @@ sources:
 | 도삭절 한정 모집, 애니버서리 한정 모집, 순례 한정 모집 | 자체 계산, 다음 같은 종류의 모집과 공유하지 않음 | 초기화 | 50%, 실패 시 다음 확정 |
 | 플레이어가 6성을 선택하는 한정 복각 모집(限定复刻自选征集) | 자체 계산 | 초기화 | 50%, 실패 시 다음 확정 |
 | 콜라보 모집 | 자체 계산 | 초기화 | 50%, 실패 시 다음 확정 |
-| 기타 한정 이벤트 모집(풍요의 호수, 호수의 약속, 호수의 계시, 호수의 선물, 호수의 승낙, 도삭비경) | 자체 계산 | 초기화 | 각 모집 안내에 따름 |
+| 기타 한정 이벤트 모집(풍요의 호수, 호수의 약속, 湖的礼遇, 호수의 계시, 호수의 선물, 호수의 승낙, 도삭비경) | 자체 계산 | 초기화 | 각 모집 안내에 따름 |
 
 도삭절 한정 모집, 애니버서리 한정 모집, 순례 한정 모집의 마도학자는 다른 유형의 모집에 추가되지 않으며, 이후 같은 종류의 모집이나 한정 복각 모집에서 다시 등장한다. 이 모집들에서는 1회 모집마다 비밀의 소리 1개도 함께 얻으며, 모집 상점에서 한정 마도학자, 픽업 5성 또는 재료로 교환할 수 있다. 비밀의 소리는 상점이 닫히면 만료된다.
 
@@ -75,6 +75,7 @@ sources:
 | --- | --- |
 | 첫 번째 빗방울(第一滴雨), 초보자 모집 | 최대 30회 모집, 30회 이내 6성 확정 |
 | 호수의 약속(湖的许诺) | 30회 이내 황금 실뭉치 획득, 최대 60회 모집. 모집이 끝나기 전에 실뭉치를 열어 6성 1명 선택 |
+| 湖的礼遇(중국 대륙 클라이언트 전용) | 모집 전에 金纺锭 6개 중 2개를 고르거나 같은 것을 2번 고름. 30회 이내 그중 1개 획득, 각각 최대 1회. 최대 60회 모집이며 2개를 얻은 뒤에는 모집 불가. 6성은 직접 나오지 않으며 金纺锭 기본 확률은 0.75%(천장 포함 종합 확률 3.71%). 모집이 끝나기 전에 金纺锭을 열어 6성 1명 선택 |
 | 황금 실타래(金纺轮) | 2.2 버전 호수의 중앙 풀에서 모의 10회 모집을 하는 아이템. 매번 6성 1명 이상이 포함되며 어떤 천장 횟수에도 포함되지 않음 |
 | 콜라보 모집 | 100회, 160회, 220회, 280회 모집마다 추가 보상: 콜라보 마도학자 1명, 또는 해당 마도학자와 다른 보상 중 선택 |
 

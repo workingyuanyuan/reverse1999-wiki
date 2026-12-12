@@ -1,7 +1,7 @@
 ---
 title: "无名者"
 description: "无名者是 6 星岩灵感神秘学家，通过一张视为至终的仪式的特殊咒语造成精神创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "纤弱者的自毁初始处于锁定状态，只有在回合开始时位于咒语区最右侧才会解锁；解锁后不消耗行动点且视为至终的仪式。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-08-09 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/42/Ms._Stranger.png/revision/latest?cb=20260809213848
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ms. Stranger，修订版 89946"
     url: https://reverse1999.fandom.com/wiki/Ms._Stranger?oldid=89946
 ---
@@ -132,7 +132,7 @@ sources:
 - **自我残存**：获得【纤弱者的自毁】时至多消耗4层，根据消耗层数令【纤弱者的自毁】向咒语区右侧移动相同位数并对其强化，强化次数相当于消耗层数\*2（优先强化层数最低的类型，最多叠加10层，不可驱散）
 - **自欺**：受创减免-20%；若受到【纤弱者的自毁】攻击，额外使【纤弱者的自毁】的暴击率/暴击创伤提升15%/30%（重复获得时刷新持续时间）
 - **新生**：受创减免+20%，创伤加成+40%，【纤弱者的自毁】穿透率+20%（重复获得时叠加持续时间，不可驱散）
-- **振翅无声**：无名者使用任意咒语攻击后，消耗1层【振翅无声】额外释放1次【纤弱者的自毁】攻击，该次攻击不视为额外行动，且拥有四种强化各2层（最多叠加10层，不可驱散）
+- **振翅无声**：无名者使用任意咒语攻击后，消耗1层【振翅无声】额外对【首领优先】释放1次【纤弱者的自毁】攻击，该次攻击不视为额外行动，且拥有四种强化各2层（最多叠加10层，不可驱散）
 - **纤弱者的自毁**：单体攻击，对1名敌方造成440%精神创伤（不消耗行动点，该咒语是【主格特殊咒语】，视为至终的仪式）；
 
   根据行动区主动使用的己方成员的咒语/至终的仪式类型，【纤弱者的自毁】会获得四种类型的强化，每种最多4层；
@@ -147,6 +147,7 @@ sources:
 
   【类型4-health/channel】：暴击创伤/术法威力提升12%/12%
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **主格特殊咒语**：释放该咒语视为角色主动行动
 
 ## 名称

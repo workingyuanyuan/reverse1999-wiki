@@ -1,8 +1,8 @@
 ---
 title: "글린두르"
 description: "글린두르는 매의 추격과 함께 현실 피해를 주는 4성 야수 영감 마도학자로, 중국 본토에만 출시되었다."
-appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1422(4.1 버전). 글로벌 클라이언트 111.0.1077(3.9 버전)"
-caveat: "글린두르는 중국 본토 서비스에만 출시되었고, 글로벌 클라이언트 111.0.1077에는 들어 있지 않다. 한국어 이름은 비공식 번역이며, 스킬 설명은 중국 본토 클라이언트의 간체 중국어 원문만 있다."
+appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전). 글로벌 클라이언트 111.0.1080(3.9 버전)"
+caveat: "글린두르는 중국 본토 서비스에만 출시되었고, 글로벌 클라이언트 111.0.1080에는 들어 있지 않다. 한국어 이름은 비공식 번역이며, 스킬 설명은 중국 본토 클라이언트의 간체 중국어 원문만 있다."
 lastVerified: 2026-11-22
 aliases:
   - "Glyndŵr"
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2026-08-18 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c9/Glynd%C5%B5r.png/revision/latest?cb=20260818172956
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: skill.json과 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077 (글린두르 항목 없음)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: skill.json과 skill_effect.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080 (글린두르 항목 없음)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Glyndŵr, 판 101416"
     url: https://reverse1999.fandom.com/wiki/Glyndŵr?oldid=101416
   - title: "중국 본토 공식 사이트: 4.1 버전, 2026-11-05 업데이트"

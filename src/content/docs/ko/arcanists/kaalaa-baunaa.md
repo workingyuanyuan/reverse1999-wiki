@@ -1,7 +1,7 @@
 ---
 title: "갈라보나"
 description: "갈라보나는 행성 버프와 추격으로 정신 피해를 주는 6성 암석 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "갈라보나는 모든 종류를 합쳐 행성을 최대 3개(형상 1부터 4개)까지 보유할 수 있으며, 최종 술식은 공격하기 전에 보유한 행성을 모두 제거한다."
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "이미지 파일, 2023-11-18 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/4c/Kaalaa_Baunaa.png/revision/latest?cb=20231118210110
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kaalaa Baunaa, 판 85001"
     url: https://reverse1999.fandom.com/wiki/Kaalaa_Baunaa?oldid=85001
   - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)"
@@ -165,3 +165,7 @@ sources:
 [^2]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736)
 [^3]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144)
 [^4]: [春风满马가 「【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣」에 남긴 댓글(Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712)
+
+## 판본 차이
+
+- 갈라보나의 발상 2는 중국 본토 서비스에만 출시되었다.

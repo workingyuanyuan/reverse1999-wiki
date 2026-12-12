@@ -1,7 +1,7 @@
 ---
 title: "안안 리"
 description: "안안 리는 현실 피해를 주고 아군 전체를 강화하는 6성 나무 영감 마도학자이며, 광상이 있다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "휴식 시간과 퇴마 시간은 매 턴 번갈아 바뀌므로, 가장 오른쪽 주문의 단계 상승은 격턴마다 일어난다."
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "이미지 파일, 2023-10-20 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/64/An-an_Lee.png/revision/latest?cb=20231020001311
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), An-an Lee, 판 84949"
     url: https://reverse1999.fandom.com/wiki/An-an_Lee?oldid=84949
   - title: "春风满马가 「【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-21)"
@@ -127,7 +127,7 @@ sources:
 - **견고**: 공격받을 시 피해 감면 +25%(적용 후 1스택 감소)
 - **경직**: 2스택 중첩 시 석화로 변경 또는 이미 존재하는 석화 1턴 연장.
 - **중독**: 턴 종료 시 사용자 공격에 따른 고정 피해를 받음(중첩 가능)
-- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **제어**: 기절, 석화, 악몽, 빙결, 무장 해제, 침묵, 봉인 등 캐릭터의 행동을 제한하는 효과.
 - **주문 강화Ⅱ**: 턴 시작 시 랜덤 2장의 주문 단계 +1
 - **계시**: 신기한 빛 1포인트 소모할 때마다 계시가 1포인트씩 누적. 턴 시작 시마다 무작위로 일반 주문에 계시가 배분(각 일반 주문은 최대 5포인트까지 배분 가능하며, 턴 종료 시 사용하지 않은 주문이 보유한 계시는 초기화된다). \[계시\]를 보유한 주문을 직접 사용 시 주문 대기열 마지막에 \[즉흥 주문\] 추가되고, 해당 주문이 보유한 계시를 이번 \[즉흥 주문\]에 부여

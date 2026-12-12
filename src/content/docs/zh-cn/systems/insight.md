@@ -1,7 +1,7 @@
 ---
 title: "洞悉与等级"
 description: "重返未来：1999 的洞悉：5、6 星神秘学家在洞悉三达到 60 级，2 至 4 星最高 50 级。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "洞悉后神秘学家回到 1 级、上限提高；2、3、4 星神秘学家最高到洞悉二 50 级。"
 lastVerified: 2026-11-23
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "咬噛銭貨"
   - "톱니 동전"
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_rank.json 与材料名称"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：character_rank.json 与材料名称"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)，Insight，修订版 20796"
     url: https://reverse1999.fandom.com/wiki/Insight?oldid=20796
 ---

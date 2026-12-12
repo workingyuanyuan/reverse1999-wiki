@@ -1,7 +1,7 @@
 ---
 title: "征集与保底"
 description: "重返未来：1999 征集概率与保底：6 星基础概率 1.5%，60 次未出起递增，70 次内必出 6 星。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版）与国际版客户端 111.0.1077（3.9 版）；两者征集规则相同"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版）与国际版客户端 111.0.1080（3.9 版）；两者征集规则相同"
 caveat: "只有限时角色征集共享保底次数并继承至下一个；该规则写明继承次数与提升后的概率，歪后的保证则指向本期概率提升的神秘学家。"
 lastVerified: 2026-11-22
 aliases:
@@ -19,12 +19,12 @@ aliases:
   - "모집"
   - "천장"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -37,7 +37,7 @@ sources:
 | 3 星 | 45% |
 | 2 星 | 5% |
 
-除湖的许诺外，所有征集都使用以上概率，且每个征集每 10 次征集至少获得一名 4 星或以上的神秘学家。
+除湖的许诺与湖的礼遇外，所有征集都使用以上概率，且每个征集每 10 次征集至少获得一名 4 星或以上的神秘学家。
 
 ## 保底
 
@@ -61,7 +61,7 @@ sources:
 | 度朔节限定征集、周年限定征集、巡游限定征集 | 独立计算，不与下一次同类征集共享 | 清零 | 50%，未中则下次必中 |
 | 由玩家自选 6 星的限定复刻征集 | 独立计算 | 清零 | 50%，未中则下次必中 |
 | 联动征集 | 独立计算 | 清零 | 50%，未中则下次必中 |
-| 其他限时活动征集（湖的丰饶、湖的许诺、湖的启示、湖的馈赠、湖的应许、度朔飞琼） | 独立计算 | 清零 | 依各征集说明为准 |
+| 其他限时活动征集（湖的丰饶、湖的许诺、湖的礼遇、湖的启示、湖的馈赠、湖的应许、度朔飞琼） | 独立计算 | 清零 | 依各征集说明为准 |
 
 度朔节限定征集、周年限定征集与巡游限定征集的神秘学家不会加入其他类型征集，只会在日后的同类征集或限定复刻征集中回归。在这些征集中每次征集还会获得 1 个秘闻之声，可在该征集的商店兑换限定神秘学家、概率提升 5 星或材料；秘闻之声在商店关闭时过期。
 
@@ -75,6 +75,7 @@ sources:
 | --- | --- |
 | 第一滴雨，新手征集 | 最多 30 次征集；30 次内必得 6 星 |
 | 湖的许诺 | 30 次征集内必得金纺团，最多 60 次征集；在征集结束前开启金纺团自选一名 6 星 |
+| 湖的礼遇（仅中国大陆版客户端） | 征集前从 6 个金纺锭中选 2 个，或同一个选 2 次；30 次征集内必得其中 1 个，每个至多获得 1 次；最多 60 次征集，获得 2 个后不能再征集；不会直接获得 6 星，金纺锭的基础概率为 0.75%（含保底综合概率 3.71%）；在征集结束前开启金纺锭自选一名 6 星 |
 | 金纺轮 | 用于从 2.2 版于湖中央卡池进行模拟十连的道具；每次至少包含一名 6 星，且皆不计入任何保底 |
 | 联动征集 | 在第 100、160、220 与 280 次征集给予额外奖励：一名联动神秘学家，或在该神秘学家与另一奖励之间二选一 |
 

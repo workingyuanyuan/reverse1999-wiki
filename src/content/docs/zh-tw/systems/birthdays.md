@@ -1,7 +1,7 @@
 ---
 title: "生日"
 description: "重返未來：1999 的 139 位神秘學家各有一個生日，其中 23 天有兩、三位同一天生日。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "生日只有月和日，沒有年份；兩個用戶端都有的神秘學家，中國大陸版與國際版給的日期相同。"
 lastVerified: 2026-12-09
 aliases:
@@ -14,10 +14,10 @@ aliases:
   - "キャラクター 誕生日"
   - "캐릭터 생일"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
 ---
 ## 1 月
 

@@ -1,7 +1,7 @@
 ---
 title: "자원 스테이지"
 description: "리버스: 1999의 자원 스테이지는 8종류이며, 종류마다 4~7개 스테이지가 세포 활성을 12~30 소모한다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "영혼 마도학자는 숲의 모양 및 짐승의 야성의 통찰 재료를, 지능 마도학자는 산울림 및 별들의 거처의 통찰 재료를 쓴다."
 lastVerified: 2026-12-09
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "刷微塵"
   - "刷微尘"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json 및 각 언어의 이름"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json 및 각 언어의 이름"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
   - title: "Reverse: 1999 Wiki (Fandom): The Poussiere, 판 7621"
     url: https://reverse1999.fandom.com/wiki/The_Poussiere?oldid=7621
   - title: "Reverse: 1999 Wiki (Fandom): Mintage Aesthetics, 판 7620"
