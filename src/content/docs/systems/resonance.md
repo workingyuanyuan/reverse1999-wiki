@@ -25,6 +25,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (how an Idea's values apply)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data, mainland client 113.0.1422: CharacterTalentChessView.lua (how they are shown)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
   - title: "春风满马's comment under 【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2023-12-22)"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
@@ -110,6 +114,37 @@ Each pattern other than Placidity costs Sharpodonty and materials that differ by
 | 5 stars | 100,000 Sharpodonty | 500,000 Sharpodonty |
 | 4 stars | 50,000 Sharpodonty | 250,000 Sharpodonty |
 | 2 and 3 stars | 20,000 Sharpodonty | 100,000 Sharpodonty |
+
+## Main Idea stats
+
+At the main Idea's top level, level 10 for 5- and 6-star arcanists and level 6 for 2- to 4-star ones. HP, ATK, Reality DEF and Mental DEF are percentages of the arcanist's own stats, which the game shows as whole numbers; the other stats add percentage points.
+
+| Set | Pattern | Level 10 (5 and 6 stars) | Level 6 (2 to 4 stars) |
+| --- | --- | --- | --- |
+| Z-shaped | Placidity | HP 28%, ATK 23%, Reality DEF 28%, Mental DEF 28%, Critical Resist Rate 10%, Critical DMG 18%, DMG Bonus 4%, DMG Taken Reduction 8% | HP 14.6%, ATK 12%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Resist Rate 10%, Critical DMG 6%, DMG Bonus 2%, DMG Taken Reduction 5% |
+| Z-shaped | Elucidation | HP 19%, ATK 23%, Reality DEF 19%, Mental DEF 19%, Critical DMG 18%, DMG Bonus 12%, Ultimate Might 20% | HP 9.9%, ATK 12%, Reality DEF 9.9%, Mental DEF 9.9%, Critical DMG 6%, DMG Bonus 6%, Ultimate Might 10% |
+| Z-shaped | Genuinity | HP 19%, ATK 23%, Reality DEF 19%, Mental DEF 19%, Critical DMG 18%, DMG Bonus 12%, Incantation Might 16% | HP 9.9%, ATK 12%, Reality DEF 9.9%, Mental DEF 9.9%, Critical DMG 6%, DMG Bonus 6%, Incantation Might 8% |
+| Z-shaped | Mercy | HP 28%, ATK 16%, Reality DEF 28%, Mental DEF 28%, Critical Resist Rate 10%, DMG Taken Reduction 16%, DMG Heal 10% | HP 14.6%, ATK 8.3%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Resist Rate 10%, DMG Taken Reduction 8%, DMG Heal 5% |
+| Z-shaped | Equanimity | HP 53%, Reality DEF 53%, Mental DEF 53%, Critical DMG 18%, DMG Bonus 14% | HP 27.6%, Reality DEF 27.6%, Mental DEF 27.6%, Critical DMG 6%, DMG Bonus 7% |
+| Z-shaped | Equibalance | HP 35%, ATK 29%, Reality DEF 35%, Mental DEF 35%, Critical DMG 18%, DMG Bonus 8%, DMG Taken Reduction 10% | HP 18.2%, ATK 15.1%, Reality DEF 18.2%, Mental DEF 18.2%, Critical DMG 6%, DMG Bonus 4%, DMG Taken Reduction 7% |
+| Cross-shaped | Placidity | HP 28%, ATK 23%, Reality DEF 28%, Mental DEF 28%, Critical Rate 8%, Critical Resist Rate 4%, Critical DMG 15%, DMG Taken Reduction 3% | HP 14.6%, ATK 12%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Rate 5%, Critical Resist Rate 2%, Critical DMG 8% |
+| Cross-shaped | Elucidation | ATK 28%, Reality DEF 28%, Mental DEF 28%, Critical Rate 16%, Critical DMG 15%, DMG Taken Reduction 3%, Ultimate Might 20% | ATK 14.6%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Rate 12%, Critical DMG 8%, Ultimate Might 10% |
+| Cross-shaped | Genuinity | ATK 28%, Reality DEF 28%, Mental DEF 28%, Critical Rate 16%, Critical DMG 15%, DMG Taken Reduction 3%, Incantation Might 16% | ATK 14.6%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Rate 12%, Critical DMG 8%, Incantation Might 8% |
+| Cross-shaped | Stupefaction | HP 46%, ATK 37%, Critical Rate 23%, Critical Resist Rate 4%, DMG Taken Reduction 3% | HP 23.9%, ATK 19.2%, Critical Rate 12%, Critical Resist Rate 2% |
+| Cross-shaped | Aspirational | ATK 28%, Reality DEF 28%, Mental DEF 28%, Critical Rate 16%, Critical DMG 36%, DMG Taken Reduction 3% | ATK 14.6%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Rate 12%, Critical DMG 18% |
+| Cross-shaped | Hyperphrenia | HP 32%, ATK 28%, Reality DEF 37%, Mental DEF 37%, Critical Rate 10%, Critical DMG 20%, DMG Taken Reduction 3% | HP 16.6%, ATK 14.6%, Reality DEF 19.2%, Mental DEF 19.2%, Critical Rate 8%, Critical DMG 12% |
+| T-shaped | Placidity | HP 28%, ATK 23%, Reality DEF 28%, Mental DEF 28%, Critical Resist Rate 4%, Critical DMG 6%, Critical DEF 5%, DMG Bonus 10% | HP 14.6%, ATK 12%, Reality DEF 14.6%, Mental DEF 14.6%, Critical Resist Rate 3%, Critical DEF 3%, DMG Bonus 6% |
+| T-shaped | Elucidation | HP 28%, ATK 23%, Critical DMG 6%, DMG Bonus 10%, Ultimate Might 20%, Penetration Rate 12% | HP 14.6%, ATK 12%, DMG Bonus 6%, Ultimate Might 10%, Penetration Rate 6% |
+| T-shaped | Genuinity | HP 28%, ATK 23%, Critical DMG 6%, DMG Bonus 10%, Penetration Rate 12%, Incantation Might 16% | HP 14.6%, ATK 12%, DMG Bonus 6%, Penetration Rate 6%, Incantation Might 8% |
+| T-shaped | Hyper | HP 28%, ATK 42%, Critical DMG 6%, DMG Bonus 10% | HP 14.6%, ATK 21.8%, DMG Bonus 6% |
+| T-shaped | Inspire | HP 28%, ATK 23%, Critical DMG 6%, DMG Bonus 32% | HP 14.6%, ATK 12%, DMG Bonus 16% |
+| T-shaped | Delirament | HP 37%, ATK 29%, Reality DEF 35%, Mental DEF 35%, DMG Bonus 16% | HP 19.2%, ATK 15.1%, Reality DEF 18.2%, Mental DEF 18.2%, DMG Bonus 8% |
+| U-shaped | Placidity | HP 25%, ATK 23%, Reality DEF 24%, Mental DEF 24%, Critical Rate 6%, Critical Resist Rate 16%, DMG Bonus 4%, DMG Taken Reduction 4% | HP 13%, ATK 12%, Reality DEF 12.5%, Mental DEF 12.5%, Critical Rate 3%, Critical Resist Rate 10%, DMG Bonus 2%, DMG Taken Reduction 2% |
+| U-shaped | Hyper | HP 25%, ATK 42%, Reality DEF 20%, Mental DEF 24%, Critical Resist Rate 10% | HP 13%, ATK 21.8%, Reality DEF 10.4%, Mental DEF 12.5%, Critical Resist Rate 5% |
+| U-shaped | Overindulgence | HP 56%, ATK 23%, Reality DEF 20%, Mental DEF 24%, Critical Resist Rate 10% | HP 29.1%, ATK 12%, Reality DEF 10.4%, Mental DEF 12.5%, Critical Resist Rate 5% |
+| U-shaped | Quiescence | HP 25%, ATK 23%, Reality DEF 100%, Critical Resist Rate 10% | HP 13%, ATK 12%, Reality DEF 52%, Critical Resist Rate 5% |
+| U-shaped | Prudentiality | HP 25%, ATK 23%, Mental DEF 100%, Critical Resist Rate 10% | HP 13%, ATK 12%, Mental DEF 52%, Critical Resist Rate 5% |
+| U-shaped | Equanimity | HP 32%, ATK 32%, Reality DEF 31%, Mental DEF 31%, Critical Resist Rate 16%, DMG Taken Reduction 8% | HP 16.6%, ATK 16.6%, Reality DEF 16.1%, Mental DEF 16.1%, Critical Resist Rate 10%, DMG Taken Reduction 4% |
 
 ## Arcanists by set
 

@@ -19,6 +19,10 @@ aliases:
 sources:
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_cosume.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroConfig.lua（レベルアップ消費の計算）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_rank.json と素材名"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)、Insight、版 20796"
@@ -47,6 +51,19 @@ sources:
 | ★2と★3 | 5,000 咬噛銭貨 | 20,000 咬噛銭貨 | — |
 
 洞察3ではその神秘学家の本源の典籍と、より高いレア度の素材も必要。
+
+## レベルアップの消費
+
+各洞察段階でレベル1から上限まで上げる消費（ダスト／咬噛銭貨）：
+
+| レア度 | 洞察0 | 洞察1 | 洞察2 | 洞察3 | 全段階 |
+| --- | --- | --- | --- | --- | --- |
+| ★6 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| ★5 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| ★4 | 20,680 / 11,200 | 75,040 / 39,720 | 305,020 / 102,780 | — | 400,740 / 153,700 |
+| ★2と★3 | 16,620 / 8,930 | 60,120 / 31,860 | 244,020 / 82,320 | — | 320,760 / 123,110 |
+
+各段階のレベル1は洞察によって得られ、ダストと咬噛銭貨は消費しない。
 
 ## 洞察ごとに解放されるもの
 

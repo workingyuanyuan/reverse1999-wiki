@@ -19,6 +19,10 @@ aliases:
 sources:
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_cosume.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroConfig.lua（升級消耗的計算）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
   - title: "re1999-data-global，國際版用戶端 111.0.1077：character_rank.json 與材料名稱"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796"
@@ -47,6 +51,19 @@ sources:
 | 2 星與 3 星 | 5,000 利齒子兒 | 20,000 利齒子兒 | — |
 
 洞悉三另需該神秘學家靈感的典籍與更高稀有度的材料。
+
+## 升級消耗
+
+神秘學家在各階洞悉從 1 級升到上限的消耗（微塵／利齒子兒）：
+
+| 稀有度 | 洞悉零 | 洞悉一 | 洞悉二 | 洞悉三 | 全部階段 |
+| --- | --- | --- | --- | --- | --- |
+| 6 星 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| 5 星 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| 4 星 | 20,680 / 11,200 | 75,040 / 39,720 | 305,020 / 102,780 | — | 400,740 / 153,700 |
+| 2 星與 3 星 | 16,620 / 8,930 | 60,120 / 31,860 | 244,020 / 82,320 | — | 320,760 / 123,110 |
+
+每階洞悉的 1 級隨洞悉而來，不消耗微塵與利齒子兒。
 
 ## 每階洞悉解鎖的內容
 

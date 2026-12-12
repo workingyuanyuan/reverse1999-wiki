@@ -11,13 +11,17 @@ birthdays: every arcanist's birthday by month, from roleBirthday of character.js
   mainland and global clients agree for every arcanist in both.
 insight: what each Insight gives and costs by rarity, from character_rank.json of the mainland client.
   Levels in that table run on across Insight stages (caps 30, 70, 120, 180): the cap of Insight n is the
-  difference. Level costs (character_cosume.json) are left out: their rows do not line up one to one with
-  the levels of a stage, and no second source gives the totals.
+  difference. Level costs: character_cosume.json gives the cost of reaching each level, by rarity
+  (`rare` + 1 stars), on the same running levels; the client sums the rows from the current level + 1
+  (HeroConfig.getLevelUpItems), so the first level of each stage (1, 31, 71, 121), reached by Insight, is
+  never paid. Both clients agree; BWIKI's ratios and Huiji's totals (search snippets) agree (SOURCES-game-data.md).
 resonance: Resonance levels, grid, main Idea, materials and Resonance Patterns by rarity, from
   character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json and talent_cube_attr.json
   of the mainland client; every value is checked to agree within a rarity. What a pattern raises or lowers
-  is the sign of the difference between its main Idea and Placidity's at the main Idea's top level; the
-  values themselves are left out, as no second source gives their unit.
+  is the sign of the difference between its main Idea and Placidity's at the main Idea's top level. Idea
+  values are tenths of a percent: of the base stat for HP, ATK and the two DEFs (HeroMo.getTalentAttrGainSingle,
+  shown as whole numbers on a main Idea), percentage points for the rest (CharacterTalentChessView);
+  the main Idea table gives them at the top level of each rarity's main Idea.
 """
 import collections
 import datetime as dt
@@ -212,6 +216,7 @@ IT = {
 		lead='Insight raises an arcanist\'s level cap once the arcanist reaches it. Each Insight costs {sharp} and materials that depend on the arcanist, and returns the arcanist to level 1 of the new cap.',
 		caps='Level caps', capcols=('Rarity', 'Insight 0', 'Insight I', 'Insight II', 'Insight III'),
 		cost='Cost of each Insight', costcols=('Rarity', 'Insight I', 'Insight II', 'Insight III'),
+		lvcost='Level-up cost', lvlead='Raising an arcanist from level 1 to the cap of each Insight stage costs, in {dust} / {sharp}:', lvcols=('Rarity', 'Insight 0', 'Insight I', 'Insight II', 'Insight III', 'All stages'), lvnote='Level 1 of each stage comes with the Insight itself and costs no {dust} or {sharp}.',
 		costnote='Insight III also takes a Tome of the arcanist\'s Afflatus and higher-rarity materials.',
 		gives='What each Insight unlocks',
 		givesrows=[('Insight I', 'level cap {c1}; the first Inheritance passive'),
@@ -222,6 +227,8 @@ IT = {
 		por='Portrait', porline='A duplicate of an arcanist raises its Portrait by one level, up to Portrait 5; each level changes one skill.',
 		level='level {n}', none='—', stars='{n} stars', stars23='2 and 3 stars',
 		src=[('re1999-data, mainland client {cn}: character_rank.json', 'character_rank'),
+			('re1999-data, mainland client {cn}: character_cosume.json', 'cosume'),
+			('re1999-data, mainland client {cn}: HeroConfig.lua (cost of a level-up)', 'heroconfig'),
 			('re1999-data-global, global client {gl}: character_rank.json and the names of materials', 'gl'),
 			('Reverse: 1999 Wiki (Fandom), Insight, revision 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -231,6 +238,7 @@ IT = {
 		lead='神秘學家達到等級上限後，洞悉可以提高上限。每次洞悉消耗{sharp}與因神秘學家而異的材料，洞悉後回到新上限的 1 級。',
 		caps='等級上限', capcols=('稀有度', '洞悉零', '洞悉一', '洞悉二', '洞悉三'),
 		cost='每次洞悉的消耗', costcols=('稀有度', '洞悉一', '洞悉二', '洞悉三'),
+		lvcost='升級消耗', lvlead='神秘學家在各階洞悉從 1 級升到上限的消耗（{dust}／{sharp}）：', lvcols=('稀有度', '洞悉零', '洞悉一', '洞悉二', '洞悉三', '全部階段'), lvnote='每階洞悉的 1 級隨洞悉而來，不消耗{dust}與{sharp}。',
 		costnote='洞悉三另需該神秘學家靈感的典籍與更高稀有度的材料。',
 		gives='每階洞悉解鎖的內容',
 		givesrows=[('洞悉一', '等級上限 {c1}；第一個傳承被動'),
@@ -241,6 +249,8 @@ IT = {
 		por='塑造', porline='重複獲得同一位神秘學家，塑造提升一級，最高塑造五；每一級改變一個技能。',
 		level='{n} 級', none='—', stars='{n} 星', stars23='2 星與 3 星',
 		src=[('re1999-data，中國大陸版用戶端 {cn}：character_rank.json', 'character_rank'),
+			('re1999-data，中國大陸版用戶端 {cn}：character_cosume.json', 'cosume'),
+			('re1999-data，中國大陸版用戶端 {cn}：HeroConfig.lua（升級消耗的計算）', 'heroconfig'),
 			('re1999-data-global，國際版用戶端 {gl}：character_rank.json 與材料名稱', 'gl'),
 			('Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -250,6 +260,7 @@ IT = {
 		lead='神秘学家が今のレベル上限に達すると、洞察で上限を上げられる。洞察のたびに{sharp}と神秘学家ごとに異なる素材を消費し、新しい上限のレベル1に戻る。',
 		caps='レベル上限', capcols=('レア度', '洞察0', '洞察1', '洞察2', '洞察3'),
 		cost='洞察ごとの消費', costcols=('レア度', '洞察1', '洞察2', '洞察3'),
+		lvcost='レベルアップの消費', lvlead='各洞察段階でレベル1から上限まで上げる消費（{dust}／{sharp}）：', lvcols=('レア度', '洞察0', '洞察1', '洞察2', '洞察3', '全段階'), lvnote='各段階のレベル1は洞察によって得られ、{dust}と{sharp}は消費しない。',
 		costnote='洞察3ではその神秘学家の本源の典籍と、より高いレア度の素材も必要。',
 		gives='洞察ごとに解放されるもの',
 		givesrows=[('洞察1', 'レベル上限 {c1}、1つ目の伝承パッシブ'),
@@ -260,6 +271,8 @@ IT = {
 		por='塑造', porline='同じ神秘学家を重ねて入手すると塑造が1段階上がり、塑造5が最大。各段階で1つのスキルが変わる。',
 		level='レベル{n}', none='—', stars='★{n}', stars23='★2と★3',
 		src=[('re1999-data、中国本土版クライアント {cn}：character_rank.json', 'character_rank'),
+			('re1999-data、中国本土版クライアント {cn}：character_cosume.json', 'cosume'),
+			('re1999-data、中国本土版クライアント {cn}：HeroConfig.lua（レベルアップ消費の計算）', 'heroconfig'),
 			('re1999-data-global、グローバル版クライアント {gl}：character_rank.json と素材名', 'gl'),
 			('Reverse: 1999 Wiki (Fandom)、Insight、版 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -269,6 +282,7 @@ IT = {
 		lead='마도학자가 레벨 상한에 이르면 통찰로 상한을 올릴 수 있다. 통찰할 때마다 {sharp}과 마도학자마다 다른 재료가 들고, 새 상한의 레벨 1로 돌아간다.',
 		caps='레벨 상한', capcols=('희귀도', '통찰 0', '통찰 1', '통찰 2', '통찰 3'),
 		cost='통찰별 소모', costcols=('희귀도', '통찰 1', '통찰 2', '통찰 3'),
+		lvcost='레벨업 소모', lvlead='통찰 단계마다 레벨 1에서 상한까지 올리는 소모({dust} / {sharp}):', lvcols=('희귀도', '통찰 0', '통찰 1', '통찰 2', '통찰 3', '모든 단계'), lvnote='각 단계의 레벨 1은 통찰로 얻으며 {dust}와 {sharp}이 들지 않는다.',
 		costnote='통찰 3에는 그 마도학자 영감의 서적과 더 높은 희귀도의 재료도 든다.',
 		gives='통찰마다 해금되는 것',
 		givesrows=[('통찰 1', '레벨 상한 {c1}, 첫 번째 계승 패시브'),
@@ -279,6 +293,8 @@ IT = {
 		por='형상', porline='같은 마도학자를 중복으로 얻으면 형상이 한 단계 오르고 형상 5가 최대다. 단계마다 스킬 하나가 바뀐다.',
 		level='레벨 {n}', none='—', stars='{n}성', stars23='2성과 3성',
 		src=[('re1999-data, 중국 본토 클라이언트 {cn}: character_rank.json', 'character_rank'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: character_cosume.json', 'cosume'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: HeroConfig.lua(레벨업 소모 계산)', 'heroconfig'),
 			('re1999-data-global, 글로벌 클라이언트 {gl}: character_rank.json과 재료 이름', 'gl'),
 			('Reverse: 1999 Wiki (Fandom), Insight, 판 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -311,6 +327,40 @@ def insight_data():
 	return out
 
 
+CN_LUA = g.CN_JSON.replace('/data/json/', '/data/lua/modules/logic/')
+NO_COST = {1, 31, 71, 121}  # first level of each Insight stage, reached by Insight (HeroRecoveryHelper.NO_COST_UPLEVE_DIC)
+
+
+def level_costs():
+	"""{stars: [(dust, sharp) per Insight stage]} from character_cosume.json; both clients must agree."""
+	caps = [0] + [int(x) for x in next(r['value'] for r in g.cn('const') if r['id'] == 49).split('#')]
+	out = {}
+	for side in (g.cn, g.gl):
+		tab = {(r['rare'], r['level']): r['cosume'] for r in side('character_cosume')}
+		res = {}
+		for rare in sorted({k[0] for k in tab}):
+			top = max(l for r, l in tab if r == rare)
+			stages = []
+			for lo, hi in zip(caps, caps[1:]):
+				if hi > top:
+					break
+				tot = {5: 0, 3: 0}
+				for lv in range(lo + 1, hi + 1):
+					parts = list(_parts(tab[(rare, lv)]))
+					if lv in NO_COST or lv == lo + 1:
+						continue
+					for k, i, n in parts:
+						if k != '2' or i not in tot:
+							sys.exit(f'level {lv}: unexpected cost {k}#{i}')
+						tot[i] += n
+				stages.append((tot[5], tot[3]))
+			res[rare + 1] = stages
+		out.setdefault('all', []).append(res)
+	if out['all'][0] != out['all'][1]:
+		sys.exit('level costs differ between the clients')
+	return out['all'][0]
+
+
 def insight(lang):
 	t, l = IT[lang], s.L[lang]
 	data = insight_data()
@@ -329,16 +379,29 @@ def insight(lang):
 		cost = [f'{num(x)} {sharp_name}' for x in d['sharp']] + [t['none']] * (3 - len(d['sharp']))
 		cap_rows.append(f'| {label(k)} | ' + ' | '.join(caps) + ' |')
 		cost_rows.append(f'| {label(k)} | ' + ' | '.join(cost) + ' |')
+	lc = level_costs()
+	dust_name = g.gl_text('currency', 5, 'name', GLK[lang])
+	lv_rows = []
+	for k, members in groups:
+		if len({str(lc[m]) for m in members}) != 1:
+			sys.exit(f'level costs of {members} differ')
+		st = lc[members[0]]
+		cells = [f'{num(a)} / {num(b)}' for a, b in st] + [t['none']] * (4 - len(st))
+		cells.append(f'{num(sum(a for a, _ in st))} / {num(sum(b for _, b in st))}')
+		lv_rows.append(f'| {label(k)} | ' + ' | '.join(cells) + ' |')
 	c = data[6]['caps']
 	gives = [f'| {n} | {x.format(c1=c[1], c2=c[2], c3=c[3])} |' for n, x in t['givesrows']]
 	srcs = []
 	for title, u in t['src']:
 		title = title.format(cn=s.CN['build'], gl=s.GL['build'])
-		srcs.append((title, g.CN_JSON + 'character_rank.json' if u == 'character_rank' else g.GL_JSON + 'character_rank.json' if u == 'gl' else u))
+		srcs.append((title, {'character_rank': g.CN_JSON + 'character_rank.json', 'gl': g.GL_JSON + 'character_rank.json',
+			'cosume': g.CN_JSON + 'character_cosume.json', 'heroconfig': CN_LUA + 'character/config/HeroConfig.lua'}.get(u, u)))
 	body = [f'## {FIRST["insight"][lang]}', '', t['lead'].format(sharp=sharp_name), '',
 		f'## {t["caps"]}', '', '| ' + ' | '.join(t['capcols']) + ' |', '| --- | --- | --- | --- | --- |'] + cap_rows + [
 		'', f'## {t["cost"]}', '', '| ' + ' | '.join(t['costcols']) + ' |', '| --- | --- | --- | --- |'] + cost_rows + [
-		'', t['costnote'], '', f'## {t["gives"]}', '', '| ' + ' | '.join(t['givescols']) + ' |', '| --- | --- |'] + gives + [
+		'', t['costnote'], '', f'## {t["lvcost"]}', '', t['lvlead'].format(dust=dust_name, sharp=sharp_name), '',
+		'| ' + ' | '.join(t['lvcols']) + ' |', '| --- | --- | --- | --- | --- | --- |'] + lv_rows + [
+		'', t['lvnote'].format(dust=dust_name, sharp=sharp_name), '', f'## {t["gives"]}', '', '| ' + ' | '.join(t['givescols']) + ' |', '| --- | --- |'] + gives + [
 		'', t['eup'], '', f'## {t["por"]}', '', t['porline']]
 	text = fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], t['aliases'], srcs) + '\n'.join(body) + '\n'
 	return text
@@ -497,12 +560,15 @@ RT2 = {
 		patcols=('Set', 'Pattern', 'Raises', 'Lowers'), shapes={1: 'Z-shaped', 2: 'Cross-shaped', 3: 'T-shaped', 4: 'U-shaped'},
 		patdiff='For 2-, 3- and 4-star arcanists the same, except: {items}.', patdiffitem='{p} does not lower {s}',
 		cost='Each pattern other than {default} costs Sharpodonty and materials that differ by arcanist:', costcols=('Rarity', 'Each pattern', 'All five'),
+		main='Main Idea stats', mainlead='At the main Idea\'s top level, level {m56} for 5- and 6-star arcanists and level {m24} for 2- to 4-star ones. HP, ATK, Reality DEF and Mental DEF are percentages of the arcanist\'s own stats, which the game shows as whole numbers; the other stats add percentage points.', maincols=('Set', 'Pattern', 'Level {m56} (5 and 6 stars)', 'Level {m24} (2 to 4 stars)'),
 		who='Arcanists by set', whocols=('Set', 'Arcanists'),
 		names='Names', namecols=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
 		stars='{n} stars', stars23='2 and 3 stars', none='—', sep=', ', orw=' or ',
 		src=[('re1999-data, mainland client {cn}: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json', 'cn'),
 			('re1999-data-global, global client {gl}: talent_style.json and the names of materials and patterns', 'gl'),
-			('BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)', 'bwiki')]),
+			('BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)', 'bwiki'),
+			('re1999-data, mainland client {cn}: HeroMo.lua (how an Idea\'s values apply)', 'heromo'),
+			('re1999-data, mainland client {cn}: CharacterTalentChessView.lua (how they are shown)', 'chess')]),
 	'zh-tw': dict(
 		title='共鳴', desc='重返未來：1999 的共鳴在洞悉一開放，5、6 星最高 15 級，其他最高 10 級。',
 		caveat='共鳴 11 到 15 級只有 5、6 星神秘學家有，且需要洞悉三；2、3、4 星神秘學家最高 10 級。',
@@ -516,12 +582,15 @@ RT2 = {
 		patcols=('組別', '調頻', '提高', '降低'), shapes={1: 'Z 形', 2: '十字形', 3: 'T 形', 4: 'U 形'},
 		patdiff='2、3、4 星神秘學家相同，但{items}。', patdiffitem='{p}不降低{s}',
 		cost='{default}以外的每種調頻消耗利齒子兒與因神秘學家而異的材料：', costcols=('稀有度', '每種調頻', '五種合計'),
+		main='主思緒的屬性', mainlead='以下為主思緒最高等級時的屬性：5、6 星神秘學家為 {m56} 級，2 至 4 星為 {m24} 級。生命、攻擊、現實防禦與精神防禦是神秘學家自身屬性的百分比，遊戲中顯示為整數；其他屬性直接增加百分點。', maincols=('組別', '調頻', '{m56} 級（5、6 星）', '{m24} 級（2 至 4 星）'),
 		who='各組的神秘學家', whocols=('組別', '神秘學家'),
 		names='名稱', namecols=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
 		stars='{n} 星', stars23='2 星與 3 星', none='—', sep='、', orw='或',
 		src=[('re1999-data，中國大陸版用戶端 {cn}：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json', 'cn'),
 			('re1999-data-global，國際版用戶端 {gl}：talent_style.json 與材料、調頻名稱', 'gl'),
-			('BWIKI，十四行诗，修訂版 26647（共鳴與調頻材料）', 'bwiki')]),
+			('BWIKI，十四行诗，修訂版 26647（共鳴與調頻材料）', 'bwiki'),
+			('re1999-data，中國大陸版用戶端 {cn}：HeroMo.lua（思緒數值的計算）', 'heromo'),
+			('re1999-data，中國大陸版用戶端 {cn}：CharacterTalentChessView.lua（思緒數值的顯示）', 'chess')]),
 	'ja': dict(
 		title='共鳴', desc='リバース：1999 の共鳴は洞察1で開放され、★5・★6は最大レベル15、ほかは10。',
 		caveat='共鳴レベル11から15は★5と★6の神秘学家だけにあり、洞察3が必要。★2、★3、★4の神秘学家はレベル10まで。',
@@ -535,12 +604,15 @@ RT2 = {
 		patcols=('グループ', '変調', '上がる', '下がる'), shapes={1: 'Z字型', 2: '十字型', 3: 'T字型', 4: 'U字型'},
 		patdiff='★2、★3、★4の神秘学家も同じ。ただし{items}。', patdiffitem='{p}は{s}が下がらない',
 		cost='{default}以外の変調にはそれぞれ咬噛銭貨と神秘学家ごとに異なる素材が必要：', costcols=('レア度', '変調1つ', '5つの合計'),
+		main='メイン思念のステータス', mainlead='メイン思念が最大レベルのときのステータス。★5と★6の神秘学家はレベル{m56}、★2から★4はレベル{m24}。HP、攻撃、現実防御、精神防御は神秘学家自身のステータスに対する割合で、ゲーム内では整数で表示される。ほかのステータスはそのままパーセントポイントを加える。', maincols=('グループ', '変調', 'レベル{m56}（★5と★6）', 'レベル{m24}（★2から★4）'),
 		who='グループ別の神秘学家', whocols=('グループ', '神秘学家'),
 		names='名前', namecols=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
 		stars='★{n}', stars23='★2と★3', none='—', sep='、', orw='か',
 		src=[('re1999-data、中国本土版クライアント {cn}：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json', 'cn'),
 			('re1999-data-global、グローバル版クライアント {gl}：talent_style.json と素材名、変調名', 'gl'),
-			('BWIKI、十四行诗、版 26647（共鳴と変調の素材）', 'bwiki')]),
+			('BWIKI、十四行诗、版 26647（共鳴と変調の素材）', 'bwiki'),
+			('re1999-data、中国本土版クライアント {cn}：HeroMo.lua（思念の数値の計算）', 'heromo'),
+			('re1999-data、中国本土版クライアント {cn}：CharacterTalentChessView.lua（思念の数値の表示）', 'chess')]),
 	'ko': dict(
 		title='공명', desc='리버스: 1999 공명은 통찰 1에 열리며, 5·6성은 최대 레벨 15, 나머지는 10이다.',
 		caveat='공명 레벨 11부터 15는 5성과 6성 마도학자에게만 있고 통찰 3이 필요하다. 2, 3, 4성 마도학자는 레벨 10까지다.',
@@ -554,12 +626,15 @@ RT2 = {
 		patcols=('그룹', '변조', '오름', '내림'), shapes={1: 'Z자형', 2: '십자형', 3: 'T자형', 4: 'U자형'},
 		patdiff='2, 3, 4성 마도학자도 같다. 다만 {items}.', patdiffitem='{p}에서는 {s} 감소가 없다',
 		cost='{default} 외의 변조는 각각 톱니 동전과 마도학자에 따라 다른 재료가 든다:', costcols=('희귀도', '변조 하나', '다섯 가지 합계'),
+		main='주요 생각 스탯', mainlead='주요 생각이 최대 레벨일 때의 스탯이다. 5성과 6성 마도학자는 레벨 {m56}, 2성부터 4성은 레벨 {m24}이다. HP, 공격, 현실 방어, 정신 방어는 마도학자 자신의 스탯에 대한 비율이며 게임에서는 정수로 표시된다. 나머지 스탯은 퍼센트포인트를 그대로 더한다.', maincols=('그룹', '변조', '레벨 {m56}(5성과 6성)', '레벨 {m24}(2성부터 4성)'),
 		who='그룹별 마도학자', whocols=('그룹', '마도학자'),
 		names='이름', namecols=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
 		stars='{n}성', stars23='2성과 3성', none='—', sep=', ', orw=' 또는 ',
 		src=[('re1999-data, 중국 본토 클라이언트 {cn}: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json', 'cn'),
 			('re1999-data-global, 글로벌 클라이언트 {gl}: talent_style.json과 재료, 변조 이름', 'gl'),
-			('BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)', 'bwiki')]),
+			('BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)', 'bwiki'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: HeroMo.lua(생각 수치 계산)', 'heromo'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: CharacterTalentChessView.lua(생각 수치 표시)', 'chess')]),
 }
 BWIKI_SONETTO = 'https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647'
 
@@ -617,6 +692,8 @@ def resonance_data():
 	for r in g.cn('talent_cube_attr'):
 		cube[r['id']][r['level']] = r
 	gl_style = {(r['talentMould'], r['styleId']): r['name'] for r in g.gl('talent_style')}
+	if sorted(map(json.dumps, g.cn('talent_cube_attr'))) != sorted(map(json.dumps, g.gl('talent_cube_attr'))):
+		sys.exit('talent_cube_attr differs between the clients')
 
 	def change(base, new):
 		a, b = cube[base][max(cube[base])], cube[new][max(cube[new])]
@@ -627,9 +704,20 @@ def resonance_data():
 			if sid:
 				big, small = change(60 + m, (60 + m) * 10 + sid), change(40 + m, (40 + m) * 10 + sid)
 				pats[(m, sid)] = {'big': big, 'small': small, 'cn': r['name'], 'gl': gl_style.get((m, sid))}
+	# stats of every pattern's main Idea at its top level (Placidity is the base Idea itself)
+	top = {}
+	for m, st in styles.items():
+		for sid, r in st.items():
+			for base in (60 + m, 40 + m):
+				cid = base * 10 + sid if sid else base
+				row = cube[cid][max(cube[cid])]
+				if row['calculateType'] != 1:
+					sys.exit(f'main Idea {cid}: calculateType {row["calculateType"]}')
+				top[(m, sid, base // 10)] = [(c, row[c]) for c in CUBE if row.get(c)]
 	default = styles[1][0]
 	return {'d': d, 'grid': {k: next(iter(v)) for k, v in grid.items()}, 'sets': sets, 'opens': opens.pop(),
-		'pats': pats, 'default': {'cn': default['name'], 'gl': gl_style[(1, 0)]}}
+		'pats': pats, 'top': top, 'styles': {m: sorted(st) for m, st in styles.items()},
+		'names': {(m, sid): {'cn': r['name'], 'gl': gl_style.get((m, sid))} for m, st in styles.items() for sid, r in st.items()}, 'default': {'cn': default['name'], 'gl': gl_style[(1, 0)]}}
 
 
 def resonance(lang):
@@ -690,6 +778,13 @@ def resonance(lang):
 	for c in cols:
 		lab = t['stars23'] if c == '23' else t['stars'].format(n=int(c))
 		body.append(f'| {lab} | {num(d[(c, "style")])} {sharp} | {num(d[(c, "style")] * 5)} {sharp} |')
+	pct = lambda v: f'{v / 10:g}%'  # noqa: E731  tenths of a percent (CharacterTalentChessView)
+	cell = lambda kv: t['sep'].join(f'{stat(c)} {pct(v)}' for c, v in kv)  # noqa: E731
+	body += ['', f'## {t["main"]}', '', t['mainlead'].format(**vals), '',
+		'| ' + ' | '.join(x.format(**vals) for x in t['maincols']) + ' |', '| --- | --- | --- | --- |']
+	for m, sids in sorted(R['styles'].items()):
+		for sid in sids:
+			body.append(f'| {t["shapes"][m]} | {pname(R["names"][(m, sid)])} | {cell(R["top"][(m, sid, 6)])} | {cell(R["top"][(m, sid, 4)])} |')
 	body += ['', f'## {t["who"]}', '', '| ' + ' | '.join(t['whocols']) + ' |', '| --- | --- |']
 	for m in sorted(R['sets']):
 		names = sorted({s.name(a, lang) for a in R['sets'][m]}, key=lambda n: n.lower())
@@ -705,7 +800,8 @@ def resonance(lang):
 		terms.append((g.text(p['gl'], 'en'), p['cn'], g.text(p['gl'], 'zh-TW'), g.text(p['gl'], 'ja'), g.text(p['gl'], 'ko')))
 	body += ['| ' + ' | '.join(row) + ' |' for row in terms]
 	srcs = [(x.format(cn=s.CN['build'], gl=s.GL['build']),
-		{'cn': g.CN_JSON.replace('/blob/', '/tree/').rstrip('/'), 'gl': g.GL_JSON + 'talent_style.json', 'bwiki': BWIKI_SONETTO}[u]) for x, u in t['src']]
+		{'cn': g.CN_JSON.replace('/blob/', '/tree/').rstrip('/'), 'gl': g.GL_JSON + 'talent_style.json', 'bwiki': BWIKI_SONETTO,
+		'heromo': CN_LUA + 'character/model/HeroMo.lua', 'chess': CN_LUA + 'character/view/CharacterTalentChessView.lua'}[u]) for x, u in t['src']]
 	return fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], RES_ALIASES, srcs) + '\n'.join(body) + '\n'
 
 

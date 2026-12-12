@@ -19,6 +19,10 @@ aliases:
 sources:
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_cosume.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroConfig.lua(레벨업 소모 계산)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_rank.json과 재료 이름"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom), Insight, 판 20796"
@@ -47,6 +51,19 @@ sources:
 | 2성과 3성 | 5,000 톱니 동전 | 20,000 톱니 동전 | — |
 
 통찰 3에는 그 마도학자 영감의 서적과 더 높은 희귀도의 재료도 든다.
+
+## 레벨업 소모
+
+통찰 단계마다 레벨 1에서 상한까지 올리는 소모(미세입자 / 톱니 동전):
+
+| 희귀도 | 통찰 0 | 통찰 1 | 통찰 2 | 통찰 3 | 모든 단계 |
+| --- | --- | --- | --- | --- | --- |
+| 6성 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| 5성 | 27,700 / 15,080 | 100,200 / 53,100 | 406,700 / 137,200 | 810,880 / 400,600 | 1,345,480 / 605,980 |
+| 4성 | 20,680 / 11,200 | 75,040 / 39,720 | 305,020 / 102,780 | — | 400,740 / 153,700 |
+| 2성과 3성 | 16,620 / 8,930 | 60,120 / 31,860 | 244,020 / 82,320 | — | 320,760 / 123,110 |
+
+각 단계의 레벨 1은 통찰로 얻으며 미세입자와 톱니 동전이 들지 않는다.
 
 ## 통찰마다 해금되는 것
 
