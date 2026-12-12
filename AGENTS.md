@@ -30,7 +30,6 @@ By the owner unless marked `agent`; the owner may change an agent's default.
 - Site search (owner, 2026-12-10): a story stage's game text and the page notes stay out of Pagefind (`pagefind.index.excludeSelectors` in `astro.config.mjs`), which keeps the site under the 1 GB Pages limit; its title, table and headings stay in.
 - No answer line on profile pages and story stages (`hidesAnswer` in `src/lib/site.mjs`).
 - Home page key visual: "The Storm Is Coming", the rain scene of the Taiwan official site; the other official sites show only the current version's art.
-- The owner confirms every change before it goes live.
 
 ## Commands
 
