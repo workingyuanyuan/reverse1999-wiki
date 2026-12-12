@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Alexios，修訂版 84947"
     url: https://reverse1999.fandom.com/wiki/Alexios?oldid=84947
 ---
@@ -39,6 +47,18 @@ sources:
 | 中國大陸版上線 | 2025-08-28 |
 | 國際版上線 | 2025-08-28 |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/alexios/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,381 | 241 | 92 | 92 | 637 |
+| 0 | 30 | 2,097 | 367 | 140 | 140 | 637 |
+| 1 | 40 | 3,515 | 614 | 234 | 234 | 722 |
+| 2 | 50 | 5,242 | 916 | 348 | 348 | 807 |
+| 3 | 60 | 6,167 | 1,077 | 410 | 410 | 892 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 

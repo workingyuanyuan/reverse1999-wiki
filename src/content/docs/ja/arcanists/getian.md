@@ -19,6 +19,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Getian、版 84992"
     url: https://reverse1999.fandom.com/wiki/Getian?oldid=84992
   - title: "【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性（Bilibili、春风满马、2024-02-01）"
@@ -42,6 +50,18 @@ sources:
 | グローバル版の実装 | 2024-06-20 |
 | コスチューム | [入エジプト記](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/getian/profile/) |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,538 | 246 | 124 | 124 | 218 |
+| 0 | 30 | 2,334 | 374 | 189 | 189 | 218 |
+| 1 | 40 | 3,913 | 626 | 316 | 316 | 247 |
+| 2 | 50 | 5,835 | 933 | 471 | 471 | 276 |
+| 3 | 60 | 6,864 | 1,097 | 554 | 554 | 305 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## スペル
 

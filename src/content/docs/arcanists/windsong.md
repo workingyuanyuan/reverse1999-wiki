@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Windsong, revision 85077"
     url: https://reverse1999.fandom.com/wiki/Windsong?oldid=85077
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
@@ -45,6 +53,18 @@ sources:
 | Global release | 2024-08-29 |
 | Garments | [Records from the Jade Hunt](/garments/events/), [The Nightmare's Trespasser](/garments/store/), [Silver Isoheight](/garments/pass/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/windsong/profile/) |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,404 | 256 | 111 | 111 | 382 |
+| 0 | 30 | 2,132 | 389 | 168 | 168 | 382 |
+| 1 | 40 | 3,574 | 652 | 281 | 281 | 433 |
+| 2 | 50 | 5,329 | 972 | 419 | 419 | 484 |
+| 3 | 60 | 6,270 | 1,143 | 492 | 492 | 535 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Incantations
 

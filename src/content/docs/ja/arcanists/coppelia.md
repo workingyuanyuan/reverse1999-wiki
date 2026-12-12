@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Coppélia、版 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
   - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili、春风满马、2026-04-30）"
@@ -44,6 +52,18 @@ sources:
 | グローバル版の実装 | 2026-08-13 |
 | コスチューム | [覚醒を告げる音](/ja/garments/store/)、[窗外新世界](/ja/garments/store/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/coppelia/profile/) |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,404 | 271 | 111 | 111 | 409 |
+| 0 | 30 | 2,132 | 411 | 168 | 168 | 409 |
+| 1 | 40 | 3,574 | 689 | 281 | 281 | 463 |
+| 2 | 50 | 5,329 | 1,028 | 419 | 419 | 517 |
+| 3 | 60 | 6,270 | 1,209 | 492 | 492 | 571 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## スペル
 

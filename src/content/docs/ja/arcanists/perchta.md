@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077（ペルヒタの項目なし）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Perchta、版 108771"
     url: https://reverse1999.fandom.com/wiki/Perchta?oldid=108771
   - title: "中国本土版公式サイト：バージョン 4.1、2026-11-05 更新"
@@ -40,6 +48,18 @@ sources:
 | 共鳴の変調 | [U字型グループ](/ja/systems/resonance/)：亢奮、満足、沈静、節制、泰然自若 |
 | 中国本土版の実装 | 2026-11-05 |
 | グローバル版の実装 | 未実装 |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,493 | 222 | 117 | 117 | 267 |
+| 0 | 30 | 2,266 | 337 | 178 | 178 | 267 |
+| 1 | 40 | 3,800 | 564 | 297 | 297 | 302 |
+| 2 | 50 | 5,666 | 840 | 443 | 443 | 337 |
+| 3 | 60 | 6,666 | 988 | 520 | 520 | 372 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## 伝承
 

@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Hissabeth、版 94459"
     url: https://reverse1999.fandom.com/wiki/Hissabeth?oldid=94459
   - title: "【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili、春风满马、2025-04-10）"
@@ -44,6 +52,18 @@ sources:
 | グローバル版の実装 | 2025-07-03 |
 | コスチューム | [へびたちの春祭り](/ja/garments/store/)、[巫陽撫彗歌](/ja/garments/pass/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/hissabeth/profile/) |
+
+## ステータス
+
+| 洞察 | レベル | HP | 攻撃力 | リアル防御力 | メンタル防御力 | クリティカルテクニック |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,404 | 261 | 116 | 116 | 327 |
+| 0 | 30 | 2,132 | 396 | 176 | 176 | 327 |
+| 1 | 40 | 3,574 | 664 | 294 | 294 | 370 |
+| 2 | 50 | 5,329 | 989 | 438 | 438 | 413 |
+| 3 | 60 | 6,270 | 1,163 | 515 | 515 | 456 |
+
+洞察のたびにレベル1の値の13.4%（切り捨て）が加わり、表の値はそれを含む。心相と共鳴はこの基礎値に上乗せされる。
 
 ## スペル
 

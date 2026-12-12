@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Tooth Fairy，修订版 85068"
     url: https://reverse1999.fandom.com/wiki/Tooth_Fairy?oldid=85068
   - title: "春风满马在〈【重返未来1999】干货满满！牙仙0塑造全面评测丨共鸣 技能 组合搭配 操作教学〉下的留言（Bilibili，2023-07-27）"
@@ -43,6 +51,18 @@ sources:
 | 国际版上线 | 2023-12-07 |
 | 衣着 | [贝果核](/zh-cn/garments/store/)、[妖精蹈足于晨](/zh-cn/garments/store/)、[彩衣曲](/zh-cn/garments/store/) |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/tooth-fairy/profile/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,375 | 251 | 116 | 131 | 313 |
+| 0 | 30 | 2,087 | 381 | 176 | 198 | 313 |
+| 1 | 40 | 3,499 | 639 | 294 | 332 | 354 |
+| 2 | 50 | 5,217 | 952 | 438 | 495 | 395 |
+| 3 | 60 | 6,138 | 1,120 | 515 | 582 | 436 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

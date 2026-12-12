@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077 (드레이크 항목 없음)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Drake, 판 101381"
     url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
   - title: "중국 본토 공식 사이트: 4.1 버전, 2026-11-05 업데이트"
@@ -43,6 +51,18 @@ sources:
 | 게임 내 추천 의지 | [운명을 거슬러 (비공식)](/ko/psychubes/to-choose-against-fate/) |
 | 중국 본토 출시 | 4.0 버전 |
 | 글로벌 출시 | 출시 전 |
+
+## 능력치
+
+| 통찰 | 레벨 | HP | 공격 | 현실 방어 | 정신 방어 | 치명타 기술 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,552 | 271 | 123 | 123 | 327 |
+| 0 | 30 | 2,356 | 411 | 187 | 187 | 327 |
+| 1 | 40 | 3,949 | 689 | 313 | 313 | 370 |
+| 2 | 50 | 5,889 | 1,028 | 467 | 467 | 413 |
+| 3 | 60 | 6,927 | 1,209 | 549 | 549 | 456 |
+
+통찰마다 레벨 1 수치의 13.4%(소수점 이하 버림)가 더해지며, 표의 수치에 포함되어 있다. 의지와 공명은 이 기본 수치에 따로 더해진다.
 
 ## 계승
 

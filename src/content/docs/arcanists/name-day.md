@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Name Day, revision 87550"
     url: https://reverse1999.fandom.com/wiki/Name_Day?oldid=87550
   - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣 (Bilibili, 春风满马, 2025-04-12)"
@@ -41,6 +49,18 @@ sources:
 | Global release | 2025-07-03 |
 | Garments | [The Deathless Quiet](/garments/events/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/name-day/profile/) |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,419 | 256 | 120 | 118 | 319 |
+| 0 | 30 | 2,154 | 389 | 181 | 180 | 319 |
+| 1 | 40 | 3,611 | 652 | 304 | 300 | 361 |
+| 2 | 50 | 5,385 | 972 | 453 | 447 | 403 |
+| 3 | 60 | 6,336 | 1,143 | 533 | 525 | 445 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Incantations
 

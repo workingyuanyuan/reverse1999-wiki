@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Coppélia, 판 98913"
     url: https://reverse1999.fandom.com/wiki/Coppélia?oldid=98913
   - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
@@ -44,6 +52,18 @@ sources:
 | 글로벌 출시 | 2026-08-13 |
 | 의상 | [깨우는 소리](/ko/garments/store/), [窗外新世界](/ko/garments/store/) |
 | 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/coppelia/profile/) |
+
+## 능력치
+
+| 통찰 | 레벨 | HP | 공격 | 현실 방어 | 정신 방어 | 치명타 기술 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,404 | 271 | 111 | 111 | 409 |
+| 0 | 30 | 2,132 | 411 | 168 | 168 | 409 |
+| 1 | 40 | 3,574 | 689 | 281 | 281 | 463 |
+| 2 | 50 | 5,329 | 1,028 | 419 | 419 | 517 |
+| 3 | 60 | 6,270 | 1,209 | 492 | 492 | 571 |
+
+통찰마다 레벨 1 수치의 13.4%(소수점 이하 버림)가 더해지며, 표의 수치에 포함되어 있다. 의지와 공명은 이 기본 수치에 따로 더해진다.
 
 ## 주문
 

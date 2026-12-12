@@ -19,6 +19,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Jiu Niangzi，修订版 96733"
     url: https://reverse1999.fandom.com/wiki/Jiu_Niangzi?oldid=96733
   - title: "春风满马在〈【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2024-01-11）"
@@ -44,6 +52,18 @@ sources:
 | 国际版上线 | 2024-05-30 |
 | 衣着 | [壁上桃源](/zh-cn/garments/store/) |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/jiu-niangzi/profile/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,493 | 259 | 113 | 106 | 382 |
+| 0 | 30 | 2,266 | 393 | 172 | 161 | 382 |
+| 1 | 40 | 3,800 | 658 | 288 | 269 | 433 |
+| 2 | 50 | 5,666 | 980 | 430 | 402 | 484 |
+| 3 | 60 | 6,666 | 1,153 | 505 | 472 | 535 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

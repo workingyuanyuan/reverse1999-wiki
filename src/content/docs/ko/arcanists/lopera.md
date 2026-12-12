@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Lopera, 판 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
   - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣 (Bilibili, 春风满马, 2024-10-10)"
@@ -47,6 +55,18 @@ sources:
 | 글로벌 출시 | 2025-01-30 |
 | 의상 | [허리케인 캣의 친구](/ko/garments/store/) |
 | 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/lopera/profile/) |
+
+## 능력치
+
+| 통찰 | 레벨 | HP | 공격 | 현실 방어 | 정신 방어 | 치명타 기술 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,419 | 222 | 111 | 111 | 409 |
+| 0 | 30 | 2,154 | 337 | 168 | 168 | 409 |
+| 1 | 40 | 3,611 | 564 | 281 | 281 | 463 |
+| 2 | 50 | 5,385 | 840 | 419 | 419 | 517 |
+| 3 | 60 | 6,336 | 988 | 492 | 492 | 571 |
+
+통찰마다 레벨 1 수치의 13.4%(소수점 이하 버림)가 더해지며, 표의 수치에 포함되어 있다. 의지와 공명은 이 기본 수치에 따로 더해진다.
 
 ## 주문
 

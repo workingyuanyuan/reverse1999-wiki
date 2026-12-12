@@ -15,7 +15,7 @@ One line per difference, naming the page:
 
 | Line | Meaning | What to do |
 | --- | --- | --- |
-| `arcanists/<slug>: changed in record` | rarity, Afflatus, damage type, Euphoria, Insight materials, a global name, or whether the global client has the arcanist | read the record in `records/arcanists.json` after the rebuild and correct the profile table, Inheritance or Names |
+| `arcanists/<slug>: changed in record` | rarity, Afflatus, damage type, Euphoria, Insight materials, base stats (`character_level.json`, the effects of `character_rank.json`), a global name, or whether the global client has the arcanist | read the record in `records/arcanists.json` after the rebuild and correct the profile table, Inheritance or Names; for stats, `python3 -I pipeline/kit_text.py write <slug>` |
 | `arcanists/<slug>: changed in zh-CN, en, …` | the game's text of the kit changed in those languages | compare `cache/source/<slug>.json` before and after the rebuild; restate the change |
 | `index: <slug> now in the global client` | an arcanist out only on the mainland service reached the global client | remove it from the mainland-only table of every home page; its own page gets the official names and the global release |
 | `index: <slug> new, mainland client only` | a new arcanist in the mainland client | add it to the mainland-only table; a page needs the owner's go-ahead |

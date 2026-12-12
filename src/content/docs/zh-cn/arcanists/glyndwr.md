@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global，国际版客户端 111.0.1077（没有格林杜尔的条目）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Glyndŵr，修订版 101416"
     url: https://reverse1999.fandom.com/wiki/Glyndŵr?oldid=101416
   - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
@@ -40,6 +48,17 @@ sources:
 | 游戏内推荐的心相 | [天助自助](/zh-cn/psychubes/luck-be-a-lady/) |
 | 中国大陆版上线 | 4.0 版 |
 | 国际版上线 | 尚未上线 |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,197 | 242 | 110 | 110 | 301 |
+| 0 | 30 | 1,816 | 368 | 167 | 167 | 301 |
+| 1 | 40 | 3,045 | 616 | 280 | 280 | 341 |
+| 2 | 50 | 4,540 | 919 | 416 | 416 | 381 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Sotheby，修订版 85059"
     url: https://reverse1999.fandom.com/wiki/Sotheby?oldid=85059
   - title: "【重返未来1999】短板明显！苏芙比简单评测丨组合搭配 技能解析 教你避免短板（Bilibili，春风满马，2023-05-31）"
@@ -42,6 +50,18 @@ sources:
 | 国际版上线 | 2023-10-26 |
 | 衣着 | [帷幔深处](/zh-cn/garments/store/)、[红线缘](/zh-cn/garments/store/) |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/sotheby/profile/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,656 | 246 | 116 | 116 | 204 |
+| 0 | 30 | 2,513 | 374 | 176 | 176 | 204 |
+| 1 | 40 | 4,213 | 626 | 294 | 294 | 231 |
+| 2 | 50 | 6,282 | 933 | 438 | 438 | 258 |
+| 3 | 60 | 7,390 | 1,097 | 515 | 515 | 285 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

@@ -19,6 +19,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Cheng Heguang，修訂版 86785"
     url: https://reverse1999.fandom.com/wiki/Cheng_Heguang?oldid=86785
   - title: "【重返未来1999】最强过牌组合！梁月究极形态出现！程和光0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春風滿馬，2026-02-12）"
@@ -40,6 +48,18 @@ sources:
 | 國際版上線 | 2026-05-07 |
 | 衣著 | [第三秒](/zh-tw/garments/store/) |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/cheng-heguang/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,449 | 266 | 124 | 124 | 409 |
+| 0 | 30 | 2,199 | 404 | 189 | 189 | 409 |
+| 1 | 40 | 3,687 | 677 | 316 | 316 | 463 |
+| 2 | 50 | 5,498 | 1,009 | 471 | 471 | 517 |
+| 3 | 60 | 6,468 | 1,186 | 554 | 554 | 571 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 

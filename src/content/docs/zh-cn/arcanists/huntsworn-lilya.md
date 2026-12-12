@@ -21,6 +21,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global，国际版客户端 111.0.1077（没有狩勋女巫红弩箭的条目）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Huntsworn Lilya，修订版 101270"
     url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=101270
   - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
@@ -43,6 +51,18 @@ sources:
 | 中国大陆版上线 | 2026-09-24 |
 | 国际版上线 | 尚未上线 |
 | 衣着 | [虹色冠冕](/zh-cn/garments/store/) |
+
+## 属性
+
+| 洞悉 | 等级 | 生命 | 攻击 | 现实防御 | 精神防御 | 暴击技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,331 | 296 | 111 | 111 | 409 |
+| 0 | 30 | 2,020 | 449 | 168 | 168 | 409 |
+| 1 | 40 | 3,386 | 752 | 281 | 281 | 463 |
+| 2 | 50 | 5,049 | 1,121 | 419 | 419 | 517 |
+| 3 | 60 | 5,939 | 1,318 | 492 | 492 | 571 |
+
+每次洞悉增加 1 级数值的 13.4%（向下取整），表中数值已计入。心相与共鸣在这些基础数值之上另外加成。
 
 ## 咒语
 

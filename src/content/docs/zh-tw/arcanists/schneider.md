@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Schneider，修訂版 85053"
     url: https://reverse1999.fandom.com/wiki/Schneider?oldid=85053
   - title: "Reverse: 1999 Story Compendium，commit 32bb097：五種語言的閱讀版文本；劇情文本的權利屬於深藍互動（Bluepoch）"
@@ -37,6 +45,18 @@ sources:
 | 中國大陸版上線 | 未開放為可用角色 |
 | 國際版上線 | 未開放為可用角色 |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/schneider/profile/) |
+
+## 屬性
+
+| 洞悉 | 等級 | 生命 | 攻擊 | 現實防禦 | 精神防禦 | 暴擊技巧 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,257 | 241 | 103 | 103 | 356 |
+| 0 | 30 | 1,908 | 367 | 157 | 157 | 356 |
+| 1 | 40 | 3,199 | 614 | 262 | 262 | 403 |
+| 2 | 50 | 4,770 | 916 | 391 | 391 | 450 |
+| 3 | 60 | 5,611 | 1,077 | 459 | 459 | 497 |
+
+每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
 ## 咒語
 
@@ -73,9 +93,6 @@ sources:
 | 1 | 40 | 利齒子兒 12,000；獸涎典殘篇 ×6；銀礦原石 ×5；液化戰慄 ×3 |
 | 2 | 50 | 利齒子兒 30,000；獸涎典孤卷 ×8；精磨苦鹽 ×4；雙頭形骨架 ×3 |
 | 3 | 60 | 利齒子兒 120,000；獸涎典全章 ×12；銀光子彈 ×5；分別善惡之果 ×2 |
-
-
-
 
 ## 名稱
 

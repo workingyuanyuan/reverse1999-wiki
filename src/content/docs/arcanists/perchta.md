@@ -20,6 +20,14 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
   - title: "re1999-data-global, global client 111.0.1077 (no entry for Perchta)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Perchta, revision 108771"
     url: https://reverse1999.fandom.com/wiki/Perchta?oldid=108771
   - title: "Mainland official site: version 4.1, updated 2026-11-05"
@@ -40,6 +48,18 @@ sources:
 | Resonance Patterns | [U-shaped set](/systems/resonance/): Hyper, Overindulgence, Quiescence, Prudentiality, Equanimity |
 | Mainland release | 2026-11-05 |
 | Global release | not yet |
+
+## Stats
+
+| Insight | Level | HP | ATK | Reality DEF | Mental DEF | Critical Technique |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 1,493 | 222 | 117 | 117 | 267 |
+| 0 | 30 | 2,266 | 337 | 178 | 178 | 267 |
+| 1 | 40 | 3,800 | 564 | 297 | 297 | 302 |
+| 2 | 50 | 5,666 | 840 | 443 | 443 | 337 |
+| 3 | 60 | 6,666 | 988 | 520 | 520 | 372 |
+
+Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows include it. Psychubes and Resonance add to these base values.
 
 ## Inheritance
 

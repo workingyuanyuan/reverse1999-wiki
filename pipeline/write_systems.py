@@ -219,9 +219,9 @@ IT = {
 		lvcost='Level-up cost', lvlead='Raising an arcanist from level 1 to the cap of each Insight stage costs, in {dust} / {sharp}:', lvcols=('Rarity', 'Insight 0', 'Insight I', 'Insight II', 'Insight III', 'All stages'), lvnote='Level 1 of each stage comes with the Insight itself and costs no {dust} or {sharp}.',
 		costnote='Insight III also takes a Tome of the arcanist\'s Afflatus and higher-rarity materials.',
 		gives='What each Insight unlocks',
-		givesrows=[('Insight I', 'level cap {c1}; the first Inheritance passive'),
-			('Insight II', 'level cap {c2}; the second Inheritance passive; for 4-star and higher arcanists, a garment (all but Sonetto)'),
-			('Insight III', 'level cap {c3}; the third Inheritance passive (5 and 6 stars only); opens Euphoria for arcanists that have it')],
+		givesrows=[('Insight I', 'level cap {c1}; base stats +{b}% of their level 1 values; the first Inheritance passive'),
+			('Insight II', 'level cap {c2}; base stats +{b}% of their level 1 values; the second Inheritance passive; for 4-star and higher arcanists, a garment (all but Sonetto)'),
+			('Insight III', 'level cap {c3}; base stats +{b}% of their level 1 values; the third Inheritance passive (5 and 6 stars only); opens Euphoria for arcanists that have it')],
 		givescols=('Insight', 'Unlocks'),
 		eup='Euphoria opens at Insight III level 30 for a 6-star arcanist and at Insight III level 1 for a 5-star.',
 		por='Portrait', porline='A duplicate of an arcanist raises its Portrait by one level, up to Portrait 5; each level changes one skill.',
@@ -229,6 +229,7 @@ IT = {
 		src=[('re1999-data, mainland client {cn}: character_rank.json', 'character_rank'),
 			('re1999-data, mainland client {cn}: character_cosume.json', 'cosume'),
 			('re1999-data, mainland client {cn}: HeroConfig.lua (cost of a level-up)', 'heroconfig'),
+			('re1999-data, mainland client {cn}: SkillConfig.lua (stats each Insight adds)', 'skillconfig'),
 			('re1999-data-global, global client {gl}: character_rank.json and the names of materials', 'gl'),
 			('Reverse: 1999 Wiki (Fandom), Insight, revision 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -241,9 +242,9 @@ IT = {
 		lvcost='升級消耗', lvlead='神秘學家在各階洞悉從 1 級升到上限的消耗（{dust}／{sharp}）：', lvcols=('稀有度', '洞悉零', '洞悉一', '洞悉二', '洞悉三', '全部階段'), lvnote='每階洞悉的 1 級隨洞悉而來，不消耗{dust}與{sharp}。',
 		costnote='洞悉三另需該神秘學家靈感的典籍與更高稀有度的材料。',
 		gives='每階洞悉解鎖的內容',
-		givesrows=[('洞悉一', '等級上限 {c1}；第一個傳承被動'),
-			('洞悉二', '等級上限 {c2}；第二個傳承被動；4 星以上的神秘學家另得一套服裝（十四行詩除外）'),
-			('洞悉三', '等級上限 {c3}；第三個傳承被動（僅 5、6 星）；擁有狂想的神秘學家開放狂想')],
+		givesrows=[('洞悉一', '等級上限 {c1}；基礎屬性增加 1 級數值的 {b}%；第一個傳承被動'),
+			('洞悉二', '等級上限 {c2}；基礎屬性增加 1 級數值的 {b}%；第二個傳承被動；4 星以上的神秘學家另得一套服裝（十四行詩除外）'),
+			('洞悉三', '等級上限 {c3}；基礎屬性增加 1 級數值的 {b}%；第三個傳承被動（僅 5、6 星）；擁有狂想的神秘學家開放狂想')],
 		givescols=('洞悉', '解鎖'),
 		eup='6 星神秘學家在洞悉三 30 級開放狂想，5 星神秘學家在洞悉三 1 級開放。',
 		por='塑造', porline='重複獲得同一位神秘學家，塑造提升一級，最高塑造五；每一級改變一個技能。',
@@ -251,6 +252,7 @@ IT = {
 		src=[('re1999-data，中國大陸版用戶端 {cn}：character_rank.json', 'character_rank'),
 			('re1999-data，中國大陸版用戶端 {cn}：character_cosume.json', 'cosume'),
 			('re1999-data，中國大陸版用戶端 {cn}：HeroConfig.lua（升級消耗的計算）', 'heroconfig'),
+			('re1999-data，中國大陸版用戶端 {cn}：SkillConfig.lua（洞悉增加的屬性）', 'skillconfig'),
 			('re1999-data-global，國際版用戶端 {gl}：character_rank.json 與材料名稱', 'gl'),
 			('Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -263,9 +265,9 @@ IT = {
 		lvcost='レベルアップの消費', lvlead='各洞察段階でレベル1から上限まで上げる消費（{dust}／{sharp}）：', lvcols=('レア度', '洞察0', '洞察1', '洞察2', '洞察3', '全段階'), lvnote='各段階のレベル1は洞察によって得られ、{dust}と{sharp}は消費しない。',
 		costnote='洞察3ではその神秘学家の本源の典籍と、より高いレア度の素材も必要。',
 		gives='洞察ごとに解放されるもの',
-		givesrows=[('洞察1', 'レベル上限 {c1}、1つ目の伝承パッシブ'),
-			('洞察2', 'レベル上限 {c2}、2つ目の伝承パッシブ、★4以上の神秘学家は衣装（ソネット以外）'),
-			('洞察3', 'レベル上限 {c3}、3つ目の伝承パッシブ（★5と★6のみ）、狂想を持つ神秘学家は狂想が開放')],
+		givesrows=[('洞察1', 'レベル上限 {c1}、基礎ステータスがレベル1の値の{b}%上昇、1つ目の伝承パッシブ'),
+			('洞察2', 'レベル上限 {c2}、基礎ステータスがレベル1の値の{b}%上昇、2つ目の伝承パッシブ、★4以上の神秘学家は衣装（ソネット以外）'),
+			('洞察3', 'レベル上限 {c3}、基礎ステータスがレベル1の値の{b}%上昇、3つ目の伝承パッシブ（★5と★6のみ）、狂想を持つ神秘学家は狂想が開放')],
 		givescols=('洞察', '解放'),
 		eup='狂想は★6の神秘学家では洞察3のレベル30、★5では洞察3のレベル1で開放される。',
 		por='塑造', porline='同じ神秘学家を重ねて入手すると塑造が1段階上がり、塑造5が最大。各段階で1つのスキルが変わる。',
@@ -273,6 +275,7 @@ IT = {
 		src=[('re1999-data、中国本土版クライアント {cn}：character_rank.json', 'character_rank'),
 			('re1999-data、中国本土版クライアント {cn}：character_cosume.json', 'cosume'),
 			('re1999-data、中国本土版クライアント {cn}：HeroConfig.lua（レベルアップ消費の計算）', 'heroconfig'),
+			('re1999-data、中国本土版クライアント {cn}：SkillConfig.lua（洞察で上がるステータス）', 'skillconfig'),
 			('re1999-data-global、グローバル版クライアント {gl}：character_rank.json と素材名', 'gl'),
 			('Reverse: 1999 Wiki (Fandom)、Insight、版 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -285,9 +288,9 @@ IT = {
 		lvcost='레벨업 소모', lvlead='통찰 단계마다 레벨 1에서 상한까지 올리는 소모({dust} / {sharp}):', lvcols=('희귀도', '통찰 0', '통찰 1', '통찰 2', '통찰 3', '모든 단계'), lvnote='각 단계의 레벨 1은 통찰로 얻으며 {dust}와 {sharp}이 들지 않는다.',
 		costnote='통찰 3에는 그 마도학자 영감의 서적과 더 높은 희귀도의 재료도 든다.',
 		gives='통찰마다 해금되는 것',
-		givesrows=[('통찰 1', '레벨 상한 {c1}, 첫 번째 계승 패시브'),
-			('통찰 2', '레벨 상한 {c2}, 두 번째 계승 패시브, 4성 이상 마도학자는 의상(소네트 제외)'),
-			('통찰 3', '레벨 상한 {c3}, 세 번째 계승 패시브(5성과 6성만), 광상이 있는 마도학자는 광상 개방')],
+		givesrows=[('통찰 1', '레벨 상한 {c1}, 기본 능력치가 레벨 1 수치의 {b}%만큼 증가, 첫 번째 계승 패시브'),
+			('통찰 2', '레벨 상한 {c2}, 기본 능력치가 레벨 1 수치의 {b}%만큼 증가, 두 번째 계승 패시브, 4성 이상 마도학자는 의상(소네트 제외)'),
+			('통찰 3', '레벨 상한 {c3}, 기본 능력치가 레벨 1 수치의 {b}%만큼 증가, 세 번째 계승 패시브(5성과 6성만), 광상이 있는 마도학자는 광상 개방')],
 		givescols=('통찰', '해금'),
 		eup='광상은 6성 마도학자는 통찰 3 레벨 30, 5성은 통찰 3 레벨 1에 열린다.',
 		por='형상', porline='같은 마도학자를 중복으로 얻으면 형상이 한 단계 오르고 형상 5가 최대다. 단계마다 스킬 하나가 바뀐다.',
@@ -295,6 +298,7 @@ IT = {
 		src=[('re1999-data, 중국 본토 클라이언트 {cn}: character_rank.json', 'character_rank'),
 			('re1999-data, 중국 본토 클라이언트 {cn}: character_cosume.json', 'cosume'),
 			('re1999-data, 중국 본토 클라이언트 {cn}: HeroConfig.lua(레벨업 소모 계산)', 'heroconfig'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: SkillConfig.lua(통찰로 오르는 능력치)', 'skillconfig'),
 			('re1999-data-global, 글로벌 클라이언트 {gl}: character_rank.json과 재료 이름', 'gl'),
 			('Reverse: 1999 Wiki (Fandom), Insight, 판 20796', FANDOM_INSIGHT)],
 		aliases=INS_ALIASES),
@@ -390,12 +394,18 @@ def insight(lang):
 		cells.append(f'{num(sum(a for a, _ in st))} / {num(sum(b for _, b in st))}')
 		lv_rows.append(f'| {label(k)} | ' + ' | '.join(cells) + ' |')
 	c = data[6]['caps']
-	gives = [f'| {n} | {x.format(c1=c[1], c2=c[2], c3=c[3])} |' for n, x in t['givesrows']]
+	# Each Insight adds a share of the level-1 stats (character_rank `4#v`, SkillConfig.getHeroRankAttribute).
+	b = {e for r in g.cn('character_rank') if r['rank'] > 1 for e in r['effect'].split('|') if e.startswith('4#')}
+	if len(b) != 1:
+		sys.exit(f'Insight stat bonuses differ: {sorted(b)}')
+	b = f'{int(b.pop()[2:]) / 10:g}'
+	gives = [f'| {n} | {x.format(c1=c[1], c2=c[2], c3=c[3], b=b)} |' for n, x in t['givesrows']]
 	srcs = []
 	for title, u in t['src']:
 		title = title.format(cn=s.CN['build'], gl=s.GL['build'])
 		srcs.append((title, {'character_rank': g.CN_JSON + 'character_rank.json', 'gl': g.GL_JSON + 'character_rank.json',
-			'cosume': g.CN_JSON + 'character_cosume.json', 'heroconfig': CN_LUA + 'character/config/HeroConfig.lua'}.get(u, u)))
+			'cosume': g.CN_JSON + 'character_cosume.json', 'heroconfig': CN_LUA + 'character/config/HeroConfig.lua',
+			'skillconfig': CN_LUA + 'character/config/SkillConfig.lua'}.get(u, u)))
 	body = [f'## {FIRST["insight"][lang]}', '', t['lead'].format(sharp=sharp_name), '',
 		f'## {t["caps"]}', '', '| ' + ' | '.join(t['capcols']) + ' |', '| --- | --- | --- | --- | --- |'] + cap_rows + [
 		'', f'## {t["cost"]}', '', '| ' + ' | '.join(t['costcols']) + ' |', '| --- | --- | --- | --- |'] + cost_rows + [

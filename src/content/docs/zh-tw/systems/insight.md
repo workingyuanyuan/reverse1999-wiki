@@ -23,6 +23,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroConfig.lua（升級消耗的計算）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（洞悉增加的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
   - title: "re1999-data-global，國際版用戶端 111.0.1077：character_rank.json 與材料名稱"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796"
@@ -69,9 +71,9 @@ sources:
 
 | 洞悉 | 解鎖 |
 | --- | --- |
-| 洞悉一 | 等級上限 40；第一個傳承被動 |
-| 洞悉二 | 等級上限 50；第二個傳承被動；4 星以上的神秘學家另得一套服裝（十四行詩除外） |
-| 洞悉三 | 等級上限 60；第三個傳承被動（僅 5、6 星）；擁有狂想的神秘學家開放狂想 |
+| 洞悉一 | 等級上限 40；基礎屬性增加 1 級數值的 13.4%；第一個傳承被動 |
+| 洞悉二 | 等級上限 50；基礎屬性增加 1 級數值的 13.4%；第二個傳承被動；4 星以上的神秘學家另得一套服裝（十四行詩除外） |
+| 洞悉三 | 等級上限 60；基礎屬性增加 1 級數值的 13.4%；第三個傳承被動（僅 5、6 星）；擁有狂想的神秘學家開放狂想 |
 
 6 星神秘學家在洞悉三 30 級開放狂想，5 星神秘學家在洞悉三 1 級開放。
 
