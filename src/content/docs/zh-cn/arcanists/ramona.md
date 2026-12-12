@@ -1,7 +1,7 @@
 ---
 title: "拉莫纳"
 description: "拉莫纳是 6 星木灵感神秘学家，通过中毒造成精神创伤，并能改写队友的咒语。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "针对顽固派只在队友主动施放带有附灵改写的咒语时触发，且每次改写持续 1 回合。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-04-10 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/3/3a/Ramona.png/revision/latest?cb=20260410015002
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Ramona，修订版 93271"
     url: https://reverse1999.fandom.com/wiki/Ramona?oldid=93271
   - title: "【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-03-26）"
@@ -78,7 +78,7 @@ sources:
 
 **洞悉 0・先觉**：回合开始时，拉莫纳移除自身的【除灵委托】，并将与移除层数相同数量的己方普通咒语改写为【附灵】效果（优先改写拉莫纳的咒语）；
 
-主动使用改写【附灵】的咒语，拉莫纳会释放1次【针对顽固派】
+主动使用改写【附灵】的咒语，拉莫纳会对【首领优先】释放1次【针对顽固派】
 
 **洞悉 1・清晰的影子**：回合开始时，拉莫纳赋予自身1层【除灵委托】；
 
@@ -123,6 +123,7 @@ sources:
 - **灵魂溶剂**：视为中毒；回合结束时受到转化消耗的【中毒】数量\*使用者攻击\*50%的本源创伤；【灵魂溶剂】每存在1回合，结算伤害提升25%；持续时间结束时，额外造成已存在回合数\*使用者攻击\*350%的本源创伤（视为中毒伤害）
 - **高效除灵**：回合开始时，生成1张具有改写【附灵】的3阶预备咒语-亡魂勿近（不可驱散，重复获得时叠加持续时间）
 - **附灵**：改写咒语表面，己方主动使用改写【附灵】的咒语后，拉莫纳会释放1次【针对顽固派】，改写【附灵】持续1回合（无法和其他改写咒语表面的效果叠加）
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **针对顽固派**：群体攻击，对敌方全体造成250%精神创伤，使目标陷入1个【中毒】2回合，每回合结束时，对其造成使用者攻击\*40%的本源创伤；攻击命中后赋予目标1层【除灵剂】，持续2回合;
 
   本次攻击为1次追击

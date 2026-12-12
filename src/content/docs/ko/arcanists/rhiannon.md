@@ -1,7 +1,7 @@
 ---
 title: "리아논"
 description: "리아논은 정신 피해를 주고 아군을 강화하며 추가 턴을 여는 6성 야수 영감 서포터다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "감각 연결은 충전량 0%로 시작해 100%가 되어야 아군에게 추가 턴을 준다. 통찰 3을 열면 70%로 시작한다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2026-05-20 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/bf/Rhiannon.png/revision/latest?cb=20260520190022
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rhiannon, 판 93343"
     url: https://reverse1999.fandom.com/wiki/Rhiannon?oldid=93343
   - title: "【重返未来1999】百灵百验全能辅！小瑞安侬0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-04-30)"
@@ -116,10 +116,10 @@ sources:
 - **전력**: 과학 기술의 산물, 정밀 기계 사용에 활용(중첩 가능, 최대 30스택 중첩, 해제 불가).
 - **계시**: 신기한 빛 1포인트 소모할 때마다 계시가 1포인트씩 누적. 턴 시작 시마다 무작위로 일반 주문에 계시가 배분(각 일반 주문은 최대 5포인트까지 배분 가능하며, 턴 종료 시 사용하지 않은 주문이 보유한 계시는 초기화된다). \[계시\]를 보유한 주문을 직접 사용 시 주문 대기열 마지막에 \[즉흥 주문\] 추가되고, 해당 주문이 보유한 계시를 이번 \[즉흥 주문\]에 부여
 - **마도구**: 교감 에너지를 사용하면 마도구에 에너지가 충전됩니다. 행동 대기열 마지막에 마도구가 순환 작동하며 교감 에너지를 소모해 주문을 시전합니다.
-- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **중독**: 턴 종료 시 사용자 공격에 따른 고정 피해를 받음(중첩 가능)
 - **역장**: 보유자가 필드 위 지정 캐릭터에게 적용하는 능력, 퇴장 시 잃음
-- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **즉흥 주문**: 단일 공격, 랜덤 적군 목표 1명에게 200%의 정신 피해를 줌, 해당 공격으로 15%×누적 계시 수의 정신 피해를 추가로 줌, 축적된 계시 수가 3/6/12/20 이상일 시, 공격 횟수 +1/2/3/5(즉흥 주문이 피해를 줄 때 모든 아군의 평균 속성으로 계산 진행)
 
 ## 이름

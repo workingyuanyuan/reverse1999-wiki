@@ -1,7 +1,7 @@
 ---
 title: "材料"
 description: "重返未來：1999 的洞悉、共鳴、心相與荒原材料共 72 種，其中 41 種可以合成。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "關卡代號後標有厄險的，是該主線關卡的厄險模式，掉落的材料與故事模式不同。"
 lastVerified: 2026-12-09
 aliases:
@@ -19,10 +19,10 @@ aliases:
   - "Craft in the Wilderness"
   - "荒原合成"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json與各語言的名稱"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：item.json, formula.json, episode.json, bonus.json, chapter.json, jump.json, language_coder.json與各語言的名稱"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
   - title: "Reverse: 1999 Story Compendium，commit 32bb097：主線關卡的順序（關卡代號）"
     url: https://github.com/VioletWilde/Reverse1999-Story-Compendium/tree/32bb0978c14b933df871cfc60f745fd2b5af9d6c
   - title: "Reverse: 1999 Wiki (Fandom)：Trembling Tooth，修訂版本 107491"

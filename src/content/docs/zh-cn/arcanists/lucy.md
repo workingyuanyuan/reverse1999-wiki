@@ -1,7 +1,7 @@
 ---
 title: "露西"
 description: "露西是 6 星智灵感神秘学家，造成现实创伤，靠电能运作并升华自己的咒语。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "露西的咒语一次升华一张，每张需要一个技术革命，全队每获得 20 层电能给一个；三个咒语都升华后，至终的仪式才会升华。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2024-05-24 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/05/Lucy.png/revision/latest?cb=20240524031404
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Lucy，修订版 90493"
     url: https://reverse1999.fandom.com/wiki/Lucy?oldid=90493
   - title: "【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-05-16）"
@@ -72,7 +72,7 @@ sources:
 
 **洞悉 3・最初的传动Ⅲ**：释放至终的仪式后，获得【领袖影响】，持续2回合，并释放1次【动能守恒】，该咒语视为2阶咒语；
 
-每当1名敌方退场时，获得10层【电能】和1层【数据迭代】，并释放1次【动能守恒】，该咒语视为2阶咒语（1回合最多触发2次）
+每当1名敌方退场时，获得10层【电能】和1层【数据迭代】，并对【首领优先】释放1次【动能守恒】，该咒语视为2阶咒语（1回合最多触发2次）
 
 | 洞悉 | 等級上限 | 材料 |
 | --- | --- | --- |
@@ -111,6 +111,7 @@ sources:
 - **技术革命**：下回合开始时，从自身3个咒语中选择1个升华，若全部升华完毕，则升华至终的仪式（不可驱散）
 - **领袖影响**：【力场】效果：使其他友方克制伤害系数提升10%（不可驱散）
 - **动能守恒**：群体攻击，对敌方全体造成100%的现实创伤；消耗10层【电能】，本次攻击穿透率提升50%；升华后若目标当前生命低于50%，则额外造成50%现实创伤；升华后本次攻击无视闪避，不会触发反弹、反击
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **涌动电场**：回合开始时，涌动电场根据注入【电能】层数升级：注入【电能】值大于等于50时，术阵升级成【涌动电场lv2】，注入【电能】值大于等于120时，术阵升级成【涌动电场lv3】（当涌动电场消失时，注入的【电能】值将一同清空）
 - **涌动电场lv1**：己方角色创伤加成+15%，持续3回合
 - **电涌增幅**：进入【涌动电场lv3】后：露西获得2层【过充能弹】；处于【涌动电场lv3】下：攻击暴击后获得1层【过充能弹】

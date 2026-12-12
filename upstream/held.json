@@ -1,0 +1,14 @@
+{
+	"index: aisling (爱丝琳) new, mainland client only": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/scaffold.py (a script change); a page needs the owner's go-ahead",
+	"index: bozzetto (波泽蒂) new, mainland client only": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/scaffold.py (a script change); a page needs the owner's go-ahead",
+	"index: ogail (诺格青枝) new, mainland client only": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/scaffold.py, and a release cell other than 'not playable' for an arcanist not yet online with no date (scaffold.release; script changes); a page needs the owner's go-ahead",
+	"psychubes: new Psychube an-edible-puzzle": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/psychube.py (a script change)",
+	"psychubes: new Psychube the-dream-eaters-dream": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/psychube.py (a script change)",
+	"psychubes: new Psychube where-the-stairs-lead": "Traditional Chinese, Japanese and Korean names in UNOFFICIAL of pipeline/psychube.py (a script change)",
+	"psychubes/night-after-night: changed in extra, id, inGlobal, names, recommended, skill, stats, tags, text": "a slug for the new mainland Psychube 1453 夜以继夜, whose mainland English name Night After Night takes the slug of the global Psychube 1426 (pipeline/psychube.py records(); a script change); the page of 1426 is unchanged",
+	"garments/events: changed in cn 302702, cn 313603": "the expected counts in EXPECT of pipeline/garments.py (a script change): garments.py check fails at 113.0.1455",
+	"garments/index: changed in check fails, mainland only": "the expected counts in EXPECT of pipeline/garments.py (a script change): garments.py check fails at 113.0.1455",
+	"garments/pass: changed in cn 308804, cn 312505": "the expected counts in EXPECT of pipeline/garments.py (a script change): garments.py check fails at 113.0.1455",
+	"garments/sets: changed in cn, cn coming soon": "the expected counts in EXPECT of pipeline/garments.py (a script change): garments.py check fails at 113.0.1455",
+	"garments/store: changed in cn 314203, cn 315603, cn 315703": "the expected counts in EXPECT of pipeline/garments.py (a script change): garments.py check fails at 113.0.1455"
+}

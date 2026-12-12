@@ -1,7 +1,7 @@
 ---
 title: "皮克勒斯"
 description: "皮克勒斯是 6 星岩灵感神秘学家，造成精神创伤，并以至终的仪式提高全队伤害。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "皮克勒斯只有在自身未主动施放咒语的回合结束时才会获得命题的澄清，且每次强化咒语都会消耗 1 层。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2023-11-19 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c7/Pickles.png/revision/latest?cb=20231119071910
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Pickles，修订版 85042"
     url: https://reverse1999.fandom.com/wiki/Pickles?oldid=85042
   - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春风满马，2023-07-06）"
@@ -94,7 +94,7 @@ sources:
 
 **闪念 1・等级 1**：回合开始时，使自身前方相邻友方获得【增益集合】中的随机1种，持续2回合，若目标为岩灵感则改为获得2种
 
-自身前方相邻友方若为岩灵感，则任意友方行动后，皮克勒斯额外使用2阶**皮球的审谛**攻击生命百分比最高的敌方（每回合最多1次）
+自身前方相邻友方若为岩灵感，则任意友方行动后，皮克勒斯对【首领优先】释放2阶**皮球的审谛**，每回合最多1次
 
 **闪念 1・等级 2**：使用**皮球的审谛**后，额外使自身前方相邻友方获得1层【激昂】
 
@@ -107,6 +107,7 @@ sources:
 - **命题的澄清**：皮克勒斯的下一次普通咒语或至终的仪式获得强化（生效后减少1层）
 - **反制**：赋予持续的反制状态，被攻击时触发效果
 - **增益集合**：共有4种效果：穿透率+20%，暴击率+15%，暴击创伤+30%，吸血率+15%
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **激昂**：攻击时，创伤加成+50%（生效后减少1层）
 
 ## 名称

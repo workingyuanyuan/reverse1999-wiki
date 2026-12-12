@@ -1,7 +1,7 @@
 ---
 title: "Rubuska"
 description: "Rubuska is a 6-star Mineral healer and Bloodtithe support who deals Reality DMG based on her Max HP."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "While Rubuska is on the field, Shadow Friend costs every ally 10% of current HP at the start of each round; that HP loss feeds Shadow Cloak and Bloodtithe."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "Image file, uploaded 2026-03-11"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/89/Rubuska.png/revision/latest?cb=20260311162440
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character and skill tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, global client 111.0.1080: character and skill tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rubuska, revision 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
@@ -162,3 +162,4 @@ After an ally is attacked, Rubuska restores (own Max HP x12%) HP to all allies, 
 ## Edition differences
 
 - On the mainland client a team cannot hold Bloodtithe together with Lingering Glow or 洞知眼 (a status of the mainland client only); the global client's text has no such clause.
+- Rubuska's Euphoria is out only on the mainland China service.

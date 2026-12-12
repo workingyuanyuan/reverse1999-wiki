@@ -1,7 +1,7 @@
 ---
 title: "플러터 페이지"
 description: "플러터 페이지는 현실 피해를 주고 모든 아군의 공격에 추가 피해를 더하는 6성 천체 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "역장은 턴 시작 시의 풍속 스택에 따라 정해진다. 5스택에 종이 퍼레이드, 15스택에 시트 웨이브, 25스택에 대지와의 작별을 얻는다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2024-11-02 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/4c/Flutterpage.png/revision/latest?cb=20241102052117
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Flutterpage, 판 84991"
     url: https://reverse1999.fandom.com/wiki/Flutterpage?oldid=84991
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣 (Bilibili, 春风满马, 2024-11-21)"

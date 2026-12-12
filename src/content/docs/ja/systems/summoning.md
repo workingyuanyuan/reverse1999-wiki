@@ -1,7 +1,7 @@
 ---
 title: "召喚と天井"
 description: "リバース：1999 の召喚確率と天井：★6の基礎確率は1.5%、60回連続未出現で上昇し、70回以内に★6確定。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1422（バージョン 4.1）とグローバル版クライアント 111.0.1077（バージョン 3.9）。召喚ルールは両者で同一"
+appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）とグローバル版クライアント 111.0.1080（バージョン 3.9）。召喚ルールは両者で同一"
 caveat: "天井の回数を共有し次へ引き継ぐのは期間限定キャラ召喚のみ。このルールが挙げるのは回数と上昇した確率で、すり抜け後の確定はその召喚のピックアップキャラを指す。"
 lastVerified: 2026-11-22
 aliases:
@@ -19,12 +19,12 @@ aliases:
   - "모집"
   - "천장"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -37,7 +37,7 @@ sources:
 | ★3 | 45% |
 | ★2 | 5% |
 
-湖の契約を除くすべての召喚でこの確率が使われ、どの召喚でも10回召喚ごとに★4以上の神秘学家が少なくとも1体出現する。
+湖の契約と湖的礼遇を除くすべての召喚でこの確率が使われ、どの召喚でも10回召喚ごとに★4以上の神秘学家が少なくとも1体出現する。
 
 ## 天井
 
@@ -61,7 +61,7 @@ sources:
 | 朔日祭限定召喚、周年限定召喚、パレード限定召喚 | 独自、次回の同種召喚とは共有しない | リセット | 50%、外れた場合は次が確定 |
 | プレイヤーが★6を選ぶ限定復刻召喚（限定复刻自选征集） | 独自 | リセット | 50%、外れた場合は次が確定 |
 | コラボ召喚 | 独自 | リセット | 50%、外れた場合は次が確定 |
-| その他の期間限定イベント召喚（湖の豊穣、湖の契約、湖の啓示、湖の贈り物、湖の約束、朔日の飛雪） | 独自 | リセット | 各召喚のルールどおり |
+| その他の期間限定イベント召喚（湖の豊穣、湖の契約、湖的礼遇、湖の啓示、湖の贈り物、湖の約束、朔日の飛雪） | 独自 | リセット | 各召喚のルールどおり |
 
 朔日祭限定召喚、周年限定召喚、パレード限定召喚の神秘学家は他の種類の召喚には追加されず、後の同種召喚か限定復刻召喚で再登場する。これらの召喚では1回ごとにシークレットボイスを1個獲得し、召喚ショップで限定神秘学家、ピックアップ★5、または素材と交換できる。シークレットボイスはショップ終了時に期限切れとなる。
 
@@ -75,6 +75,7 @@ sources:
 | --- | --- |
 | 最初の一滴（第一滴雨）、初心者向け召喚 | 最大30回召喚、30回以内に★6確定 |
 | 湖の契約（湖的许诺） | 30回以内に金のかせを1個獲得、最大60回召喚。召喚終了前に金のかせを開いて★6を1体選択 |
+| 湖的礼遇（中国大陸版クライアントのみ） | 召喚前に6個の金纺锭から2個を選ぶ（同じものを2回選んでもよい）。30回以内にそのうち1個を獲得し、各金纺锭は1回まで。最大60回召喚で、2個獲得後は召喚できない。★6は直接出現せず、金纺锭の基礎確率は 0.75%（天井込みの総合確率 3.71%）。召喚終了前に金纺锭を開いて★6を1体選択 |
 | 金の糸車（金纺轮） | バージョン 2.2 の湖の中央プールから模擬10連召喚を行うアイテム。毎回★6が少なくとも1体含まれ、どの天井回数にも数えない |
 | コラボ召喚 | 100回目、160回目、220回目、280回目の召喚で追加報酬：コラボ神秘学家1体、またはその神秘学家と別の報酬からの選択 |
 

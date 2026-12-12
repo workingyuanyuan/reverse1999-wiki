@@ -1,7 +1,7 @@
 ---
 title: "資源ステージ"
 description: "リバース：1999 の資源ステージは 8 種類あり、それぞれ 4〜7 ステージで、細胞活性を 12〜30 消費する。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "霊の神秘学家は森林の姿と野獣の地の洞察素材を、知の神秘学家は山脈の声と流星の丘の洞察素材を使う。"
 lastVerified: 2026-12-09
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "刷微塵"
   - "刷微尘"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.jsonと各言語の名称"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：episode.json, chapter.json, bonus.json, character_rank.json, language_coder.json, battle.json, monster_group.json, monster.json, monster_skill_template.jsonと各言語の名称"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
   - title: "Reverse: 1999 Wiki (Fandom)：The Poussiere、版 7621"
     url: https://reverse1999.fandom.com/wiki/The_Poussiere?oldid=7621
   - title: "Reverse: 1999 Wiki (Fandom)：Mintage Aesthetics、版 7620"

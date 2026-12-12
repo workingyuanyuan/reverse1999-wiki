@@ -1,7 +1,7 @@
 ---
 title: "実装日"
 description: "リバース：1999 の神秘学家の多くは、中国本土版の78〜209日後にグローバル版へ実装される。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "グローバル版の実装は中国本土版の 0 日後から 209 日後まで。中国本土版にのみ実装された神秘学家には、発表されるまでグローバル版の日付がない。"
 lastVerified: 2026-11-23
 aliases:
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom)：各神秘学家のインフォボックスの実装日、2026-11-22 に読んだもの"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## 両版の実装の間隔
 

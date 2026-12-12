@@ -1,7 +1,7 @@
 ---
 title: "哑谜"
 description: "哑谜是 6 星智灵感电能辅助角色，造成现实创伤，并以壁障保护全队。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "哑谜保护全队的壁障无法与护盾同时存在。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-05-20 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/8b/Enigma.png/revision/latest?cb=20260520183607
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Enigma，修订版 92535"
     url: https://reverse1999.fandom.com/wiki/Enigma?oldid=92535
   - title: "【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-09）"
@@ -116,7 +116,7 @@ sources:
 - **壁障**：能够抵消我方全体受到的伤害，己方同时1/2/3/4位及以上目标受击时，每点【壁障】可抵消1/1.2/1.5/1.8点伤害；【壁障】耗尽前我方生命值不会削减，耗尽后效果移除；【壁障】无法与护盾共存
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
 - **破译仪**：使己方全体获得20%的暴击创伤，队伍中每曾移除1层【密文】，可额外获得2%的创伤加成（至多计入30层，生效后清空移除的【密文】计数）
-- **循环链**：叠加至5层时，释放一次【闭环规律】，并扣除5层【循环链】(至多叠加9层)
+- **循环链**：叠加至5层时，对【首领优先】释放一次【闭环规律】，并扣除5层【循环链】(至多叠加9层)
 - **电涌增幅**：进入【涌动电场lv3】后，使自身激情+1；
 
   处于【涌动电场lv3】时，己方每回合开始时获得3层【密文】；全体己方攻击时，每点【电能】获得0.4%的术法威力；现实创伤类角色攻击时，每点【电能】额外造成6%的现实创伤；精神创伤类角色攻击时，每点【电能】额外获得0.4%的术法威力
@@ -124,6 +124,7 @@ sources:
 - **涌动电场lv1**：己方角色创伤加成+15%，持续3回合
 - **闭环规律**：群体攻击，对所有敌人造成200%的现实创伤，并使己方全体获得5层【密文】，并额外获得自身攻击280%【壁障】，若已持有【壁障】，将此【壁障】叠加至原【壁障】上，叠加的【壁障】不超过哑谜攻击\*1250%；持有该【壁障】时，己方全体每回合可共享6次免疫【控制】的效果；攻击后使自身激情+1，并获得5层【电能】
 - **涌动电场lv3**：己方角色仪式威力+35%，术法威力+25%，创伤加成+15%，持续2回合
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **涌动电场lv2**：己方角色术法威力+25%，创伤加成+15%，持续3回合
 
 ## 名称

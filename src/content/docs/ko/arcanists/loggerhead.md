@@ -1,7 +1,7 @@
 ---
 title: "로거헤드"
 description: "로거헤드는 정신 피해를 주고 반격으로 상태 이상을 퍼뜨리는 5성 나무 영감 치료사다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "로거헤드는 기억 회상 상태인 아군만 치료하며, 턴 종료 시 자신이 가진 맑은 머리 스택마다 대상 최대 HP의 1.2%를 회복시킨다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2025-01-16 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/43/Loggerhead.png/revision/latest?cb=20250116101942
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Loggerhead, 판 85013"
     url: https://reverse1999.fandom.com/wiki/Loggerhead?oldid=85013
   - title: "【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣 (Bilibili, 春风满马, 2025-01-17)"
@@ -97,7 +97,7 @@ sources:
 - **맑은 머리**: 치료율 +3%, 2턴간 지속, 스택별 턴 개별 계산(최대 20스택 중첩)
 - **경직**: 2스택 중첩 시 석화로 변경 또는 이미 존재하는 석화 1턴 연장.
 - **중독**: 턴 종료 시 사용자 공격×30%의 고정 피해를 받음(중첩 가능)
-- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 
 ## 이름
 

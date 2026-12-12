@@ -1,8 +1,8 @@
 ---
 title: "格林杜尔"
 description: "格林杜尔是 4 星兽灵感神秘学家，搭配老鹰追击造成现实创伤，只在中国大陆版上线。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版）；国际版客户端 111.0.1077（3.9 版）"
-caveat: "格林杜尔只在中国大陆版上线：国际版客户端 111.0.1077 里没有格林杜尔。其名称在国际版还没有官方译名，技能说明只有中国大陆版的简体中文原文。"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版）；国际版客户端 111.0.1080（3.9 版）"
+caveat: "格林杜尔只在中国大陆版上线：国际版客户端 111.0.1080 里没有格林杜尔。其名称在国际版还没有官方译名，技能说明只有中国大陆版的简体中文原文。"
 lastVerified: 2026-11-22
 aliases:
   - "Glyndŵr"
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-08-18 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c9/Glynd%C5%B5r.png/revision/latest?cb=20260818172956
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：skill.json 与 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077（没有格林杜尔的条目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：skill.json 与 skill_effect.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080（没有格林杜尔的条目）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Glyndŵr，修订版 101416"
     url: https://reverse1999.fandom.com/wiki/Glyndŵr?oldid=101416
   - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
@@ -73,7 +73,7 @@ sources:
 
 ## 至终的仪式：为加餐而战
 
-自我治疗，回复攻击\*50%生命；若【勇士尘酿鹰】不在场，召唤【勇士尘酿鹰】，否则依次使用Ⅰ阶【安温赐福】和【无影猎手】各1次（均视为1次额外行动）
+自我治疗，回复攻击\*50%生命；若【勇士尘酿鹰】不在场，召唤【勇士尘酿鹰】，否则使用1阶【安温赐福】，并对【首领优先】释放【无影猎手】（均视为1次额外行动）
 
 ## 传承
 
@@ -106,6 +106,7 @@ sources:
 - **安温赐福**：群体增强，使己方全体创伤加成提升30%，持续2回合；
 
   若【勇士尘酿鹰】在场，【勇士尘酿鹰】将使己方全体额外行动创伤加成提升15%，持续2回合
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **无影猎手**：群体攻击，对2名敌方造成160%现实创伤；
 
   若【勇士尘酿鹰】在场，【勇士尘酿鹰】将对本次行动的主目标和随机1名其它敌方追加1次80%现实创伤的攻击，该追击视为1次额外行动

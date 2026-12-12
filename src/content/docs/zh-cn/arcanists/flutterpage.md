@@ -1,7 +1,7 @@
 ---
 title: "纸信圈儿"
 description: "纸信圈儿是 6 星星灵感神秘学家，造成现实创伤并为每名队友的攻击附加伤害。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的力场只在回合开始时依风速层数切换：5 层为纸片游行、15 层为床单波浪、25 层为告别大地。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2024-11-02 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/4c/Flutterpage.png/revision/latest?cb=20241102052117
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Flutterpage，修订版 84991"
     url: https://reverse1999.fandom.com/wiki/Flutterpage?oldid=84991
   - title: "【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春风满马，2024-11-21）"
@@ -67,7 +67,7 @@ sources:
 
 ## 至终的仪式：长不大的梦想
 
-自我吟诵，回复全部灵光，将自身咒语转化为【白鸟的问候】并尽可能地释放；
+自我吟诵，回复全部灵光，将自身咒语转化为【白鸟的问候】并尽可能地对【首领优先】释放；
 
 进入【长不大的梦想】状态3回合，吟诵过程中无法获得激情
 
@@ -112,9 +112,10 @@ sources:
 - **风速**：回合开始时，纸信圈儿根据自身风速层数，获得对应的力场，移除其他的风速力场；最多叠加50层
 - **连续行动Ⅰ**：行动点+1
 - **白鸟的问候**：群体攻击，对敌方全体造成40%现实创伤，对主目标额外造成40%现实创伤
-- **长不大的梦想**：回合开始时，回复全部灵光，将自身咒语转化为【白鸟的问候】并尽可能地释放；
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
+- **长不大的梦想**：回合开始时，回复全部灵光，将自身咒语转化为【白鸟的问候】并尽可能地对【首领优先】释放；
 
-  回合结束时，释放一次【白鸟的问候】；
+  回合结束时，对【首领优先】释放一次【白鸟的问候】；
 
   吟诵结束时，根据当前所处的风速力场，使自身激情+1/2/3;
 

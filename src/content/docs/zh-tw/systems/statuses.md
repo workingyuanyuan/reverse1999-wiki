@@ -1,7 +1,7 @@
 ---
 title: "狀態效果"
 description: "重返未來：1999 的狀態分為正面與負面，驅散移除正面狀態，淨化移除負面狀態。"
-appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）；國際版用戶端 111.0.1077（3.9 版）"
+appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1455（4.1 版）；國際版用戶端 111.0.1080（3.9 版）"
 caveat: "石化在持有者受到現實創傷攻擊時解除，冰凍則在受到精神創傷攻擊時解除，因此對應類型的攻擊會讓受控制的敵人脫離控制。"
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：skill_eff_desc.json（狀態）與每位神秘學家的技能文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：skill_eff_desc.json 與各語言文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：loading_text.json（作戰手冊提示）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：skill_eff_desc.json（狀態）與每位神秘學家的技能文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：skill_eff_desc.json 與各語言文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：loading_text.json（作戰手冊提示）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春風滿馬，2023-06-27）"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-17）"
@@ -124,7 +124,7 @@ sources:
 | 即興咒語 | 單體攻擊，對隨機1名敵方目標造成200%精神創傷，本次攻擊額外造成15%\*計入啟示數量的精神創傷，當計入的啟示大於等於3/6/12/20時，攻擊次數+1/2/3/5（即興咒語造成傷害時使用己方全體的平均屬性進行計算） | [阿萊夫](/zh-tw/arcanists/aleph/)、[泥鯭的士](/zh-tw/arcanists/an-an-lee/)、[芭卡洛兒](/zh-tw/arcanists/barcarola/)、[庫珀花環](/zh-tw/arcanists/kiperina/)、[瑪蒂爾達](/zh-tw/arcanists/matilda/)、[鷺鷥剪](/zh-tw/arcanists/paper-heron/)、[星銻](/zh-tw/arcanists/regulus/)、[牙仙](/zh-tw/arcanists/tooth-fairy/)、[遠旅](/zh-tw/arcanists/voyager/) |
 | 電能 | 科技的產物，用來使用精密器械（可以疊加，最多疊加30層，不可驅散） | [灰調藍](/zh-tw/arcanists/brume/)、[卡戎](/zh-tw/arcanists/charon/)、[告死鳥](/zh-tw/arcanists/corvus/)、[啞謎](/zh-tw/arcanists/enigma/)、[愛茲拉](/zh-tw/arcanists/ezra/)、[露西](/zh-tw/arcanists/lucy/)、[烏爾里希](/zh-tw/arcanists/ulrich/) |
 | 湧動電場 | 回合開始時，湧動電場根據注入【電能】層數升級：注入【電能】值大於等於50時，術陣升級成【湧動電場lv2】，注入【電能】值大於等於120時，術陣升級成【湧動電場lv3】（當湧動電場消失時，注入的【電能】值將一同清空） | [灰調藍](/zh-tw/arcanists/brume/)、[卡戎](/zh-tw/arcanists/charon/)、[告死鳥](/zh-tw/arcanists/corvus/)、[啞謎](/zh-tw/arcanists/enigma/)、[愛茲拉](/zh-tw/arcanists/ezra/)、[露西](/zh-tw/arcanists/lucy/)、[烏爾里希](/zh-tw/arcanists/ulrich/) |
-| 術具 | 通過使用交感能量為術具充能，在行動序列末尾，術具循環運轉，消耗交感能量釋放咒語 | [琺瑯眼](/zh-tw/arcanists/coppelia/)、[回聲謠](/zh-tw/arcanists/everecho/)、[赫多涅](/zh-tw/arcanists/hedone/)、[星銻](/zh-tw/arcanists/regulus/)、[雙生舞伶](/zh-tw/arcanists/the-twins/) |
+| 術具 | 通過使用交感能量為術具充能，在行動序列末尾，術具循環運轉，消耗交感能量釋放咒語 | [琺瑯眼](/zh-tw/arcanists/coppelia/)、[回聲謠](/zh-tw/arcanists/everecho/)、[赫多涅](/zh-tw/arcanists/hedone/)、[伽菈波那](/zh-tw/arcanists/kaalaa-baunaa/)、[星銻](/zh-tw/arcanists/regulus/)、[雙生舞伶](/zh-tw/arcanists/the-twins/) |
 | 禮儀 | 儀式威力提升3%（效果可疊加，最多疊加100層，不可驅散，釋放至終的儀式後消失） | [拉拉泉](/zh-tw/arcanists/la-source/)、[紅弩箭](/zh-tw/arcanists/lilya/)、[鄧肯先生](/zh-tw/arcanists/mr-duncan/)、[命名日](/zh-tw/arcanists/name-day/)、[鬃毛沙礫](/zh-tw/arcanists/shamane/) |
 | 主格特殊咒語 | 釋放該咒語視為角色主動行動 | [貝麗爾](/zh-tw/arcanists/beryl/)、[冷週六](/zh-tw/arcanists/hissabeth/)、[卡珊卓](/zh-tw/arcanists/kassandra/)、[無名者](/zh-tw/arcanists/ms-stranger/) |
 | 穩態本源創傷 | 該類型的本源創傷不會受到屬性加成影響 | [赫多涅](/zh-tw/arcanists/hedone/)、[卡卡尼亞](/zh-tw/arcanists/kakania/)、[洛倫茲蝴蝶](/zh-tw/arcanists/lorentz-butterfly/) |

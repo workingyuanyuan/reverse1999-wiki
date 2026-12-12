@@ -1,7 +1,7 @@
 ---
 title: "共鳴"
 description: "リバース：1999 の共鳴は洞察1で開放され、★5・★6は最大レベル15、ほかは10。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "共鳴レベル11から15は★5と★6の神秘学家だけにあり、洞察3が必要。★2、★3、★4の神秘学家はレベル10まで。"
 lastVerified: 2026-11-23
 aliases:
@@ -19,10 +19,10 @@ aliases:
   - "察知"
   - "감지"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：talent_style.json と素材名、変調名"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：talent_style.json と素材名、変調名"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/talent_style.json
   - title: "BWIKI、十四行诗、版 26647（共鳴と変調の素材）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
   - title: "春风满马による「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2023-12-22）"

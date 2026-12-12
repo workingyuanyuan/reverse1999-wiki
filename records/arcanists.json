@@ -1,7 +1,7 @@
 {
 	"build": {
-		"cn": "113.0.1422",
-		"gl": "111.0.1077"
+		"cn": "113.0.1455",
+		"gl": "111.0.1080"
 	},
 	"arcanists": [
 		{
@@ -20048,7 +20048,7 @@
 			"inGlobal": true,
 			"online": true,
 			"birthday": "5/29",
-			"euphoria": false,
+			"euphoria": true,
 			"euphoriaGlobal": false,
 			"insight": [
 				{
@@ -25270,10 +25270,12 @@
 			"afflatus": "Beast",
 			"damage": "Reality",
 			"tagsZh": [
-				"输出"
+				"输出",
+				"位移",
+				"改写"
 			],
 			"inGlobal": false,
-			"online": false,
+			"online": true,
 			"birthday": "1/7",
 			"euphoria": false,
 			"euphoriaGlobal": false,

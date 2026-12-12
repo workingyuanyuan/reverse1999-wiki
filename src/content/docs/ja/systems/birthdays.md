@@ -1,7 +1,7 @@
 ---
 title: "誕生日"
 description: "リバース：1999 の神秘学家 139 人にはそれぞれ誕生日があり、そのうち 23 の日付は 2〜3 人の誕生日が重なる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "誕生日は月と日だけで、年はない。両方のクライアントにいる神秘学家では、中国本土版とグローバル版の日付は同じ。"
 lastVerified: 2026-12-09
 aliases:
@@ -14,10 +14,10 @@ aliases:
   - "キャラクター 誕生日"
   - "캐릭터 생일"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
 ---
 ## 1月
 

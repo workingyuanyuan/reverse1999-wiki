@@ -1,7 +1,7 @@
 ---
 title: "Plant arcanists"
 description: "Reverse: 1999 has 27 arcanists of the Plant Afflatus."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "An arcanist whose global release says not yet is out only on the mainland China service; the mainland service runs about two versions ahead."
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "나무 영감 마도학자"
   - "木灵感神秘学家"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global, global client 111.0.1077: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global, global client 111.0.1080: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom): release dates"
     url: https://reverse1999.fandom.com/
 ---

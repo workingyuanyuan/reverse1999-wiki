@@ -1,7 +1,7 @@
 ---
 title: "坦南特"
 description: "坦南特是 5 星兽灵感神秘学家，造成现实创伤、为全队提供护盾并降低敌方现实防御。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "一束星河的护盾只持续 1 回合，且受到伤害 -20% 的效果仅在护盾存在期间有效。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2023-11-02 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/b0/Tennant.png/revision/latest?cb=20231102054533
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Tennant，修订版 90926"
     url: https://reverse1999.fandom.com/wiki/Tennant?oldid=90926
 ---
@@ -94,7 +94,7 @@ sources:
 
 **闪念 1・等级 2**：释放**一颗真诚的心**时，己方每持有一种子弹，则额外造成40%现实创伤，该效果最多额外造成200%现实创伤
 
-**闪念 1・等级 3**：己方任意行动后，若自身【钻石子弹】大于等于2颗，则释放1阶**一颗闪钻**（每回合最多生效1次）
+**闪念 1・等级 3**：己方任意行动后，若自身【钻石子弹】大于等于2颗，则对【首领优先】释放1阶**一颗闪钻**（每回合最多生效1次）
 
 **闪念 1・等级 4**：自身每触发2颗【钻石子弹】，立即释放1阶**一束星河**（每回合最多生效1次）
 
@@ -103,6 +103,7 @@ sources:
 - **护盾**：持续时间内，抵挡一定创伤
 - **钻石子弹**：攻击后，使目标2回合内现实防御-30%（生效后减少1层）
 - **一束星河**：使己方全体获得护盾
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

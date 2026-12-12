@@ -1,7 +1,7 @@
 ---
 title: "泥鯭的士"
 description: "泥鯭的士是 6 星木靈感神秘學家，造成現實創傷並增益全隊；她有狂想。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "休息時間與捉鬼時間每回合交替切換，因此她最右側咒語升階的效果每隔一回合才觸發一次。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "圖片檔，2023-10-20 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/64/An-an_Lee.png/revision/latest?cb=20231020001311
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，An-an Lee，修訂版 84949"
     url: https://reverse1999.fandom.com/wiki/An-an_Lee?oldid=84949
   - title: "春風滿馬在〈【重返未来1999】最短评测？泥鯭的士0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-21）"

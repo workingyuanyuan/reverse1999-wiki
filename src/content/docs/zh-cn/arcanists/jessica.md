@@ -1,7 +1,7 @@
 ---
 title: "洁西卡"
 description: "洁西卡是 6 星木灵感神秘学家，造成现实创伤并使敌人中毒；她有狂想。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "白绒毯每多一层中毒的加成依阶次最多 +40%、+60% 或 +100%；只有她的第一个闪念会提高这个上限。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2023-12-01 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/e/e8/Jessica.png/revision/latest?cb=20231201072220
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Jessica，修订版 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春风满马，2023-08-17）"
@@ -109,7 +109,7 @@ sources:
 
 **闪念 2・等级 2**：**凝视来自深林之中**命中后，立即结算敌方全体的【中毒】状态
 
-**闪念 2・等级 3**：**白绒毯**及**好朋友**命中后，赋予目标2个【中毒】状态2回合，回合结束时受到使用者攻击\*30%的本源创伤；回合结束时，若敌方携带【中毒】数量最多的敌人携带至少5个【中毒】，对生命百分比最高的敌人释放一次1阶**白绒毯**并获得1点激情
+**闪念 2・等级 3**：**白绒毯**及**好朋友**命中后，赋予目标2个【中毒】状态2回合，回合结束时受到使用者攻击\*30%的本源创伤；回合结束时，若敌方携带【中毒】数量最多的敌人携带至少5个【中毒】，对【首领优先】释放一次1阶**白绒毯**并获得1点激情
 
 **闪念 2・等级 4**：【菌丝蔓延】获得效果：持有者受到的【中毒】伤害提升10%；持有者【中毒】效果每被结算1次，使用者在回合结束时赋予其一层【菌种】状态，持续3回合；赋予敌方【菌丝蔓延】状态时，目标每有1层【菌种】状态，就赋予目标1个持续2回合的【中毒】状态，回合结束时受到使用者攻击\*30%的本源创伤，之后移除目标的【菌种】状态
 
@@ -120,6 +120,7 @@ sources:
 - **石上苔藓**：触发特殊效果（最多叠加10层）
 - **石化**：无法行动，受到现实创伤攻击后解除
 - **菌丝蔓延**：回合开始时结算持有者1回合【中毒】效果，【中毒】回合数不会因为本次结算而减少
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **菌种**：洁西卡会将其转化为【中毒】状态（可叠加，最多叠加4层）
 
 ## 名称

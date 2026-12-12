@@ -1,7 +1,7 @@
 ---
 title: "로렌츠 버터플라이"
 description: "로렌츠 버터플라이는 정신 피해를 주고 여광 팀을 지원하는 6성 지능 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "로렌츠 버터플라이가 팀에 주는 피해 보너스와 마법 위력 보너스는 여광 아군 수(1명, 2명, 3명)에 따라 커지며, 여광은 최대 600까지만 센다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2026-03-25 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/51/Lorentz_Butterfly.png/revision/latest?cb=20260325210807
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Lorentz Butterfly, 판 100694"
     url: https://reverse1999.fandom.com/wiki/Lorentz_Butterfly?oldid=100694
   - title: "【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放 (Bilibili, 春风满马, 2026-03-05)"
@@ -113,14 +113,14 @@ sources:
 
 ## 상태
 
-- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **안정 고정 피해**: 해당 유형의 고정 피해는 속성 보너스의 영향을 받지 않음
 - **개시의 날갯짓**: 공격 시 추가로 \[연소\] 1스택 부여
 - **여광**: 임의 적에게 \[연소\] \[빛무리\] 부여 시 \[여광\] 누적, 몬스터 수량이 적을수록 \[여광\]이 더 많이 누적
 - **연속 행동Ⅰ**: 행동 횟수 +1
 - **예비 주문**: 예비 주문 사용 시 동명의 주문으로 간주. 턴 종료 시 사용하지 않은 예비 주문은 전부 제거됨.
 - **프랙탈 차원**: 주문 표면 덮어쓰기, 사용 시 행동 횟수를 소모하지 않고 열정을 획득하지 않으며, 합성 불가(다른 주문 표면 덮어쓰기 효과와 중첩 불가)
-- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
 
 ## 이름

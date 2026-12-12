@@ -1,7 +1,7 @@
 ---
 title: "생일"
 description: "리버스: 1999 마도학자 139명은 저마다 생일이 있고, 그중 23개 날짜는 두세 명의 생일이 겹친다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "생일은 월과 일만 있고 연도는 없다. 두 클라이언트에 모두 있는 마도학자는 중국 본토와 글로벌 클라이언트의 날짜가 같다."
 lastVerified: 2026-12-09
 aliases:
@@ -14,10 +14,10 @@ aliases:
   - "キャラクター 誕生日"
   - "캐릭터 생일"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json(roleBirthday)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character.json(roleBirthday)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json(roleBirthday)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: character.json(roleBirthday)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
 ---
 ## 1월
 

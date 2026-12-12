@@ -1,7 +1,7 @@
 ---
 title: "이니그마 프로필"
-description: "글로벌 클라이언트에서 이니그마의 의상은 3벌, 음성은 51개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+description: "글로벌 클라이언트에서 이니그마의 의상은 3벌, 음성은 50개다."
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 이니그마에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "哑谜 档案"
   - "エニグマ プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -190,7 +190,6 @@ sources:
 | 신뢰-아침 | 섀넌은 새벽녘에 사색하는 걸 즐겼고, 수많은 연구자 역시 깊은 꿈 속에서 영감을 얻어 깨어나곤 합니다. 확실히 세상은 이른 아침에 더 해독하기 쉽죠. 해적의 로큰롤이나 점술사의 디스코처럼... 타인의 은밀한 취향이 적나라하게 드러나기도 하니까요. 여기 벽 보강 신청서와 방음재 구매 요청서입니다. 가급적 빨리 처리 부탁드립니다. |
 | 밤 | 저녁은 빵 하나면 충분합니다. 신문에 실린 낱말 퍼즐을 일주일치나 모아두었거든요. 설마 당신도 이 가방이 폐지 수거함으로 변하는 걸 원치는 않으시겠죠? |
 | 신뢰-밤 | 어둠 속의 암벽은 오직 윤곽으로만 존재할 뿐입니다. 하지만 손을 어느 틈에 끼워야 할지, 발을 어느 바위에 디뎌야 할지는 반복된 등반을 통해 이미 증명되었죠. 지금은 그저 경로가 바뀌었을 뿐. 낯설긴 해도 방향은 잡았으니, 남은 건 끊임없는 시도뿐입니다. 정상은 변함없이 그곳에 있으니까요. |
-| 신뢰-밤 (깊은 물음에 잠겨) | 어둠 속의 암벽은 오직 윤곽으로만 존재할 뿐입니다. 하지만 손을 어느 틈에 끼워야 할지, 발을 어느 바위에 디뎌야 할지는 반복된 등반을 통해 이미 증명되었죠. 지금은 그저 경로가 바뀌었을 뿐. 낯설긴 해도 방향은 잡았으니, 남은 건 끊임없는 시도뿐입니다. 정상은 변함없이 그곳에 있으니까요. |
 | 모자와 머리 | 볼 입맞춤이나 악수, 포옹... 인사를 나누는 방법이야 많다지만, 머리를 쓰다듬는 건 꽤 ‘혁신적인’ 발상이군요. |
 | 소매와 손 | 세상 어디에도 팔이나 외투에 사고 과정을 기록해서는 안 된다고 규정한 사람은 없습니다. 종이보다 피부와 옷감이 훨씬 간편한 데다, 깨끗이 빨면 다시 새 연습지가 되니까요. |
 | 의상과 체형 | 한때 ‘완벽’하다고 믿었던 암호기에도 망령 같은 결함은 존재했습니다. 어떤 알파벳도 결코 자기 자신이 될 수 없다는 점 말이죠. 자기 배척성이 자가 참조의 오염은 막아주었을지 몰라도, 결국 시스템에 뿌리 깊은 불완전성을 남기고 말았습니다. 하, 인간도 여느 시스템과 마찬가지로, 스스로를 비추어 보아야만 비로소 자신을 명확히 볼 수 있는 법이라니. |

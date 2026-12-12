@@ -1,7 +1,7 @@
 ---
 title: "이졸데"
 description: "이졸데는 연소를 쌓고 추가 공격을 일으켜 현실 피해를 주는 6성 영혼 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "이졸데가 스스로 간주곡을 쓰는 것은 막간희극이나 피날레에서 연소가 가장 많은 적이 6스택 이상일 때뿐이다. 열기 15 전의 서곡에서는 최종 술식으로만 간주곡이 나간다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2024-03-03 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/1/15/Isolde.png/revision/latest?cb=20240303195744
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Isolde, 판 85004"
     url: https://reverse1999.fandom.com/wiki/Isolde?oldid=85004
   - title: "【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)"
@@ -115,14 +115,14 @@ sources:
 
 ## 상태
 
-- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **막간희극**: 턴 시작 시 모든 아군이 \[예열\] 3스택 획득. 적군의 최대 \[연소\]가 6스택 이상일 시 \[간주곡\] 시전(해제 불가)
 - **피날레**: 턴 시작 시 모든 아군이 \[예열\] 3스택, \[폭발력\] 1스택 획득. 적군의 최대 \[연소\]가 6스택 이상일 시 \[간주곡\] 시전, 이번 공격 마법 위력이 15% 증가(해제 불가)
 - **격앙**: 공격 시 피해 보너스 +50%(적용 후 1스택 감소)
 - **간주곡**: 모든 적군에게 50%의 현실 피해를 줌, 목표가 \[연소\] 상태일 경우 \[연소\] 스택당 10%의 추가 현실 피해를 줌
 - **서곡**: 턴 시작 시 모든 아군이 \[예열\] 3스택 획득(해제 불가)
 - **열기**: \[연소\] 스택 결산 동량 전환
-- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
 - **여광**: 임의 적에게 \[연소\] \[빛무리\] 부여 시 \[여광\] 누적, 몬스터 수량이 적을수록 \[여광\]이 더 많이 누적
 - **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
 - **폭발력**: 공격 시 피해 보너스 +25%(적용 후 1스택 감소).

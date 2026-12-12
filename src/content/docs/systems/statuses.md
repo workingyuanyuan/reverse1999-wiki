@@ -1,7 +1,7 @@
 ---
 title: "Statuses"
 description: "Reverse: 1999 statuses are positive or negative: a dispel removes positive ones, Purify removes negative ones."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1); global client 111.0.1077 (version 3.9)"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1); global client 111.0.1080 (version 3.9)"
 caveat: "Petrify ends when the holder takes a Reality DMG attack and Freeze when it takes a Mental DMG attack, so an attack of that type frees a controlled enemy."
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: skill_eff_desc.json (statuses) and the skill text of every arcanist"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, global client 111.0.1077: skill_eff_desc.json and its text in each language"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, global client 111.0.1077: loading_text.json (Field Manual tips)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data, mainland client 113.0.1455: skill_eff_desc.json (statuses) and the skill text of every arcanist"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, global client 111.0.1080: skill_eff_desc.json and its text in each language"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, global client 111.0.1080: loading_text.json (Field Manual tips)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
@@ -124,7 +124,7 @@ Bloodtithe, Lingering Glow and Pursuit Scope cannot be active at the same time i
 | Impromptu Incantation | 1-target attack. Deals 200% Mental DMG to a random enemy and an additional (the total points of Inspiration granted to Impromptu Incantation x15%) Mental DMG. If Impromptu Incantation has at least 3/6/12/20 points of Inspiration, it gains attack instances +1/2/3/5 (Impromptu Incantation's DMG calculation is based on the average stats of all allies). | [Aleph](/arcanists/aleph/), [An-an Lee](/arcanists/an-an-lee/), [Barcarola](/arcanists/barcarola/), [Kiperina](/arcanists/kiperina/), [Matilda](/arcanists/matilda/), [Paper Heron](/arcanists/paper-heron/), [Regulus](/arcanists/regulus/), [Tooth Fairy](/arcanists/tooth-fairy/), [Voyager](/arcanists/voyager/) |
 | Dynamo | A product of technology used for meticulous machinery (up to 30 stacks, undispellable). | [Brume](/arcanists/brume/), [Charon](/arcanists/charon/), [Corvus](/arcanists/corvus/), [Enigma](/arcanists/enigma/), [Ezra](/arcanists/ezra/), [Lucy](/arcanists/lucy/), [Ulrich](/arcanists/ulrich/) |
 | Pulsing Field | At the start of the round, Pulsing Field upgrades based on the \[Dynamo\] transferred into it. At 50+, upgrades into \[Pulsing Field Lv.2\]. At 120+, upgrades into \[Pulsing Field Lv.3\]. When Pulsing Field disappears, all \[Dynamo\] transferred into it are also cleared. | [Brume](/arcanists/brume/), [Charon](/arcanists/charon/), [Corvus](/arcanists/corvus/), [Enigma](/arcanists/enigma/), [Ezra](/arcanists/ezra/), [Lucy](/arcanists/lucy/), [Ulrich](/arcanists/ulrich/) |
-| Conduit | Use Energy to power Conduits. Conduits activate at the end of the AP Area and repeatedly cast incantations by consuming Energy. | [Coppélia](/arcanists/coppelia/), [Everecho](/arcanists/everecho/), [Hedone](/arcanists/hedone/), [Regulus](/arcanists/regulus/), [The Twins](/arcanists/the-twins/) |
+| Conduit | Use Energy to power Conduits. Conduits activate at the end of the AP Area and repeatedly cast incantations by consuming Energy. | [Coppélia](/arcanists/coppelia/), [Everecho](/arcanists/everecho/), [Hedone](/arcanists/hedone/), [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/), [Regulus](/arcanists/regulus/), [The Twins](/arcanists/the-twins/) |
 | Ceremonious | Ultimate Might +3% (up to 100 stacks, undispellable, disappears after casting an Ultimate). | [La Source](/arcanists/la-source/), [Lilya](/arcanists/lilya/), [Mr. Duncan](/arcanists/mr-duncan/), [Name Day](/arcanists/name-day/), [Shamane](/arcanists/shamane/) |
 | Sovereign Incantation | Casting this incantation counts as the character actively taking an action. | [Beryl](/arcanists/beryl/), [Hissabeth](/arcanists/hissabeth/), [Kassandra](/arcanists/kassandra/), [Ms. Stranger](/arcanists/ms-stranger/) |
 | Static Genesis DMG | This type of Genesis DMG is not affected by relevant stat bonuses. | [Hedone](/arcanists/hedone/), [Kakania](/arcanists/kakania/), [Lorentz Butterfly](/arcanists/lorentz-butterfly/) |

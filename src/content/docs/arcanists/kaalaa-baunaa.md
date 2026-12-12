@@ -1,7 +1,7 @@
 ---
 title: "Kaalaa Baunaa"
 description: "Kaalaa Baunaa is a 6-star Mineral arcanist who deals Mental DMG with planet buffs and follow-up attacks."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Kaalaa Baunaa carries at most 3 planets of all kinds together (4 from Portrait 1), and her Ultimate removes all of them before it hits."
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "Image file, uploaded 2023-11-18"
     url: https://static.wikia.nocookie.net/reverse1999/images/4/4c/Kaalaa_Baunaa.png/revision/latest?cb=20231118210110
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, global client 111.0.1080: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Kaalaa Baunaa, revision 85001"
     url: https://reverse1999.fandom.com/wiki/Kaalaa_Baunaa?oldid=85001
   - title: "【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 春风满马, 2023-09-28)"
@@ -165,3 +165,7 @@ After casting Ultimate, gains 1 effect based on the largest number of \[Planet\]
 [^2]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187823122736)
 [^3]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply187876214144)
 [^4]: [春风满马's comment under 【重返未来1999】最难角色？伽菈波那0塑造全面评测丨机制介绍 技能解析 组合搭配 共鸣 (Bilibili, 2023-09-28)](https://www.bilibili.com/video/BV1BF41117Vk/#reply188420481712)
+
+## Edition differences
+
+- Kaalaa Baunaa's Epiphany 2 is out only on the mainland China service.

@@ -1,7 +1,7 @@
 ---
 title: "纳西索斯"
 description: "纳西索斯是 6 星兽灵感治疗角色，提高全队的仪式威力，并以涟漪保护队友。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的全队仪式威力增益、水仙啦啦队的净化与未解的神谕，只在她处于无酒精畅饮期间生效；无酒精畅饮由她的至终的仪式给予，持续 3 回合。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-10-17 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/8e/Narcissus.png/revision/latest?cb=20261017233731
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Narcissus，修订版 107389"
     url: https://reverse1999.fandom.com/wiki/Narcissus?oldid=107389
   - title: "【重返未来1999】仪式奶完美落地！纳西索斯0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春风满马，2026-09-03）"
@@ -127,8 +127,9 @@ sources:
 - **涟漪**：若持有者即将受到的伤害小于涟漪值，则免疫该伤害；若大于等于涟漪值，令本次受到伤害降低30%，并清空涟漪值
 - **无酒精畅饮**：【力场】效果：己方全体仪式威力提升30%，己方每通过至终的仪式消耗1点激情，额外提升1.5%仪式威力，至多计入20点（重复获得时叠加持续时间，持续时间结束时重置增益计数）
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
-- **未解的神谕**：任意己方受到攻击后，纳西索斯消耗1层【未解的神谕】释放一次1阶【水仙啦啦队】；敌方回合结束后若仍有层数剩余，纳西索斯消耗1层【未解的神谕】释放一次1阶【拳头与掌蹼】，并额外赋予敌方全体2层【海浪节奏】；通过这种方式释放的咒语均视为至终的仪式，且是1次额外行动
+- **未解的神谕**：任意己方受到攻击后，纳西索斯消耗1层【未解的神谕】释放一次1阶【水仙啦啦队】；敌方回合结束后若仍有层数剩余，纳西索斯消耗1层【未解的神谕】对【首领优先】释放一次1阶【拳头与掌蹼】，并额外赋予敌方全体2层【海浪节奏】；通过这种方式释放的咒语均视为至终的仪式，且是1次额外行动
 - **力场**：持有者对场上指定角色生效的能力，退场时消失
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

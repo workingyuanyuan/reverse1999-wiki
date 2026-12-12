@@ -1,7 +1,7 @@
 ---
 title: "Enigma profile"
-description: "Enigma has 3 garments and 51 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+description: "Enigma has 3 garments and 50 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Enigma wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "エニグマ プロフィール"
   - "이니그마 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 111.0.1080: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, global client 111.0.1080: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -190,7 +190,6 @@ Whether diving ten meters beneath the sea or a hundred, the oxygen people need t
 | Bond: Morning | Shannon prefers to brainstorm at dawn. An understandable inclination, given that many researchers are not awakened by daylight but by their epiphanies. Even that rock-loving pirate and "disco-diviner" seem to do the bulk of their creative work in the early hours ... the secrets of the artist laid bare. Here, my wall reinforcement application and purchase list for soundproofing materials. Please process it as soon as possible. |
 | Night | Just leave me a bun for dinner. The crosswords from the paper have been piling up for a week now. You don't want this place to end up a wastepaper basket, do you? |
 | Bond: Night | When climbing a mountain in the dark, only the outlines of the rocks are visible. But, through repeated climbs, the location of each foothold and crevice can be proven. Now, I'm simply climbing a different route. Unfamiliar, yes, but the destination is set—the summit. All it requires are a few repeated attempts. After all, the mountain is there. |
-| Bond: Night (To Fathom the Depths) | Wenn man im Dunkeln einen Berg erklimmt, sind nur die Umrisse der Felsen zu erkennen. Doch durch wiederholtes Besteigen lassen sich die Lage jedes Tritts und jeder Felsspalte verifizieren. Nun wähle ich lediglich einen anderen Weg. Unvertraut, ja — doch das Ziel steht fest: der Gipfel. Es braucht lediglich einige wiederholte Versuche. Schließlich ist der Berg da. |
 | Hat and Hair | Cheek-kissing, hand-shaking, hugging ... There are many ways to greet people, your head-patting being the most "innovative" among them. |
 | Sleeves and Hands | There's no rule against writing down your thoughts on an arm or coat sleeve. Far easier to reach than draft papers, and reusable after a quick scrub. |
 | Clothing and Torso | A cipher machine once considered "perfect" was proven to have one crucial flaw: the ciphered letter could never be encrypted to itself. This spared it from the contamination of self-reference, yet inflicted the system with an ingrained incompleteness. Hah. Machines, people—it seems we all must self-reference to truly see ourselves clearly. |

@@ -1,7 +1,7 @@
 ---
 title: "루부스카"
 description: "루부스카는 최대 HP 기반 현실 피해를 주는 6성 암석 영감 치료·신혈 서포터다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "루부스카가 전장에 있는 동안 그림자 친구는 매 턴 시작 시 모든 아군의 남은 HP를 10% 소모하며, 이 피해가 그림자 옷과 신혈을 쌓는다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2026-03-11 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/89/Rubuska.png/revision/latest?cb=20260311162440
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom), Rubuska, 판 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-09-19)"
@@ -162,3 +162,4 @@ sources:
 ## 판본 차이
 
 - 중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다.
+- 루부스카의 광상은 중국 본토 서비스에만 출시되었다.

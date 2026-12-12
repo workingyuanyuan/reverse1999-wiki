@@ -1,7 +1,7 @@
 ---
 title: "曲娘"
 description: "曲娘是 6 星岩灵感神秘学家，造成现实创伤，累积酒浆并施放追加攻击。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "她的至终的仪式只在持有 6 层以上酒浆时消耗 6 层换取穿透率 +100%；不足时改为获得 6 层酒浆与 2 层尽兴。"
 lastVerified: 2026-11-22
 aliases:
@@ -13,12 +13,12 @@ art:
   - title: "图片档，2024-01-11 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/07/Jiu_Niangzi.png/revision/latest?cb=20240111180919
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Jiu Niangzi，修订版 96733"
     url: https://reverse1999.fandom.com/wiki/Jiu_Niangzi?oldid=96733
   - title: "春风满马在〈【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2024-01-11）"
@@ -99,7 +99,7 @@ sources:
 
 其他友方额外行动后，使自身获得1层【酒浆】和【酣畅】
 
-若【酣畅】层数达到上限，则释放**提中之物**时，先释放1次对应阶次**更尽一杯**后，再进入【醉意】状态
+若【酣畅】层数达到上限，则释放**提中之物**时，先对【首领优先】释放1次对应阶次**更尽一杯**后，再进入【醉意】状态
 
 **闪念 1・等级 2**：释放**酒与之外的事故**时，每携带1层【酣畅】，仪式威力+4%，最多+48%
 
@@ -115,11 +115,12 @@ sources:
 
 - **酒浆**：曲娘的下一次伤害咒语获得强化（效果可叠加，不可驱散）
 - **尽兴**：释放【更尽一杯】时，消耗【酒浆】的最大数量提升1层，最小数量提升1层，不足则消耗全部【酒浆】（生效后减少1层）
-- **醉意**：若回合开始时仍处于该吟诵状态，则对生命百分比最低的1名敌方释放1阶的【更尽一杯】（吟诵时无法行动，受到至终的仪式攻击后解除）
+- **醉意**：若回合开始时仍处于该吟诵状态，则对【首领优先】释放1阶的【更尽一杯】（吟诵时无法行动，受到至终的仪式攻击后解除）
 - **反制**：赋予持续的反制状态，被攻击时触发效果
 - **护盾**：持续时间内，抵挡一定创伤
 - **增益集合**：共有4种效果：受创减免+20%，受创回复+20%，术法威力+20%，仪式威力+20%（优先赋予未拥有的效果）
 - **酣畅**：术法威力+3%（效果可叠加，最多叠加12层，持续3回合，不可驱散）
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 
 ## 名称
 

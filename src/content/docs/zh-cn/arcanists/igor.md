@@ -1,7 +1,7 @@
 ---
 title: "伊戈尔"
 description: "伊戈尔是 6 星兽灵感神秘学家，造成现实创伤，在回合结束时自行释放至终的仪式。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "伊戈尔不会获得仪式牌：他在回合结束时自行释放至终的仪式，消耗 8 点激情（塑造 5 起为 6 点）。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-03-11 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/b7/Igor.png/revision/latest?cb=20260311163123
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Igor，修订版 88988"
     url: https://reverse1999.fandom.com/wiki/Igor?oldid=88988
   - title: "【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2026-01-01）"
@@ -81,7 +81,7 @@ sources:
 
 **洞悉 0・先觉**：激情上限提升至12，释放至终的仪式激情消耗提升至8点
 
-伊戈尔不会获得仪式牌，但是在回合结束时，尽可能消耗激情释放至终的仪式，本次释放至终的仪式不会受到【控制】的影响
+伊戈尔不会获得仪式牌，但是在回合结束时，尽可能消耗激情对【状态优先】释放至终的仪式，本次释放至终的仪式不会受到【控制】的影响
 
 **洞悉 1・狮鹫军**：己方释放至终的仪式时，伊戈尔可获得1点激情；
 
@@ -119,6 +119,7 @@ sources:
 - **重点锁定**：伊戈尔至终的仪式会将带有【重点锁定】的敌人优先视为主目标，同时只会出现1个【重点锁定】
 - **军械库**：共有6种子弹：【破甲子弹】【穿透子弹】【高爆子弹】【裂片子弹】【特制子弹】【弱点子弹】
 - **沙盘推演**：释放至终的仪式时，每有1层【沙盘推演】，可使敌方全体【弹壳碎片】总和8%数量的【弹壳碎片】额外附加至主目标（【沙盘推演】最多叠加10层，释放至终的仪式后移除）
+- **状态优先**：优先选择层数最高的敌人释放，其次优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
 - **仪式子弹**：攻击时，仪式威力提高25%
 - **术法子弹**：攻击时，术法威力提高25%

@@ -1,7 +1,7 @@
 ---
 title: "奠基石"
 description: "奠基石是 6 星岩灵感输出角色，将队伍减免的伤害转化为反击，造成现实创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "奠基石的至终的仪式施放时不造成伤害：它会开启交付工序，由交付反馈在敌方回合结束时发动攻击。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2026-09-25 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/59/Cornerstone.png/revision/latest?cb=20260925082238
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Cornerstone，修订版 101523"
     url: https://reverse1999.fandom.com/wiki/Cornerstone?oldid=101523
   - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili，春风满马，2026-07-02）"
@@ -118,11 +118,11 @@ sources:
 
 ## 状态
 
-- **复盘工序**：敌方回合结束后，奠基石释放【复盘反馈】进行攻击（释放时不受【控制】影响，重复获得时叠加持续时间，不可驱散）
+- **复盘工序**：敌方回合结束后，奠基石对【首领优先】释放【复盘反馈】进行攻击（释放时不受【控制】影响，重复获得时叠加持续时间，不可驱散）
 - **创意迭代**：反击创伤加成+4%，术法威力+4%（效果可叠加，最多叠加20层，每层独立计算持续时间，不可驱散）
 - **交付工序**：持续期间【可行性推演】的减免效果提升，单次至多减免奠基石入场时攻击\*160%；
 
-  敌方回合结束后，奠基石释放【交付反馈】攻击敌方（当回合不会触发【复盘工序】效果，释放时不受【控制】影响，重复获得时叠加持续时间，不可驱散）
+  敌方回合结束后，奠基石对【首领优先】释放【交付反馈】攻击敌方（当回合不会触发【复盘工序】效果，释放时不受【控制】影响，重复获得时叠加持续时间，不可驱散）
 - **可行性推演**：受到攻击时减免承受的【创伤】，单次至多减免奠基石入场时攻击\*80%，奠基石会将减免的伤害量储存为【试错记录】
 - **试错记录**：上限为奠基石入场时攻击\*500%，在其余友方释放反击时附加奠基石攻击\*100%的现实创伤，并根据当前【试错记录】所占上限比例的100%提升该次附加的现实创伤
 
@@ -140,6 +140,7 @@ sources:
   清空全部【试错记录】，每清空1000记录值，令本次攻击额外造成100%现实创伤；
 
   本次攻击为1次反击
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **控制**：眩晕，石化，噩梦，冰冻，缴械，缄默，封印等限制角色行动的效果
 - **创伤**：因敌方攻击而承受的非本源的创伤
 

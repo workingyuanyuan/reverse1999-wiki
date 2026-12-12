@@ -1,7 +1,7 @@
 ---
 title: "통찰과 레벨"
 description: "리버스: 1999 통찰: 5·6성은 통찰 3에서 레벨 60, 2~4성은 레벨 50까지다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "통찰하면 마도학자는 레벨 1로 돌아가고 상한이 오른다. 2, 3, 4성 마도학자는 통찰 2 레벨 50이 최대다."
 lastVerified: 2026-11-23
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "咬噛銭貨"
   - "톱니 동전"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_rank.json과 재료 이름"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: character_rank.json과 재료 이름"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom), Insight, 판 20796"
     url: https://reverse1999.fandom.com/wiki/Insight?oldid=20796
 ---

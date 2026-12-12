@@ -1,7 +1,7 @@
 ---
 title: "天使娜娜"
 description: "天使娜娜是 6 星兽灵感神秘学家，造成精神创伤，并与一名队友缔约，由她的至终的仪式代为施放对方的至终的仪式。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "天使娜娜缔约的队友无法自行获得激情或施放至终的仪式，只能在她的至终的仪式期间施放，且会消耗该队友当下生命的 50%（狂想 2 级起改为 15%）。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,12 +14,12 @@ art:
   - title: "图片档，2024-10-06 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/f/f1/Anjo_Nala.png/revision/latest?cb=20241006214830
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)，Anjo Nala，修订版 84950"
     url: https://reverse1999.fandom.com/wiki/Anjo_Nala?oldid=84950
   - title: "【重返未来1999】能控制能输出能爆发，三种形态均可切换！—— 天使娜娜0塑造全面评测丨机制详解 技能解析 角色 配队＆心相＆共鸣（Bilibili，春风满马，2024-09-19）"
@@ -100,11 +100,11 @@ sources:
 
 **洞悉 3・缔约誓词Ⅲ**：缔约者主动使用咒语后，若天使娜娜处于【欢颂】状态下，则使【欢颂】持续回合-1，并根据契约类型触发额外效果
 
-【灵与肉】：天使娜娜对敌方血量百分比最低的单位追加使用一阶【餍足的一餐】
+【灵与肉】：天使娜娜对【首领优先】释放1阶【餍足的一餐】
 
 【骨与血】：天使娜娜额外获得1点激情
 
-【形与影】：天使娜娜使用1次【天使的邀约】，每回合最多2次
+【形与影】：天使娜娜对【首领优先】释放1次【天使的邀约】，每回合最多2次
 
 | 洞悉 | 等級上限 | 材料 |
 | --- | --- | --- |
@@ -163,6 +163,7 @@ sources:
 - **灵与肉**：缔约双方互相获得对方攻击、生命的4%
 - **骨与血**：缔约双方互相获得对方暴击创伤、现实防御的8%
 - **形与影**：缔约双方互相获得对方暴击率、精神防御的8%
+- **首领优先**：优先选择首领敌人，其次选择当前生命值百分比最低的敌人释放
 - **魅惑**：无法行动，攻击降低10%并使天使娜娜攻击提升相同的数值
 - **礼仪：暴击创伤**：至终的仪式暴击创伤提升3%（效果可叠加，最多叠加100层，不可驱散，释放至终的仪式攻击后消失）
 - **尽头回音**：【餍足的一餐】和【天使的邀约】造成额外精神创伤，相当于基础精神创伤的300%

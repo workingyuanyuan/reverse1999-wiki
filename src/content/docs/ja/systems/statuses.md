@@ -1,7 +1,7 @@
 ---
 title: "状態効果"
 description: "リバース：1999 の状態効果はプラスとマイナスに分かれ、プラスはバフ解除で、マイナスはデバフ解除で取り除かれる。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1422（バージョン 4.1）。グローバル版クライアント 111.0.1077（バージョン 3.9）"
+appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）。グローバル版クライアント 111.0.1080（バージョン 3.9）"
 caveat: "石化はリアルダメージの攻撃を、氷結はメンタルダメージの攻撃を受けると解けるため、その種類の攻撃で行動阻害中の敵が動けるようになる。"
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：skill_eff_desc.json（状態）と全神秘学家のスキルテキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：skill_eff_desc.json と各言語のテキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：loading_text.json（作戦マニュアルのヒント）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：skill_eff_desc.json（状態）と全神秘学家のスキルテキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：skill_eff_desc.json と各言語のテキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：loading_text.json（作戦マニュアルのヒント）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili、春风满马、2023-06-27）"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili、春风满马、2023-08-17）"
@@ -124,7 +124,7 @@ sources:
 | 即興スペル | 単体攻撃。ランダムな敵1体に200%のメンタルダメージを与える。この攻撃時、追加で蓄積された啓示数×15%分のメンタルダメージを与える。蓄積された啓示が3/6/12/20点以上の場合、攻撃回数がそれぞれ+1/2/3/5。（即興スペルの与ダメージは、味方全員の平均ステータスによって算出される） | [エル・アレフ](/ja/arcanists/aleph/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[バルカローラ](/ja/arcanists/barcarola/)、[カイパリーナ](/ja/arcanists/kiperina/)、[マチルダ](/ja/arcanists/matilda/)、[鷺切](/ja/arcanists/paper-heron/)、[レグルス](/ja/arcanists/regulus/)、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)、[ボイジャー](/ja/arcanists/voyager/) |
 | 電力 | 科学技術の産物で、精密機器の使用に使う。（最大30回までスタック可能、解除不可） | [グレイッシュブルー](/ja/arcanists/brume/)、[カローン](/ja/arcanists/charon/)、[コルヴス](/ja/arcanists/corvus/)、[エニグマ](/ja/arcanists/enigma/)、[エズラ](/ja/arcanists/ezra/)、[ルーシー](/ja/arcanists/lucy/)、[ウルリッヒ](/ja/arcanists/ulrich/) |
 | 泳動電場 | ターン開始時、泳動電場は注入された【電力】のスタック数に応じてレベルアップする。注入された【電力】が50点以上の場合、【泳動電場Lv.2】にレベルアップする。注入された【電力】が120点以上の場合、【泳動電場Lv.3】にレベルアップする。（泳動電場が終了した場合、注入された【電力】もなくなる） | [グレイッシュブルー](/ja/arcanists/brume/)、[カローン](/ja/arcanists/charon/)、[コルヴス](/ja/arcanists/corvus/)、[エニグマ](/ja/arcanists/enigma/)、[エズラ](/ja/arcanists/ezra/)、[ルーシー](/ja/arcanists/lucy/)、[ウルリッヒ](/ja/arcanists/ulrich/) |
-| 術具 | 術具にエネルギーをチャージする。行動エリアの最後に術具が稼働し、エネルギーを消費してスペルを発動する。 | [コッペリア](/ja/arcanists/coppelia/)、[エバーエコー](/ja/arcanists/everecho/)、[ヘドネ](/ja/arcanists/hedone/)、[レグルス](/ja/arcanists/regulus/)、[双子](/ja/arcanists/the-twins/) |
+| 術具 | 術具にエネルギーをチャージする。行動エリアの最後に術具が稼働し、エネルギーを消費してスペルを発動する。 | [コッペリア](/ja/arcanists/coppelia/)、[エバーエコー](/ja/arcanists/everecho/)、[ヘドネ](/ja/arcanists/hedone/)、[カーラ・ボナー](/ja/arcanists/kaalaa-baunaa/)、[レグルス](/ja/arcanists/regulus/)、[双子](/ja/arcanists/the-twins/) |
 | 礼儀 | アルティメット威力+3%。（最大100回までスタック可能、解除不可。アルティメット発動後に解除） | [ララ・ファウンテン](/ja/arcanists/la-source/)、[リーリャ](/ja/arcanists/lilya/)、[ダンカン](/ja/arcanists/mr-duncan/)、[ネイムデー](/ja/arcanists/name-day/)、[シャーマィン](/ja/arcanists/shamane/) |
 | 能動特殊スペル | このスペルを発動すると、自らによる行動とみなされる。 | [ベリル](/ja/arcanists/beryl/)、[サーベス](/ja/arcanists/hissabeth/)、[カサンドラ](/ja/arcanists/kassandra/)、[ストレンジャー](/ja/arcanists/ms-stranger/) |
 | 固定ジェネシスダメージ | このタイプのジェネシスダメージはステータスに影響されない。 | [ヘドネ](/ja/arcanists/hedone/)、[カカニア](/ja/arcanists/kakania/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/) |

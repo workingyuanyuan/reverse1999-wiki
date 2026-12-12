@@ -1,7 +1,7 @@
 ---
 title: "上线日期"
 description: "重返未来：1999 多数神秘学家在国际版上线的时间比中国大陆版晚 78 到 209 天。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "国际版的神秘学家比中国大陆版晚 0 到 209 天上线；只在中国大陆版推出的神秘学家，在公布之前没有国际版日期。"
 lastVerified: 2026-11-23
 aliases:
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom)：各神秘学家信息框的上线日期，2026-11-22 读取"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## 两版上线相隔天数
 
