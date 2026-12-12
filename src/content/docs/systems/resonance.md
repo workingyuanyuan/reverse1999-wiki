@@ -25,10 +25,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (how an Idea's values apply)"
+  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (how an Idea's values apply; getHeroType, the Insight rank that changes the type)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "re1999-data, mainland client 113.0.1422: CharacterTalentChessView.lua (how they are shown)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data, mainland client 113.0.1422: CharacterEnum.lua (heroType 6 shows Reasoning)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春风满马's comment under 【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 2023-12-22)"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
@@ -38,7 +40,7 @@ sources:
 ---
 ## How Resonance works
 
-Resonance raises an arcanist's stats with Ideas: pieces of several shapes placed on a grid. Each level enlarges the grid, adds Ideas or raises their level, and raises the main Idea, the piece in the shape of the arcanist's own set. Some arcanists show the same system as Reasoning, with Reasoning Patterns.
+Resonance raises an arcanist's stats with Ideas: pieces of several shapes placed on a grid. Each level enlarges the grid, adds Ideas or raises their level, and raises the main Idea, the piece in the shape of the arcanist's own set. For [Aleph](/arcanists/aleph/), [Alexios](/arcanists/alexios/), [Enigma](/arcanists/enigma/), [Ezio Auditore](/arcanists/ezio-auditore/), [Ezra](/arcanists/ezra/), [Kassandra](/arcanists/kassandra/), [Mr. Duncan](/arcanists/mr-duncan/) and [Nautika](/arcanists/nautika/), the game shows the same system as Reasoning, with Reasoning Patterns; [Nautika](/arcanists/nautika/) shows Resonance again from Insight II.
 
 | Field | Value |
 | --- | --- |

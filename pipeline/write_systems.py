@@ -550,7 +550,7 @@ RT2 = {
 	'en': dict(
 		title='Resonance', desc='Reverse: 1999 Resonance opens at Insight I and goes to level 15 for 5- and 6-star arcanists, 10 for the rest.',
 		caveat='Resonance levels 11 to 15 exist for 5- and 6-star arcanists only and need Insight III; 2-, 3- and 4-star arcanists stop at level 10.',
-		lead='Resonance raises an arcanist\'s stats with Ideas: pieces of several shapes placed on a grid. Each level enlarges the grid, adds Ideas or raises their level, and raises the main Idea, the piece in the shape of the arcanist\'s own set. Some arcanists show the same system as {reasoning}, with {rpatterns}.',
+		lead='Resonance raises an arcanist\'s stats with Ideas: pieces of several shapes placed on a grid. Each level enlarges the grid, adds Ideas or raises their level, and raises the main Idea, the piece in the shape of the arcanist\'s own set. For {rlist}, the game shows the same system as {reasoning}, with {rpatterns}; {nautika} shows {resonance} again from Insight II.',
 		head=('Field', 'Value'),
 		rows=[('Resonance Patterns', 'from Resonance level {style}'), ('Main Idea, max level', '{m56} (5 and 6 stars), {m24} (2 to 4 stars)')],
 		levels='Levels', levcols=('Resonance level', 'Insight needed', 'Grid', 'Main Idea level'), ins={2: 'Insight I', 3: 'Insight II', 4: 'Insight III'},
@@ -563,16 +563,17 @@ RT2 = {
 		main='Main Idea stats', mainlead='At the main Idea\'s top level, level {m56} for 5- and 6-star arcanists and level {m24} for 2- to 4-star ones. HP, ATK, Reality DEF and Mental DEF are percentages of the arcanist\'s own stats, which the game shows as whole numbers; the other stats add percentage points.', maincols=('Set', 'Pattern', 'Level {m56} (5 and 6 stars)', 'Level {m24} (2 to 4 stars)'),
 		who='Arcanists by set', whocols=('Set', 'Arcanists'),
 		names='Names', namecols=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
-		stars='{n} stars', stars23='2 and 3 stars', none='—', sep=', ', orw=' or ',
+		stars='{n} stars', stars23='2 and 3 stars', none='—', sep=', ', orw=' or ', andw=' and ',
 		src=[('re1999-data, mainland client {cn}: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json', 'cn'),
 			('re1999-data-global, global client {gl}: talent_style.json and the names of materials and patterns', 'gl'),
 			('BWIKI, 十四行诗, revision 26647 (Resonance and pattern materials)', 'bwiki'),
-			('re1999-data, mainland client {cn}: HeroMo.lua (how an Idea\'s values apply)', 'heromo'),
-			('re1999-data, mainland client {cn}: CharacterTalentChessView.lua (how they are shown)', 'chess')]),
+			('re1999-data, mainland client {cn}: HeroMo.lua (how an Idea\'s values apply; getHeroType, the Insight rank that changes the type)', 'heromo'),
+			('re1999-data, mainland client {cn}: CharacterTalentChessView.lua (how they are shown)', 'chess'),
+			('re1999-data, mainland client {cn}: CharacterEnum.lua (heroType 6 shows Reasoning)', 'enum')]),
 	'zh-tw': dict(
 		title='共鳴', desc='重返未來：1999 的共鳴在洞悉一開放，5、6 星最高 15 級，其他最高 10 級。',
 		caveat='共鳴 11 到 15 級只有 5、6 星神秘學家有，且需要洞悉三；2、3、4 星神秘學家最高 10 級。',
-		lead='共鳴以思緒提升神秘學家的屬性：思緒是形狀各異的方塊，放在格子上。每升一級，格子變大、思緒增加或升級，主思緒也隨之升級；主思緒是神秘學家所屬組別形狀的方塊。部分神秘學家的同一系統顯示為{reasoning}，調頻顯示為{rpatterns}。',
+		lead='共鳴以思緒提升神秘學家的屬性：思緒是形狀各異的方塊，放在格子上。每升一級，格子變大、思緒增加或升級，主思緒也隨之升級；主思緒是神秘學家所屬組別形狀的方塊。{rlist}的同一系統顯示為{reasoning}，調頻顯示為{rpatterns}；{nautika}從洞悉二起改回顯示{resonance}。',
 		head=('項目', '內容'),
 		rows=[('共鳴調頻', '共鳴 {style} 級起'), ('主思緒等級上限', '{m56}（5、6 星）、{m24}（2 至 4 星）')],
 		levels='等級', levcols=('共鳴等級', '所需洞悉', '格子', '主思緒等級'), ins={2: '洞悉一', 3: '洞悉二', 4: '洞悉三'},
@@ -585,16 +586,17 @@ RT2 = {
 		main='主思緒的屬性', mainlead='以下為主思緒最高等級時的屬性：5、6 星神秘學家為 {m56} 級，2 至 4 星為 {m24} 級。生命、攻擊、現實防禦與精神防禦是神秘學家自身屬性的百分比，遊戲中顯示為整數；其他屬性直接增加百分點。', maincols=('組別', '調頻', '{m56} 級（5、6 星）', '{m24} 級（2 至 4 星）'),
 		who='各組的神秘學家', whocols=('組別', '神秘學家'),
 		names='名稱', namecols=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
-		stars='{n} 星', stars23='2 星與 3 星', none='—', sep='、', orw='或',
+		stars='{n} 星', stars23='2 星與 3 星', none='—', sep='、', orw='或', andw='與',
 		src=[('re1999-data，中國大陸版用戶端 {cn}：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json', 'cn'),
 			('re1999-data-global，國際版用戶端 {gl}：talent_style.json 與材料、調頻名稱', 'gl'),
 			('BWIKI，十四行诗，修訂版 26647（共鳴與調頻材料）', 'bwiki'),
-			('re1999-data，中國大陸版用戶端 {cn}：HeroMo.lua（思緒數值的計算）', 'heromo'),
-			('re1999-data，中國大陸版用戶端 {cn}：CharacterTalentChessView.lua（思緒數值的顯示）', 'chess')]),
+			('re1999-data，中國大陸版用戶端 {cn}：HeroMo.lua（思緒數值的計算；getHeroType，改變類型的洞悉階段）', 'heromo'),
+			('re1999-data，中國大陸版用戶端 {cn}：CharacterTalentChessView.lua（思緒數值的顯示）', 'chess'),
+			('re1999-data，中國大陸版用戶端 {cn}：CharacterEnum.lua（heroType 6 顯示為覺察）', 'enum')]),
 	'ja': dict(
 		title='共鳴', desc='リバース：1999 の共鳴は洞察1で開放され、★5・★6は最大レベル15、ほかは10。',
 		caveat='共鳴レベル11から15は★5と★6の神秘学家だけにあり、洞察3が必要。★2、★3、★4の神秘学家はレベル10まで。',
-		lead='共鳴は思念で神秘学家のステータスを上げる。思念はさまざまな形のピースで、マスに配置する。レベルが上がるごとにマスが広がり、思念が増えるかレベルが上がり、メイン思念も上がる。メイン思念はその神秘学家が属するグループの形のピース。一部の神秘学家では同じシステムが{reasoning}、変調が{rpatterns}と表示される。',
+		lead='共鳴は思念で神秘学家のステータスを上げる。思念はさまざまな形のピースで、マスに配置する。レベルが上がるごとにマスが広がり、思念が増えるかレベルが上がり、メイン思念も上がる。メイン思念はその神秘学家が属するグループの形のピース。{rlist}では同じシステムが{reasoning}、変調が{rpatterns}と表示される。{nautika}は洞察2から再び{resonance}と表示される。',
 		head=('項目', '内容'),
 		rows=[('共鳴の変調', '共鳴レベル{style}から'), ('メイン思念の最大レベル', '{m56}（★5と★6）、{m24}（★2から★4）')],
 		levels='レベル', levcols=('共鳴レベル', '必要な洞察', 'マス', 'メイン思念レベル'), ins={2: '洞察1', 3: '洞察2', 4: '洞察3'},
@@ -607,16 +609,17 @@ RT2 = {
 		main='メイン思念のステータス', mainlead='メイン思念が最大レベルのときのステータス。★5と★6の神秘学家はレベル{m56}、★2から★4はレベル{m24}。HP、攻撃、現実防御、精神防御は神秘学家自身のステータスに対する割合で、ゲーム内では整数で表示される。ほかのステータスはそのままパーセントポイントを加える。', maincols=('グループ', '変調', 'レベル{m56}（★5と★6）', 'レベル{m24}（★2から★4）'),
 		who='グループ別の神秘学家', whocols=('グループ', '神秘学家'),
 		names='名前', namecols=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
-		stars='★{n}', stars23='★2と★3', none='—', sep='、', orw='か',
+		stars='★{n}', stars23='★2と★3', none='—', sep='、', orw='か', andw='と',
 		src=[('re1999-data、中国本土版クライアント {cn}：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json', 'cn'),
 			('re1999-data-global、グローバル版クライアント {gl}：talent_style.json と素材名、変調名', 'gl'),
 			('BWIKI、十四行诗、版 26647（共鳴と変調の素材）', 'bwiki'),
-			('re1999-data、中国本土版クライアント {cn}：HeroMo.lua（思念の数値の計算）', 'heromo'),
-			('re1999-data、中国本土版クライアント {cn}：CharacterTalentChessView.lua（思念の数値の表示）', 'chess')]),
+			('re1999-data、中国本土版クライアント {cn}：HeroMo.lua（思念の数値の計算。getHeroType、タイプが変わる洞察段階）', 'heromo'),
+			('re1999-data、中国本土版クライアント {cn}：CharacterTalentChessView.lua（思念の数値の表示）', 'chess'),
+			('re1999-data、中国本土版クライアント {cn}：CharacterEnum.lua（heroType 6 は察知と表示）', 'enum')]),
 	'ko': dict(
 		title='공명', desc='리버스: 1999 공명은 통찰 1에 열리며, 5·6성은 최대 레벨 15, 나머지는 10이다.',
 		caveat='공명 레벨 11부터 15는 5성과 6성 마도학자에게만 있고 통찰 3이 필요하다. 2, 3, 4성 마도학자는 레벨 10까지다.',
-		lead='공명은 생각으로 마도학자의 스탯을 올린다. 생각은 여러 모양의 조각이며 칸 위에 배치한다. 레벨이 오를 때마다 칸이 넓어지고, 생각이 늘거나 레벨이 오르며, 주요 생각도 오른다. 주요 생각은 마도학자가 속한 그룹 모양의 조각이다. 일부 마도학자에게는 같은 시스템의 이름이 {reasoning}, 변조의 이름이 {rpatterns}이다.',
+		lead='공명은 생각으로 마도학자의 스탯을 올린다. 생각은 여러 모양의 조각이며 칸 위에 배치한다. 레벨이 오를 때마다 칸이 넓어지고, 생각이 늘거나 레벨이 오르며, 주요 생각도 오른다. 주요 생각은 마도학자가 속한 그룹 모양의 조각이다. {rlist}에게는 같은 시스템의 이름이 {reasoning}, 변조의 이름이 {rpatterns}이다. {nautika}는 통찰 2부터 다시 {resonance}으로 표시된다.',
 		head=('항목', '내용'),
 		rows=[('공명 변조', '공명 레벨 {style}부터'), ('주요 생각 최대 레벨', '{m56}(5성과 6성), {m24}(2성부터 4성)')],
 		levels='레벨', levcols=('공명 레벨', '필요한 통찰', '칸', '주요 생각 레벨'), ins={2: '통찰 1', 3: '통찰 2', 4: '통찰 3'},
@@ -629,12 +632,13 @@ RT2 = {
 		main='주요 생각 스탯', mainlead='주요 생각이 최대 레벨일 때의 스탯이다. 5성과 6성 마도학자는 레벨 {m56}, 2성부터 4성은 레벨 {m24}이다. HP, 공격, 현실 방어, 정신 방어는 마도학자 자신의 스탯에 대한 비율이며 게임에서는 정수로 표시된다. 나머지 스탯은 퍼센트포인트를 그대로 더한다.', maincols=('그룹', '변조', '레벨 {m56}(5성과 6성)', '레벨 {m24}(2성부터 4성)'),
 		who='그룹별 마도학자', whocols=('그룹', '마도학자'),
 		names='이름', namecols=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
-		stars='{n}성', stars23='2성과 3성', none='—', sep=', ', orw=' 또는 ',
+		stars='{n}성', stars23='2성과 3성', none='—', sep=', ', orw=' 또는 ', andw=', ',
 		src=[('re1999-data, 중국 본토 클라이언트 {cn}: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json', 'cn'),
 			('re1999-data-global, 글로벌 클라이언트 {gl}: talent_style.json과 재료, 변조 이름', 'gl'),
 			('BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)', 'bwiki'),
-			('re1999-data, 중국 본토 클라이언트 {cn}: HeroMo.lua(생각 수치 계산)', 'heromo'),
-			('re1999-data, 중국 본토 클라이언트 {cn}: CharacterTalentChessView.lua(생각 수치 표시)', 'chess')]),
+			('re1999-data, 중국 본토 클라이언트 {cn}: HeroMo.lua(생각 수치 계산; getHeroType, 유형이 바뀌는 통찰 단계)', 'heromo'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: CharacterTalentChessView.lua(생각 수치 표시)', 'chess'),
+			('re1999-data, 중국 본토 클라이언트 {cn}: CharacterEnum.lua(heroType 6은 감지로 표시)', 'enum')]),
 }
 BWIKI_SONETTO = 'https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647'
 
@@ -720,6 +724,40 @@ def resonance_data():
 		'names': {(m, sid): {'cn': r['name'], 'gl': gl_style.get((m, sid))} for m, st in styles.items() for sid, r in st.items()}, 'default': {'cn': default['name'], 'gl': gl_style[(1, 0)]}}
 
 
+HUMAN = 6  # CharacterEnum.HumanHeroType: the type whose label is Reasoning (TalentTxtByHeroType)
+
+
+def reasoning_arcanists():
+	"""[(arcanist, rank from which it shows Resonance or None)] for the arcanists whose Resonance the game shows as
+	Reasoning: heroType 6 in character.json, unless character_rank_replace gives another type from an Insight rank
+	for every garment the arcanist has (character_limited specialLive2d '1#<rank>'; HeroMo.getHeroType). Both clients
+	must agree for the arcanists they both have."""
+	rec = {a['id']: a for a in s.REC.values() if a['slug'] not in wi.SKIP}
+	out = []
+	for side in (g.cn, g.gl):
+		types = {r['id']: r['heroType'] for r in side('character')}
+		repl = {r['id']: r['heroType'] for r in side('character_rank_replace')}
+		lim = {r['id']: r.get('specialLive2d') or '' for r in side('character_limited')}
+		res = []
+		for h, a in rec.items():
+			if types.get(h) != HUMAN:
+				continue
+			rank = None
+			if h in repl and repl[h] != HUMAN:
+				skins = [r['id'] for r in g.cn('skin') if r.get('characterId') == h]
+				ranks = {lim.get(k, '').split('#')[1] if lim.get(k, '').startswith('1#') else None for k in skins}
+				if len(ranks) != 1 or None in ranks:
+					sys.exit(f'{a["slug"]}: Reasoning changes with some garments only')
+				rank = int(ranks.pop())
+			res.append((a, rank))
+		out.append(res)
+	cn, gl = out
+	gl_ids = {r['id'] for r in g.gl('character') if r.get('isOnline') in ('1', 1)}
+	if [x for x in cn if x[0]['id'] in gl_ids] != [x for x in gl if x[0]['id'] in gl_ids] or not cn:
+		sys.exit('Reasoning: the clients differ')
+	return cn
+
+
 def resonance(lang):
 	t, l, key = RT2[lang], s.L[lang], GLK[lang]
 	R = resonance_data()
@@ -738,6 +776,13 @@ def resonance(lang):
 	if req[:vals['max24']] != d[('4', 'req')] or main56[:vals['max24']] != main24:
 		sys.exit('Resonance: levels 1 to 10 differ between rarities')
 	words = {k: g.text(v, key) for k, v in RES_KEYS.items()}
+	pre = '' if lang == 'en' else f'{lang}/'
+	link = lambda a: f'[{s.name(a, lang)}](/{pre}arcanists/{a["slug"]}/)'  # noqa: E731
+	rs = sorted(reasoning_arcanists(), key=lambda x: s.name(x[0], lang).lower())
+	if [a['slug'] for a, rank in rs if rank] != ['nautika']:
+		sys.exit('Reasoning: the Insight exception is no longer Nautika alone; rewrite the lead')
+	words['rlist'] = t['sep'].join(link(a) for a, _ in rs[:-1]) + t['andw'] + link(rs[-1][0])
+	words['nautika'] = link(next(a for a, rank in rs if rank))
 	body = [f'## {FIRST["resonance"][lang]}', '', t['lead'].format(**words), '', f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 	body += [f'| {a} | {b.format(**vals)} |' for a, b in t['rows']]
 	body += ['', f'## {t["levels"]}', '', '| ' + ' | '.join(t['levcols']) + ' |', '| --- | --- | --- | --- |']
@@ -801,7 +846,8 @@ def resonance(lang):
 	body += ['| ' + ' | '.join(row) + ' |' for row in terms]
 	srcs = [(x.format(cn=s.CN['build'], gl=s.GL['build']),
 		{'cn': g.CN_JSON.replace('/blob/', '/tree/').rstrip('/'), 'gl': g.GL_JSON + 'talent_style.json', 'bwiki': BWIKI_SONETTO,
-		'heromo': CN_LUA + 'character/model/HeroMo.lua', 'chess': CN_LUA + 'character/view/CharacterTalentChessView.lua'}[u]) for x, u in t['src']]
+		'heromo': CN_LUA + 'character/model/HeroMo.lua', 'chess': CN_LUA + 'character/view/CharacterTalentChessView.lua',
+		'enum': CN_LUA + 'character/defines/CharacterEnum.lua'}[u]) for x, u in t['src']]
 	return fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], RES_ALIASES, srcs) + '\n'.join(body) + '\n'
 
 

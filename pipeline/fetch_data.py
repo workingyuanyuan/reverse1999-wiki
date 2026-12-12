@@ -42,6 +42,8 @@ TABLES = [
 	'tower_boss', 'tower_boss_episode', 'tower_boss_time',  # Isle of Echoes
 	'weekwalk', 'weekwalk_scene', 'weekwalk_ver2', 'weekwalk_ver2_scene',  # Artificial Somnambulism: Limbo and Lucidscape
 	'handbook_skin_high', 'handbook_skin_low', 'skin_store_tag', 'store_goods', 'store_entrance',  # garments: gallery, store tags, sales, shop names (pipeline/garments.py)
+	'fight_effect',  # Afflatus advantage, attacker row by target column, in thousandths (FightConfig.getRestrain)
+	'character_rank_replace', 'character_limited',  # heroType by Insight and garment: Reasoning or Resonance (HeroMo.getHeroType)
 ]
 # The client's own HP function for enemies (CharacterDataConfig:getMonsterHp), ported in pipeline/enemies.py.
 LUA = ['data/lua/modules/logic/character/config/CharacterDataConfig.lua']

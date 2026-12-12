@@ -25,10 +25,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI，十四行诗，修订版 26647（共鸣与调频材料）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（思绪数值的计算）"
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（思绪数值的计算；getHeroType，改变类型的洞悉阶段）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "re1999-data，中国大陆版客户端 113.0.1422：CharacterTalentChessView.lua（思绪数值的显示）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：CharacterEnum.lua（heroType 6 显示为觉察）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春风满马在〈【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-12-22）"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-04-25）"
@@ -38,7 +40,7 @@ sources:
 ---
 ## 共鸣的作用
 
-共鸣以思绪提升神秘学家的属性：思绪是形状各异的方块，放在格子上。每升一级，格子变大、思绪增加或升级，主思绪也随之升级；主思绪是神秘学家所属组别形状的方块。部分神秘学家的同一系统显示为觉察，调频显示为觉察调适。
+共鸣以思绪提升神秘学家的属性：思绪是形状各异的方块，放在格子上。每升一级，格子变大、思绪增加或升级，主思绪也随之升级；主思绪是神秘学家所属组别形状的方块。[阿利克西欧斯](/zh-cn/arcanists/alexios/)、[卡珊德拉](/zh-cn/arcanists/kassandra/)、[哑谜](/zh-cn/arcanists/enigma/)、[艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/)、[爱兹拉](/zh-cn/arcanists/ezra/)、[诺谛卡](/zh-cn/arcanists/nautika/)、[邓肯先生](/zh-cn/arcanists/mr-duncan/)与[阿莱夫](/zh-cn/arcanists/aleph/)的同一系统显示为觉察，调频显示为觉察调适；[诺谛卡](/zh-cn/arcanists/nautika/)从洞悉二起改回显示共鸣。
 
 | 项目 | 内容 |
 | --- | --- |

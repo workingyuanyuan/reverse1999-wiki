@@ -2,7 +2,7 @@
 title: "バトルの基本"
 description: "リバース：1999 のバトル：毎ターンスペルカードを使い、ダメージは3種類、多くの神秘学家はモキシー5でアルティメットを使う。"
 appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
-caveat: "本源の相性は2つの別々のグループで働く。獣、木、星、岩の循環と、霊と知の組である。相性が有利な攻撃は与えるダメージが 30% 増える。"
+caveat: "本源の相性は2つの別々のグループで働く。獣、木、星、岩の循環と、霊と知の組で、霊と知は互いに有利である。相性が有利な攻撃は与えるダメージが 30% 増える。"
 lastVerified: 2026-11-23
 aliases:
   - "Combat basics"
@@ -24,6 +24,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json（アルティメットのコスト）、character_attribute.json（ステータス）、loading_text.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：fight_effect.json（本源の相性、千分率）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：fight_effect.json（本源の相性、千分率）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1422：FightConfig.lua（fight_effect.json の読み方）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Damage、版 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom)、Moxie、版 31417"
@@ -83,9 +89,10 @@ sources:
 | 木 | 星 |
 | 星 | 岩 |
 | 岩 | 獣 |
-| 霊と知 | 独自の相性（霊知有利） |
+| 霊 | 知 |
+| 知 | 霊 |
 
-最初のグループはゲーム内で自然有利と呼ばれる。本源の相性で劣る敵を攻撃すると、どちらのグループでも与えるダメージが 30% 増える。このボーナスはダメージボーナスとは別に計算される。
+ゲーム内では最初のグループを自然有利、2つ目を霊知有利と呼ぶ。本源の相性で劣る敵を攻撃すると、どちらのグループでも与えるダメージが 30% 増える。このボーナスはダメージボーナスとは別に計算される。
 
 ## ダメージタイプ
 

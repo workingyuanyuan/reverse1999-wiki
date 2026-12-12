@@ -25,10 +25,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI，十四行诗，修訂版 26647（共鳴與調頻材料）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（思緒數值的計算）"
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（思緒數值的計算；getHeroType，改變類型的洞悉階段）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "re1999-data，中國大陸版用戶端 113.0.1422：CharacterTalentChessView.lua（思緒數值的顯示）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1422：CharacterEnum.lua（heroType 6 顯示為覺察）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春風滿馬在〈【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-12-22）"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-04-25）"
@@ -38,7 +40,7 @@ sources:
 ---
 ## 共鳴的作用
 
-共鳴以思緒提升神秘學家的屬性：思緒是形狀各異的方塊，放在格子上。每升一級，格子變大、思緒增加或升級，主思緒也隨之升級；主思緒是神秘學家所屬組別形狀的方塊。部分神秘學家的同一系統顯示為覺察，調頻顯示為覺察調適。
+共鳴以思緒提升神秘學家的屬性：思緒是形狀各異的方塊，放在格子上。每升一級，格子變大、思緒增加或升級，主思緒也隨之升級；主思緒是神秘學家所屬組別形狀的方塊。[亞歷克西歐斯](/zh-tw/arcanists/alexios/)、[卡珊卓](/zh-tw/arcanists/kassandra/)、[啞謎](/zh-tw/arcanists/enigma/)、[埃齊歐·奧迪托雷](/zh-tw/arcanists/ezio-auditore/)、[愛茲拉](/zh-tw/arcanists/ezra/)、[諾諦卡](/zh-tw/arcanists/nautika/)、[鄧肯先生](/zh-tw/arcanists/mr-duncan/)與[阿萊夫](/zh-tw/arcanists/aleph/)的同一系統顯示為覺察，調頻顯示為覺察調適；[諾諦卡](/zh-tw/arcanists/nautika/)從洞悉二起改回顯示共鳴。
 
 | 項目 | 內容 |
 | --- | --- |

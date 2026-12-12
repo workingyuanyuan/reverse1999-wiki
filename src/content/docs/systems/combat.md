@@ -2,7 +2,7 @@
 title: "Combat basics"
 description: "Reverse: 1999 combat: incantation cards each round, three damage types, a 5-Moxie Ultimate for most arcanists."
 appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
-caveat: "Afflatus advantage works in two separate groups: the cycle Beast, Plant, Star, Mineral, and the pair Spirit and Intellect; an attack with the advantage deals 30% more damage."
+caveat: "Afflatus advantage works in two separate groups: the cycle Beast, Plant, Star, Mineral, and the pair Spirit and Intellect, each with the advantage over the other; an attack with the advantage deals 30% more damage."
 lastVerified: 2026-11-23
 aliases:
   - "戰鬥基礎"
@@ -24,6 +24,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1422: character.json (Ultimate cost), character_attribute.json (stats), loading_text.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data, mainland client 113.0.1422: fight_effect.json (Afflatus advantage, in thousandths)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
+  - title: "re1999-data-global, global client 111.0.1077: fight_effect.json (Afflatus advantage, in thousandths)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
+  - title: "re1999-data, mainland client 113.0.1422: FightConfig.lua (how fight_effect.json is read)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom), Damage, revision 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom), Moxie, revision 31417"
@@ -83,9 +89,10 @@ Each round the team gets a hand of incantation cards and a number of actions (AP
 | Plant | Star |
 | Star | Mineral |
 | Mineral | Beast |
-| Spirit and Intellect | a relation of their own (Spirit & Intellect Relation) |
+| Spirit | Intellect |
+| Intellect | Spirit |
 
-The game calls the first group Natural Relations. An attack on an enemy whose Afflatus is weaker deals 30% more damage, in both groups. The bonus is separate from DMG Bonus.
+The game calls the first group Natural Relations and the second Spirit & Intellect Relation. An attack on an enemy whose Afflatus is weaker deals 30% more damage, in both groups. The bonus is separate from DMG Bonus.
 
 ## Damage types
 

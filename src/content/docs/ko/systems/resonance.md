@@ -25,10 +25,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(생각 수치 계산)"
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(생각 수치 계산; getHeroType, 유형이 바뀌는 통찰 단계)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: CharacterTalentChessView.lua(생각 수치 표시)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: CharacterEnum.lua(heroType 6은 감지로 표시)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春风满马가 「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2023-12-22)"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
@@ -38,7 +40,7 @@ sources:
 ---
 ## 공명의 작동 방식
 
-공명은 생각으로 마도학자의 스탯을 올린다. 생각은 여러 모양의 조각이며 칸 위에 배치한다. 레벨이 오를 때마다 칸이 넓어지고, 생각이 늘거나 레벨이 오르며, 주요 생각도 오른다. 주요 생각은 마도학자가 속한 그룹 모양의 조각이다. 일부 마도학자에게는 같은 시스템의 이름이 감지, 변조의 이름이 감지 적응이다.
+공명은 생각으로 마도학자의 스탯을 올린다. 생각은 여러 모양의 조각이며 칸 위에 배치한다. 레벨이 오를 때마다 칸이 넓어지고, 생각이 늘거나 레벨이 오르며, 주요 생각도 오른다. 주요 생각은 마도학자가 속한 그룹 모양의 조각이다. [노티카](/ko/arcanists/nautika/), [던컨](/ko/arcanists/mr-duncan/), [알레프](/ko/arcanists/aleph/), [알렉시오스](/ko/arcanists/alexios/), [에즈라](/ko/arcanists/ezra/), [에지오 아디토레](/ko/arcanists/ezio-auditore/), [이니그마](/ko/arcanists/enigma/), [카산드라](/ko/arcanists/kassandra/)에게는 같은 시스템의 이름이 감지, 변조의 이름이 감지 적응이다. [노티카](/ko/arcanists/nautika/)는 통찰 2부터 다시 공명으로 표시된다.
 
 | 항목 | 내용 |
 | --- | --- |

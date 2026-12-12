@@ -2,7 +2,7 @@
 title: "战斗基础"
 description: "重返未来：1999 的战斗：每回合出咒语牌，创伤分三种，多数神秘学家的至终的仪式需要 5 点激情。"
 appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
-caveat: "灵感克制分成两组各自运作：兽、木、星、岩的循环，以及灵与智这一对；具有克制优势的攻击多造成 30% 伤害。"
+caveat: "灵感克制分成两组各自运作：兽、木、星、岩的循环，以及灵与智这一对，两者互相克制；具有克制优势的攻击多造成 30% 伤害。"
 lastVerified: 2026-11-23
 aliases:
   - "Combat basics"
@@ -24,6 +24,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json（至终的仪式消耗）、character_attribute.json（属性）、loading_text.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：fight_effect.json（灵感克制，以千分之一计）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
+  - title: "re1999-data-global，国际版客户端 111.0.1077：fight_effect.json（灵感克制，以千分之一计）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1422：FightConfig.lua（fight_effect.json 的读法）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Damage，修订版 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom)，Moxie，修订版 31417"
@@ -83,9 +89,10 @@ sources:
 | 木 | 星 |
 | 星 | 岩 |
 | 岩 | 兽 |
-| 灵与智 | 两者之间另有一组关系（灵智克制） |
+| 灵 | 智 |
+| 智 | 灵 |
 
-游戏把第一组称为自然克制。攻击灵感被克制的敌人时多造成 30% 伤害，两组皆然。这项加成与创伤加成分开计算。
+游戏把第一组称为自然克制，第二组称为灵智克制。攻击灵感被克制的敌人时多造成 30% 伤害，两组皆然。这项加成与创伤加成分开计算。
 
 ## 创伤类型
 

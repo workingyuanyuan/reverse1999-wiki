@@ -2,7 +2,7 @@
 title: "전투 기본"
 description: "리버스: 1999 전투: 매 턴 주문 카드를 쓰고, 피해 유형은 세 가지이며, 대부분 열정 5로 최종 술식을 쓴다."
 appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
-caveat: "영감 상성은 야수, 나무, 천체, 암석의 순환과 영혼, 지능의 쌍이라는 두 그룹으로 따로 작동하며, 상성이 유리한 공격은 피해가 30% 늘어난다."
+caveat: "영감 상성은 야수, 나무, 천체, 암석의 순환과 서로에게 유리한 영혼과 지능의 쌍이라는 두 그룹으로 따로 작동하며, 상성이 유리한 공격은 피해가 30% 늘어난다."
 lastVerified: 2026-11-23
 aliases:
   - "Combat basics"
@@ -24,6 +24,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json(최종 술식 소모), character_attribute.json(능력치), loading_text.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: fight_effect.json(영감 상성, 천분율)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: fight_effect.json(영감 상성, 천분율)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: FightConfig.lua(fight_effect.json 읽는 법)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom), Damage, 판 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom), Moxie, 판 31417"
@@ -83,9 +89,10 @@ sources:
 | 나무 | 천체 |
 | 천체 | 암석 |
 | 암석 | 야수 |
-| 영혼과 지능 | 서로 간의 별도 상성(영혼, 지능 상성) |
+| 영혼 | 지능 |
+| 지능 | 영혼 |
 
-게임은 첫 번째 그룹을 자연 상성이라고 부른다. 두 그룹 모두 영감이 불리한 적을 공격하면 피해가 30% 늘어난다. 이 보너스는 피해 보너스와 별개다.
+게임은 첫 번째 그룹을 자연 상성, 두 번째 그룹을 영혼, 지능 상성이라고 부른다. 두 그룹 모두 영감이 불리한 적을 공격하면 피해가 30% 늘어난다. 이 보너스는 피해 보너스와 별개다.
 
 ## 피해 유형
 
