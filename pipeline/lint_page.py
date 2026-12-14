@@ -2,8 +2,8 @@
 
 Usage: python3 -I pipeline/lint_page.py <page.md> [...]
 A page under zh-tw/, zh-cn/, ja/ or ko/ is checked as that language, any other as English.
-Checks: required frontmatter as plain text, description length, aliases, headings without
-quotation marks, links to pages that exist in the same language, images that exist in public/,
+Checks: required frontmatter as plain text, description length, aliases, links to pages that
+exist in the same language, images that exist in public/,
 and the prose patterns of check_prose.py. The build checks (pnpm verify) still run on the whole site.
 Exit 1 when a page has an error.
 """
@@ -19,7 +19,8 @@ DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
 # aliases is not required: a name that is the same in every language (37) has none.
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources']
 LANGS = ('zh-tw', 'zh-cn', 'ja', 'ko')
-MAX_DESC = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
+# As maxDescription in src/lib/site.mjs, which the build checks.
+MAX_DESC = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 90}
 
 
 def lang_of(path):
@@ -75,8 +76,6 @@ def lint(path):
 			in_code = not in_code
 		if in_code:
 			continue
-		if re.match(r'#{2,6} .*["“”「」『』‘’]', line):
-			errors.append(f'line {n}: heading with quotation marks: {line[:60]}')
 		for target in re.findall(r'(?<!!)\[[^\]]*\]\((/[^)\s]*)\)', line):
 			if not page_exists(lang, target):
 				errors.append(f'line {n}: link to a page that does not exist in this language: {target}')

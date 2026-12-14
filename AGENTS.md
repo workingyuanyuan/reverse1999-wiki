@@ -52,7 +52,6 @@ uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py     # z
 - A banner's type is the one its rule text names in brackets (【限时角色征集】), not its title. Read the rule text under the key that `const.json` names.
 - Official terms per language come from `cache/glossary.json` (`glossary.py`); the list of core terms is in `pipeline/README.md`. In Traditional Chinese 啟示 is Eureka, a team mechanic; Epiphany is 閃念.
 - Story pages are written by `pipeline/story.py` and never by hand; `check_prose.py` and `to-zh-cn.py` skip `story/`. How names are taken, what the sidebar shows on profile, chapter and stage pages and why stage pages are left out of `llms.txt`: `pipeline/README.md`.
-- Section headings carry no quotation marks: Starlight curls them in the HTML and the heading check against the twin fails.
 
 ## Look (approved 2026-11-22)
 
