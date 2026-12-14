@@ -96,8 +96,7 @@ sources:
 
 ## 社群攻略
 
-Bilibili、YouTube 創作者按角色給出的心相、共鳴、配隊與出牌建議：[社群攻略](/zh-tw/community/)。
-
+- [社群攻略](/zh-tw/community/)
 - [星靈感角色攻略](/zh-tw/community/star/)
 - [岩靈感角色攻略](/zh-tw/community/mineral/)
 - [獸靈感角色攻略](/zh-tw/community/beast/)

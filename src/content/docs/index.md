@@ -96,8 +96,7 @@ Five arcanists are in the mainland China client 113.0.1422 and not in the global
 
 ## Community guides
 
-Bilibili and YouTube creators' advice by arcanist on Psychubes, Resonance, teams and card play: [Community guides](/community/).
-
+- [Community guides](/community/)
 - [Star](/community/star/)
 - [Mineral](/community/mineral/)
 - [Beast](/community/beast/)

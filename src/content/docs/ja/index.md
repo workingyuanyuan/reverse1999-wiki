@@ -96,8 +96,7 @@ sources:
 
 ## コミュニティ攻略
 
-Bilibili・YouTube の投稿者によるキャラクター別の心相、共鳴、編成、カードの使い方の助言：[コミュニティ攻略](/ja/community/)。
-
+- [コミュニティ攻略](/ja/community/)
 - [星本源キャラクター攻略](/ja/community/star/)
 - [岩本源キャラクター攻略](/ja/community/mineral/)
 - [獣本源キャラクター攻略](/ja/community/beast/)

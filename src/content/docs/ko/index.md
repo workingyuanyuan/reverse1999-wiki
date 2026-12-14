@@ -96,8 +96,7 @@ sources:
 
 ## 커뮤니티 공략
 
-Bilibili·YouTube 제작자가 캐릭터별로 정리한 의지, 공명, 파티, 카드 운용 조언: [커뮤니티 공략](/ko/community/).
-
+- [커뮤니티 공략](/ko/community/)
 - [천체 영감 캐릭터 공략](/ko/community/star/)
 - [암석 영감 캐릭터 공략](/ko/community/mineral/)
 - [야수 영감 캐릭터 공략](/ko/community/beast/)
