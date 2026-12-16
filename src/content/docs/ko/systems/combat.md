@@ -1,9 +1,9 @@
 ---
 title: "전투 기본"
 description: "리버스: 1999 전투: 매 턴 주문 카드를 쓰고, 피해 유형은 세 가지이며, 대부분 열정 5로 최종 술식을 쓴다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "영감 상성은 야수, 나무, 천체, 암석의 순환과 서로에게 유리한 영혼과 지능의 쌍이라는 두 그룹으로 따로 작동하며, 상성이 유리한 공격은 피해가 30% 늘어난다."
-lastVerified: 2026-11-23
+lastVerified: 2026-12-16
 aliases:
   - "Combat basics"
   - "戰鬥基礎"
@@ -18,18 +18,18 @@ aliases:
   - "本源創傷"
   - "本源创伤"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: loading_text.json(작전 매뉴얼 팁)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트(영감 상성, 키 language_10030417~language_10030420)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json(최종 술식 소모), character_attribute.json(능력치), loading_text.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: fight_effect.json(영감 상성, 천분율)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: fight_effect.json(영감 상성, 천분율)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: FightConfig.lua(fight_effect.json 읽는 법)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: loading_text.json(작전 매뉴얼 팁)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트(영감 상성, 키 language_10030417~language_10030420)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json(최종 술식 소모), character_attribute.json(능력치), loading_text.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: fight_effect.json(영감 상성, 천분율)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/fight_effect.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: fight_effect.json(영감 상성, 천분율)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/fight_effect.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: FightConfig.lua(fight_effect.json 읽는 법)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom), Damage, 판 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom), Moxie, 판 31417"
@@ -115,8 +115,8 @@ sources:
 
 최종 술식이 소모하는 자원인 열정은 주문을 시전하거나 옮길 때, 그리고 일부 스킬로 얻는다.
 
-- 출시된 마도학자 138명 중 131명은 최종 술식에 열정 5가 필요하다.
-- 알렉시오스, 에지오 아디토레, 카산드라, 코펠리아, 에버에코, 쌍둥이, 헤도네는 대신 다른 자원을 채운다.
+- 출시된 마도학자 141명 중 133명은 최종 술식에 열정 5가 필요하다.
+- 알렉시오스, 에지오 아디토레, 카산드라, 코펠리아, 에버에코, 쌍둥이, 헤도네, 에블린은 대신 다른 자원을 채운다.
 - 심란 상태의 마도학자는 열정을 얻지 못한다. 일부 적과 마도학자는 열정을 없앤다.
 
 ## 능력치

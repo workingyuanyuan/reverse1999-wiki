@@ -1,7 +1,7 @@
 ---
 title: "알렉시오스 프로필"
 description: "글로벌 클라이언트에서 알렉시오스의 의상은 2벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,16 +10,16 @@ aliases:
   - "阿利克西欧斯 档案"
   - "アレクシオス プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
-인간 예술품으로 기원전 431년 전시, 출품 기간 20년, 탄생 시기는 알 수 없음, 고대 그리스 스파르타에서 출품 이후 행방이 묘연해졌다가, 기원전 431년경 다시 등장하여 고대 그리스의 여러 도시에서 순회 전시되었다.
+인간 예술품으로 기원전 431년 전시, 출품 기간 20년, 제작 시기 불명, 고대 그리스 스파르타에서 출품 이후 행방이 묘연해졌다가, 기원전 431년경 다시 등장하여 고대 그리스의 여러 도시에서 순회 전시되었다.
 
 규격: 72 3/64×27 3/4×21 17/64in.
 

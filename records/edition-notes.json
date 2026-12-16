@@ -14,6 +14,34 @@
 			"발상 2 · 레벨 3: 글로벌 클라이언트의 영어 텍스트는 이 추가 증가를 DMG Bonus라고 쓰고, 중국어·일본어·한국어 텍스트와 중국 본토 텍스트는 주는 피해 증가라고 쓴다."
 		]
 	},
+	"arcanists/anjo-nala": {
+		"en": [
+			"Insight 3, Mind and Flesh: on the mainland client Anjo Nala casts the rank 1 Feast of Lust under 首领优先 (a boss first, then the enemy with the lowest current HP percentage); on the global client she casts it on the enemy with the lowest HP percentage."
+		],
+		"zh-tw": [
+			"洞悉 3・靈與肉：中國大陸版的天使娜娜以首領優先（先選首領，其次選當前生命值百分比最低的敵人）釋放 1 階饜足的一餐；國際版對血量百分比最低的敵人釋放。"
+		],
+		"ja": [
+			"洞察 3・魂と体：中国本土版ではアンジョナナがランク1の欲とご馳走を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版では残りHP割合が最も低い敵に発動する。"
+		],
+		"ko": [
+			"통찰 3 · 영혼과 육신: 중국 본토 클라이언트에서는 안조 날라가 1단계 욕망의 향연을 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 발동한다. 글로벌 클라이언트에서는 HP 비율이 가장 낮은 적에게 발동한다."
+		]
+	},
+	"arcanists/cheng-heguang": {
+		"en": [
+			"Lofty Ambitions: on the mainland client the Piercing Strike at the start of the round goes to 首领优先 (a boss first, then the enemy with the lowest current HP percentage); on the global client it goes to a random enemy."
+		],
+		"zh-tw": [
+			"步月登雲：中國大陸版在回合開始時以首領優先（先選首領，其次選當前生命值百分比最低的敵人）釋放斷金；國際版對隨機一名敵人釋放。"
+		],
+		"ja": [
+			"歩月登雲：中国本土版ではターン開始時の断金を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版ではランダムな敵1体に発動する。"
+		],
+		"ko": [
+			"원대한 포부: 중국 본토 클라이언트에서는 턴 시작 시의 단금을 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 발동한다. 글로벌 클라이언트에서는 무작위 적 1명에게 발동한다."
+		]
+	},
 	"arcanists/door": {
 		"en": [
 			"To the Universe in the Alley: on the mainland client the Shield is worth 100% of Door's ATK and goes to every other ally; on the global client it is worth 100% of each target's ATK and goes to every ally. The Portrait levels use Door's ATK on both clients."
@@ -112,6 +140,34 @@
 			"발상 1 · 레벨 3: 헤이트 스트리트 너머로가 연소 중첩 수에 따라 모든 아군에게 주는 증가는 중국어 텍스트에서 주는 피해 증가, 글로벌 클라이언트의 영어 텍스트에서 DMG Bonus이다."
 		]
 	},
+	"arcanists/jessica": {
+		"en": [
+			"Epiphany 2, level 3: on the mainland client the rank 1 White Blankie at the end of the round goes to 首领优先 (a boss first, then the enemy with the lowest current HP percentage); on the global client it goes to the enemy with the highest HP percentage."
+		],
+		"zh-tw": [
+			"閃念 2・等級 3：中國大陸版在回合結束時以首領優先（先選首領，其次選當前生命值百分比最低的敵人）釋放 1 階白絨毯；國際版對生命百分比最高的敵人釋放。"
+		],
+		"ja": [
+			"瞬想 2・レベル 3：中国本土版ではターン終了時のランク1の白い絨毯を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版では最もHP割合の高い敵に発動する。"
+		],
+		"ko": [
+			"발상 2 · 레벨 3: 중국 본토 클라이언트에서는 턴 종료 시의 1단계 하얀 벨벳 담요를 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 시전한다. 글로벌 클라이언트에서는 HP 비율이 가장 높은 적에게 시전한다."
+		]
+	},
+	"arcanists/jiu-niangzi": {
+		"en": [
+			"Tipsy: on the mainland client the Bottoms Up that Tipsy casts at the start of the round goes to 首领优先 (a boss first, then the enemy with the lowest current HP percentage); on the global client it goes to the enemy with the lowest HP percentage."
+		],
+		"zh-tw": [
+			"醉意：中國大陸版在回合開始時以首領優先（先選首領，其次選當前生命值百分比最低的敵人）釋放醉意的更盡一杯；國際版對生命百分比最低的敵人釋放。"
+		],
+		"ja": [
+			"酩酊：中国本土版ではターン開始時に酩酊が発動する更に尽くす一杯の酒を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版では残りHP割合が最も低い敵に発動する。"
+		],
+		"ko": [
+			"취기: 중국 본토 클라이언트에서는 턴 시작 시 취기로 시전하는 한잔 더를 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 시전한다. 글로벌 클라이언트에서는 HP 비율이 가장 낮은 적에게 시전한다."
+		]
+	},
 	"arcanists/mercuria": {
 		"en": [
 			"Epiphany 1, level 4: on the mainland client the Incantation Might and Critical DMG that Rank Up adds are 40% of Mercuria's own Incantation Might Up and Critical DMG Up; the global client's text takes both from her Cosmic Energy."
@@ -166,6 +222,20 @@
 		],
 		"ko": [
 			"통찰 1: 닉 보텀이 퇴장할 때 중국어 텍스트는 닉 보텀의 최대 HP의 50%로 아군을 회복한다. 글로벌 클라이언트의 영어 텍스트는 그 아군의 최대 HP의 50%를 쓴다."
+		]
+	},
+	"arcanists/pickles": {
+		"en": [
+			"Epiphany 1, level 1: on the mainland client the extra rank 2 Hedonism Implement goes to 首领优先 (a boss first, then the enemy with the lowest current HP percentage); on the global client it attacks the enemy with the highest HP percentage."
+		],
+		"zh-tw": [
+			"閃念 1・等級 1：中國大陸版額外的 2 階皮球的審諦以首領優先（先選首領，其次選當前生命值百分比最低的敵人）釋放；國際版攻擊生命百分比最高的敵人。"
+		],
+		"ja": [
+			"瞬想 1・レベル 1：中国本土版では追加のランク2のボールの慎密を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版では残りHP割合が最も高い敵を攻撃する。"
+		],
+		"ko": [
+			"발상 1 · 레벨 1: 중국 본토 클라이언트에서는 추가 2단계 고무공의 관찰을 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 사용한다. 글로벌 클라이언트에서는 HP 비율이 가장 높은 적을 공격한다."
 		]
 	},
 	"arcanists/recoleta": {

@@ -1,9 +1,9 @@
 ---
 title: "Combat basics"
 description: "Reverse: 1999 combat: incantation cards each round, three damage types, a 5-Moxie Ultimate for most arcanists."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Afflatus advantage works in two separate groups: the cycle Beast, Plant, Star, Mineral, and the pair Spirit and Intellect, each with the advantage over the other; an attack with the advantage deals 30% more damage."
-lastVerified: 2026-11-23
+lastVerified: 2026-12-16
 aliases:
   - "戰鬥基礎"
   - "战斗基础"
@@ -18,18 +18,18 @@ aliases:
   - "本源創傷"
   - "本源创伤"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: loading_text.json (Field Manual tips)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
-  - title: "re1999-data-global, global client 111.0.1077: English text (Afflatus relations, keys language_10030417 to language_10030420)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json (Ultimate cost), character_attribute.json (stats), loading_text.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data, mainland client 113.0.1422: fight_effect.json (Afflatus advantage, in thousandths)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
-  - title: "re1999-data-global, global client 111.0.1077: fight_effect.json (Afflatus advantage, in thousandths)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
-  - title: "re1999-data, mainland client 113.0.1422: FightConfig.lua (how fight_effect.json is read)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
+  - title: "re1999-data-global, global client 111.0.1080: loading_text.json (Field Manual tips)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global, global client 111.0.1080: English text (Afflatus relations, keys language_10030417 to language_10030420)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json (Ultimate cost), character_attribute.json (stats), loading_text.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data, mainland client 113.0.1455: fight_effect.json (Afflatus advantage, in thousandths)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/fight_effect.json
+  - title: "re1999-data-global, global client 111.0.1080: fight_effect.json (Afflatus advantage, in thousandths)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/fight_effect.json
+  - title: "re1999-data, mainland client 113.0.1455: FightConfig.lua (how fight_effect.json is read)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom), Damage, revision 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom), Moxie, revision 31417"
@@ -115,8 +115,8 @@ Each arcanist deals Reality or Mental DMG; Genesis DMG comes from statuses such 
 
 An arcanist gains Moxie, the resource the Ultimate spends, by casting and moving incantations, and through some skills.
 
-- 131 of the 138 released arcanists need 5 Moxie for the Ultimate.
-- Alexios, Ezio Auditore, Kassandra, Coppelia, Everecho, The Twins and Hedone fill another resource instead.
+- 133 of the 141 released arcanists need 5 Moxie for the Ultimate.
+- Alexios, Ezio Auditore, Kassandra, Coppelia, Everecho, The Twins, Hedone and Evelyn fill another resource instead.
 - Disconcert stops an arcanist gaining Moxie; some enemies and arcanists remove Moxie.
 
 ## Stats

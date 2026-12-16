@@ -1,7 +1,7 @@
 ---
 title: "狀態效果"
 description: "重返未來：1999 的狀態分為正面與負面，驅散移除正面狀態，淨化移除負面狀態。"
-appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）；國際版用戶端 111.0.1077（3.9 版）"
+appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1455（4.1 版）；國際版用戶端 111.0.1080（3.9 版）"
 caveat: "石化在持有者受到現實創傷攻擊時解除，冰凍則在受到精神創傷攻擊時解除，因此對應類型的攻擊會讓受控制的敵人脫離控制。"
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：skill_eff_desc.json（狀態）與每位神秘學家的技能文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：skill_eff_desc.json 與各語言文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：loading_text.json（作戰手冊提示）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：skill_eff_desc.json（狀態）與每位神秘學家的技能文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：skill_eff_desc.json 與各語言文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：loading_text.json（作戰手冊提示）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili，春風滿馬，2023-06-27）"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili，春風滿馬，2023-08-17）"
