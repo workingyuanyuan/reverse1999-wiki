@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Reverse: 1999 player guides: advice on 84 arcanists from 84 guide videos on Bilibili and YouTube."
+description: "Reverse: 1999 player guides: advice on 84 arcanists from 85 guide videos on Bilibili and YouTube."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -9,10 +9,12 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "Versions 1.0 to 4.1, CN server; 84 guides by 春风满马 (Bilibili and YouTube, published 2023-05-31 to 2026-11-26; read 2026-12-01, 2026-12-02)"
-lastVerified: 2026-12-02
+appliesTo: "Versions 1.0 to 4.1, CN server; 85 guides by 绝不是dd, 春风满马 (Bilibili and YouTube, published 2023-05-31 to 2026-11-26; read 2026-12-01, 2026-12-02, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
+  - title: "重返未来4.1下半强度榜，伊芙琳登场，位移体系全面补齐迎来增强 (Bilibili, 绝不是dd, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1yBykzpETZ/
   - title: "【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-07-11)"
     url: https://www.bilibili.com/video/BV158411D7Qf/
   - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)"
@@ -223,6 +225,7 @@ sources:
 
 ## Arcanists
 
+- [Tier list](/community/tier-list/)
 - [Star arcanist guides](/community/star/)
 - [Mineral arcanist guides](/community/mineral/)
 - [Beast arcanist guides](/community/beast/)
@@ -234,6 +237,7 @@ sources:
 
 | Creator | Guide | Published | Server | Version | Arcanist |
 | --- | --- | --- | --- | --- | --- |
+| 绝不是dd | [重返未来4.1下半强度榜，伊芙琳登场，位移体系全面补齐迎来增强](https://www.bilibili.com/video/BV1yBykzpETZ/) | 2026-11-26 | CN server | Version 4.1 | [Tier list](/community/tier-list/) |
 | 春风满马 | [【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV158411D7Qf/) | 2023-07-11 | CN server | Version 1.1 | [Druvis III](/community/druvis-iii/) |
 | 春风满马 | [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学](https://www.bilibili.com/video/BV1WX4y1n7ZY/) | 2023-07-24 | CN server | Version 1.1 | [Lilya](/community/lilya/) |
 | 春风满马 | [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV1Yh4y1R7aN/) | 2023-06-12 | CN server | Version 1.0 | [A Knight](/community/a-knight/) |
