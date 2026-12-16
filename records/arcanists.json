@@ -1,7 +1,7 @@
 {
 	"build": {
-		"cn": "113.0.1422",
-		"gl": "111.0.1077"
+		"cn": "113.0.1455",
+		"gl": "111.0.1080"
 	},
 	"arcanists": [
 		{
@@ -20048,7 +20048,7 @@
 			"inGlobal": true,
 			"online": true,
 			"birthday": "5/29",
-			"euphoria": false,
+			"euphoria": true,
 			"euphoriaGlobal": false,
 			"insight": [
 				{
@@ -25270,10 +25270,12 @@
 			"afflatus": "Beast",
 			"damage": "Reality",
 			"tagsZh": [
-				"输出"
+				"输出",
+				"位移",
+				"改写"
 			],
 			"inGlobal": false,
-			"online": false,
+			"online": true,
 			"birthday": "1/7",
 			"euphoria": false,
 			"euphoriaGlobal": false,
@@ -25446,6 +25448,415 @@
 			]
 		},
 		{
+			"id": 3161,
+			"slug": "aisling",
+			"names": {
+				"zh-CN": "爱丝琳",
+				"en": "Aisling"
+			},
+			"stars": 6,
+			"afflatus": "Spirit",
+			"damage": "Reality",
+			"tagsZh": [
+				"辅助",
+				"薪血"
+			],
+			"inGlobal": false,
+			"online": true,
+			"birthday": "6/21",
+			"euphoria": false,
+			"euphoriaGlobal": false,
+			"insight": [
+				{
+					"insight": 1,
+					"requiresLevel": 30,
+					"levelCap": 70,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 18000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115031,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "木娑典残篇",
+								"en": "Page of Plantal Vimen",
+								"ja": "木の書の切れ端",
+								"ko": "나무의 서 낱장",
+								"zh-TW": "木娑典殘篇"
+							}
+						},
+						{
+							"id": 115041,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "兽涎典残篇",
+								"en": "Page of Beastly Thirst",
+								"ja": "獣の書の切れ端",
+								"ko": "야수의 서 낱장",
+								"zh-TW": "獸涎典殘篇"
+							}
+						},
+						{
+							"id": 110401,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "银矿原石",
+								"en": "Silver Ore",
+								"ja": "シルバーオール",
+								"ko": "은광석",
+								"zh-TW": "銀礦原石"
+							}
+						},
+						{
+							"id": 111102,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "锐利尖针",
+								"en": "Sharp Needle",
+								"ja": "尖った針",
+								"ko": "뾰족한 바늘",
+								"zh-TW": "銳利尖針"
+							}
+						}
+					]
+				},
+				{
+					"insight": 2,
+					"requiresLevel": 70,
+					"levelCap": 120,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 40000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115032,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "木娑典孤卷",
+								"en": "Scroll of Plantal Vimen",
+								"ja": "木の書の書冊",
+								"ko": "나무의 서 두루마리",
+								"zh-TW": "木娑典孤卷"
+							}
+						},
+						{
+							"id": 115042,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "兽涎典孤卷",
+								"en": "Scroll of Beastly Thirst",
+								"ja": "獣の書の書冊",
+								"ko": "야수의 서 두루마리",
+								"zh-TW": "獸涎典孤卷"
+							}
+						},
+						{
+							"id": 110902,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "辉石原矿",
+								"en": "Luminite Ore",
+								"ja": "パイロキシンの原鉱",
+								"ko": "루미나이트 광석",
+								"zh-TW": "輝石原礦"
+							}
+						},
+						{
+							"id": 111012,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "砂金甲虫",
+								"en": "Golden Beetle",
+								"ja": "砂金のコウチュウ",
+								"ko": "사금 딱정벌레",
+								"zh-TW": "砂金甲蟲"
+							}
+						}
+					]
+				},
+				{
+					"insight": 3,
+					"requiresLevel": 120,
+					"levelCap": 180,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 200000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115033,
+							"kind": "item",
+							"count": 8,
+							"names": {
+								"zh-CN": "木娑典全章",
+								"en": "Tome of Plantal Vimen",
+								"ja": "木の書の全集",
+								"ko": "나무의 서 전권",
+								"zh-TW": "木娑典全章"
+							}
+						},
+						{
+							"id": 115043,
+							"kind": "item",
+							"count": 8,
+							"names": {
+								"zh-CN": "兽涎典全章",
+								"en": "Tome of Beastly Thirst",
+								"ja": "獣の書の全集",
+								"ko": "야수의 서 전권",
+								"zh-TW": "獸涎典全章"
+							}
+						},
+						{
+							"id": 110304,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "幼龙骨标本",
+								"en": "Wyrmling Skeleton",
+								"ja": "幼いドラゴンの骨格標本",
+								"ko": "유룡의 뼈 표본",
+								"zh-TW": "幼龍骨標本"
+							}
+						},
+						{
+							"id": 111006,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "金羊毛",
+								"en": "Golden Fleece",
+								"ja": "黄金の羊毛",
+								"ko": "황금 양털",
+								"zh-TW": "金羊毛"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 3162,
+			"slug": "ogail",
+			"names": {
+				"zh-CN": "诺格青枝",
+				"en": "Ògail"
+			},
+			"stars": 6,
+			"afflatus": "Plant",
+			"damage": "Mental",
+			"tagsZh": [
+				"输出"
+			],
+			"inGlobal": false,
+			"online": false,
+			"birthday": "10/28",
+			"euphoria": false,
+			"euphoriaGlobal": false,
+			"insight": [
+				{
+					"insight": 1,
+					"requiresLevel": 30,
+					"levelCap": 70,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 18000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115031,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "木娑典残篇",
+								"en": "Page of Plantal Vimen",
+								"ja": "木の書の切れ端",
+								"ko": "나무의 서 낱장",
+								"zh-TW": "木娑典殘篇"
+							}
+						},
+						{
+							"id": 110501,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "清扫咒",
+								"en": "Spell of Banishing",
+								"ja": "スイープスペル",
+								"ko": "청소 주문",
+								"zh-TW": "清掃咒"
+							}
+						},
+						{
+							"id": 110702,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "不休轮",
+								"en": "Perpetual Cog",
+								"ja": "休まぬ歯車",
+								"ko": "멈추지 않는 바퀴",
+								"zh-TW": "不休輪"
+							}
+						}
+					]
+				},
+				{
+					"insight": 2,
+					"requiresLevel": 70,
+					"levelCap": 120,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 40000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115032,
+							"kind": "item",
+							"count": 10,
+							"names": {
+								"zh-CN": "木娑典孤卷",
+								"en": "Scroll of Plantal Vimen",
+								"ja": "木の書の書冊",
+								"ko": "나무의 서 두루마리",
+								"zh-TW": "木娑典孤卷"
+							}
+						},
+						{
+							"id": 110602,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "干蝉翼",
+								"en": "Cicada Wings",
+								"ja": "乾いたセミの翅",
+								"ko": "마른 매미 날개",
+								"zh-TW": "乾蟬翼"
+							}
+						},
+						{
+							"id": 110403,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "祝圣秘银",
+								"en": "Holy Silver",
+								"ja": "ハロウドシルバーインゴット",
+								"ko": "신성한 은괴",
+								"zh-TW": "祝聖秘銀"
+							}
+						}
+					]
+				},
+				{
+					"insight": 3,
+					"requiresLevel": 120,
+					"levelCap": 180,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 200000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115033,
+							"kind": "item",
+							"count": 16,
+							"names": {
+								"zh-CN": "木娑典全章",
+								"en": "Tome of Plantal Vimen",
+								"ja": "木の書の全集",
+								"ko": "나무의 서 전권",
+								"zh-TW": "木娑典全章"
+							}
+						},
+						{
+							"id": 111013,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "赤金罗盘",
+								"en": "Golden Compass",
+								"ja": "赤金コンパス",
+								"ko": "적금 나침반",
+								"zh-TW": "赤金羅盤"
+							}
+						},
+						{
+							"id": 111009,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "自走惊吓夜",
+								"en": "Walking Terror",
+								"ja": "彷徨える怪奇の夜",
+								"ko": "움직이는 공포의 밤",
+								"zh-TW": "自走驚嚇夜"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
 			"id": 3163,
 			"slug": "glyndwr",
 			"names": {
@@ -25573,6 +25984,193 @@
 								"ja": "赤塗りの粘土板",
 								"ko": "붉게 칠해진 점토판",
 								"zh-TW": "紅漆泥板"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 3167,
+			"slug": "bozzetto",
+			"names": {
+				"zh-CN": "波泽蒂",
+				"en": "Bozzetto"
+			},
+			"stars": 5,
+			"afflatus": "Mineral",
+			"damage": "Reality",
+			"tagsZh": [
+				"输出",
+				"薪血"
+			],
+			"inGlobal": false,
+			"online": true,
+			"birthday": "2/2",
+			"euphoria": false,
+			"euphoriaGlobal": false,
+			"insight": [
+				{
+					"insight": 1,
+					"requiresLevel": 30,
+					"levelCap": 70,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 12000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115011,
+							"kind": "item",
+							"count": 6,
+							"names": {
+								"zh-CN": "岩中典残篇",
+								"en": "Page of Mineral Wealth",
+								"ja": "岩の書の切れ端",
+								"ko": "암석의 서 낱장",
+								"zh-TW": "岩中典殘篇"
+							}
+						},
+						{
+							"id": 110301,
+							"kind": "item",
+							"count": 4,
+							"names": {
+								"zh-CN": "破碎骨片",
+								"en": "Shattered Bones",
+								"ja": "砕けた骨",
+								"ko": "부서진 뼛조각",
+								"zh-TW": "破碎骨片"
+							}
+						},
+						{
+							"id": 110402,
+							"kind": "item",
+							"count": 4,
+							"names": {
+								"zh-CN": "粗糙银锭",
+								"en": "Rough Silver Ingot",
+								"ja": "粗末なシルバーインゴット",
+								"ko": "투박한 은괴",
+								"zh-TW": "粗糙銀錠"
+							}
+						}
+					]
+				},
+				{
+					"insight": 2,
+					"requiresLevel": 70,
+					"levelCap": 120,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 30000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115012,
+							"kind": "item",
+							"count": 8,
+							"names": {
+								"zh-CN": "岩中典孤卷",
+								"en": "Scroll of Mineral Wealth",
+								"ja": "岩の書の書冊",
+								"ko": "암석의 서 두루마리",
+								"zh-TW": "岩中典孤卷"
+							}
+						},
+						{
+							"id": 111102,
+							"kind": "item",
+							"count": 4,
+							"names": {
+								"zh-CN": "锐利尖针",
+								"en": "Sharp Needle",
+								"ja": "尖った針",
+								"ko": "뾰족한 바늘",
+								"zh-TW": "銳利尖針"
+							}
+						},
+						{
+							"id": 110103,
+							"kind": "item",
+							"count": 3,
+							"names": {
+								"zh-CN": "啮咬盒",
+								"en": "Biting Box",
+								"ja": "バイトボックス",
+								"ko": "이빨 상자",
+								"zh-TW": "齧咬盒"
+							}
+						}
+					]
+				},
+				{
+					"insight": 3,
+					"requiresLevel": 120,
+					"levelCap": 180,
+					"materials": [
+						{
+							"id": 3,
+							"kind": "currency",
+							"count": 120000,
+							"names": {
+								"zh-CN": "利齿子儿",
+								"en": "Sharpodonty",
+								"ja": "咬噛銭貨",
+								"ko": "톱니 동전",
+								"zh-TW": "利齒子兒"
+							}
+						},
+						{
+							"id": 115013,
+							"kind": "item",
+							"count": 12,
+							"names": {
+								"zh-CN": "岩中典全章",
+								"en": "Tome of Mineral Wealth",
+								"ja": "岩の書の全集",
+								"ko": "암석의 서 전권",
+								"zh-TW": "岩中典全章"
+							}
+						},
+						{
+							"id": 110404,
+							"kind": "item",
+							"count": 5,
+							"names": {
+								"zh-CN": "银光子弹",
+								"en": "Silver Bullet",
+								"ja": "シルバーバレット",
+								"ko": "은빛 탄환",
+								"zh-TW": "銀光子彈"
+							}
+						},
+						{
+							"id": 111004,
+							"kind": "item",
+							"count": 2,
+							"names": {
+								"zh-CN": "分别善恶之果",
+								"en": "Fruit of Good and Evil",
+								"ja": "善悪の知識の実",
+								"ko": "선악과",
+								"zh-TW": "分別善惡之果"
 							}
 						}
 					]

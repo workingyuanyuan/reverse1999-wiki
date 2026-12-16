@@ -1,7 +1,7 @@
 ---
 title: "野树莓"
 description: "野树莓是 6 星岩灵感治疗与薪血辅助角色，依自身最大生命造成现实创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "野树莓在场期间，影子玩伴每回合开始都会消耗每名队友当下生命的 10%；这部分生命损失会转化为影子行头与薪血。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2026-03-11 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/89/Rubuska.png/revision/latest?cb=20260311162440
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Rubuska，修订版 85051"
     url: https://reverse1999.fandom.com/wiki/Rubuska?oldid=85051
   - title: "【重返未来1999】全队免死+高额回血！安全感满满的强力奶妈！野树梅0塑造评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-09-19）"
@@ -52,7 +52,7 @@ sources:
 | 游戏内推荐的心相 | [流浪即兴曲](/zh-cn/psychubes/the-wandering-improviser/) |
 | 中国大陆版上线 | 2025-09-19 |
 | 国际版上线 | 2025-12-11 |
-| 衣着 | [踏影歌](/zh-cn/garments/store/) |
+| 衣着 | [踏影歌](/zh-cn/garments/store/)、[直到传奇成真](/zh-cn/garments/pass/) |
 | 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/rubuska/profile/) |
 
 ## 属性
@@ -188,3 +188,4 @@ sources:
 ## 版本差异
 
 - 中国大陆版中，队伍无法同时持有薪血与余辉或洞知眼；国际版文字没有这项条款。
+- 野树莓的狂想只在中国大陆版上线。

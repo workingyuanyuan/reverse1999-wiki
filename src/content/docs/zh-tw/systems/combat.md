@@ -1,9 +1,9 @@
 ---
 title: "戰鬥基礎"
 description: "重返未來：1999 的戰鬥：每回合出咒語牌，創傷分三種，多數神秘學家的至終的儀式需要 5 點激情。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "靈感克制分成兩組各自運作：獸、木、星、岩的循環，以及靈與智這一對，兩者互相克制；具有克制優勢的攻擊多造成 30% 傷害。"
-lastVerified: 2026-11-23
+lastVerified: 2026-12-16
 aliases:
   - "Combat basics"
   - "战斗基础"
@@ -18,18 +18,18 @@ aliases:
   - "本源創傷"
   - "本源创伤"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：loading_text.json（作戰手冊提示）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字（靈感克制關係，鍵 language_10030417 至 language_10030420）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json（至終的儀式消耗）、character_attribute.json（屬性）、loading_text.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：fight_effect.json（靈感克制，以千分之一計）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：fight_effect.json（靈感克制，以千分之一計）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：FightConfig.lua（fight_effect.json 的讀法）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：loading_text.json（作戰手冊提示）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字（靈感克制關係，鍵 language_10030417 至 language_10030420）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json（至終的儀式消耗）、character_attribute.json（屬性）、loading_text.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：fight_effect.json（靈感克制，以千分之一計）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/fight_effect.json
+  - title: "re1999-data-global，國際版用戶端 111.0.1080：fight_effect.json（靈感克制，以千分之一計）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/fight_effect.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：FightConfig.lua（fight_effect.json 的讀法）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Damage，修訂版 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom)，Moxie，修訂版 31417"
@@ -115,8 +115,8 @@ sources:
 
 神秘學家透過施放與移動咒語，以及部分技能，獲得施放至終的儀式所消耗的資源激情。
 
-- 138 名已上線神秘學家中，有 131 名施放至終的儀式需要 5 點激情。
-- 亞歷克西歐斯、埃齊歐·奧迪托雷、卡珊卓、琺瑯眼、回聲謠、雙生舞伶與赫多涅改為累積另一種資源。
+- 141 名已上線神秘學家中，有 133 名施放至終的儀式需要 5 點激情。
+- 亞歷克西歐斯、埃齊歐·奧迪托雷、卡珊卓、琺瑯眼、回聲謠、雙生舞伶、赫多涅與伊芙琳改為累積另一種資源。
 - 心神不寧讓神秘學家無法獲得激情；部分敵人與神秘學家會移除激情。
 
 ## 屬性

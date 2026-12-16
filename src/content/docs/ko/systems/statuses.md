@@ -1,7 +1,7 @@
 ---
 title: "상태 효과"
 description: "리버스: 1999의 상태 효과는 긍정과 부정으로 나뉘며, 긍정 효과는 해제로, 부정 효과는 정화로 없어진다."
-appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1422(4.1 버전). 글로벌 클라이언트 111.0.1077(3.9 버전)"
+appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전). 글로벌 클라이언트 111.0.1080(3.9 버전)"
 caveat: "석화는 보유자가 현실 피해 공격을 받으면, 빙결은 정신 피해 공격을 받으면 끝나므로, 해당 유형의 공격이 제어된 적을 풀어 준다."
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: skill_eff_desc.json(상태)과 모든 마도학자의 스킬 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: skill_eff_desc.json과 언어별 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: loading_text.json(작전 매뉴얼 팁)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: skill_eff_desc.json(상태)과 모든 마도학자의 스킬 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: skill_eff_desc.json과 언어별 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: loading_text.json(작전 매뉴얼 팁)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
@@ -78,8 +78,8 @@ sources:
 
 | 상태 | 효과 | 스킬에 이 상태가 나오는 마도학자 |
 | --- | --- | --- |
-| 연소 | 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감). | [6](/ko/arcanists/6/), [안안 리](/ko/arcanists/an-an-lee/), [베릴](/ko/arcanists/beryl/), [브룸](/ko/arcanists/brume/), [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [J](/ko/arcanists/j/), [양월](/ko/arcanists/liang-yue/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/), [울루](/ko/arcanists/ulu/) |
-| 빛무리 | 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 보유자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감). | [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/) |
+| 연소 | 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감). | [6](/ko/arcanists/6/), [안안 리](/ko/arcanists/an-an-lee/), [베릴](/ko/arcanists/beryl/), [브룸](/ko/arcanists/brume/), [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [J](/ko/arcanists/j/), [양월](/ko/arcanists/liang-yue/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/), [울루](/ko/arcanists/ulu/) |
+| 빛무리 | 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감). | [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/) |
 | 중독 | 턴 종료 시 사용자 공격에 따른 고정 피해를 받음(중첩 가능) | [6](/ko/arcanists/6/), [안안 리](/ko/arcanists/an-an-lee/), [이터니티](/ko/arcanists/eternity/), [에지오 아디토레](/ko/arcanists/ezio-auditore/), [제시카](/ko/arcanists/jessica/), [칸지라](/ko/arcanists/kanjira/), [양월](/ko/arcanists/liang-yue/), [레이비스](/ko/arcanists/rabies/), [라모나](/ko/arcanists/ramona/), [소더비](/ko/arcanists/sotheby/), [튜즈데이](/ko/arcanists/tuesday/), [윌로우](/ko/arcanists/willow/) |
 | 출혈 | 행동 후 사용자 공격×100%의 고정 피해를 받음. | [이터니티](/ko/arcanists/eternity/), [노티카](/ko/arcanists/nautika/), [화이트 럼](/ko/arcanists/white-rum/) |
 | 부식 | 턴 종료 시 현재 HP에 따른 고정 피해를 받음. | [이터니티](/ko/arcanists/eternity/), [광대](/ko/arcanists/the-fool/) |
