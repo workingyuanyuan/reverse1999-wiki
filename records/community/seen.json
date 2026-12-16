@@ -26,12 +26,111 @@
    "reason": "BV1rdsf6KErS 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   },
   {
+   "id": "BV15BxZ6XEpH",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "元气少年老约翰",
+   "title": "【1999】佩施塔评测：玩洞知就得抽？不玩呢？要补塑造吗？",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV18CxZ6JE9D",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999】奶妈强在哪？佩施塔角色配队机制—实战讲解",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1SN486vEJt",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "叫我棉被",
+   "title": "【1999】佩施塔攻略 不占牌权也能轻松保全队 洞知体系强力新拼图！",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1XBxZ6XEfy",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "Sn斯诺",
+   "title": "【1999】T0存位·佩施塔评测",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1c64b6XEFF",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "暴雨科算日记",
+   "title": "【佩施塔测评】洞知完美拼图+泛用生存 对比狂想J提升如何？",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1fMxf6wEBr",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "银翼哆啦",
+   "title": "重返未来 4.1上 六大最强T0阵容配队攻略",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1i14466ELP",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999】组长电能队最新启动+充能手法演示/乌尔里希新狂想",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
    "id": "BV1mXxZ6VEk1",
    "published": "2026-11-05",
    "decided": "2026-12-16 15:07",
    "creator": "绝不是dd",
    "title": "重返未来4.1版本强度榜",
    "reason": "版本強度榜：由加入強度榜頁面的拉取請求（community/widen-2026-12-16）收錄，新頁面待站主合併",
+   "held": true
+  },
+  {
+   "id": "BV1nsxZ6aEr9",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "问就是操作解决",
+   "title": "【重返未来1999】佩施塔角色测评解析",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1xM486YE2b",
+   "published": "2026-11-05",
+   "decided": "2026-12-16 19:56",
+   "creator": "麒麟Kt",
+   "title": "【现象级提升】露西电能队18t提前速杀毁灭的履带全局",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV13Q4i6tE5N",
+   "published": "2026-11-06",
+   "decided": "2026-12-16 19:56",
+   "creator": "春风满马",
+   "title": "【重返未来1999】有数值有机制！乌尔里希&鬃毛沙砾「狂想」增幅解析！",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1Bo4v6NEi1",
+   "published": "2026-11-06",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999】4.1洞知队实战手法逻辑省流+出牌全程",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
    "held": true
   },
   {
@@ -43,12 +142,39 @@
    "reason": "版本資源與抽取規劃指南，AGENTS.md：版本與抽取建議不收"
   },
   {
+   "id": "BV1zZ4q6GEkg",
+   "published": "2026-11-06",
+   "decided": "2026-12-16 19:56",
+   "creator": "向日葵_泡饭",
+   "title": "【1999】乌尔里希狂想攻略/电场循环要点：这露西电能神了",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1VV476rELB",
+   "published": "2026-11-07",
+   "decided": "2026-12-16 19:56",
+   "creator": "暴雨科算日记",
+   "title": "【乌尔里希狂想】不是优秀，而是登顶！狂想提升有多大？",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
    "id": "BV1CT4x6mEs4",
    "published": "2026-11-08",
    "decided": "2026-12-04 11:23",
    "creator": "春风满马",
    "title": "Buff整合能否为环境带来大变？邮报改版实为休闲顶尖玩家双赢！",
    "reason": "版本系統改動解說，非角色评测；AGENTS.md：版本影片不收"
+  },
+  {
+   "id": "BV16tWi6AEB3",
+   "published": "2026-11-13",
+   "decided": "2026-12-16 19:56",
+   "creator": "暴雨科算日记",
+   "title": "【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
   },
   {
    "id": "yt:L_kQ_3wlk9U",
@@ -67,6 +193,42 @@
    "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收；伊芙琳的0塑造评测已收錄"
   },
   {
+   "id": "BV1Nny1zaE8s",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 19:56",
+   "creator": "问就是操作解决",
+   "title": "【重返未来1999】伊芙琳角色测评",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1RxyUzREyk",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 19:56",
+   "creator": "叫我棉被",
+   "title": "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1fvymzfEoh",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 19:56",
+   "creator": "元气少年老约翰",
+   "title": "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1m8yyziEoK",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
    "id": "BV1yBykzpETZ",
    "published": "2026-11-26",
    "decided": "2026-12-16 15:07",
@@ -82,6 +244,174 @@
    "creator": "春风满马",
    "title": "【重返未来1999】双重补强！薪血队的春天？爱丝琳前瞻分析 技能解析 定位预测",
    "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV1nQCMzQE8C",
+   "published": "2026-12-06",
+   "decided": "2026-12-16 19:54",
+   "creator": "雪霁霁_",
+   "title": "【1999卡池】看完再抽！谁最值得抽？你最适合谁？塑造+配队强度分析",
+   "reason": "卡池抽取建議，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
+  },
+  {
+   "id": "BV17GCLzaEAG",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "元气少年老约翰",
+   "title": "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV188C7zZEDL",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "叫我棉被",
+   "title": "【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1CwC6zLEQD",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "麒麟Kt",
+   "title": "【1999角色解析】爱丝琳+狂想野树莓薪血队测评",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1FSCLzME5d",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "绝不是dd",
+   "title": "重返未来4.2版本强度榜",
+   "reason": "版本強度榜：強度榜頁面在拉取請求（community/widen-2026-12-16）上，待站主合併；榜上的愛絲琳另缺繁中、日、韓名（pipeline/scaffold.py 的 UNOFFICIAL）",
+   "held": true
+  },
+  {
+   "id": "BV1GHCLzxEPx",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1KXC5zjE9M",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:54",
+   "creator": "春风满马",
+   "title": "【重返未来1999】薪血大补强！不能近战的法师不是好老师 爱丝琳0塑造评测",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1djC7zqEoV",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "暴雨科算日记",
+   "title": "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1pyCLz6Eg1",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "雪霁霁_",
+   "title": "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1sZCjzSEvr",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "雪霁霁_",
+   "title": "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析",
+   "reason": "波澤蒂（波泽蒂，bozzetto）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1wyC7zEEXX",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:56",
+   "creator": "雪霁霁_",
+   "title": "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评",
+   "reason": "標題無法判斷是角色或狂想攻略，還是術具與抽取建議，要讀片才能決定；pipeline/build_community.py 也在缺繁中、日、韓名的新角色處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片",
+   "held": true
+  },
+  {
+   "id": "BV1wyCLz6EyV",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:55",
+   "creator": "问就是操作解决",
+   "title": "【重返未来1999】爱丝琳角色测评解析",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "yt:lXpv82dtD1s",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 19:54",
+   "creator": "春风满马",
+   "title": "最有機制的一集！位移主C伊芙琳技能分析 角色前瞻",
+   "reason": "BV1FEy8zUEda 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
+  },
+  {
+   "id": "BV1EbCxzhEgS",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 19:55",
+   "creator": "雪霁霁_",
+   "title": "【1999】薪血出牌大变样！爱丝琳实战全程循环教学+出牌机制讲解",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "BV1EuC4zPEkp",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 19:56",
+   "creator": "春风满马",
+   "title": "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
+  },
+  {
+   "id": "BV1wfCWzAEDp",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 19:55",
+   "creator": "问就是操作解决",
+   "title": "【重返未来1999】波泽蒂角色测评解析",
+   "reason": "波澤蒂（波泽蒂，bozzetto）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "yt:t0iB_Wiomg8",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 19:54",
+   "creator": "春风满马",
+   "title": "雙重補強！薪血隊的春天？愛絲琳前瞻分析 技能解析 定位預測",
+   "reason": "BV1gMkYzNEp4 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
+  },
+  {
+   "id": "yt:c6mQ_AmqBNA",
+   "published": "2026-12-12",
+   "decided": "2026-12-16 19:54",
+   "creator": "春风满马",
+   "title": "薪血大補強！不能近戰的法師不是好老師 愛絲琳0塑造評測",
+   "reason": "愛絲琳（爱丝琳，aisling）只在大陸服，records/arcanists.json 缺繁中、日、韓名；未官方名稱須加進 pipeline/scaffold.py 的 UNOFFICIAL，屬腳本變更，本流程不能改",
+   "held": true
+  },
+  {
+   "id": "yt:afrg5-vvA-U",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 19:56",
+   "creator": "春风满马",
+   "title": "這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！",
+   "reason": "pipeline/build_community.py 讀名稱時在缺繁中、日、韓名的新角色（愛絲琳、波澤蒂等）處停止（KeyError: zh-TW），要等 pipeline/scaffold.py 的 UNOFFICIAL 補上；沙盒內也無法下載影片（yt-dlp 403，bili-dl 與 subs 不在允許清單）",
+   "held": true
   }
  ]
 }
