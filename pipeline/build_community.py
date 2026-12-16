@@ -1,8 +1,8 @@
 """Write the community section (社群攻略, /community/) from records/community/: one guide page per
-arcanist a guide is about, and the index, in en, zh-tw, ja and ko.
+arcanist a guide is about, the tier list page, the teams page, and the index, in en, zh-tw, ja and ko.
 
   python3 -I pipeline/build_community.py
-  python3 -I pipeline/build_community.py --check <claims.json>   # validate one claims file, write nothing
+  python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate one claims file (with sources not yet recorded), write nothing
 
 Run it before scripts/to-zh-cn.py, which writes the zh-cn pages from the zh-tw ones as for every
 other page. The claims carry no zh-cn text.
@@ -15,13 +15,23 @@ record per piece of advice, with the second of the video it rests on (`at`) or t
 creator's comment (`reply`); a page links each source once per section, the anchors stay in the
 records. Kinds and fields: `_about` of claims.json.
 
+A source's subject is an arcanist, or one of two topics. `tier-list`: a version tier list, with its
+scale (the creator's tiers, best first), its conditions and the caveat the page carries while it
+shows one list, each in en, zh-tw, ja and ko, and one `tier` claim per arcanist rated. The tier list
+page shows, of the newest version that has a list, each creator's latest list (a list for the second
+half of a version replaces the same creator's list for the first half), one column per list, rows in
+the order of records/arcanists.json. `teams`: a team video about no single arcanist (several teams,
+one team's play, a full stage run); its teams go on the teams page, one section per video. A team
+video about one arcanist's team takes that arcanist as its subject. A guide about two arcanists is
+two source records, one per subject, with the same address.
+
 Every name inside a claim is the creator's Simplified Chinese name of a thing the site's records
 hold and resolves here, or the build stops: arcanists against records/arcanists.json, Psychubes
 against the titles of the Psychube pages in each language. In Korean, a particle right after a
 placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit the name it becomes.
 
-The site never merges or ranks: every claim is shown under its creator's name, and pages follow the
-order of records/arcanists.json. Each arcanist shows only the guides of the newest game version that
+The site never merges or ranks: every claim is shown under its creator's name, tiers keep the
+creator's scale, and pages follow the order of records/arcanists.json. Each arcanist shows only the guides of the newest game version that
 covers it; older claims stay in the records (../COMMUNITY.md).
 """
 
@@ -40,7 +50,9 @@ LANGS = ('en', 'zh-tw', 'ja', 'ko')
 TEXT_LANGS = set(LANGS)
 REC_LANG = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
-KINDS = ('gain', 'team', 'build', 'reason', 'tip')
+KINDS = ('gain', 'team', 'build', 'reason', 'tip', 'tier')
+TOPIC_PAGES = ('tier-list', 'teams')  # subjects of a source that are not an arcanist
+TEAM_KINDS = ('team', 'build', 'reason', 'tip')  # the kinds a source of the teams page holds
 GAIN_ROWS = 12
 # The guide pages are listed on one index page per Afflatus, as the arcanists are
 # (pipeline/write_indexes.py): one list of every guide passes the 5,000 characters a fetch returns.
@@ -71,7 +83,15 @@ T = {
         role='Role and rating', skills='Incantations and Insight', portray='Portrait', psychube='Psychubes', resonance='Resonance',
         euphoria='Euphoria', teams='Teams', play='Card play',
         item='Item', gain='Gain ({who})', cond='Conditions', portray_n='Portrait {n}',
-        members='Members', reason='Reason', tip='Tip', arcanist='Arcanist', psy='Psychube ({who})', note='Note'),
+        members='Members', reason='Reason', tip='Tip', arcanist='Arcanist', psy='Psychube ({who})', note='Note',
+        
+        tier_title='Tier list', tier_desc='Reverse: 1999 tier list for version {v}: {creators} rated {n} arcanists.',
+        tier_caveat='A tier means something only within its own list: {scales}. Each creator states other conditions.',
+        tier_scale='{who} uses {k} tiers ({a} to {b})', tiers='Tiers by arcanist', tier='Tier ({who})',
+        conditions='Conditions of each list', scale='Tiers (best first)',
+        teams_title='Teams', teams_desc='{platforms} guide creators\' teams: {n} team{s} from {v} guide video{vs}.',
+        teams_caveat='Every team is the creator\'s own, for the game version and server the creator played.',
+        teams_part='{who}, {date}'),
     'zh-tw': dict(
         section='社群攻略', arcanists='角色', sources='來源',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='角色',
@@ -86,7 +106,15 @@ T = {
         role='定位與評價', skills='咒語與洞悉', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='配隊', play='出牌',
         item='項目', gain='收益（{who}）', cond='條件', portray_n='塑造 {n}',
-        members='成員', reason='理由', tip='技巧', arcanist='角色', psy='心相（{who}）', note='備註'),
+        members='成員', reason='理由', tip='技巧', arcanist='角色', psy='心相（{who}）', note='備註',
+        
+        tier_title='強度榜', tier_desc='《重返未來：1999》{v} 版強度榜：{creators}為 {n} 名角色排的梯度。',
+        tier_caveat='梯度只在各自的榜內有意義：{scales}。各榜的評估條件也不同。',
+        tier_scale='{who}分 {k} 級（{a} 到 {b}）', tiers='各角色的梯度', tier='梯度（{who}）',
+        conditions='各榜的條件', scale='梯度（由高到低）',
+        teams_title='配隊', teams_desc='{platforms} 攻略創作者的配隊：{v} 部攻略影片中的 {n} 支隊伍。',
+        teams_caveat='每支隊伍都是創作者在其所玩版本與伺服器上的配法。',
+        teams_part='{who}，{date}'),
     'ja': dict(
         section='コミュニティ攻略', arcanists='キャラクター', sources='出典',
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='キャラクター',
@@ -102,7 +130,15 @@ T = {
         role='役割と評価', skills='スペルと洞察', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='編成', play='カードの使い方',
         item='項目', gain='効果（{who}）', cond='条件', portray_n='塑造{n}',
-        members='メンバー', reason='理由', tip='コツ', arcanist='キャラクター', psy='心相（{who}）', note='注記'),
+        members='メンバー', reason='理由', tip='コツ', arcanist='キャラクター', psy='心相（{who}）', note='注記',
+        
+        tier_title='ティア表', tier_desc='『リバース：1999』Ver.{v}のティア表：{creators}がキャラクター {n} 人に付けた段階。',
+        tier_caveat='段階はそれぞれの表の中でのみ意味を持つ：{scales}。表ごとに評価の条件も異なる。',
+        tier_scale='{who}は {k} 段階（{a}〜{b}）', tiers='キャラクターごとの段階', tier='段階（{who}）',
+        conditions='各表の条件', scale='段階（上から順に）',
+        teams_title='編成', teams_desc='{platforms}の攻略投稿者による編成：攻略動画 {v} 本の {n} 編成。',
+        teams_caveat='どの編成も、投稿者がプレイしたバージョンとサーバーでの組み方である。',
+        teams_part='{who}、{date}'),
     'ko': dict(
         section='커뮤니티 공략', arcanists='캐릭터', sources='출처',
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='캐릭터',
@@ -117,7 +153,15 @@ T = {
         role='역할과 평가', skills='주문과 통찰', portray='형상', psychube='의지', resonance='공명',
         euphoria='광상', teams='파티', play='카드 운용',
         item='항목', gain='효과({who})', cond='조건', portray_n='형상 {n}',
-        members='멤버', reason='이유', tip='팁', arcanist='캐릭터', psy='의지({who})', note='비고'),
+        members='멤버', reason='이유', tip='팁', arcanist='캐릭터', psy='의지({who})', note='비고',
+        
+        tier_title='티어표', tier_desc='리버스: 1999 {v} 버전 티어표: {creators}의 캐릭터 {n}명 등급.',
+        tier_caveat='등급은 각 표 안에서만 의미가 있다: {scales}. 표마다 평가 조건도 다르다.',
+        tier_scale='{who}의 {k}단계({a}~{b})', tiers='캐릭터별 등급', tier='등급({who})',
+        conditions='표별 조건', scale='등급(높은 순)',
+        teams_title='파티', teams_desc='{platforms} 공략 제작자의 파티: 공략 영상 {v}편의 파티 {n}개.',
+        teams_caveat='모든 파티는 제작자가 자신이 플레이한 버전과 서버에서 짠 구성이다.',
+        teams_part='{who}, {date}'),
 }
 # The longest answer line per language, as scripts/check-dist.mjs counts it.
 DESC_MAX = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
@@ -135,6 +179,8 @@ PART_WORD = {
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
 DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
 INDEX_ALIASES = ['社群攻略', 'Reverse: 1999 guides', '重返未來攻略', '重返未来攻略', '1999攻略']
+TIER_ALIASES = ['强度榜', '节奏榜', 'Reverse 1999 tier list', '重返未來強度榜', '重返未来强度榜', '1999强度榜']
+TEAMS_ALIASES = ['配队', 'Reverse 1999 teams', '重返未來配隊', '重返未来配队']
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '春风满马': {'zh-tw': '春風滿馬'},
     '欧米嘉·风焰': {'zh-tw': '歐米嘉·風焰'},
@@ -242,23 +288,45 @@ def check_langs(c, key):
 
 
 def validate(claims, sources, names, fill):
+    for s in sources.values():
+        if s['subject'] not in names.order and s['subject'] not in TOPIC_PAGES:
+            die(f"{s['id']}: subject {s['subject']!r} is neither an arcanist of records/arcanists.json nor one of {TOPIC_PAGES}")
+        if s['subject'] == 'tier-list':
+            if not s.get('scale') or len(set(s['scale'])) != len(s['scale']):
+                die(f"{s['id']}: a tier list needs its scale, the creator's tiers best first")
+            for key in ('conditions', 'caveat'):
+                if set(s.get(key) or {}) != TEXT_LANGS:
+                    die(f"{s['id']}: a tier list needs {key} in {sorted(TEXT_LANGS)}")
     for c in claims:
         if c.get('source') not in sources:
             die(f"unknown source {c.get('source')!r}")
+        s = sources[c['source']]
         if sum(k in c for k in ('at', 'reply')) != 1:
             die(f'a claim needs one of at, reply: {json.dumps(c, ensure_ascii=False)[:120]}')
         if 'at' in c and not isinstance(c['at'], int):
             die(f"at is a whole number of seconds: {c['at']!r}")
         if 'at' in c and not 0 <= c['at'] < 6 * 3600:
             die(f"at {c['at']} is not a second of a video (a comment id belongs in reply)")
+        if 'at' in c and isinstance(s.get('seconds'), int) and not c['at'] < s['seconds']:
+            die(f"at {c['at']} is outside {s['id']}, which lasts {s['seconds']} s")
         kind = c.get('kind')
         if kind not in KINDS:
             die(f'unknown kind {kind!r}')
+        if (kind == 'tier') != (s['subject'] == 'tier-list'):
+            die(f"tier claims belong to a tier-list source and only there: {json.dumps(c, ensure_ascii=False)[:120]}")
+        if s['subject'] == 'teams' and kind not in TEAM_KINDS:
+            die(f"a source of the teams page holds only {TEAM_KINDS}: {json.dumps(c, ensure_ascii=False)[:120]}")
         for key in ('text', 'value', 'cond', 'note', 'label'):
-            if c.get(key) is not None:
+            if c.get(key) is not None and kind != 'tier':  # a tier's value is the creator's tier, in no language
                 check_langs(c, key)
         keys = {t['key'] for t in claims if t['kind'] == 'team' and t['source'] == c['source']}
-        if kind == 'team':
+        if kind == 'tier':
+            c['slug'] = names.arc(c.get('arcanist', ''))
+            if c.get('value') not in s['scale']:
+                die(f"tier of {c['arcanist']}: {c.get('value')!r} is not on the scale of {s['id']}")
+            if sum(1 for x in claims if x['source'] == c['source'] and x.get('kind') == 'tier' and x.get('arcanist') and names.arc(x['arcanist']) == c['slug']) > 1:
+                die(f"{s['id']} rates {c['arcanist']} more than once")
+        elif kind == 'team':
             if not c.get('key') or not c.get('members'):
                 die('a team needs a key (the creator\'s name for it) and members')
             c['slugs'] = [[names.arc(n) for n in slot] for slot in c['members']]
@@ -285,11 +353,13 @@ def validate(claims, sources, names, fill):
             topic = c.get('topic', '')
             if topic not in TOPICS and not (topic.startswith('team:') and topic[5:] in keys):
                 die(f'unknown topic {topic!r} (one of {TOPICS} or team:<key of a team of the source>)')
+            if s['subject'] == 'teams' and not topic.startswith('team'):
+                die(f"on the teams page a {kind} is about the teams or one team: {json.dumps(c, ensure_ascii=False)[:120]}")
             if 'text' not in c:
                 die(f'{kind} needs text')
         for lang in LANGS:  # every placeholder resolves in every language
             for key in ('text', 'value', 'cond', 'note', 'label'):
-                if c.get(key):
+                if c.get(key) and kind != 'tier':
                     fill(c[key][lang], lang)
 
 
@@ -309,10 +379,13 @@ def main():
     claims = json.load(open(path, encoding='utf-8'))['claims'] if os.path.exists(path) else []
     check = sys.argv[1:2] == ['--check']
     if check:
-        if len(sys.argv) != 3:
-            raise SystemExit('usage: build_community.py --check <claims.json>')
+        if len(sys.argv) not in (3, 4):
+            raise SystemExit('usage: build_community.py --check <claims.json> [<sources.json>]')
         data = json.load(open(sys.argv[2], encoding='utf-8'))
         claims = data['claims'] if isinstance(data, dict) else data
+        if len(sys.argv) == 4:  # sources not yet in records/community/sources.json
+            more = json.load(open(sys.argv[3], encoding='utf-8'))
+            sources.update({s['id']: s for s in (more['sources'] if isinstance(more, dict) else more)})
     names = Names()
 
     fill = make_fill(names)
@@ -327,10 +400,20 @@ def main():
         top = max((sources[c['source']] for c in cs), key=lambda s: s['published'])['version']
         return [c for c in cs if sources[c['source']]['version'] == top]
 
-    for x in sources.values():
-        if x['subject'] not in names.order:
-            die(f"{x['id']}: subject {x['subject']!r} is not an arcanist of records/arcanists.json")
     subjects = [s for s in names.order if any(sources[c['source']]['subject'] == s for c in claims)]
+
+    def topic_srcs(topic):
+        """The sources a topic page shows: those of the newest version that has one, and of a tier
+        list only each creator's latest (a second-half list replaces the same creator's first)."""
+        mine = [x for x in sources.values() if x['subject'] == topic and any(c['source'] == x['id'] for c in claims)]
+        if not mine:
+            return []
+        top = max(mine, key=lambda x: x['published'])['version']
+        mine = [x for x in mine if x['version'] == top]
+        if topic == 'tier-list':
+            mine = [x for x in mine if x['published'] == max(y['published'] for y in mine if y['creator'] == x['creator'])]
+        return sorted(mine, key=lambda x: x['published'], reverse=True)
+    tier_srcs, team_srcs = topic_srcs('tier-list'), topic_srcs('teams')
     shown_srcs = {}
     for lang in LANGS:
         t, p = T[lang], PREFIX[lang]
@@ -386,53 +469,53 @@ def main():
         def at(c):
             return (1 if 'reply' in c else 0, c.get('at', 0))
 
+        def label(c):
+            return t['reason'] if c['kind'] == 'reason' else t['tip']
+
+        def gains(mine, head, which):
+            rows = sorted([c for c in mine if c['kind'] == 'gain' and which in c['item']], key=lambda c: (c['item'].get('portray', 0), at(c)))
+            if not rows:
+                return []
+            def item(i):
+                return t['portray_n'].format(n=i['portray']) if 'portray' in i else names.psys[names.psy(i['psychube'])][lang]
+            # At most GAIN_ROWS rows to a table: a readability-style extractor takes one long
+            # table of figures for the whole article and drops the answer line (check-dist.mjs).
+            head_row = [t['item'], t['gain'].format(who=head()), t['cond']]
+            cells = [[item(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in rows]
+            return [table(head_row, cells[i:i + GAIN_ROWS]) for i in range(0, len(cells), GAIN_ROWS)]
+
+        def tips(mine, head, topic):
+            rows = sorted([c for c in mine if c.get('topic') == topic], key=at)
+            return [table(['', head()], [[label(c), fill(c['text'][lang], lang)] for c in rows])] if rows else []
+
+        def part(key, mine, head):
+            if key == 'portray':
+                return gains(mine, head, 'portray') + tips(mine, head, 'portray')
+            if key == 'psychube':
+                return gains(mine, head, 'psychube') + tips(mine, head, 'psychube')
+            if key != 'teams':
+                return tips(mine, head, key)
+            out = tips(mine, head, 'teams')
+            for tm in sorted([c for c in mine if c['kind'] == 'team'], key=at):
+                k = tm['key']
+                rows = [[t['members'], ' + '.join(t['or_'].join(name_arc(x) for x in slot) for slot in tm['slugs'])]]
+                if tm.get('note'):
+                    rows.append([t['note'], fill(tm['note'][lang], lang)])
+                rows += [[label(c), fill(c['text'][lang], lang)] for c in sorted([c for c in mine if c.get('topic') == 'team:' + k], key=at)]
+                heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.arcs[x[0]][lang] for x in tm['slugs'])
+                out += [f'### {heading}', '', table(['', head()], rows)]
+                flat = [x for sl in tm['slugs'] for x in sl]
+                builds = sorted([c for c in mine if c['kind'] == 'build' and c['team'] == k], key=lambda c: (flat.index(c['slug']) if c['slug'] in flat else 99, at(c)))
+                if builds:
+                    note = any(c.get('note') for c in builds)
+                    brows = [[names.arcs[c['slug']][lang], t['or_'].join(names.psys[names.psy(x)][lang] for x in c.get('psychubes', [])) or '—']
+                             + ([fill(c['note'][lang], lang) if c.get('note') else '—'] if note else []) for c in builds]
+                    out += [table([t['arcanist'], t['psy'].format(who=head())] + ([t['note']] if note else []), brows)]
+            return out
+
         for subj in subjects:
             cs = newest([c for c in claims if sources[c['source']]['subject'] == subj])
             srcs = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
-
-            def label(c):
-                return t['reason'] if c['kind'] == 'reason' else t['tip']
-
-            def gains(mine, head, which):
-                rows = sorted([c for c in mine if c['kind'] == 'gain' and which in c['item']], key=lambda c: (c['item'].get('portray', 0), at(c)))
-                if not rows:
-                    return []
-                def item(i):
-                    return t['portray_n'].format(n=i['portray']) if 'portray' in i else names.psys[names.psy(i['psychube'])][lang]
-                # At most GAIN_ROWS rows to a table: a readability-style extractor takes one long
-                # table of figures for the whole article and drops the answer line (check-dist.mjs).
-                head_row = [t['item'], t['gain'].format(who=head()), t['cond']]
-                cells = [[item(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in rows]
-                return [table(head_row, cells[i:i + GAIN_ROWS]) for i in range(0, len(cells), GAIN_ROWS)]
-
-            def tips(mine, head, topic):
-                rows = sorted([c for c in mine if c.get('topic') == topic], key=at)
-                return [table(['', head()], [[label(c), fill(c['text'][lang], lang)] for c in rows])] if rows else []
-
-            def part(key, mine, head):
-                if key == 'portray':
-                    return gains(mine, head, 'portray') + tips(mine, head, 'portray')
-                if key == 'psychube':
-                    return gains(mine, head, 'psychube') + tips(mine, head, 'psychube')
-                if key != 'teams':
-                    return tips(mine, head, key)
-                out = tips(mine, head, 'teams')
-                for tm in sorted([c for c in mine if c['kind'] == 'team'], key=at):
-                    k = tm['key']
-                    rows = [[t['members'], ' + '.join(t['or_'].join(name_arc(x) for x in slot) for slot in tm['slugs'])]]
-                    if tm.get('note'):
-                        rows.append([t['note'], fill(tm['note'][lang], lang)])
-                    rows += [[label(c), fill(c['text'][lang], lang)] for c in sorted([c for c in mine if c.get('topic') == 'team:' + k], key=at)]
-                    heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.arcs[x[0]][lang] for x in tm['slugs'])
-                    out += [f'### {heading}', '', table(['', head()], rows)]
-                    flat = [x for sl in tm['slugs'] for x in sl]
-                    builds = sorted([c for c in mine if c['kind'] == 'build' and c['team'] == k], key=lambda c: (flat.index(c['slug']) if c['slug'] in flat else 99, at(c)))
-                    if builds:
-                        note = any(c.get('note') for c in builds)
-                        brows = [[names.arcs[c['slug']][lang], t['or_'].join(names.psys[names.psy(x)][lang] for x in c.get('psychubes', [])) or '—']
-                                 + ([fill(c['note'][lang], lang) if c.get('note') else '—'] if note else []) for c in builds]
-                        out += [table([t['arcanist'], t['psy'].format(who=head())] + ([t['note']] if note else []), brows)]
-                return out
 
             body, shown = [], []
             for key in PARTS:
@@ -463,8 +546,55 @@ def main():
                 shown_srcs[s['id']] = s
             subj_srcs[subj] = srcs
 
-        # ---- index: the guide pages in the arcanist list's order, then the sources shown
-        srcs = sorted(shown_srcs.values(), key=lambda s: (names.order.index(s['subject']), s['published']))
+        # ---- the tier list: one column per list, rows in the arcanist list's order
+        if tier_srcs:
+            ids = {s['id'] for s in tier_srcs}
+            by = {(c['source'], c['slug']): c for c in claims if c['kind'] == 'tier' and c['source'] in ids}
+            rated = [x for x in names.order if any(k[1] == x for k in by)]
+            # Each list's header links its chart at the second its claims cite.
+            heads = [t['tier'].format(who=f"[{who(s)}]({s['url']}?t={next(c for c in claims if c['source'] == s['id'])['at']})") for s in tier_srcs]
+            rows = [[name_arc(x)] + [by[(s['id'], x)]['value'] if (s['id'], x) in by else '—' for s in tier_srcs] for x in rated]
+            cond_rows = [[f"[{who(s)}]({s['url']})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
+            body = [f"## {t['tiers']}", '', table([t['arcanist'], *heads], rows),
+                    f"## {t['conditions']}", '', table([t['creator'], t['cond'], t['scale']], cond_rows)]
+            desc = t['tier_desc'].format(v=tier_srcs[0]['version'], creators=t['sep'].join(dict.fromkeys(who(s) for s in tier_srcs)), n=len(rated))
+            scales = t['sep'].join(t['tier_scale'].format(who=who(s), k=len(s['scale']), a=s['scale'][0], b=s['scale'][-1]) for s in tier_srcs)
+            # One list: its own caveat (what its tiers weigh); several: each keeps its scale.
+            caveat = tier_srcs[0]['caveat'][lang] if len(tier_srcs) == 1 else t['tier_caveat'].format(scales=scales)
+            titles = [T[x]['tier_title'] for x in LANGS] + TIER_ALIASES
+            write('tier-list.md', front(t['tier_title'], desc, applies(tier_srcs), caveat, tier_srcs, list(dict.fromkeys(titles))), '\n'.join(body))
+            for s in tier_srcs:
+                shown_srcs[s['id']] = s
+
+        # ---- the teams page: one section per video, its teams in the video's order
+        if team_srcs:
+            body, n = [], 0
+            for s in team_srcs:
+                linked = []
+
+                def head(s=s, linked=linked):
+                    if linked:
+                        return who(s)
+                    linked.append(True)
+                    return f"[{who(s)}]({link(s)})"
+                mine = [c for c in claims if c['source'] == s['id']]
+                n += sum(1 for c in mine if c['kind'] == 'team')
+                body += [f"## {t['teams_part'].format(who=who(s), date=s['published'])}", ''] + part('teams', mine, head)
+            v = len(team_srcs)
+            desc = t['teams_desc'].format(platforms=platforms(team_srcs), n=n, s='' if n == 1 else 's', v=v, vs='' if v == 1 else 's')
+            titles = [T[x]['teams_title'] for x in LANGS] + TEAMS_ALIASES
+            write('teams.md', front(t['teams_title'], desc, applies(team_srcs), t['teams_caveat'], team_srcs, list(dict.fromkeys(titles))), '\n'.join(body))
+            for s in team_srcs:
+                shown_srcs[s['id']] = s
+
+        # ---- index: the topic pages, the guide pages by Afflatus, then the sources shown
+        rank = list(TOPIC_PAGES) + names.order
+        srcs = sorted(shown_srcs.values(), key=lambda s: (rank.index(s['subject']), s['published']))
+        topics = [x for x, on in (('tier-list', tier_srcs), ('teams', team_srcs)) if on]
+        topic_title = {'tier-list': t['tier_title'], 'teams': t['teams_title']}
+
+        def subj_link(subj):
+            return f"[{topic_title[subj] if subj in TOPIC_PAGES else names.arcs[subj][lang]}](/{p}community/{subj}/)"
         def video_cell(s):
             video = f"[{s['title']}]({s['url']})"
             if s.get('mirror'):
@@ -473,8 +603,7 @@ def main():
 
         rows = []
         for s in srcs:
-            rows.append([who(s), video_cell(s), s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']),
-                         f"[{names.arcs[s['subject']][lang]}](/{p}community/{s['subject']}/)"])
+            rows.append([who(s), video_cell(s), s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), subj_link(s['subject'])])
         # ---- one index page per Afflatus: its guide pages, then their sources
         aff_titles = {}
         for aff in AFFLATUS:
@@ -493,17 +622,20 @@ def main():
             # The Simplified Chinese title, which scripts/to-zh-cn.py writes, is an alias of every language.
             atitles = [T[x]['aff_title'].format(a=SITE_L[x]['afflatus'][aff]) for x in LANGS] + [ZH_CN_AFF_TITLE.format(a=ZH_CN_AFF[aff])]
             write(f'{aff.lower()}.md', front(aff_titles[aff], adesc, applies(asrcs), t['idx_caveat'], asrcs, list(dict.fromkeys(atitles))), '\n'.join(abody))
-        body = [f"## {t['arcanists']}", '', *[f"- [{aff_titles[a]}](/{p}community/{a.lower()}/)" for a in AFFLATUS if a in aff_titles], '']
+        # The topic pages lead the list of the arcanists' pages: a tier list rates arcanists, a team is of arcanists.
+        body = [f"## {t['arcanists']}", '', *[f"- [{topic_title[x]}](/{p}community/{x}/)" for x in topics],
+                *[f"- [{aff_titles[a]}](/{p}community/{a.lower()}/)" for a in AFFLATUS if a in aff_titles], '']
         body += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
         n = len(subjects)
         desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))
-    # The sidebar lists the guide pages by Afflatus after the index (src/lib/sidebar.mjs reads this file).
+    # The sidebar lists the topic pages, then the guide pages by Afflatus, after the index (src/lib/sidebar.mjs reads this file).
     by_aff = {aff: [x for x in subjects if aff in TWO.get(names.afflatus[x], (names.afflatus[x],))] for aff in AFFLATUS}
-    open(os.path.join(ROOT, 'src', 'community-guides.json'), 'w', encoding='utf-8').write(json.dumps({a: v for a, v in by_aff.items() if v}) + '\n')
-    print('community pages written:', len(LANGS), 'languages,', len(subjects), 'guide pages,', len(claims), 'claims')
+    side = {'topics': [x for x, on in (('tier-list', tier_srcs), ('teams', team_srcs)) if on], **{a: v for a, v in by_aff.items() if v}}
+    open(os.path.join(ROOT, 'src', 'community-guides.json'), 'w', encoding='utf-8').write(json.dumps(side) + '\n')
+    print('community pages written:', len(LANGS), 'languages,', len(subjects), 'guide pages,', len(side['topics']), 'topic pages,', len(claims), 'claims')
 
 
 if __name__ == '__main__':

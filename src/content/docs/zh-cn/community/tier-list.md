@@ -1,0 +1,107 @@
+---
+title: "强度榜"
+description: "《重返未来：1999》4.1 版强度榜：绝不是dd为 76 名角色排的梯度。"
+aliases:
+  - "Tier list"
+  - "ティア表"
+  - "티어표"
+  - "強度榜"
+  - "节奏榜"
+  - "Reverse 1999 tier list"
+  - "重返未來強度榜"
+  - "重返未来强度榜"
+  - "1999强度榜"
+appliesTo: "4.1 版，国服；绝不是dd的 1 份攻略（Bilibili，2026-11-26 发布，2026-12-16 读取）"
+lastVerified: 2026-12-16
+caveat: "梯度是绝不是dd对国服 4.1 版下半的个人理解；图例把 T3 与 T4 合在一起说明：除非是真爱党，不然不推荐培养和抽取。"
+sources:
+  - title: "重返未来4.1下半强度榜，伊芙琳登场，位移体系全面补齐迎来增强（Bilibili，绝不是dd，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1yBykzpETZ/
+---
+
+## 各角色的梯度
+
+| 角色 | 梯度（[绝不是dd](https://www.bilibili.com/video/BV1yBykzpETZ/?t=482)） |
+| --- | --- |
+| [槲寄生](/zh-cn/arcanists/druvis-iii/) | T3 |
+| [红弩箭](/zh-cn/arcanists/lilya/) | T4 |
+| [未锈铠](/zh-cn/arcanists/a-knight/) | T3 |
+| [苏芙比](/zh-cn/arcanists/sotheby/) | T4 |
+| [星锑](/zh-cn/arcanists/regulus/) | T2 |
+| [百夫长](/zh-cn/arcanists/centurion/) | T1 |
+| [泥鯭的士](/zh-cn/arcanists/an-an-lee/) | T2 |
+| [兔毛手袋](/zh-cn/arcanists/medicine-pocket/) | T3 |
+| [远旅](/zh-cn/arcanists/voyager/) | T3 |
+| [温妮弗雷德](/zh-cn/arcanists/eternity/) | T4 |
+| [新巴别塔](/zh-cn/arcanists/ms-newbabel/) | T4 |
+| [牙仙](/zh-cn/arcanists/tooth-fairy/) | T1 |
+| [洁西卡](/zh-cn/arcanists/jessica/) | T4 |
+| [梅兰妮](/zh-cn/arcanists/melania/) | T2 |
+| [皮克勒斯](/zh-cn/arcanists/pickles/) | T4 |
+| [马库斯](/zh-cn/arcanists/marcus/) | T3 |
+| [37](/zh-cn/arcanists/37/) | T0 |
+| [伽菈波那](/zh-cn/arcanists/kaalaa-baunaa/) | T3 |
+| [鬃毛沙砾](/zh-cn/arcanists/shamane/) | T0.5 |
+| [可燃点](/zh-cn/arcanists/spathodea/) | T2 |
+| [爱兹拉](/zh-cn/arcanists/ezra/) | T3 |
+| [北方哨歌](/zh-cn/arcanists/windsong/) | T0.5 |
+| [6](/zh-cn/arcanists/6/) | T1 |
+| [卡卡尼亚](/zh-cn/arcanists/kakania/) | T3 |
+| [伊索尔德](/zh-cn/arcanists/isolde/) | T2 |
+| [曲娘](/zh-cn/arcanists/jiu-niangzi/) | T3 |
+| [葛天](/zh-cn/arcanists/getian/) | T2 |
+| [露西](/zh-cn/arcanists/lucy/) | T1 |
+| [维拉](/zh-cn/arcanists/vila/) | T3 |
+| [塞梅尔维斯](/zh-cn/arcanists/semmelweis/) | T1 |
+| [伊戈尔](/zh-cn/arcanists/igor/) | T0.5 |
+| [J](/zh-cn/arcanists/j/) | T0 |
+| [环状水星](/zh-cn/arcanists/mercuria/) | T2 |
+| [阿尔古斯](/zh-cn/arcanists/argus/) | T2 |
+| [蓝手帕](/zh-cn/arcanists/tuesday/) | T1 |
+| [天使娜娜](/zh-cn/arcanists/anjo-nala/) | T2 |
+| [洛佩拉](/zh-cn/arcanists/lopera/) | T1 |
+| [笃笃骨](/zh-cn/arcanists/willow/) | T1 |
+| [纸信圈儿](/zh-cn/arcanists/flutterpage/) | T0.5 |
+| [乌尔里希](/zh-cn/arcanists/ulrich/) | T0.5 |
+| [芭卡洛儿](/zh-cn/arcanists/barcarola/) | T3 |
+| [图图石子](/zh-cn/arcanists/fatutu/) | T1 |
+| [梁月](/zh-cn/arcanists/liang-yue/) | T0.5 |
+| [菲林士多](/zh-cn/arcanists/noire/) | T0.5 |
+| [阿莱夫](/zh-cn/arcanists/aleph/) | T2 |
+| [虚构集](/zh-cn/arcanists/recoleta/) | T0.5 |
+| [冷周六](/zh-cn/arcanists/hissabeth/) | T2 |
+| [库珀花环](/zh-cn/arcanists/kiperina/) | T1 |
+| [诺谛卡](/zh-cn/arcanists/nautika/) | T1 |
+| [莫莉德尔](/zh-cn/arcanists/moldir/) | T0.5 |
+| [艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/) | T3 |
+| [卡珊德拉](/zh-cn/arcanists/kassandra/) | T2 |
+| [野树莓](/zh-cn/arcanists/rubuska/) | T1 |
+| [玛丽安娜](/zh-cn/arcanists/sentinel/) | T1 |
+| [玛尔纱](/zh-cn/arcanists/marsha/) | T1 |
+| [卡戎](/zh-cn/arcanists/charon/) | T1 |
+| [告死鸟](/zh-cn/arcanists/corvus/) | T1 |
+| [贝丽尔](/zh-cn/arcanists/beryl/) | T0 |
+| [灰调蓝](/zh-cn/arcanists/brume/) | T1 |
+| [程和光](/zh-cn/arcanists/cheng-heguang/) | T2 |
+| [洛伦兹蝴蝶](/zh-cn/arcanists/lorentz-butterfly/) | T0.5 |
+| [奠基石](/zh-cn/arcanists/cornerstone/) | T1 |
+| [鹭鸶剪](/zh-cn/arcanists/paper-heron/) | T0.5 |
+| [拉莫纳](/zh-cn/arcanists/ramona/) | T0.5 |
+| [哑谜](/zh-cn/arcanists/enigma/) | T0.5 |
+| [珐琅眼](/zh-cn/arcanists/coppelia/) | T0.5 |
+| [回声谣](/zh-cn/arcanists/everecho/) | T0.5 |
+| [小瑞安侬](/zh-cn/arcanists/rhiannon/) | T0 |
+| [无名者](/zh-cn/arcanists/ms-stranger/) | T0.5 |
+| [双生舞伶](/zh-cn/arcanists/the-twins/) | T0 |
+| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) | T0 |
+| [赫多涅](/zh-cn/arcanists/hedone/) | T0 |
+| [纳西索斯](/zh-cn/arcanists/narcissus/) | T0.5 |
+| [德雷克](/zh-cn/arcanists/drake/) | T0.5 |
+| [佩施塔](/zh-cn/arcanists/perchta/) | T0 |
+| 伊芙琳 | T0.5 |
+
+## 各榜的条件
+
+| 创作者 | 条件 | 梯度（由高到低） |
+| --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1yBykzpETZ/) | 创作者个人的理解（图上标「主播个人理解」），逐一评定每名角色。图例：T0 强度极高、保值率极高、版本人权；T0.5 当前版本强势、强度可观、不错的就业；T1 有一定强度、刷本够用；T2 自身强度中规中矩、可以选择性培养；T3 以下除非是真爱党、XP 党，不然不推荐培养和抽取。 | T0、T0.5、T1、T2、T3、T4 |

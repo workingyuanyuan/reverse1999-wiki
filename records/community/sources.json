@@ -1,5 +1,5 @@
 {
-  "_about": "One record per guide video of the community section (社群攻略): creator (the Bilibili channel), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy that was read and the one the pages link first; its publication date as YouTube gives it), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the arcanist the guide is about. Version: the version number among the video's Bilibili tags (公测 for 1.0); where the tags name none, the version whose mainland period on the Fandom wiki's page of that version (Version 1.1 to Version 3.8, Version S01, Version S02) holds the publication time. No transcript, frame or picture is kept.",
+  "_about": "One record per guide video of the community section (社群攻略): creator (the Bilibili channel), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy that was read and the one the pages link first; its publication date as YouTube gives it), reading date, the game version the creator played, the server (`cn`: the mainland China server), the video's length in seconds (`seconds`, where given: a claim's `at` falls inside it), and the subject: the arcanist the guide is about, `tier-list` for a version tier list, or `teams` for a team video about no single arcanist (several teams, one team's play, a full stage run); a guide about two arcanists is two records, one per subject, with the same address. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs and what each tier means, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, ja and ko. Version: the version number among the video's Bilibili tags (公测 for 1.0); where the tags name none, the version whose mainland period on the Fandom wiki's page of that version (Version 1.1 to Version 3.8, Version S01, Version S02) holds the publication time. No transcript, frame or picture is kept.",
   "sources": [
     {
       "id": "chunfeng-sotheby",
@@ -1122,6 +1122,72 @@
       "version": "4.1",
       "server": "cn",
       "subject": "evelyn"
+    },
+    {
+      "id": "dd-tier-4.1",
+      "creator": "绝不是dd",
+      "platform": "Bilibili",
+      "title": "重返未来4.1版本强度榜，佩施塔上线，乌尔里希/鬃毛沙砾迎来狂想！",
+      "url": "https://www.bilibili.com/video/BV1mXxZ6VEk1/",
+      "published": "2026-11-05",
+      "read": "2026-12-16",
+      "seconds": 483,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "tier-list",
+      "scale": [
+        "T0",
+        "T0.5",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "conditions": {
+        "en": "The creator's own reading (\"主播个人理解\" on the chart), arcanist by arcanist. The chart's legend: T0 very strong, holds its value, a must for the version; T0.5 strong in the current version, a good pick; T1 fairly strong, enough for farming stages; T2 middling, worth building selectively; T3 and below not recommended to build or pull unless the player is a fan of the arcanist.",
+        "zh-tw": "創作者個人的理解（圖上標「主播个人理解」），逐一評定每名角色。圖例：T0 強度極高、保值率極高、版本人權；T0.5 當前版本強勢、強度可觀、不錯的就業；T1 有一定強度、刷本夠用；T2 自身強度中規中矩、可以選擇性培養；T3 以下除非是真愛黨、XP 黨，不然不推薦培養和抽取。",
+        "ja": "投稿者個人の見方（図の注記は「主播个人理解」）で、キャラクターごとに付けた段階。凡例：T0 は強さも価値の持続も極めて高く、バージョンの必須枠；T0.5 は現バージョンで強く、十分な強さで活躍できる；T1 はそれなりに強く、周回には足りる；T2 は強さが標準的で、選んで育成してよい；T3 以下は、そのキャラクターが好きでなければ育成も入手もすすめない。",
+        "ko": "제작자 개인의 판단(그림에 「主播个人理解」라고 표기)으로 캐릭터마다 매긴 등급이다. 범례: T0은 매우 강하고 가치가 오래가며 버전의 필수 캐릭터, T0.5는 그 버전에서 강하고 충분히 쓸 만함, T1은 어느 정도 강하며 파밍에는 충분함, T2는 무난하여 골라서 육성할 만함, T3 이하는 그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음."
+      },
+      "caveat": {
+        "en": "The tiers are 绝不是dd's own reading for the first half of version 4.1 on the mainland server; the legend describes T3 and T4 together: not recommended to build or pull unless the player is a fan of the arcanist.",
+        "zh-tw": "梯度是绝不是dd對國服 4.1 版上半的個人理解；圖例把 T3 與 T4 合在一起說明：除非是真愛黨，不然不推薦培養和抽取。",
+        "ja": "段階は绝不是dd個人による中国サーバー Ver.4.1 前半の見方で、凡例は T3 と T4 をまとめて「そのキャラクターが好きでなければ育成も入手もすすめない」と説明している。",
+        "ko": "등급은 绝不是dd가 중국 서버 4.1 버전 전반을 두고 내린 개인 판단이며, 범례는 T3와 T4를 묶어 「그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음」이라고 설명한다."
+      }
+    },
+    {
+      "id": "dd-tier-4.1-2",
+      "creator": "绝不是dd",
+      "platform": "Bilibili",
+      "title": "重返未来4.1下半强度榜，伊芙琳登场，位移体系全面补齐迎来增强",
+      "url": "https://www.bilibili.com/video/BV1yBykzpETZ/",
+      "published": "2026-11-26",
+      "read": "2026-12-16",
+      "seconds": 486,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "tier-list",
+      "scale": [
+        "T0",
+        "T0.5",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "conditions": {
+        "en": "The creator's own reading (\"主播个人理解\" on the chart), arcanist by arcanist. The chart's legend: T0 very strong, holds its value, a must for the version; T0.5 strong in the current version, a good pick; T1 fairly strong, enough for farming stages; T2 middling, worth building selectively; T3 and below not recommended to build or pull unless the player is a fan of the arcanist.",
+        "zh-tw": "創作者個人的理解（圖上標「主播个人理解」），逐一評定每名角色。圖例：T0 強度極高、保值率極高、版本人權；T0.5 當前版本強勢、強度可觀、不錯的就業；T1 有一定強度、刷本夠用；T2 自身強度中規中矩、可以選擇性培養；T3 以下除非是真愛黨、XP 黨，不然不推薦培養和抽取。",
+        "ja": "投稿者個人の見方（図の注記は「主播个人理解」）で、キャラクターごとに付けた段階。凡例：T0 は強さも価値の持続も極めて高く、バージョンの必須枠；T0.5 は現バージョンで強く、十分な強さで活躍できる；T1 はそれなりに強く、周回には足りる；T2 は強さが標準的で、選んで育成してよい；T3 以下は、そのキャラクターが好きでなければ育成も入手もすすめない。",
+        "ko": "제작자 개인의 판단(그림에 「主播个人理解」라고 표기)으로 캐릭터마다 매긴 등급이다. 범례: T0은 매우 강하고 가치가 오래가며 버전의 필수 캐릭터, T0.5는 그 버전에서 강하고 충분히 쓸 만함, T1은 어느 정도 강하며 파밍에는 충분함, T2는 무난하여 골라서 육성할 만함, T3 이하는 그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음."
+      },
+      "caveat": {
+        "en": "The tiers are 绝不是dd's own reading for the second half of version 4.1 on the mainland server; the legend describes T3 and T4 together: not recommended to build or pull unless the player is a fan of the arcanist.",
+        "zh-tw": "梯度是绝不是dd對國服 4.1 版下半的個人理解；圖例把 T3 與 T4 合在一起說明：除非是真愛黨，不然不推薦培養和抽取。",
+        "ja": "段階は绝不是dd個人による中国サーバー Ver.4.1 後半の見方で、凡例は T3 と T4 をまとめて「そのキャラクターが好きでなければ育成も入手もすすめない」と説明している。",
+        "ko": "등급은 绝不是dd가 중국 서버 4.1 버전 후반을 두고 내린 개인 판단이며, 범례는 T3와 T4를 묶어 「그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음」이라고 설명한다."
+      }
     }
   ]
 }
