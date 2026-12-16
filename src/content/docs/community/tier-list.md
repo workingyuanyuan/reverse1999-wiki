@@ -23,56 +23,56 @@ sources:
 
 | Arcanist | Tier ([绝不是dd](https://www.bilibili.com/video/BV1yBykzpETZ/?t=482)) |
 | --- | --- |
-| [Druvis III](/arcanists/druvis-iii/) | T3 |
-| [Lilya](/arcanists/lilya/) | T4 |
-| [A Knight](/arcanists/a-knight/) | T3 |
-| [Sotheby](/arcanists/sotheby/) | T4 |
-| [Regulus](/arcanists/regulus/) | T2 |
-| [Centurion](/arcanists/centurion/) | T1 |
-| [An-an Lee](/arcanists/an-an-lee/) | T2 |
-| [Medicine Pocket](/arcanists/medicine-pocket/) | T3 |
-| [Voyager](/arcanists/voyager/) | T3 |
-| [Eternity](/arcanists/eternity/) | T4 |
+| [Druvis III](/arcanists/druvis-iii/) | T3 (with Euphoria) |
+| [Lilya](/arcanists/lilya/) | T4 (with Euphoria) |
+| [A Knight](/arcanists/a-knight/) | T3 (with Euphoria) |
+| [Sotheby](/arcanists/sotheby/) | T4 (with Euphoria) |
+| [Regulus](/arcanists/regulus/) | T2 (with Euphoria) |
+| [Centurion](/arcanists/centurion/) | T1 (with Euphoria) |
+| [An-an Lee](/arcanists/an-an-lee/) | T2 (with Euphoria) |
+| [Medicine Pocket](/arcanists/medicine-pocket/) | T3 (with Euphoria) |
+| [Voyager](/arcanists/voyager/) | T3 (with Euphoria) |
+| [Eternity](/arcanists/eternity/) | T4 (with Euphoria) |
 | [Ms. NewBabel](/arcanists/ms-newbabel/) | T4 |
-| [Tooth Fairy](/arcanists/tooth-fairy/) | T1 |
-| [Jessica](/arcanists/jessica/) | T4 |
-| [Melania](/arcanists/melania/) | T2 |
-| [Pickles](/arcanists/pickles/) | T4 |
-| [Marcus](/arcanists/marcus/) | T3 |
-| [37](/arcanists/37/) | T0 |
-| [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/) | T3 |
-| [Shamane](/arcanists/shamane/) | T0.5 |
-| [Spathodea](/arcanists/spathodea/) | T2 |
-| [Ezra](/arcanists/ezra/) | T3 |
-| [Windsong](/arcanists/windsong/) | T0.5 |
-| [6](/arcanists/6/) | T1 |
+| [Tooth Fairy](/arcanists/tooth-fairy/) | T1 (with Euphoria) |
+| [Jessica](/arcanists/jessica/) | T4 (with Euphoria) |
+| [Melania](/arcanists/melania/) | T2 (with Euphoria) |
+| [Pickles](/arcanists/pickles/) | T4 (with Euphoria) |
+| [Marcus](/arcanists/marcus/) | T3 (with Euphoria) |
+| [37](/arcanists/37/) | T0 (with Euphoria) |
+| [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/) | T3 (with Euphoria) |
+| [Shamane](/arcanists/shamane/) | T0.5 (with Euphoria) |
+| [Spathodea](/arcanists/spathodea/) | T2 (with Euphoria) |
+| [Ezra](/arcanists/ezra/) | T3 (with Euphoria) |
+| [Windsong](/arcanists/windsong/) | T0.5 (with Euphoria) |
+| [6](/arcanists/6/) | T1 (with Euphoria) |
 | [Kakania](/arcanists/kakania/) | T3 |
-| [Isolde](/arcanists/isolde/) | T2 |
-| [Jiu Niangzi](/arcanists/jiu-niangzi/) | T3 |
-| [Getian](/arcanists/getian/) | T2 |
-| [Lucy](/arcanists/lucy/) | T1 |
-| [Vila](/arcanists/vila/) | T3 |
-| [Semmelweis](/arcanists/semmelweis/) | T1 |
+| [Isolde](/arcanists/isolde/) | T2 (with Euphoria) |
+| [Jiu Niangzi](/arcanists/jiu-niangzi/) | T3 (with Euphoria) |
+| [Getian](/arcanists/getian/) | T2 (with Euphoria) |
+| [Lucy](/arcanists/lucy/) | T1 (with Euphoria) |
+| [Vila](/arcanists/vila/) | T3 (with Euphoria) |
+| [Semmelweis](/arcanists/semmelweis/) | T1 (with Euphoria) |
 | [Igor](/arcanists/igor/) | T0.5 |
-| [J](/arcanists/j/) | T0 |
-| [Mercuria](/arcanists/mercuria/) | T2 |
-| [Argus](/arcanists/argus/) | T2 |
-| [Tuesday](/arcanists/tuesday/) | T1 |
-| [Anjo Nala](/arcanists/anjo-nala/) | T2 |
-| [Lopera](/arcanists/lopera/) | T1 |
-| [Willow](/arcanists/willow/) | T1 |
+| [J](/arcanists/j/) | T0 (with Euphoria) |
+| [Mercuria](/arcanists/mercuria/) | T2 (with Euphoria) |
+| [Argus](/arcanists/argus/) | T2 (with Euphoria) |
+| [Tuesday](/arcanists/tuesday/) | T1 (with Euphoria) |
+| [Anjo Nala](/arcanists/anjo-nala/) | T2 (with Euphoria) |
+| [Lopera](/arcanists/lopera/) | T1 (with Euphoria) |
+| [Willow](/arcanists/willow/) | T1 (with Euphoria) |
 | [Flutterpage](/arcanists/flutterpage/) | T0.5 |
-| [Ulrich](/arcanists/ulrich/) | T0.5 |
+| [Ulrich](/arcanists/ulrich/) | T0.5 (with Euphoria) |
 | [Barcarola](/arcanists/barcarola/) | T3 |
 | [Fatutu](/arcanists/fatutu/) | T1 |
-| [Liang Yue](/arcanists/liang-yue/) | T0.5 |
-| [Noire](/arcanists/noire/) | T0.5 |
+| [Liang Yue](/arcanists/liang-yue/) | T0.5 (with Euphoria) |
+| [Noire](/arcanists/noire/) | T0.5 (with Euphoria) |
 | [Aleph](/arcanists/aleph/) | T2 |
-| [Recoleta](/arcanists/recoleta/) | T0.5 |
-| [Hissabeth](/arcanists/hissabeth/) | T2 |
+| [Recoleta](/arcanists/recoleta/) | T0.5 (with Euphoria) |
+| [Hissabeth](/arcanists/hissabeth/) | T2 (with Euphoria) |
 | [Kiperina](/arcanists/kiperina/) | T1 |
-| [Nautika](/arcanists/nautika/) | T1 |
-| [Moldir](/arcanists/moldir/) | T0.5 |
+| [Nautika](/arcanists/nautika/) | T1 (with Euphoria) |
+| [Moldir](/arcanists/moldir/) | T0.5 (with Euphoria) |
 | [Ezio Auditore](/arcanists/ezio-auditore/) | T3 |
 | [Kassandra](/arcanists/kassandra/) | T2 |
 | [Rubuska](/arcanists/rubuska/) | T1 |
@@ -80,7 +80,7 @@ sources:
 | [Marsha](/arcanists/marsha/) | T1 |
 | [Charon](/arcanists/charon/) | T1 |
 | [Corvus](/arcanists/corvus/) | T1 |
-| [Beryl](/arcanists/beryl/) | T0 |
+| [Beryl](/arcanists/beryl/) | T0 (with Euphoria) |
 | [Brume](/arcanists/brume/) | T1 |
 | [Cheng Heguang](/arcanists/cheng-heguang/) | T2 |
 | [Lorentz Butterfly](/arcanists/lorentz-butterfly/) | T0.5 |
@@ -104,4 +104,4 @@ sources:
 
 | Creator | Conditions | Tiers (best first) |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1yBykzpETZ/) | The creator's own reading ("主播个人理解" on the chart), arcanist by arcanist. The chart's legend: T0 very strong, holds its value, a must for the version; T0.5 strong in the current version, a good pick; T1 fairly strong, enough for farming stages; T2 middling, worth building selectively; T3 and below not recommended to build or pull unless the player is a fan of the arcanist. | T0, T0.5, T1, T2, T3, T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1yBykzpETZ/) | The creator's own reading ("主播个人理解" on the chart), arcanist by arcanist. The chart's legend: T0 very strong, holds its value, a must for the version; T0.5 strong in the current version, a good pick; T1 fairly strong, enough for farming stages; T2 middling, worth building selectively; T3 and below not recommended to build or pull unless the player is a fan of the arcanist. A card marked 「狂」 rates the arcanist with their Euphoria. | T0, T0.5, T1, T2, T3, T4 |

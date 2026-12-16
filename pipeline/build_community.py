@@ -17,7 +17,9 @@ records. Kinds and fields: `_about` of claims.json.
 
 A source's subject is an arcanist, or one of two topics. `tier-list`: a version tier list, with its
 scale (the creator's tiers, best first), its conditions and the caveat the page carries while it
-shows one list, each in en, zh-tw, ja and ko, and one `tier` claim per arcanist rated. The tier list
+shows one list, each in en, zh-tw, ja and ko, and one `tier` claim per arcanist rated, with
+`euphoria` true where the chart marks the arcanist's card 「狂」: the creator rated the arcanist with
+their Euphoria (owner, 2026-12-16); an arcanist without a Euphoria in its record cannot be. The tier list
 page shows, of the newest version that has a list, each creator's latest list (a list for the second
 half of a version replaces the same creator's list for the first half), one column per list, rows in
 the order of records/arcanists.json. `teams`: a team video about no single arcanist (several teams,
@@ -87,7 +89,7 @@ T = {
         
         tier_title='Tier list', tier_desc='Reverse: 1999 tier list for version {v}: {creators} rated {n} arcanists.',
         tier_caveat='A tier means something only within its own list: {scales}. Each creator states other conditions.',
-        tier_scale='{who} uses {k} tiers ({a} to {b})', tiers='Tiers by arcanist', tier='Tier ({who})',
+        tier_scale='{who} uses {k} tiers ({a} to {b})', tiers='Tiers by arcanist', tier='Tier ({who})', tier_euph='{v} (with Euphoria)',
         conditions='Conditions of each list', scale='Tiers (best first)',
         teams_title='Teams', teams_desc='{platforms} guide creators\' teams: {n} team{s} from {v} guide video{vs}.',
         teams_caveat='Every team is the creator\'s own, for the game version and server the creator played.',
@@ -110,7 +112,7 @@ T = {
         
         tier_title='強度榜', tier_desc='《重返未來：1999》{v} 版強度榜：{creators}為 {n} 名角色排的梯度。',
         tier_caveat='梯度只在各自的榜內有意義：{scales}。各榜的評估條件也不同。',
-        tier_scale='{who}分 {k} 級（{a} 到 {b}）', tiers='各角色的梯度', tier='梯度（{who}）',
+        tier_scale='{who}分 {k} 級（{a} 到 {b}）', tiers='各角色的梯度', tier='梯度（{who}）', tier_euph='{v}（含狂想）',
         conditions='各榜的條件', scale='梯度（由高到低）',
         teams_title='配隊', teams_desc='{platforms} 攻略創作者的配隊：{v} 部攻略影片中的 {n} 支隊伍。',
         teams_caveat='每支隊伍都是創作者在其所玩版本與伺服器上的配法。',
@@ -134,7 +136,7 @@ T = {
         
         tier_title='ティア表', tier_desc='『リバース：1999』Ver.{v}のティア表：{creators}がキャラクター {n} 人に付けた段階。',
         tier_caveat='段階はそれぞれの表の中でのみ意味を持つ：{scales}。表ごとに評価の条件も異なる。',
-        tier_scale='{who}は {k} 段階（{a}〜{b}）', tiers='キャラクターごとの段階', tier='段階（{who}）',
+        tier_scale='{who}は {k} 段階（{a}〜{b}）', tiers='キャラクターごとの段階', tier='段階（{who}）', tier_euph='{v}（狂想込み）',
         conditions='各表の条件', scale='段階（上から順に）',
         teams_title='編成', teams_desc='{platforms}の攻略投稿者による編成：攻略動画 {v} 本の {n} 編成。',
         teams_caveat='どの編成も、投稿者がプレイしたバージョンとサーバーでの組み方である。',
@@ -157,7 +159,7 @@ T = {
         
         tier_title='티어표', tier_desc='리버스: 1999 {v} 버전 티어표: {creators}의 캐릭터 {n}명 등급.',
         tier_caveat='등급은 각 표 안에서만 의미가 있다: {scales}. 표마다 평가 조건도 다르다.',
-        tier_scale='{who}의 {k}단계({a}~{b})', tiers='캐릭터별 등급', tier='등급({who})',
+        tier_scale='{who}의 {k}단계({a}~{b})', tiers='캐릭터별 등급', tier='등급({who})', tier_euph='{v}(광상 포함)',
         conditions='표별 조건', scale='등급(높은 순)',
         teams_title='파티', teams_desc='{platforms} 공략 제작자의 파티: 공략 영상 {v}편의 파티 {n}개.',
         teams_caveat='모든 파티는 제작자가 자신이 플레이한 버전과 서버에서 짠 구성이다.',
@@ -215,12 +217,15 @@ class Names:
         arcs = json.load(open(os.path.join(ROOT, 'records', 'arcanists.json'), encoding='utf-8'))['arcanists']
         self.order = [a['slug'] for a in arcs]
         self.afflatus = {a['slug']: a['afflatus'] for a in arcs}
+        self.euphoria = {a['slug'] for a in arcs if a.get('euphoria')}  # arcanists the game gives a Euphoria
         self.arcs, self.arc_by = {}, {}
         for a in arcs:
-            self.arcs[a['slug']] = {lang: UNOFFICIAL.get(a['slug'], {}).get(lang) or a['names'][REC_LANG[lang]] for lang in LANGS}
+            # An arcanist new in the mainland data may have no name in a language yet; arc() stops on one a claim names.
+            self.arcs[a['slug']] = {lang: UNOFFICIAL.get(a['slug'], {}).get(lang) or a['names'].get(REC_LANG[lang]) for lang in LANGS}
             self.arcs[a['slug']]['zh-cn'] = a['names']['zh-CN']
             for key in (a['slug'], a['names']['en'], self.arcs[a['slug']]['zh-tw'], a['names']['zh-CN']):
-                self.arc_by[norm(key)] = a['slug']
+                if key:
+                    self.arc_by[norm(key)] = a['slug']
         self.pages = {a['slug'] for a in arcs if os.path.exists(os.path.join(DOCS, 'arcanists', a['slug'] + '.md'))}
         alias = os.path.join(REC, 'names.json')
         for k, v in (json.load(open(alias, encoding='utf-8')).get('arcanists', {}) if os.path.exists(alias) else {}).items():
@@ -240,6 +245,8 @@ class Names:
         slug = self.arc_by.get(norm(name))
         if not slug:
             die(f'unknown arcanist {name!r}')
+        if None in self.arcs[slug].values():
+            die(f"{name!r} has no name in {[k for k, v in self.arcs[slug].items() if v is None]}: add it to UNOFFICIAL in pipeline/scaffold.py")
         return slug
 
     def psy(self, name):
@@ -291,6 +298,8 @@ def validate(claims, sources, names, fill):
     for s in sources.values():
         if s['subject'] not in names.order and s['subject'] not in TOPIC_PAGES:
             die(f"{s['id']}: subject {s['subject']!r} is neither an arcanist of records/arcanists.json nor one of {TOPIC_PAGES}")
+        if s['subject'] not in TOPIC_PAGES:
+            names.arc(s['subject'])  # it has a name in every language
         if s['subject'] == 'tier-list':
             if not s.get('scale') or len(set(s['scale'])) != len(s['scale']):
                 die(f"{s['id']}: a tier list needs its scale, the creator's tiers best first")
@@ -326,6 +335,10 @@ def validate(claims, sources, names, fill):
                 die(f"tier of {c['arcanist']}: {c.get('value')!r} is not on the scale of {s['id']}")
             if sum(1 for x in claims if x['source'] == c['source'] and x.get('kind') == 'tier' and x.get('arcanist') and names.arc(x['arcanist']) == c['slug']) > 1:
                 die(f"{s['id']} rates {c['arcanist']} more than once")
+            if not isinstance(c.get('euphoria'), bool):
+                die(f"tier of {c['arcanist']} in {s['id']}: euphoria is true or false (whether the card carries 「狂」)")
+            if c['euphoria'] and c['slug'] not in names.euphoria:
+                die(f"tier of {c['arcanist']} in {s['id']}: rated with a Euphoria that records/arcanists.json does not give it")
         elif kind == 'team':
             if not c.get('key') or not c.get('members'):
                 die('a team needs a key (the creator\'s name for it) and members')
@@ -553,7 +566,9 @@ def main():
             rated = [x for x in names.order if any(k[1] == x for k in by)]
             # Each list's header links its chart at the second its claims cite.
             heads = [t['tier'].format(who=f"[{who(s)}]({s['url']}?t={next(c for c in claims if c['source'] == s['id'])['at']})") for s in tier_srcs]
-            rows = [[name_arc(x)] + [by[(s['id'], x)]['value'] if (s['id'], x) in by else '—' for s in tier_srcs] for x in rated]
+            def cell(c):
+                return t['tier_euph'].format(v=c['value']) if c['euphoria'] else c['value']
+            rows = [[name_arc(x)] + [cell(by[(s['id'], x)]) if (s['id'], x) in by else '—' for s in tier_srcs] for x in rated]
             cond_rows = [[f"[{who(s)}]({s['url']})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
             body = [f"## {t['tiers']}", '', table([t['arcanist'], *heads], rows),
                     f"## {t['conditions']}", '', table([t['creator'], t['cond'], t['scale']], cond_rows)]

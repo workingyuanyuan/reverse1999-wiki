@@ -1,5 +1,5 @@
 {
- "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen; of the YouTube upload where the source has a `mirror`, else of the Bilibili video) or `reply` (the id of the creator's pinned comment or reply under the Bilibili video). Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {arc:X} for an arcanist, {psy:X} for a Psychube (X the Simplified Chinese name of a record). Kinds: `tier` (only in a tier-list source: `arcanist`, `value` the arcanist's tier on the source's scale, one per arcanist rated; `at` the chart on screen); `gain` (`item`: {portray: 1-5} or {psychube: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `build` (one arcanist's Psychubes under a team as the guide shows them: `team`, `arcanist`, `psychubes` a list of alternatives, `note`); `reason` and `tip` (`text`, `topic`: role for what the arcanist does and how the creator rates it, skills for incantations, the Ultimate, Insight and levels, portray, psychube, resonance, euphoria, teams, team:<key> for one team, play for how to play the cards). A source of the teams page holds `team`, `build`, and `reason` and `tip` on teams or team:<key>.",
+ "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen; of the YouTube upload where the source has a `mirror`, else of the Bilibili video) or `reply` (the id of the creator's pinned comment or reply under the Bilibili video). Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {arc:X} for an arcanist, {psy:X} for a Psychube (X the Simplified Chinese name of a record). Kinds: `tier` (only in a tier-list source: `arcanist`, `value` the arcanist's tier on the source's scale, one per arcanist rated; `euphoria` true where the chart marks the card 「狂」, the arcanist rated with their Euphoria (owner, 2026-12-16), else false; the arrows beside a card, which compare with the creator's previous list, are not recorded; `at` the chart on screen); `gain` (`item`: {portray: 1-5} or {psychube: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `build` (one arcanist's Psychubes under a team as the guide shows them: `team`, `arcanist`, `psychubes` a list of alternatives, `note`); `reason` and `tip` (`text`, `topic`: role for what the arcanist does and how the creator rates it, skills for incantations, the Ultimate, Insight and levels, portray, psychube, resonance, euphoria, teams, team:<key> for one team, play for how to play the cards). A source of the teams page holds `team`, `build`, and `reason` and `tip` on teams or team:<key>.",
  "claims": [
   {
    "source": "chunfeng-sotheby",
@@ -67495,1057 +67495,1208 @@
    "kind": "tier",
    "at": 479,
    "arcanist": "狩勋女巫红弩箭",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "小瑞安侬",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "双生舞伶",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "佩施塔",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "赫多涅",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "贝丽尔",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "J",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "37",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "无名者",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "德雷克",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "灰调蓝",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "鹭鸶剪",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "虚构集",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "纸信圈儿",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "菲林士多",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "纳西索斯",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "伊戈尔",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "拉莫纳",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "北方哨歌",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "洛伦兹蝴蝶",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "珐琅眼",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "梁月",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "回声谣",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "莫莉德尔",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "哑谜",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "鬃毛沙砾",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "玛尔纱",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "诺谛卡",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "卡戎",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "库珀花环",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "奠基石",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "塞梅尔维斯",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "露西",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "野树莓",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "蓝手帕",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "告死鸟",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "牙仙",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "洛佩拉",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "乌尔里希",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "玛丽安娜",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "图图石子",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "6",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "笃笃骨",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "天使娜娜",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "伊索尔德",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "环状水星",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "可燃点",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "艾吉奥·奥迪托雷",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "阿莱夫",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "程和光",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "冷周六",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "泥鯭的士",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "卡珊德拉",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "星锑",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "百夫长",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "梅兰妮",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "阿尔古斯",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "葛天",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "马库斯",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "维拉",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "芭卡洛儿",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "曲娘",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "伽菈波那",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "卡卡尼亚",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "未锈铠",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "远旅",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "兔毛手袋",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "爱兹拉",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "槲寄生",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "洁西卡",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "温妮弗雷德",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "皮克勒斯",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "新巴别塔",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "苏芙比",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1",
    "kind": "tier",
    "at": 479,
    "arcanist": "红弩箭",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "狩勋女巫红弩箭",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "小瑞安侬",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "双生舞伶",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "佩施塔",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "赫多涅",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "贝丽尔",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "J",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "37",
-   "value": "T0"
+   "value": "T0",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "无名者",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "德雷克",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "伊芙琳",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "梁月",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "鹭鸶剪",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "纸信圈儿",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "虚构集",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "莫莉德尔",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "菲林士多",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "纳西索斯",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "拉莫纳",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "哑谜",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "北方哨歌",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "伊戈尔",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "鬃毛沙砾",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "洛伦兹蝴蝶",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "回声谣",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "珐琅眼",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "乌尔里希",
-   "value": "T0.5"
+   "value": "T0.5",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "玛尔纱",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "诺谛卡",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "卡戎",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "库珀花环",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "奠基石",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "塞梅尔维斯",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "露西",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "野树莓",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "蓝手帕",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "告死鸟",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "灰调蓝",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "牙仙",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "洛佩拉",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "玛丽安娜",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "图图石子",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "百夫长",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "6",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "笃笃骨",
-   "value": "T1"
+   "value": "T1",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "伊索尔德",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "环状水星",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "可燃点",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "天使娜娜",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "阿莱夫",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "程和光",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "冷周六",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "卡珊德拉",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "葛天",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "梅兰妮",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "泥鯭的士",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "阿尔古斯",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "星锑",
-   "value": "T2"
+   "value": "T2",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "艾吉奥·奥迪托雷",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "芭卡洛儿",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "马库斯",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "维拉",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "曲娘",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "槲寄生",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "伽菈波那",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "未锈铠",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "远旅",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "卡卡尼亚",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "爱兹拉",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "兔毛手袋",
-   "value": "T3"
+   "value": "T3",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "红弩箭",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "新巴别塔",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": false
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "苏芙比",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "皮克勒斯",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "洁西卡",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   },
   {
    "source": "dd-tier-4.1-2",
    "kind": "tier",
    "at": 482,
    "arcanist": "温妮弗雷德",
-   "value": "T4"
+   "value": "T4",
+   "euphoria": true
   }
  ]
 }
