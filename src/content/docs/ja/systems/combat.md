@@ -1,9 +1,9 @@
 ---
 title: "バトルの基本"
 description: "リバース：1999 のバトル：毎ターンスペルカードを使い、ダメージは3種類、多くの神秘学家はモキシー5でアルティメットを使う。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "本源の相性は2つの別々のグループで働く。獣、木、星、岩の循環と、霊と知の組で、霊と知は互いに有利である。相性が有利な攻撃は与えるダメージが 30% 増える。"
-lastVerified: 2026-11-23
+lastVerified: 2026-12-16
 aliases:
   - "Combat basics"
   - "戰鬥基礎"
@@ -18,18 +18,18 @@ aliases:
   - "本源創傷"
   - "本源创伤"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：loading_text.json（作戦マニュアルのヒント）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト（本源の相性、キー language_10030417 から language_10030420）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json（アルティメットのコスト）、character_attribute.json（ステータス）、loading_text.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：fight_effect.json（本源の相性、千分率）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/fight_effect.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：fight_effect.json（本源の相性、千分率）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/fight_effect.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：FightConfig.lua（fight_effect.json の読み方）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/fight/config/FightConfig.lua
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：loading_text.json（作戦マニュアルのヒント）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：英語テキスト（本源の相性、キー language_10030417 から language_10030420）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json（アルティメットのコスト）、character_attribute.json（ステータス）、loading_text.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：fight_effect.json（本源の相性、千分率）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/fight_effect.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：fight_effect.json（本源の相性、千分率）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/fight_effect.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：FightConfig.lua（fight_effect.json の読み方）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/fight/config/FightConfig.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Damage、版 53347"
     url: https://reverse1999.fandom.com/wiki/Damage?oldid=53347
   - title: "Reverse: 1999 Wiki (Fandom)、Moxie、版 31417"
@@ -115,8 +115,8 @@ sources:
 
 アルティメットに使うリソースであるモキシーは、スペルを使ったり移動したりすることで、また一部のスキルで得られる。
 
-- 実装済みの神秘学家138人のうち131人は、アルティメットにモキシーが5必要。
-- アレクシオス、エツィオ、カサンドラ、コッペリア、エバーエコー、双子、ヘドネは代わりに別のリソースをためる。
+- 実装済みの神秘学家141人のうち133人は、アルティメットにモキシーが5必要。
+- アレクシオス、エツィオ、カサンドラ、コッペリア、エバーエコー、双子、ヘドネ、エヴリンは代わりに別のリソースをためる。
 - 動揺を受けた神秘学家はモキシーを獲得できない。一部の敵と神秘学家はモキシーを減らす。
 
 ## ステータス

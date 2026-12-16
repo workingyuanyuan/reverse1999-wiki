@@ -1,7 +1,7 @@
 ---
 title: "曲娘"
 description: "曲娘は★6の岩本源の神秘学家で、満杯をためて追撃を放ち、リアルダメージを与える。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "アルティメットが満杯を6消費して貫通率 +100% を得るのは、満杯を6以上持つときだけである。それより少なければ、代わりに満杯を6、堪能を2得る。"
 lastVerified: 2026-11-22
 aliases:
@@ -13,20 +13,20 @@ art:
   - title: "画像ファイル、2024-01-11 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/07/Jiu_Niangzi.png/revision/latest?cb=20240111180919
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Jiu Niangzi、版 96733"
     url: https://reverse1999.fandom.com/wiki/Jiu_Niangzi?oldid=96733
   - title: "春风满马による「【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2024-01-11）"
@@ -163,3 +163,7 @@ sources:
 [^1]: [春风满马による「【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议」へのコメント（Bilibili、2024-01-11）](https://www.bilibili.com/video/BV1FQ4y1L7d6/#reply202739615408)
 [^2]: [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2024-01-11）](https://www.bilibili.com/video/BV1FQ4y1L7d6/)
 [^3]: [【重返未来1999】站位辅助首次实装！新时代五星辅助阿夫西维角色评测（Bilibili、春风满马、2024-04-12）](https://www.bilibili.com/video/BV1dD421n7ro/)
+
+## 版による違い
+
+- 酩酊：中国本土版ではターン開始時に酩酊が発動する更に尽くす一杯の酒を首领优先（ボスを優先し、次に残りHP割合が最も低い敵）に発動する。グローバル版では残りHP割合が最も低い敵に発動する。

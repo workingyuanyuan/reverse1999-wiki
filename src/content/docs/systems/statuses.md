@@ -1,7 +1,7 @@
 ---
 title: "Statuses"
 description: "Reverse: 1999 statuses are positive or negative: a dispel removes positive ones, Purify removes negative ones."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1); global client 111.0.1077 (version 3.9)"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1); global client 111.0.1080 (version 3.9)"
 caveat: "Petrify ends when the holder takes a Reality DMG attack and Freeze when it takes a Mental DMG attack, so an attack of that type frees a controlled enemy."
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: skill_eff_desc.json (statuses) and the skill text of every arcanist"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, global client 111.0.1077: skill_eff_desc.json and its text in each language"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, global client 111.0.1077: loading_text.json (Field Manual tips)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data, mainland client 113.0.1455: skill_eff_desc.json (statuses) and the skill text of every arcanist"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, global client 111.0.1080: skill_eff_desc.json and its text in each language"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, global client 111.0.1080: loading_text.json (Field Manual tips)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"

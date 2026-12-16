@@ -1,7 +1,7 @@
 ---
 title: "제시카"
 description: "제시카는 현실 피해를 주고 적을 중독시키는 6성 나무 영감 마도학자로, 광상이 있다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "하얀 벨벳 담요의 추가 중독당 보너스는 단계에 따라 +40%, +60%, +100%에서 멈추며, 첫 번째 발상만 이 상한을 올린다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2023-12-01 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/e/e8/Jessica.png/revision/latest?cb=20231201072220
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Jessica, 판 84998"
     url: https://reverse1999.fandom.com/wiki/Jessica?oldid=84998
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
@@ -179,7 +179,7 @@ sources:
 
 **발상 2 · 레벨 3**: **하얀 벨벳 담요** 및 **좋은 친구** 명중 후 목표 2명에게 2턴간 \[중독\] 상태 부여, 턴 종료 시 사용자 공격\*30%의 고정 피해를 받음. 턴 종료 시 적군 중 \[중독\] 보유 수량이 가장 많은 적이 \[중독\]을 5개 이상 보유한 경우 HP 비율이 가장 높은 적에게 1단계 **하얀 벨벳 담요** 1회 시전, 열정 1포인트 획득
 
-**발상 2 · 레벨 4**: \[균사 확산\] 획득 효과: 보유자가 받는 \[중독\] 피해 10% 증가. 보유자의 \[중독\] 효과가 1회 결산될 때마다 사용자가 턴 종료 시 대상에게 \[균종\] 상태 1스택 부여, 3턴간 지속. 적군에게 \[균사 확산\] 상태 부여 시 목표가 보유한 \[균종\] 상태 1스택당 목표에게 2턴간 지속되는 \[중독\] 상태 1개 부여, 턴 종료 시 사용자 공격\*30%의 고정 피해를 받음, 이후 목표의 \[균종\] 상태 제거
+**발상 2 · 레벨 4**: \[균사 확산\] 획득 효과: 보유자가 받는 \[중독\] 피해 10% 증가. 보유자의 \[중독\] 효과가 1회 결산될 때마다 사용자가 턴 종료 시 대상에게 \[균종\] 상태 1스택 부여, 3턴간 지속. 적군에게 \[균사 확산\] 상태 부여 시 목표가 보유한 \[균종\] 상태 1스택당 목표에게 2턴간 지속되는 \[중독\] 상태 1개 부여, 턴 종료 시 사용자 공격x30%의 고정 피해를 받음, 이후 목표의 \[균종\] 상태 제거
 
 ## 상태
 
@@ -201,3 +201,7 @@ sources:
 - 1.2 버전에서 통찰 3이 있으면 깊은 숲속의 응시는 중독이 없는 적에게 중독 2스택을 부여한다. 통찰 3의 중독과 최종 술식 자체의 중독이 모두 적용된다.[^1]
 
 [^1]: [【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)](https://www.bilibili.com/video/BV19N411q7LB/)
+
+## 판본 차이
+
+- 발상 2 · 레벨 3: 중국 본토 클라이언트에서는 턴 종료 시의 1단계 하얀 벨벳 담요를 首领优先(보스를 먼저, 그다음 현재 HP 비율이 가장 낮은 적)에게 시전한다. 글로벌 클라이언트에서는 HP 비율이 가장 높은 적에게 시전한다.

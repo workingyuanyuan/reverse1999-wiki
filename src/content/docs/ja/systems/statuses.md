@@ -1,7 +1,7 @@
 ---
 title: "状態効果"
 description: "リバース：1999 の状態効果はプラスとマイナスに分かれ、プラスはバフ解除で、マイナスはデバフ解除で取り除かれる。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1422（バージョン 4.1）。グローバル版クライアント 111.0.1077（バージョン 3.9）"
+appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）。グローバル版クライアント 111.0.1080（バージョン 3.9）"
 caveat: "石化はリアルダメージの攻撃を、氷結はメンタルダメージの攻撃を受けると解けるため、その種類の攻撃で行動阻害中の敵が動けるようになる。"
 lastVerified: 2026-11-23
 aliases:
@@ -14,12 +14,12 @@ aliases:
   - "Control"
   - "控制"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：skill_eff_desc.json（状態）と全神秘学家のスキルテキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：skill_eff_desc.json と各言語のテキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：loading_text.json（作戦マニュアルのヒント）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/loading_text.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：skill_eff_desc.json（状態）と全神秘学家のスキルテキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：skill_eff_desc.json と各言語のテキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
+  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：loading_text.json（作戦マニュアルのヒント）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili、春风满马、2023-06-27）"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili、春风满马、2023-08-17）"
