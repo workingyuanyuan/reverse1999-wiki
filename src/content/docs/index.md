@@ -1,7 +1,7 @@
 ---
 title: "Reverse: 1999 wiki"
 description: "Reverse: 1999 is Bluepoch's time-travel strategy RPG; mainland China release 2023-05-31, global 2023-10-26."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1) and global client 111.0.1077 (version 3.9)"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1) and global client 112.0.1112 (version 3.9)"
 caveat: "The mainland China service runs about two versions ahead of the global service: arcanists out on the mainland are not yet in the global game."
 lastVerified: 2026-11-22
 aliases:
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "re1999-data, mainland client 113.0.1422"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99
-  - title: "re1999-data-global, global client 111.0.1077"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda
+  - title: "re1999-data-global, global client 112.0.1112"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380
   - title: "Mainland official site (version 4.1, updated 2026-11-05)"
     url: https://re.bluepoch.com/
   - title: "Global official site (version 3.9)"
@@ -33,15 +33,12 @@ sources:
 
 ## Mainland only
 
-Five arcanists are in the mainland China client 113.0.1422 and not in the global client 111.0.1077.
+Two arcanists are in the mainland China client 113.0.1422 and not in the global client 112.0.1112.
 
 | Arcanist | Rarity | Afflatus | Damage | Mainland release |
 | --- | --- | --- | --- | --- |
-| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) (狩勋女巫红弩箭) | 6 stars | Star | Reality | 2026-09-24 |
 | [Perchta](/arcanists/perchta/) (佩施塔) | 6 stars | Star | Reality | 2026-11-05 |
 | Evelyn (伊芙琳) | 6 stars | Beast | Reality | 2026-11-26 |
-| [Drake](/arcanists/drake/) (德雷克) | 6 stars | Beast | Mental | version 4.0 |
-| [Glyndŵr](/arcanists/glyndwr/) (格林杜尔) | 4 stars | Beast | Reality | version 4.0 |
 
 ## Arcanists
 

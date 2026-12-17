@@ -885,7 +885,7 @@
 			"id": 1451,
 			"stars": 5,
 			"group": "critical",
-			"inGlobal": false,
+			"inGlobal": true,
 			"en": "Living in the Moment"
 		},
 		{
@@ -893,7 +893,7 @@
 			"id": 1577,
 			"stars": 6,
 			"group": "damage-6",
-			"inGlobal": false,
+			"inGlobal": true,
 			"en": "Atop the Tempest"
 		},
 		{
@@ -901,7 +901,7 @@
 			"id": 1578,
 			"stars": 6,
 			"group": "critical",
-			"inGlobal": false,
+			"inGlobal": true,
 			"en": "To Choose Against Fate"
 		},
 		{
@@ -909,7 +909,7 @@
 			"id": 1579,
 			"stars": 6,
 			"group": "damage-6",
-			"inGlobal": false,
+			"inGlobal": true,
 			"en": "Flows in All Things Alike"
 		},
 		{

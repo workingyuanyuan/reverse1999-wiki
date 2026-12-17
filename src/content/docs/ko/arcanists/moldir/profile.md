@@ -1,7 +1,7 @@
 ---
 title: "몰디르 프로필"
 description: "글로벌 클라이언트에서 몰디르의 의상은 4벌, 음성은 49개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 몰디르에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "莫莉德尔 档案"
   - "モルダー プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -67,7 +67,7 @@ sources:
 
 몰디르 옐라스노바 우라노바 입양 신청에 관한 답변은 다음과 같습니다.
 
-\1. 몰디르 옐라스노바 우라노바, 16세, 혼혈 마도학자. 생부는 19■■년 아바단에서 희생됨. 생모는 ■■■■ 우주 발사장에서 근무한 적이 있으며, 19■■년 ‘실종’된 것으로 확인됨. 입양 신청 대상의 고아 신분이 증명됨.
+\1. 몰디르 옐라스노바 우라노바, 16세, 혼혈 마도학자. 생부는 19■■년 아바단에서 희생됨. 생모는 ■■■■ 우주 기지에서 근무한 적이 있으며, 19■■년 ‘실종’된 것으로 확인됨. 입양 신청 대상의 고아 신분이 증명됨.
 
 \2. 편지 발송 당일까지 입양 신청 대상은 민간에서 흔히 볼 수 있는 소량의 마도술을 마스터함. 유년기에 마도학자에게 양육된 것을 감안할 때 마도학에 대한 기본적인 인식이 있음. 성 파블로프 재단은 신청자인 이고르 장군의 제안에 동의하여 제1방어선 학교에 입학시키지 않기로 함. 제노 군사 아카데미 입학 등록표는 허가 회신 관련 서류를 참고할 것.
 

@@ -1,7 +1,7 @@
 ---
 title: "誕生日"
 description: "リバース：1999 の神秘学家 139 人にはそれぞれ誕生日があり、そのうち 23 の日付は 2〜3 人の誕生日が重なる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "誕生日は月と日だけで、年はない。両方のクライアントにいる神秘学家では、中国本土版とグローバル版の日付は同じ。"
 lastVerified: 2026-12-09
 aliases:
@@ -14,10 +14,10 @@ aliases:
   - "キャラクター 誕生日"
   - "캐릭터 생일"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json（roleBirthday）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character.json（roleBirthday）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
 ---
 ## 1月
 
@@ -78,7 +78,7 @@ sources:
 | 4月14日 | [バルーンパーティー](/ja/arcanists/balloon-party/) |
 | 4月15日 | [サザビー](/ja/arcanists/sotheby/) |
 | 4月16日 | [エバーエコー](/ja/arcanists/everecho/)、[ローレライ](/ja/arcanists/lorelei/) |
-| 4月18日 | [ドレイク](/ja/arcanists/drake/)、[J](/ja/arcanists/j/) |
+| 4月18日 | [ドレーク](/ja/arcanists/drake/)、[J](/ja/arcanists/j/) |
 | 4月19日 | [カイパリーナ](/ja/arcanists/kiperina/) |
 | 4月22日 | [ノラ](/ja/arcanists/nora/) |
 | 4月23日 | [チャーリー](/ja/arcanists/charlie/) |
@@ -143,7 +143,7 @@ sources:
 | 9月4日 | [ジェスター](/ja/arcanists/the-fool/) |
 | 9月8日 | [テナント](/ja/arcanists/tennant/) |
 | 9月13日 | [モルダー](/ja/arcanists/moldir/) |
-| 9月19日 | [グリンドゥール](/ja/arcanists/glyndwr/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/) |
+| 9月19日 | [グリンドゥル](/ja/arcanists/glyndwr/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/) |
 | 9月20日 | [メスメル・Jr.](/ja/arcanists/mesmer-jr/) |
 | 9月22日 | [サンド・フランネル](/ja/arcanists/desert-flannel/) |
 | 9月23日 | [レイラニ](/ja/arcanists/leilani/) |
@@ -171,7 +171,7 @@ sources:
 | 11月6日 | [バニーバニー](/ja/arcanists/bunny-bunny/) |
 | 11月12日 | [ボイジャー](/ja/arcanists/voyager/) |
 | 11月13日 | [バルカローラ](/ja/arcanists/barcarola/) |
-| 11月14日 | [狩勲の魔女リーリャ](/ja/arcanists/huntsworn-lilya/)、[リーリャ](/ja/arcanists/lilya/) |
+| 11月14日 | [狩勲ウィッチ リーリャ](/ja/arcanists/huntsworn-lilya/)、[リーリャ](/ja/arcanists/lilya/) |
 | 11月16日 | [ニューバベル](/ja/arcanists/ms-newbabel/) |
 | 11月23日 | [イゾルデ](/ja/arcanists/isolde/) |
 | 11月24日 | [メディスンポケット](/ja/arcanists/medicine-pocket/) |

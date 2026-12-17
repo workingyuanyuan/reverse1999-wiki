@@ -1,7 +1,7 @@
 ---
 title: "虚构集 档案"
-description: "虚构集在国际版客户端有 4 套衣着、50 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+description: "虚构集在国际版客户端有 4 套衣着、49 句语音。"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "标签后括号内写有衣着名的语音，只在虚构集换上该衣着时播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "レコレータ プロフィール"
   - "레콜레타 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -178,7 +178,6 @@ sources:
 | 致未来 | 在墨西哥城的甘地书店，我遇到一位诗人，他对我说，我们应该走出咖啡馆去，四处流浪，诗人最重要的事情不是写诗，而是“一直过着诗人的生活”。所以那时候我觉得，未来我可以成为一名牛仔，一名神枪手！ |
 | 孑立 | 不……没什么。只是有种感觉，我们仍然在科马拉的船上，游荡在那片永恒不安的水域之中。这种感觉是不会停止的，对吗？ |
 | 问候 | “维尔汀猛地推门走了进来。此刻她的神情，就像是她已经从我们所处的现实中游离出来一般。”——噢！欢迎。你找我有什么事吗？ |
-| 问候（文字，自始至终） | “维尔汀猛地推门走了进来。此刻她的神情，就像是她已经从我们所处的现实中游离出来一般。”——噢！欢迎。你找我有什么事吗？ |
 | 朝晨 | 早上好！这是最不适合写作的时光，但很适合一直喝咖啡、聊天、玩桌游，直到午休结束后再开始工作。 |
 | 信任-朝晨 | 最近，我搜集了一些有关于《荣耀废墟与隐喻指南》的评价，其中马库斯是写得最为详细的。但今天起床之后，我决定还是一个字都不改比较好。 |
 | 夜暮 | 今夜是由无可抑制的饥饿感，一点儿让人灵魂出窍的醉意，以及一首描写豺狼琥珀色眼睛的诗歌所组成的……也许，可以再加些索诺拉沙漠中无尽的地平线。好吧，让人有点亢奋，但好像还缺了些什么。 |

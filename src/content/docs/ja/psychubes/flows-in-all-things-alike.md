@@ -1,21 +1,21 @@
 ---
-title: "霊知は等しく巡る"
-description: "霊知は等しく巡るは★6のクリティカル・サポート系心相で、中国本土版にのみ実装されている。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1422（バージョン 4.1）。グローバル版クライアント 111.0.1077（バージョン 3.9）"
-caveat: "クリティカルダメージの上昇は記憶者が星本源の場合のみで、味方全員の看破ダメージボーナスは記憶者の追加行動の攻撃でのみ得られる。日本語名は公式名ではなく、非公式の訳である。"
+title: "万物は均一に"
+description: "万物は均一には星本源の洞見チーム向けの★6クリティカル・サポート系心相。"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+caveat: "クリティカルダメージの上昇は記憶者が星本源の場合のみで、味方全員の洞見ダメージボーナスは記憶者の追加行動の攻撃でのみ得られる。"
 lastVerified: 2026-11-23
 aliases:
   - "Flows in All Things Alike"
   - "靈知當齊一"
   - "灵知当齐一"
-  - "영지는 하나로"
+  - "만물에 깃드는 영적 지식"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：equip.json と equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：equip.json と equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 項目 | 内容 |
@@ -28,10 +28,32 @@ sources:
 | 最大レベルのリアル防御力 | 150 |
 | 最大レベルのメンタル防御力 | 150 |
 | 最大レベルの追加ステータス | 攻撃力 +10% |
-| グローバル版クライアント | なし、中国本土版クライアントのみ |
+| グローバル版クライアント | 収録 |
+
+## 効果
+
+**増幅1**：バトル開始時、記憶者が【星】本源の場合、クリティカルダメージが12%アップする。
+
+記憶者の攻撃時、その攻撃が追加行動の場合、3ターンの間、味方全員の洞見ダメージボーナスが4%アップする（最大4スタック）。
+
+**増幅2**：バトル開始時、記憶者が【星】本源の場合、クリティカルダメージが15%アップする。
+
+記憶者の攻撃時、その攻撃が追加行動の場合、3ターンの間、味方全員の洞見ダメージボーナスが5%アップする（最大4スタック）。
+
+**増幅3**：バトル開始時、記憶者が【星】本源の場合、クリティカルダメージが18%アップする。
+
+記憶者の攻撃時、その攻撃が追加行動の場合、3ターンの間、味方全員の洞見ダメージボーナスが6%アップする（最大4スタック）。
+
+**増幅4**：バトル開始時、記憶者が【星】本源の場合、クリティカルダメージが21%アップする。
+
+記憶者の攻撃時、その攻撃が追加行動の場合、3ターンの間、味方全員の洞見ダメージボーナスが7%アップする（最大4スタック）。
+
+**増幅5**：バトル開始時、記憶者が【星】本源の場合、クリティカルダメージが24%アップする。
+
+記憶者の攻撃時、その攻撃が追加行動の場合、3ターンの間、味方全員の洞見ダメージボーナスが8%アップする（最大4スタック）。
 
 ## 名前
 
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
-| Flows in All Things Alike（非公式） | 灵知当齐一 | 靈知當齊一（非公式） | 霊知は等しく巡る（非公式） | 영지는 하나로（非公式） |
+| Flows in All Things Alike | 灵知当齐一 | 靈知當齊一 | 万物は均一に | 만물에 깃드는 영적 지식 |

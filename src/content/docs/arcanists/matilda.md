@@ -1,8 +1,8 @@
 ---
 title: "Matilda"
 description: "Matilda is a 5-star Star arcanist who deals Mental DMG and gains Critical Rate while she holds a buff."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
-caveat: "Her second Epiphany, which pairs her with Beryl, is out only on the mainland China service."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+caveat: "Her second Epiphany pairs her with Beryl: with Beryl in the team, its Insight III effect has her cast an extra incantation after Beryl actively casts Blaze Through the Lens, and at higher levels after Beryl's other two skills too."
 lastVerified: 2026-11-22
 aliases:
   - "瑪蒂爾達"
@@ -15,20 +15,20 @@ art:
   - title: "Image file, uploaded 2023-10-25"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c7/Matilda.png/revision/latest?cb=20231025021031
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1455: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1455: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Matilda, revision 85020"
     url: https://reverse1999.fandom.com/wiki/Matilda?oldid=85020
 ---
@@ -121,6 +121,20 @@ After casting **Work of Genius** or **Attention Everyone**, consume 2 Eureka to 
 
 **Epiphany 1, level 4**: After casting **Instant of Prediction**, if \[Impromptu Incantation\] has at least 10 points of Inspiration, \[Impromptu Incantation\] is always a critical hit.
 
+**Epiphany 2, level 1**: **The Proud Star** Insight I New Effect: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. Before attacking, Matilda inflicts 3 stacks of \[Halo\] on the target.
+
+**Epiphany 2, level 2**: **The Proud Star** Insight III New Effect: If Beryl is present, after Beryl actively casts \[Blaze Through the Lens\], casts a rank 1 **Work of Genius**.
+
+**Work of Genius** Effect Enhancement: Deals an additional (base Mental DMG x200%) Mental DMG. If there are 5/10/20/30 stacks of \[Halo\] on the target, grants Critical Rate +25%/50%/75%/100% to all allies for 3 rounds.
+
+**Epiphany 2, level 3**: **The Proud Star** Insight III New Effect: If Beryl is present, after Beryl actively casts \[Nothing Unexpected\], casts a rank 1 **Attention Everyone**.
+
+**Attention Everyone** Effect Enhancement: Deals an additional (base Mental DMG x200%) Mental DMG. If there are 5/10/20/30 stacks of \[Halo\] on the main target, gains ATK +15%/25%/50%/80% for 3 rounds.
+
+**Epiphany 2, level 4**: **The Proud Star** Insight III New Effect: If Beryl is present, after Beryl actively casts \[A Shimmering Night\], casts **Instant of Prediction**.
+
+**Instant of Prediction** Effect Enhancement: Deals an additional (base Mental DMG x200%) Mental DMG. After attacking, inflicts \[Refracted Light\] on the target for 3 rounds.
+
 ## Statuses
 
 - **Confusion**: Critical Resist -25% (stackable, each stack timed independently).
@@ -130,13 +144,17 @@ After casting **Work of Genius** or **Attention Everyone**, consume 2 Eureka to 
 
   When actively casting an incantation with \[Inspiration\] points on it, add an \[Impromptu Incantation\] to the end of the spell queue, and all Inspiration points on these casted incantations will be granted to the \[Impromptu Incantation\].
 - **Impromptu Incantation**: 1-target attack. Deals 200% Mental DMG to a random enemy and an additional (the total points of Inspiration granted to Impromptu Incantation x15%) Mental DMG. If Impromptu Incantation has at least 3/6/12/20 points of Inspiration, it gains attack instances +1/2/3/5 (Impromptu Incantation's DMG calculation is based on the average stats of all allies).
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
+- **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Refracted Light**: DMG Taken Reduction -30%. At the end of the round, the number of \[Halo\] stacks removed when resolved are converted into \[Burn\] stacks at a 200% rate. For each stack of \[Halo\] converted, Mental DEF -1.6% for 1 round.
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Matilda | 玛蒂尔达 | 瑪蒂爾達 | マチルダ | 마틸다 |
-
-## Edition differences
-
-- Matilda's Epiphany 2 is out only on the mainland China service.

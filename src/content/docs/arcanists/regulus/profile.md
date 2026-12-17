@@ -1,7 +1,7 @@
 ---
 title: "Regulus profile"
-description: "Regulus has 4 garments and 69 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+description: "Regulus has 5 garments and 70 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Regulus wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "レグルス プロフィール"
   - "레굴루스 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -173,6 +173,34 @@ The latter is mostly used in secret circumstances outside certain official fligh
 
 Another masterpiece from the "Conqueror" manufacturer. "Providing a considerate experience for every flyer." Clearly, this is not an overstatement.
 
+### The Greatest Chord
+
+> I strum the rhythm of my second heartbeat, and play the melody of my soul.
+
+"Today, the infamous Captain Regulus ... No, the infamous lead singer and guitarist Regulus will finally step out from behind the curtain and onto the stage!"
+
+She stomps down on the Fuzz pedal, blending jazz and metal into a single song just to give voice to what's in her heart. No perfect chord progression? Who cares? One classic riff is all it takes to get the whole crowd fired up! So what if the guitar and vocals clash a little? Once the passion ignites, everything else has to give way to her voice! The crowd waits for the classic solo they've been promised, but she surprises them with a fresh new variation instead. The blazing melody strikes straight at the soul, and the crowd cries for an encore again and again, until the whole night is lost in the music.
+
+Tonight, every expectation will be met. After all, the soul of rock is freedom. And how could a dream born of rock ever be bound by reality?
+
+#### The Pirate's Guitar
+
+A distinctive guitar assembled from copper wire, a plastic pickguard, wood, and other materials.
+
+The interviewee proudly showed us her "re-creation"—record and Dr. Papper stickers plastered across the guitar's body. When the writer asked what these additions actually did for the guitar, she simply shrugged. "Hard to put a finger on it, mate. They changed this guitar's soul. It came from an old era, but now it's something completely new!"
+
+#### Sparkly Hat
+
+A sequined top hat that helps the interviewee redefine what "glam rock" means.
+
+When we asked about the hat, she cheerfully took it off and plopped it onto the writer's head. "Those stuffed shirts will never understand this hat's magic. Put it on, and you can rock all night long!" The writer politely returned the hat to the rock guitarist.
+
+#### "Swinging Rebellion"
+
+Platform shoes, mid-calf height, black leather ... Any self-proclaimed rock musician would have a hard time resisting a pair of chunky work boots from Northamptonshire, and the interviewee is no exception.
+
+She loves wearing them while doing the twist, their tapping heels perfectly complementing the wild howl of her instrument. "One more sip of Dr. Papper, and we're off to the cosmos!" she exclaimed, throwing an arm around our necks. The interview had to be cut short.
+
 ## Voice
 
 | Voice | Line |
@@ -188,11 +216,12 @@ Another masterpiece from the "Conqueror" manufacturer. "Providing a considerate 
 | Greetings | Oh oh oh! Watch out, mate ... |
 | Greetings (Take Off! To the Future) | Hey, mate! Fancy a safe ride through the air? Yes, "safe"! Much safer than riding on a broom that doesn't even have a safety belt! |
 | Morning | News, or rock music? Which is the best to wake you up? Welcome to the Pirate Radio. Let's get it on, today and every day, Rock 'n' Roll! |
-| Morning (The Fierce Fan) | News, or rock music? Which is the best to wake you up? Welcome to the Pirate Radio. Let's get it on, today and every day, Rock N Roll! |
+| Morning (The Fierce Fan, The Greatest Chord) | News, or rock music? Which is the best to wake you up? Welcome to the Pirate Radio. Let's get it on, today and every day, Rock N Roll! |
 | Morning (Take Off! To the Future) | Good morning, bad morning! Goodie good morning, baddie bad morning! Ready for a "pilot-style" secret handshake? |
 | Bond: Morning | Are you staying here all day today? How about having fun with the Pirate? |
 | Bond: Morning (Take Off! To the Future) | Proper breakfast for a pilot should include bacon, eggs, and baked beans, but we've run out of canned beans, so we'll have to make do with what we have ... Wait, there was a whole case of canned beans in the kitchen before. Who ... Must be that number girl! |
 | Night | When you're sailing on the sea, there's a record player, there's Dr. Papper, and there are enough good records. All the stars will be your audience ... And they will never complain! |
+| Night (The Greatest Chord) | When you're sailing on the sea, there's a record player, there's Dr. Pepper, and there are enough good records. All the stars will be your audience ... And they will never complain! |
 | Night (Take Off! To the Future) | Want to hear what a lullaby sounds like when it goes rock? Well, no, it might not put you to bed, but who'd want to miss out on a ROCK LULLABY?! |
 | Bond: Night | Hey! I'd say, let's play that record, the one we all like. |
 | Bond: Night (Take Off! To the Future) | \*makes drum beats\* Look at the stars! The way they twinkle makes you tingle like a new song from the Beatles, doesn't it? What? Ah, bloody hell! I forgot they broke up already ... |

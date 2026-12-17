@@ -84,20 +84,6 @@
 			"중국 본토 클라이언트에서는 베네치아 파르치온 강화로 전투 경험과 포착된 시선의 지속 턴이 2턴 늘어난다. 글로벌 클라이언트에서는 2턴 지속된다."
 		]
 	},
-	"arcanists/ezra": {
-		"en": [
-			"On the mainland client a team cannot hold Bloodtithe together with Lingering Glow or 洞知眼 (a status of the mainland client only); the global client's text has no such clause."
-		],
-		"zh-tw": [
-			"中國大陸版中，隊伍無法同時持有薪血與餘輝或洞知眼；國際版文字沒有這項條款。"
-		],
-		"ja": [
-			"中国本土版では、チームは血の薪を残光や洞知眼（中国本土版だけの状態）と同時に持てない。グローバル版のテキストにはこの条項がない。"
-		],
-		"ko": [
-			"중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다."
-		]
-	},
 	"arcanists/igor": {
 		"en": [
 			"Piercing Bullet: the Chinese and Korean texts give the main target Reality DEF −25% for 2 rounds after the attack; the global client's English and Japanese texts give Penetration Rate +30% on the attack instead."
@@ -110,20 +96,6 @@
 		],
 		"ko": [
 			"파갑 탄환: 중국어와 한국어 텍스트는 공격 후 2턴 동안 주 목표의 현실 방어 -25%를 준다. 글로벌 클라이언트의 영어와 일본어 텍스트는 대신 공격 시 관통률 +30%를 준다."
-		]
-	},
-	"arcanists/isolde": {
-		"en": [
-			"On the mainland client Lingering Glow cannot be held together with Bloodtithe or 洞知眼 (a status of the mainland client only); the global client's text names Bloodtithe only."
-		],
-		"zh-tw": [
-			"中國大陸版中，餘輝無法與薪血或洞知眼同時存在；國際版文字只寫薪血。"
-		],
-		"ja": [
-			"中国本土版では、残光は血の薪とも洞知眼（中国本土版だけの状態）とも同時に存在できない。グローバル版のテキストは血の薪だけを挙げる。"
-		],
-		"ko": [
-			"중국 본토 클라이언트에서는 여광이 신혈이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 존재할 수 없다. 글로벌 클라이언트의 텍스트는 신혈만 적는다."
 		]
 	},
 	"arcanists/j": {
@@ -182,20 +154,6 @@
 			"발상 1 · 레벨 4: 중국 본토 클라이언트에서는 진급이 더하는 마법 위력과 치명타 피해가 머큐리아 자신의 마법 위력 증가와 치명타 피해 증가의 40%이다. 글로벌 클라이언트의 텍스트는 둘 다 그녀의 우주 에너지로 계산한다."
 		]
 	},
-	"arcanists/nautika": {
-		"en": [
-			"On the mainland client a team cannot hold Bloodtithe together with Lingering Glow or 洞知眼 (a status of the mainland client only); the global client's text has no such clause."
-		],
-		"zh-tw": [
-			"中國大陸版中，隊伍無法同時持有薪血與餘輝或洞知眼；國際版文字沒有這項條款。"
-		],
-		"ja": [
-			"中国本土版では、チームは血の薪を残光や洞知眼（中国本土版だけの状態）と同時に持てない。グローバル版のテキストにはこの条項がない。"
-		],
-		"ko": [
-			"중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다."
-		]
-	},
 	"arcanists/necrologist": {
 		"en": [
 			"Insight 3: the global client's English text heals when a Prayer is dispelled; its Chinese, Japanese and Korean texts heal when a Prayer disappears."
@@ -250,20 +208,6 @@
 		],
 		"ko": [
 			"내장사실주의의 미로: 추가로 열정을 5 이상 소모하면 중국어 텍스트는 이번 공격의 최종 술식 위력 효과 전체를 2배로 한다. 글로벌 클라이언트의 영어 텍스트는 추가 열정으로 얻은 증가분만 2배로 한다."
-		]
-	},
-	"arcanists/rubuska": {
-		"en": [
-			"On the mainland client a team cannot hold Bloodtithe together with Lingering Glow or 洞知眼 (a status of the mainland client only); the global client's text has no such clause."
-		],
-		"zh-tw": [
-			"中國大陸版中，隊伍無法同時持有薪血與餘輝或洞知眼；國際版文字沒有這項條款。"
-		],
-		"ja": [
-			"中国本土版では、チームは血の薪を残光や洞知眼（中国本土版だけの状態）と同時に持てない。グローバル版のテキストにはこの条項がない。"
-		],
-		"ko": [
-			"중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다."
 		]
 	},
 	"psychubes/an-epics-end": {

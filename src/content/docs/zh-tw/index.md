@@ -1,7 +1,7 @@
 ---
 title: "重返未來：1999 Wiki"
 description: "重返未來：1999 是深藍互動開發的時空穿越策略 RPG，2023-05-31 在中國大陸上線，國際版 2023-10-26 上線。"
-appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）與國際版用戶端 111.0.1077（3.9 版）"
+appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）與國際版用戶端 112.0.1112（3.9 版）"
 caveat: "中國大陸版大約領先國際版兩個版本：已在中國大陸版上線的神秘學家，國際版遊戲裡還沒有。"
 lastVerified: 2026-11-22
 aliases:
@@ -17,8 +17,8 @@ art:
 sources:
   - title: "re1999-data，中國大陸版用戶端 113.0.1422"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99
-  - title: "re1999-data-global，國際版用戶端 111.0.1077"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda
+  - title: "re1999-data-global，國際版用戶端 112.0.1112"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380
   - title: "中國大陸版官方網站（4.1 版，2026-11-05 更新）"
     url: https://re.bluepoch.com/
   - title: "國際版官方網站（3.9 版）"
@@ -33,15 +33,12 @@ sources:
 
 ## 中國大陸版限定
 
-有 5 位神秘學家在中國大陸版用戶端 113.0.1422 裡，不在國際版用戶端 111.0.1077 裡。
+有 2 位神秘學家在中國大陸版用戶端 113.0.1422 裡，不在國際版用戶端 112.0.1112 裡。
 
 | 神秘學家 | 稀有度 | 靈感 | 創傷類型 | 中國大陸版上線 |
 | --- | --- | --- | --- | --- |
-| [狩勳女巫紅弩箭](/zh-tw/arcanists/huntsworn-lilya/) (Huntsworn Lilya) | 6 星 | 星 | 現實 | 2026-09-24 |
 | [佩施塔](/zh-tw/arcanists/perchta/) (Perchta) | 6 星 | 星 | 現實 | 2026-11-05 |
 | 伊芙琳 (Evelyn) | 6 星 | 獸 | 現實 | 2026-11-26 |
-| [德雷克](/zh-tw/arcanists/drake/) (Drake) | 6 星 | 獸 | 精神 | 4.0 版 |
-| [格林杜爾](/zh-tw/arcanists/glyndwr/) (Glyndŵr) | 4 星 | 獸 | 現實 | 4.0 版 |
 
 ## 神秘學家
 

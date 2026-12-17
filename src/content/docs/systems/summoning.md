@@ -1,7 +1,7 @@
 ---
 title: "Summoning and pity"
 description: "Reverse: 1999 summon rates and pity: a 1.5% 6-star rate that rises after 60 summons, a 6-star by 70."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1) and global client 111.0.1080 (version 3.9); the rules of the banner types both clients have read the same"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1) and global client 112.0.1112 (version 3.9); the rules of the banner types both clients have read the same"
 caveat: "Only Time-limited Banners share the pity count and carry it to the next one; that rule names the count and the raised rate, while the guarantee after a lost 50/50 names the current rate-up arcanist."
 lastVerified: 2026-12-16
 aliases:
@@ -21,10 +21,10 @@ aliases:
 sources:
   - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -63,7 +63,7 @@ Banners where the player picks the rate-up arcanist work the same way with the p
 | Collaboration Banners | its own | cleared | 50%, then guaranteed |
 | Other Time-Limited Event Banners (Abundance, Covenant, Courtesy, Revelation, Boon, Promise of the Water, The Snow of Dushuo) | its own | cleared | as the banner states |
 
-Arcanists from the Dushuo, Anniversary and Carnival Limited Banners are not added to other banner types; they come back in later banners of the same kind or in limited rerun banners. Each summon on these banners also gives one Cassette of the Lost, exchanged in the banner's shop for the limited arcanist, its rate-up 5-stars or materials; the cassettes expire when the shop closes.
+Arcanists from the Dushuo, Anniversary and Carnival Limited Banners are not added to other banner types; they come back in later banners of the same kind or in limited rerun banners. On the banners of these kinds whose rules list Cassette of the Lost, each summon also gives one, exchanged in the banner's shop for the limited arcanist or materials, and on some banners also its rate-up 5-stars; the cassettes expire when the shop closes. The other banners of these kinds give none.
 
 A banner belongs to the type that its rules name in brackets, such as 【限时角色征集】. Some banners titled Special Event Banner (限时活动征集) are of the Time-limited type and share its count; other event banners are not.
 

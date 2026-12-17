@@ -1,7 +1,7 @@
 ---
 title: "노티카"
 description: "노티카는 자신의 HP를 소모해 최대 HP 비례 현실 피해를 주는 6성 영혼 신혈 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "노티카의 최종 술식은 열정을 쓰지 않는다. 신앙이 8에 도달하면 열리며, 팀의 신혈이 오를 때마다 신앙을 1 얻는다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2025-05-16 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/27/Nautika.png/revision/latest?cb=20250516021018
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Nautika, 판 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)"
@@ -189,11 +189,17 @@ sources:
 - **대지의 어머니 가호**: 공격받은 후 \[온기\] 1스택 획득. 받는 치료 효과 +10%. 자신이 HP를 10% 잃을 때마다 받는 치료 효과 추가 +5%(최대치는 40%)
 - **역경Ⅰ**: 피해 감면 및 피해 보너스 +10%. 자신이 최대 HP의 10%를 잃을 때마다 피해 감면 및 피해 보너스 추가 +2.5%(최대치는 20%)
 - **산 제물**: 턴 종료 시 최대한 \[신혈\]을 소모, \[신혈\]을 8 소모할 때마다 \[산 제물\] 3 획득, \[산 제물\]을 3 이상 보유한 경우 \[천만 개의 상흔\] 시전, 그렇지 않을 경우 \[천만 개의 봄날\] 시전(음송 시 행동 불가, \[산 제물\] 최대 24 획득)
-- **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
+- **신혈**: 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음
 - **대지의 어머니 입**: 광역 공격, 현재 HP의 20%를 잃음, 모든 적군에게 150%의 현실 피해를 줌. 자신 최대 HP×15%로 공격을 대체하여 100%의 추가 현실 피해를 줌
 - **환생**: 치명적인 공격을 받아도 퇴장하지 않고, 자신의 모든 디버프 효과 해제, 사용자 최대 HP 30% 회복(적용 후 소멸, 중첩 불가)
 - **천만 개의 상흔**: 광역 공격, \[산 제물\] 포인트와 같은 횟수의 공격 진행, 공격할 때마다 랜덤 목표에게 자신 최대 HP×25%로 공격을 대체하여 100%의 현실 피해를 줌. 이후 모든 적군에게 자신 최대 HP×50%를 공격으로 대체하여 100%의 현실 피해를 줌, 자신이 소모한 \[산 제물\] 포인트×5%만큼 최대 HP 회복
 - **천만 개의 봄날**: 광역 공격, 모든 적군에게 500%의 현실 피해를 줌. 자신 최대 HP×25%로 공격을 대체하여 100%의 추가 현실 피해를 줌, 자신의 최대 HP 15% 회복
+- **여광**: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **간파의 눈**: 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **간파 포인트**: 최대 15포인트 저장
+- **약점 간파**: 해당 단계까지 \[간파 포인트\] 최대 10개 유지 가능, \[간파 포인트\]를 소모해 영감이 동일한 \[간파\] 캐릭터의 \[간파 주문\] 시전 가능
 
 ## 이름
 
@@ -230,7 +236,3 @@ sources:
 [^5]: [欧米嘉·风焰가 「诺谛卡机制测试及薪血队行动轴」에 단 답글(NGA, 2025-06-20)](https://bbs.nga.cn/read.php?pid=828611021)
 [^6]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 [^7]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)](https://bbs.nga.cn/read.php?tid=46855976)
-
-## 판본 차이
-
-- 중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다.

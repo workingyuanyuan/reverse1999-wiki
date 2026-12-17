@@ -1,7 +1,7 @@
 ---
 title: "诺谛卡"
 description: "诺谛卡是 6 星灵灵感薪血神秘学家，消耗自身生命并依最大生命造成现实创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "诺谛卡的至终的仪式不消耗激情：信仰达到 8 时开启，队伍的薪血每次增加都会让她获得 1 点信仰。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2025-05-16 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/27/Nautika.png/revision/latest?cb=20250516021018
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Nautika，修订版 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）"
@@ -236,7 +236,3 @@ sources:
 [^5]: [欧米嘉·风焰在〈诺谛卡机制测试及薪血队行动轴〉的回复（NGA，2025-06-20）](https://bbs.nga.cn/read.php?pid=828611021)
 [^6]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2025-06-26）](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 [^7]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式（NGA，欧米嘉·风焰，2026-05-26）](https://bbs.nga.cn/read.php?tid=46855976)
-
-## 版本差异
-
-- 中国大陆版中，队伍无法同时持有薪血与余辉或洞知眼；国际版文字没有这项条款。

@@ -1,7 +1,7 @@
 ---
 title: "皮克勒斯 档案"
 description: "皮克勒斯在国际版客户端有 3 套衣着、35 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "标签后括号内写有衣着名的语音，只在皮克勒斯换上该衣着时播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ピクルス プロフィール"
   - "피클즈 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -114,6 +114,12 @@ Doggie：小狗意识到了其他的小狗朋友与查尔顿于他而言的独�
 ### 狗狗与海
 
 > 一只沙滩上的边牧犬，一次认知论的思想实验。
+
+印度洋上空的日光总是如此慷慨，光是沙滩和海面反射的细碎光芒，就让这群小狗眯起了眼睛。强烈的光照下，一切景色都似乎缺失了细节，目之所及尽是强烈的不真实感。
+
+不过很快，皮克勒斯的伙伴们就打破了这近乎凝滞的寂静。它们一拥而上，冲向沙滩，只留皮克勒斯停在树荫下。沙堡被拱起，又被踩塌；近海处留下长串的脚印，又纷纷消逝在海浪里。皮克勒斯的思绪也随着这些沙堆与浪花起伏——或许曾有许多不同文明、不同时代的海浪冲刷过这片沙滩，细沙与水沫无数次相撞，在相撞中破碎，又重新组合。
+
+如果每朵浪花都独一无二，错过的该如何寻找？温迪叫着回答：“皮克勒斯没赶上刚刚那朵浪花，我们帮他一把！”于是查尔顿和温迪一前一后，把皮克勒斯拽进了沁凉的海水里。
 
 #### “哲思的留影”
 

@@ -1,7 +1,7 @@
 ---
 title: "暴擊心相"
 description: "重返未來：1999 附加暴擊率或暴擊創傷的心相共 30 個。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "附加屬性為滿級數值；名稱標示非官方的心相只收錄在中國大陸版用戶端。"
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "치명타 의지"
   - "暴击心相"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：equip.json 與 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：equip.json 與 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 心相 | 稀有度 | 附加屬性 | 遊戲內推薦 |
@@ -42,11 +42,11 @@ sources:
 | [聖歌應緘默](/zh-tw/psychubes/the-silent-anthem/) | 6 星 | 暴擊創傷 +24% | 琺瑯眼 |
 | [千萬次應驗](/zh-tw/psychubes/the-thousandfold-fate/) | 6 星 | 暴擊率 +16% | 貝麗爾 |
 | [掌聲如雷鳴](/zh-tw/psychubes/thunderous-applause/) | 6 星 | 暴擊率 +16% | 阿爾古斯、夏利、紅弩箭、星銻 |
-| [宿命之向背（非官方）](/zh-tw/psychubes/to-choose-against-fate/) | 6 星 | 暴擊創傷 +24% | 德雷克 |
+| [宿命之向背](/zh-tw/psychubes/to-choose-against-fate/) | 6 星 | 暴擊創傷 +24% | 德雷克 |
 | [蛻至我為我](/zh-tw/psychubes/until-i-am-me/) | 6 星 | 暴擊率 +16% | 無名者 |
 | [天地一悠遊](/zh-tw/psychubes/wayfarer-of-the-dao/) | 6 星 | 暴擊創傷 +24% | 鷺鷥剪 |
 | [光影的棲所](/zh-tw/psychubes/where-light-and-shadows-rest/) | 6 星 | 暴擊率 +16% | 奠基石 |
 | [午後小憩](/zh-tw/psychubes/an-afternoon-nap/) | 5 星 | 暴擊率 +13% | — |
-| [當下之喜（非官方）](/zh-tw/psychubes/living-in-the-moment/) | 5 星 | 暴擊率 +13% | — |
+| [當下之喜](/zh-tw/psychubes/living-in-the-moment/) | 5 星 | 暴擊率 +13% | — |
 | [世多別離](/zh-tw/psychubes/partings-quiet-lament/) | 5 星 | 暴擊創傷 +20% | — |
 | [明日亦然](/zh-tw/psychubes/tomorrow-also/) | 5 星 | 暴擊創傷 +20% | — |

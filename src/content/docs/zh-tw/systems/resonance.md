@@ -1,7 +1,7 @@
 ---
 title: "共鳴"
 description: "重返未來：1999 的共鳴在洞悉一開放，5、6 星最高 15 級，其他最高 10 級。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "共鳴 11 到 15 級只有 5、6 星神秘學家有，且需要洞悉三；2、3、4 星神秘學家最高 10 級。"
 lastVerified: 2026-11-23
 aliases:
@@ -19,18 +19,18 @@ aliases:
   - "察知"
   - "감지"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：talent_style.json 與材料、調頻名稱"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_talent.json、talent_mould.json、talent_style.json、talent_style_cost.json、talent_cube_attr.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：talent_style.json 與材料、調頻名稱"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/talent_style.json
   - title: "BWIKI，十四行诗，修訂版 26647（共鳴與調頻材料）"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（思緒數值的計算；getHeroType，改變類型的洞悉階段）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：CharacterTalentChessView.lua（思緒數值的顯示）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：CharacterEnum.lua（heroType 6 顯示為覺察）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（思緒數值的計算；getHeroType，改變類型的洞悉階段）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：CharacterTalentChessView.lua（思緒數值的顯示）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：CharacterEnum.lua（heroType 6 顯示為覺察）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春風滿馬在〈【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议〉下的留言（Bilibili，2023-12-22）"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-04-25）"

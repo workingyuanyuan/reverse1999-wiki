@@ -1,7 +1,7 @@
 ---
 title: "벌룬 파티 프로필"
 description: "글로벌 클라이언트에서 벌룬 파티의 의상은 3벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "气球派对 档案"
   - "バルーンパーティー プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -136,6 +136,16 @@ sources:
 ### 은빛 나비
 
 > 쉿, 저건...?! 와, 나비 떼잖아!
+
+성대한 축제는 여느 때처럼 밤까지 이어졌다. 아가씨들의 머리 장식에 달린 은 조각들이 짤랑거렸다. 노래를 주고받는 시간이 한 차례 끝나자, 활기 넘치는 이들이 이번에는 소싸움터와 북춤 마당에 모습을 드러냈다. 나이 지긋한 어른들도 오늘 밤만큼은 새벽까지 함께 흥을 즐길 참이었다.
+
+그런데 아이들은 다 어디로 갔을까?
+
+아직 걸음마도 떼지 못한 어린것들은 어머니 품에서 옹알거리고 있었다. 조금 더 큰 아이들은 작은 등바구니와 팔랑이는 나비를 쫓아 살며시 밤의 어둠 속으로 사라졌다. 가장 낭랑 아이도 입을 다물었고, 마을에서 가장 구성진 가락을 뽐내던 대나무 피리도 주머니 속으로 들어갔다. 아이들은 손에 손을 잡고 어깨를 나란히 한 채 걸었다. 길 위에는 희미한 풀벌레 소리와 은은한 약초 향만이 감돌았다.
+
+걷다 보니 아이들의 발걸음이 점점 가벼워졌다. 어둠을 무서워하던 아이가 어느새 앞쪽에서 걷고 있었다. 넘어질까 겁내던 아이는 돌바닥과 계단을 깡충깡충 뛰어 지나갔다. 사람들 앞에서 이름이 불리는 걸 두려워하던 아이도 작은 목소리로 입을 열었다. “우리 지금 어디로 모험하러 가는 거야?”
+
+앞장서던 작은 등바구니가 돌아섰다. 달빛 아래 은빛이 언뜻 반짝여, 그 소녀의 얼굴은 또렷이 보이지 않았다. “쉿, 오늘 밤엔 우리만의 잔치가 있거든. 아무도 어른들한테 말하면 안 돼.”
 
 #### 대나무살 종이연
 

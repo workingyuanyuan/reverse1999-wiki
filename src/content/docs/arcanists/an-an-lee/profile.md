@@ -1,7 +1,7 @@
 ---
 title: "An-an Lee profile"
 description: "An-an Lee has 4 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "リー・アンアン プロフィール"
   - "안안 리 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -116,6 +116,12 @@ An-an Lee: I really need the money! Call me!
 ### Between Clouds and Pine Trees
 
 > An edgeless sword? That's more than enough.
+
+Immortals grace her dreams; laughter echoes through clouds and mountain breezes. As An-an drifted off to sleep, she never imagined that the very same work could feel so utterly different in a dream.
+
+Living in seclusion atop a mountain, she'd never have to worry about water or electricity bills, let alone rent. She'd embark on the path to immortality, breathing in the mountain air and drinking the morning dew, free at last from the mundane need to eat three meals a day. Best of all, whether concocting elixirs and healing the common folk, drawing talismans and performing rituals, or driving out ghosts and vanquishing demons, she could do whatever her heart desired. Wielding her sword among the clouds, cultivating the Way beneath the pines ... Both beat hustling for business and pandering to customers by a mile!
+
+When she wakes, the familiar cityscape greets her once more. An-an lies in bed and lets out a sigh, but soon rolls over and gets up. After all, this city still has the chocolate she loves ... and delicious fried oyster omelets!
 
 #### Ruyi Lotus Crown
 

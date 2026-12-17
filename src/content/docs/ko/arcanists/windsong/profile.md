@@ -1,7 +1,7 @@
 ---
 title: "윈드송 프로필"
 description: "글로벌 클라이언트에서 윈드송의 의상은 5벌, 음성은 51개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 윈드송에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "北方哨歌 档案"
   - "スヴィスティ プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -149,7 +149,7 @@ sources:
 
 > 총을 쏘기 전에 기도는 필요 없어요. 이미 총알의 궤적은 계산되어 있으니까요.
 
-유능한 흡혈귀 사냥꾼이 되려면 예민한 후각과 거짓을 꿰뚫는 시각이 필요하다. 다행히, 그녀는 모든 것을 갖추었다.
+유능한 흡혈귀 사냥꾼이 되려면 예민한 후각과 거짓을 꿰뚫어 보는 눈이 필요하다. 다행히, 그녀는 모든 것을 갖추었다.
 
 그녀가 이 땅에 온 이유는 엄청난 현상금... 레이라인학 연구를 이어나가기에 충분한 자금과 화려하고 난해한 초대장 때문이었다.
 

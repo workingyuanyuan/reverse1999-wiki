@@ -1,7 +1,7 @@
 ---
 title: "状態効果"
 description: "リバース：1999 の状態効果はプラスとマイナスに分かれ、プラスはバフ解除で、マイナスはデバフ解除で取り除かれる。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）。グローバル版クライアント 111.0.1080（バージョン 3.9）"
+appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）。グローバル版クライアント 112.0.1112（バージョン 3.9）"
 caveat: "石化はリアルダメージの攻撃を、氷結はメンタルダメージの攻撃を受けると解けるため、その種類の攻撃で行動阻害中の敵が動けるようになる。"
 lastVerified: 2026-11-23
 aliases:
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "re1999-data、中国本土版クライアント 113.0.1455：skill_eff_desc.json（状態）と全神秘学家のスキルテキスト"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：skill_eff_desc.json と各言語のテキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：loading_text.json（作戦マニュアルのヒント）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：skill_eff_desc.json と各言語のテキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/skill_eff_desc.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：loading_text.json（作戦マニュアルのヒント）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学（Bilibili、春风满马、2023-06-27）"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议（Bilibili、春风满马、2023-08-17）"
@@ -78,8 +78,8 @@ sources:
 
 | 状態 | 効果 | スキル説明に登場する神秘学家 |
 | --- | --- | --- |
-| 燃焼 | 被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる） | [6](/ja/arcanists/6/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[ベリル](/ja/arcanists/beryl/)、[グレイッシュブルー](/ja/arcanists/brume/)、[ドレイク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[J](/ja/arcanists/j/)、[梁月](/ja/arcanists/liang-yue/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/)、[ウル](/ja/arcanists/ulu/) |
-| 光輪 | 被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる） | [ドレイク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/) |
+| 燃焼 | 被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる） | [6](/ja/arcanists/6/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[ベリル](/ja/arcanists/beryl/)、[グレイッシュブルー](/ja/arcanists/brume/)、[ドレーク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[J](/ja/arcanists/j/)、[梁月](/ja/arcanists/liang-yue/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/)、[ウル](/ja/arcanists/ulu/) |
+| 光輪 | 被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる） | [ドレーク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/) |
 | 中毒 | ターン終了時、発動者の攻撃力に基づいたジェネシスダメージを受ける。（スタック可） | [6](/ja/arcanists/6/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[エターニティ](/ja/arcanists/eternity/)、[エツィオ](/ja/arcanists/ezio-auditore/)、[ジェシカ](/ja/arcanists/jessica/)、[カンジーラ](/ja/arcanists/kanjira/)、[梁月](/ja/arcanists/liang-yue/)、[レイビーズ](/ja/arcanists/rabies/)、[ラモナ](/ja/arcanists/ramona/)、[サザビー](/ja/arcanists/sotheby/)、[チューズデー](/ja/arcanists/tuesday/)、[ヴィロー](/ja/arcanists/willow/) |
 | 流血 | 行動終了後、発動者の攻撃力×100%のジェネシスダメージを受ける。 | [エターニティ](/ja/arcanists/eternity/)、[ノーティカ](/ja/arcanists/nautika/)、[ホワイトラム](/ja/arcanists/white-rum/) |
 | 腐蝕 | ターン終了時、所有者の残りHPに基づいたジェネシスダメージを受ける。 | [エターニティ](/ja/arcanists/eternity/)、[ジェスター](/ja/arcanists/the-fool/) |
@@ -113,18 +113,18 @@ sources:
 
 ## チームの仕組み
 
-中国本土版クライアントでは、血の薪、残光、看破の眼は同時に存在できない。グローバル版クライアントの血の薪と残光のテキストにはこの一文がなく、看破は中国本土版にのみ実装されている。
+血の薪、残光、炯眼は同時に存在できない。
 
 | 状態 | 効果 | スキル説明に登場する神秘学家 |
 | --- | --- | --- |
-| 血の薪 | 味方キャラが合計で失った3000HPにつき、血の薪+1。（ただし、攻撃で受けたダメージは、30%分のみが換算される） | [エターニティ](/ja/arcanists/eternity/)、[エズラ](/ja/arcanists/ezra/)、[ノーティカ](/ja/arcanists/nautika/)、[ルブシカ](/ja/arcanists/rubuska/)、[センメルワイス](/ja/arcanists/semmelweis/)、[センティネル](/ja/arcanists/sentinel/) |
-| 残光 | 任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。 | [ベリル](/ja/arcanists/beryl/)、[ドレイク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/) |
-| 看破の眼（非公式） | グローバル版には未実装 | [37](/ja/arcanists/37/)、[狩勲の魔女リーリャ](/ja/arcanists/huntsworn-lilya/)、[ペルヒタ](/ja/arcanists/perchta/) |
+| 血の薪 | 味方キャラが合計で失った3000HPにつき、血の薪+1（ただし、攻撃で受けたダメージは、30%分のみが換算される）。【残光】【炯眼】と同時に存在不可。 | [エターニティ](/ja/arcanists/eternity/)、[エズラ](/ja/arcanists/ezra/)、[ノーティカ](/ja/arcanists/nautika/)、[ルブシカ](/ja/arcanists/rubuska/)、[センメルワイス](/ja/arcanists/semmelweis/)、[センティネル](/ja/arcanists/sentinel/) |
+| 残光 | 任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。【残光】は【血の薪】【炯眼】と同時に存在不可。 | [ベリル](/ja/arcanists/beryl/)、[ドレーク](/ja/arcanists/drake/)、[イゾルデ](/ja/arcanists/isolde/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/)、[マルシャ](/ja/arcanists/marsha/)、[マチルダ](/ja/arcanists/matilda/)、[カエンボク](/ja/arcanists/spathodea/) |
+| 炯眼 | 【洞見ポイント】が6点以上の場合、スペル使用前に専用ボタンから手動で発動でき、【炯眼開眼】段階に移行可能。【残光】【血の薪】と同時に存在不可。 | [37](/ja/arcanists/37/)、[狩勲ウィッチ リーリャ](/ja/arcanists/huntsworn-lilya/)、[ペルヒタ](/ja/arcanists/perchta/) |
 | 啓示 | 消費した1ひらめきにつき、啓示を1点獲得する。毎ターン開始時、ランダムで通常スペルに配分される（各通常スペルは最大5点まで。ターン終了時、使用されなかったスペルの啓示が失われる）。【啓示】付きのスペルを自ら使用すると、スペル行列の最後に【即興スペル】が追加される。さらに、使用した啓示はこのターンの【即興スペル】に蓄積される。 | [エル・アレフ](/ja/arcanists/aleph/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[バルカローラ](/ja/arcanists/barcarola/)、[カイパリーナ](/ja/arcanists/kiperina/)、[マチルダ](/ja/arcanists/matilda/)、[鷺切](/ja/arcanists/paper-heron/)、[レグルス](/ja/arcanists/regulus/)、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)、[ボイジャー](/ja/arcanists/voyager/) |
 | 即興スペル | 単体攻撃。ランダムな敵1体に200%のメンタルダメージを与える。この攻撃時、追加で蓄積された啓示数×15%分のメンタルダメージを与える。蓄積された啓示が3/6/12/20点以上の場合、攻撃回数がそれぞれ+1/2/3/5。（即興スペルの与ダメージは、味方全員の平均ステータスによって算出される） | [エル・アレフ](/ja/arcanists/aleph/)、[リー・アンアン](/ja/arcanists/an-an-lee/)、[バルカローラ](/ja/arcanists/barcarola/)、[カイパリーナ](/ja/arcanists/kiperina/)、[マチルダ](/ja/arcanists/matilda/)、[鷺切](/ja/arcanists/paper-heron/)、[レグルス](/ja/arcanists/regulus/)、[トゥースフェアリー](/ja/arcanists/tooth-fairy/)、[ボイジャー](/ja/arcanists/voyager/) |
 | 電力 | 科学技術の産物で、精密機器の使用に使う。（最大30回までスタック可能、解除不可） | [グレイッシュブルー](/ja/arcanists/brume/)、[カローン](/ja/arcanists/charon/)、[コルヴス](/ja/arcanists/corvus/)、[エニグマ](/ja/arcanists/enigma/)、[エズラ](/ja/arcanists/ezra/)、[ルーシー](/ja/arcanists/lucy/)、[ウルリッヒ](/ja/arcanists/ulrich/) |
 | 泳動電場 | ターン開始時、泳動電場は注入された【電力】のスタック数に応じてレベルアップする。注入された【電力】が50点以上の場合、【泳動電場Lv.2】にレベルアップする。注入された【電力】が120点以上の場合、【泳動電場Lv.3】にレベルアップする。（泳動電場が終了した場合、注入された【電力】もなくなる） | [グレイッシュブルー](/ja/arcanists/brume/)、[カローン](/ja/arcanists/charon/)、[コルヴス](/ja/arcanists/corvus/)、[エニグマ](/ja/arcanists/enigma/)、[エズラ](/ja/arcanists/ezra/)、[ルーシー](/ja/arcanists/lucy/)、[ウルリッヒ](/ja/arcanists/ulrich/) |
-| 術具 | 術具にエネルギーをチャージする。行動エリアの最後に術具が稼働し、エネルギーを消費してスペルを発動する。 | [コッペリア](/ja/arcanists/coppelia/)、[エバーエコー](/ja/arcanists/everecho/)、[ヘドネ](/ja/arcanists/hedone/)、[レグルス](/ja/arcanists/regulus/)、[双子](/ja/arcanists/the-twins/) |
+| 術具 | 術具にエネルギーをチャージする。行動エリアの最後に術具が稼働し、エネルギーを消費してスペルを発動する。 | [コッペリア](/ja/arcanists/coppelia/)、[エバーエコー](/ja/arcanists/everecho/)、[ヘドネ](/ja/arcanists/hedone/)、[カーラ・ボナー](/ja/arcanists/kaalaa-baunaa/)、[レグルス](/ja/arcanists/regulus/)、[双子](/ja/arcanists/the-twins/) |
 | 礼儀 | アルティメット威力+3%。（最大100回までスタック可能、解除不可。アルティメット発動後に解除） | [ララ・ファウンテン](/ja/arcanists/la-source/)、[リーリャ](/ja/arcanists/lilya/)、[ダンカン](/ja/arcanists/mr-duncan/)、[ネイムデー](/ja/arcanists/name-day/)、[シャーマィン](/ja/arcanists/shamane/) |
 | 能動特殊スペル | このスペルを発動すると、自らによる行動とみなされる。 | [ベリル](/ja/arcanists/beryl/)、[サーベス](/ja/arcanists/hissabeth/)、[カサンドラ](/ja/arcanists/kassandra/)、[ストレンジャー](/ja/arcanists/ms-stranger/) |
 | 固定ジェネシスダメージ | このタイプのジェネシスダメージはステータスに影響されない。 | [ヘドネ](/ja/arcanists/hedone/)、[カカニア](/ja/arcanists/kakania/)、[ローレンツバタフライ](/ja/arcanists/lorentz-butterfly/) |

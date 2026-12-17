@@ -1,12 +1,12 @@
 ---
 title: "德雷克"
-description: "德雷克是 6 星獸靈感餘輝神秘學家，透過燃燒造成精神創傷，僅在中國大陸版上線。"
-appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）；國際版用戶端 111.0.1077（3.9 版）"
-caveat: "德雷克只在中國大陸版上線：國際版用戶端 111.0.1077 裡沒有他。他的技能說明只有中國大陸版的簡體中文原文。"
+description: "德雷克是 6 星獸靈感餘輝神秘學家，透過燃燒造成精神創傷。"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+caveat: "德雷克的至終的儀式是吟誦：心火不可囚只在叛逆之行狀態中施放，而叛逆之行要等進度值累積到 100 後的下一回合開始才會進入。"
 lastVerified: 2026-11-22
 aliases:
   - "Drake"
-  - "ドレイク"
+  - "ドレーク"
   - "드레이크"
 art:
   - title: "Reverse: 1999 Wiki (Fandom)，File:Drake.png"
@@ -14,24 +14,22 @@ art:
   - title: "圖片檔，2026-10-17 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/d/da/Drake.png/revision/latest?cb=20261017235736
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：skill.json 與 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077（沒有德雷克的條目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "Reverse: 1999 Wiki (Fandom)，Drake，修訂版 101381"
-    url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
-  - title: "中國大陸版官方網站：4.1 版，2026-11-05 更新"
-    url: https://re.bluepoch.com/
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色與技能資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "Reverse: 1999 Wiki (Fandom)，Drake，修訂版 113914"
+    url: https://reverse1999.fandom.com/wiki/Drake?oldid=113914
   - title: "【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春風滿馬，2026-10-15）"
     url: https://www.bilibili.com/video/BV117JC6EEAr/
   - title: "德雷克机制测试（NGA，歐米嘉·風焰，2026-10-15）"
@@ -48,9 +46,10 @@ sources:
 | 標籤 | 輔助、餘輝、輸出、吟誦 |
 | 生日 | 4 月 18 日 |
 | 共鳴調頻 | [Z 形組](/zh-tw/systems/resonance/)：洞徹、赤誠、憐憫、安恬泰然、循序平衡 |
-| 遊戲內推薦的心相 | [宿命之向背（非官方）](/zh-tw/psychubes/to-choose-against-fate/) |
-| 中國大陸版上線 | 4.0 版 |
-| 國際版上線 | 尚未上線 |
+| 遊戲內推薦的心相 | [宿命之向背](/zh-tw/psychubes/to-choose-against-fate/) |
+| 中國大陸版上線 | 2026-10-16 |
+| 國際版上線 | 2027-01-07 |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/drake/profile/) |
 
 ## 屬性
 
@@ -64,7 +63,47 @@ sources:
 
 每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
+## 咒語
+
+### 一瞬野火
+
+**1 階**：單體攻擊，造成200%精神創傷，命中時賦予目標8層【燃燒】，並使目標陷入【蝰蛇之火】，持續3回合
+
+**2 階**：單體攻擊，造成300%精神創傷，命中時賦予目標10層【燃燒】，並使目標陷入【蝰蛇之火】，持續3回合
+
+**3 階**：單體攻擊，造成500%精神創傷，命中時賦予目標12層【燃燒】，並使目標陷入【蝰蛇之火】，持續3回合
+
+### 所向唯真
+
+**1 階**：群體增強，使己方全體獲得【真實意志】，持續2回合，並賦予自身12層【燃燒】
+
+**2 階**：群體增強，使己方全體獲得【真實意志】，持續2回合，並賦予自身14層【燃燒】
+
+**3 階**：群體增強，使己方全體獲得【真實意志】，持續2回合，並賦予自身16層【燃燒】
+
+## 至終的儀式：我心何往
+
+自我吟誦，進入【叛逆之心】狀態，並使自身進度值+20
+
 ## 傳承
+
+**洞悉 0・先覺**：任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；
+
+回合結束時，根據敵方【燃燒】層數最高的角色結算失去的【燃燒】層數獲得等量層數【燃燒】；德雷克自身免疫【燃燒】傷害，自身的【燃燒】不會因結算扣除層數，且【燃燒】無法在清除【狀態異常】時移除；
+
+若回合開始時，德雷克若處於【叛逆之行】狀態，則德雷克每擁有1層【燃燒】，可獲得4點【餘輝】，並清除自身全部【燃燒】層數
+
+**洞悉 1・縱火的蝰蛇**：回合結束時，若自身處於【叛逆之心】狀態，則使自身進度值+20；若自身處於【叛逆之行】狀態，則釋放1次【心火不可囚】；
+
+【餘輝】角色主動行動時，若自身處於【叛逆之心】狀態，則使自身進度值+15，否則德雷克激情+1
+
+**洞悉 2・縱火的蝰蛇Ⅱ**：進入戰鬥時，造成傷害提升8%
+
+**洞悉 3・縱火的蝰蛇Ⅲ**：進入戰鬥時，若己方【餘輝】角色數量在3名及以上，自身至終的儀式無需消耗行動點；
+
+德雷克自身【燃燒】最大疊加層數額外提升5層；
+
+己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得100點【餘輝】，每回合至多觸發1次
 
 | 洞悉 | 等級上限 | 材料 |
 | --- | --- | --- |
@@ -72,11 +111,41 @@ sources:
 | 2 | 50 | 利齒子兒 40,000；獸涎典孤卷 ×10；液化戰慄 ×5；真心彩蛋 ×6 |
 | 3 | 60 | 利齒子兒 200,000；獸涎典全章 ×16；微光蛾翼燈 ×6；雙蛇權杖 ×3 |
 
+## 塑造
+
+**塑造 1**：**我心何往**【叛逆之行】持續期間內【餘輝】上限額外提升至450，德雷克釋放1次【心火不可囚】所需的【餘輝】刻度降低至150；**先覺**德雷克【燃燒】最大疊加層數額外提升至30層；己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得的【餘輝】提升至185
+
+**塑造 2**：**所向唯真**【真實意志】暴擊創傷提升至60%，創傷加成轉化率提升至160%，上限提升至90%
+
+**塑造 3**：**一瞬野火**【蝰蛇之火】受創減免降低至25%，受到攻擊時，使本次攻擊額外附加的【燃燒】提升至2，【燃燒】最大疊加層數額外提升至20層
+
+**塑造 4**：**一瞬野火**在咒語1/2/3階時，造成的精神創傷提升至240/360/600%；**我心何往**【心火不可囚】造成的精神創傷提升至1000%，目標每有1層【燃燒】，本次攻擊術法威力提升至1.2%
+
+**塑造 5**：**我心何往**【叛逆之行】持續期間內【餘輝】上限額外提升至750；若回合開始時，德雷克若處於【叛逆之行】狀態，則德雷克每擁有1層【燃燒】，可獲得的【餘輝】提升至6；己方【餘輝】角色攻擊後若擊穿目標靈感耐受度，可獲得的【餘輝】提升至325；【心火不可囚】每有10點【餘輝】，本次攻擊額外造成的精神創傷提升至35%
+
+## 狀態
+
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **蝰蛇之火**：受創減免-20%，受到攻擊時，使本次攻擊額外附加1層【燃燒】；【燃燒】層數上限額外提升15層；同時只能存在1個【蝰蛇之火】
+- **真實意志**：暴擊創傷提升48%，獲得相當於德雷克創傷加成\*140%的創傷加成，最多不超過78%（重複獲得時疊加持續時間）
+- **叛逆之心**：初始進度值為0，且吟誦期間無法獲得激情；
+
+  累積100點進度值後，在下一回合的回合開始時，進入【叛逆之行】狀態1回合，同時移除自身所有【控制】效果
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **叛逆之行**：自身免疫【控制】效果，己方【餘輝】上限額外提升250；【餘輝】刻度每到達200，任意己方行動後，德雷克釋放1次【心火不可囚】；吟誦期間無法獲得【叛逆之心】
+- **心火不可囚**：群體攻擊，對敵方全體造成600%的精神創傷，目標每有1層【燃燒】，本次攻擊術法威力提升1%，每有10點【餘輝】，本次攻擊額外造成20%精神創傷；命中【蝰蛇之火】目標時，額外使目標和自身附加3層【燃燒】
+- **控制**：眩暈，石化，噩夢，冰凍，繳械，緘默，封印等限制角色行動的效果
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
+
 ## 名稱
 
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
-| Drake | 德雷克 | 德雷克（非官方） | ドレイク（非官方） | 드레이크（非官方） |
+| Drake | 德雷克 | 德雷克 | ドレーク | 드레이크 |
 
 ## 機制細節
 

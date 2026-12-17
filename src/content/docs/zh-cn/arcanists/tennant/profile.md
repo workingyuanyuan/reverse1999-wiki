@@ -1,7 +1,7 @@
 ---
 title: "坦南特 档案"
 description: "坦南特在国际版客户端有 4 套衣着、34 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "テナント プロフィール"
   - "테넌트 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -96,6 +96,14 @@ sources:
 ### 德里漫步
 
 > 她以玩赏的目光寻味曾经。
+
+年少时每逢假日，坦南特便会一个人漫步于古迹之间。
+
+如今故地重游，残垣断壁上风化的痕迹比往日更甚，几栋华丽的建筑物突兀地插入记忆中的街景。空气中浓郁的咖喱香气取代了昔日胡椒、豆蔻和肉桂的芬芳，以及那一丝刺鼻的火药味。
+
+但除此以外，这座城市仍旧与当年相似。在某个转角，坦南特想起一张官员炫耀自己勇武的旧照——死去的猛兽正是横陈于脚下这条回廊。于一处屋顶之上，坦南特看到了当年帝国的建筑师们规划的成果：古老的城市中，一片现代景观已然成形。热闹叫卖的街头，仍旧贩卖着宝石首饰，以及它们的玻璃仿制品。
+
+这个地方见证过她尚且真实的那段时光，然而在她开始亲手将真实与虚假编织于一处时，她似乎也能从此处窥见她与它的另一重相似之处。
 
 #### “恒久璀璨”
 

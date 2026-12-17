@@ -1,7 +1,7 @@
 ---
 title: "Зима profile"
 description: "Зима has 3 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ズィマー プロフィール"
   - "겨울 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -116,6 +116,22 @@ Pandora Wilson: I think I should choose someone more appropriate to interview ne
 ### A Day in the Mountains
 
 > A poem passes by, leaving a trail of wonder in its path.
+
+Even in his dreams, his thoughts linger on familiar things: a few verses, a stretch of idyllic landscape, and a little chickadee.
+
+As if in answer, the chickadee flutters out from the scenery and alights upon his poem-laden shoulder.
+
+"Hello, friend ... Have you come here to rest, too?" the scholar asks. "Your wings are stronger than mine ... And you have traveled to places ... so much farther."
+
+The chickadee chirps, proudly giving its wings a little flap.
+
+"Few ever stop to linger ... here. The hats hurry off to the Daqing Hall in the capital, or to the Winter Palace in Saint Petersburg ... Their banquets and dances are no match for your sweet song ..."
+
+The chickadee tilts its head and blinks. Then a lilting melody drifts through the valley, a song that once soared over Siberia's snowy plains and wound its way through the mountains of Shu.
+
+"My friend, you're right ... Flowers worn in hair, flowers blooming wild ... none ranks above another."
+
+"They just lend a little color to life ... and give kindred spirits a reason to find one another."
 
 #### Bamboo Bookcase
 

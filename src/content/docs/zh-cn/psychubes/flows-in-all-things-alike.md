@@ -1,21 +1,21 @@
 ---
 title: "灵知当齐一"
-description: "灵知当齐一是 6 星暴击、辅助心相，仅在中国大陆版上线。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版）；国际版客户端 111.0.1077（3.9 版）"
-caveat: "暴击创伤加成需要星灵感的记忆者，全队洞知创伤加成只来自记忆者的额外行动攻击；繁体中文名称尚非官方译名。"
+description: "灵知当齐一是 6 星暴击、辅助心相，适合星灵感洞知队伍。"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+caveat: "暴击创伤加成需要星灵感的记忆者，全队洞知创伤加成只来自记忆者的额外行动攻击。"
 lastVerified: 2026-11-23
 aliases:
   - "Flows in All Things Alike"
   - "靈知當齊一"
-  - "霊知は等しく巡る"
-  - "영지는 하나로"
+  - "万物は均一に"
+  - "만물에 깃드는 영적 지식"
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：equip.json 与 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：equip.json 与 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 项目 | 内容 |
@@ -28,7 +28,7 @@ sources:
 | 满级现实防御 | 150 |
 | 满级精神防御 | 150 |
 | 满级附加属性 | 攻击 +10% |
-| 国际版客户端 | 无，仅中国大陆版客户端 |
+| 国际版客户端 | 有 |
 
 ## 效果
 
@@ -56,4 +56,4 @@ sources:
 
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
-| Flows in All Things Alike（非官方） | 灵知当齐一 | 靈知當齊一（非官方） | 霊知は等しく巡る（非官方） | 영지는 하나로（非官方） |
+| Flows in All Things Alike | 灵知当齐一 | 靈知當齊一 | 万物は均一に | 만물에 깃드는 영적 지식 |

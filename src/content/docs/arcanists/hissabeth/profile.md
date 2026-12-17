@@ -1,7 +1,7 @@
 ---
 title: "Hissabeth profile"
 description: "Hissabeth has 4 garments and 49 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Hissabeth wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "サーベス プロフィール"
   - "히사베스 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -197,7 +197,7 @@ An exquisite gauze robe, light as mist, thin as cloud. When the interviewee wear
 | Morning | Can you believe it? I found another fish belly up when I checked on the tank this morning ... This breed is so difficult to maintain I can't help thinking there must be scientific value to it. Do you think I might convince some department to fund a study into "Improving Fish Survival Rates"? |
 | Bond: Morning | We try to keep a consistent nightly routine; you try sleeping with eight other voices awake and bickering in your head. Still, we each have our own preferences. Sometimes a few of us like to sneak off at midnight to spend some time alone. |
 | Night | Madam Lucy invited us to host a late-night show for Laplace Radio; we're calling it "Fun Facts About Arcanum." And with all nine of us behind the mic, it should be fun indeed! Care to make it ten? |
-| Bond: Night | Il y a toujours tellement de questions au début, mais les gens finissent inévitablement par se désintéresser une fois qu'ils réalisent à quel point nous pouvons être étranges et différents. J'imagine que c'est juste comme ça que sont les gens ; on aime s'intégrer pour se sentir en sécurité. Et nous ne faisons pas exception. |
+| Bond: Night | There's always so many questions at first, but people inevitably lose interest once they realize how strange and different we can be. Guess that's just how people are; we like to fit in to feel safe. And we're no exception. |
 | Hat and Hair | Once, back in school, I was sleeping when our classmate started screaming! Alexandre just shed his skin right there and then! \<I helped him wriggle out!\> \<I just couldn't take it anymore! But the entire class stopped talking to us for the rest of the semester, haha!\> |
 | Sleeves and Hands | I've read some research that proposes that human fingers evolved to facilitate hand-holding. Nonsense, they obviously evolved to grasp tools ... What kind of corny researcher came up with that? |
 | Clothing and Torso | Are you curious about the texture? Yeah, it's pretty cool, always sparkling and rustling! It's kind of how we perceive the world, through our skin and scales ... \<Let me slither on you! Please!\> |
@@ -209,7 +209,7 @@ An exquisite gauze robe, light as mist, thin as cloud. When the interviewee wear
 | Monologue | When we were little we'd fight all the time. No different from any other siblings, really. Our parents would stare each one of us in the eyes and tell us to get along. And we did—until they left us alone in the world ... We fought a lot more after that. But we always work things out in the end. |
 | Deployment | Hah! I bet you've never had this many teammates before! |
 | Deployment (Serpentine Primavera) | Welcome to the Petrified Islands. You aren't the first to visit, and surely not the last ... \<You heard her!\> |
-| Pre-Battle | Essaie donc de te cacher de neuf paires d'yeux. |
+| Pre-Battle | Just try and hide from nine pairs of eyes. |
 | Pre-Battle (Serpentine Primavera) | I could use another statue for my collection ... Oh, not you guys, chill out. |
 | Select Incantation I | Our minds are as one. |
 | Select Incantation I (Serpentine Primavera) | Scales crawling along the skin ... |

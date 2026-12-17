@@ -1,38 +1,36 @@
 ---
 title: "狩勳女巫紅弩箭"
-description: "狩勳女巫紅弩箭是 6 星星靈感的洞知輸出角色，造成現實創傷，只在中國大陸版上線。"
-appliesTo: "重返未來：1999，中國大陸版用戶端 113.0.1422（4.1 版）；國際版用戶端 111.0.1077（3.9 版）"
-caveat: "狩勳女巫紅弩箭只在中國大陸版上線：國際版用戶端 111.0.1077 裡沒有她。她的技能說明只有中國大陸版的簡體中文原文。她和兩版都已上線的 6 星星靈感神秘學家紅弩箭是不同角色。"
+description: "狩勳女巫紅弩箭是 6 星星靈感的洞知輸出角色，造成現實創傷。"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+caveat: "狩勳女巫紅弩箭和另一位 6 星星靈感神秘學家紅弩箭是不同角色。"
 lastVerified: 2026-11-22
 aliases:
   - "Huntsworn Lilya"
   - "狩勋女巫红弩箭"
-  - "狩勲の魔女リーリャ"
-  - "사냥 훈장의 마녀 릴리아"
+  - "狩勲ウィッチ リーリャ"
+  - "사냥 서약의 마녀 릴리아"
 art:
   - title: "Reverse: 1999 Wiki (Fandom)，File:Huntsworn Lilya.png"
     url: https://reverse1999.fandom.com/wiki/File:Huntsworn_Lilya.png
   - title: "圖片檔，2026-10-16 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/7/75/Huntsworn_Lilya.png/revision/latest?cb=20261016200009
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：skill.json 與 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077（沒有狩勳女巫紅弩箭的條目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "Reverse: 1999 Wiki (Fandom)，Huntsworn Lilya，修訂版 101270"
-    url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=101270
-  - title: "中國大陸版官方網站：4.1 版，2026-11-05 更新"
-    url: https://re.bluepoch.com/
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色與技能資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "Reverse: 1999 Wiki (Fandom)，Huntsworn Lilya，修訂版 113912"
+    url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=113912
   - title: "狩勋女巫红弩箭机制测试（NGA，歐米嘉·風焰，2026-09-24）"
     url: https://bbs.nga.cn/read.php?tid=47617442
 ---
@@ -47,10 +45,11 @@ sources:
 | 標籤 | 輸出、洞知、吟誦 |
 | 生日 | 11 月 14 日 |
 | 共鳴調頻 | [十字形組](/zh-tw/systems/resonance/)：洞徹、赤誠、恍然驚詫、希冀、瞬息迷狂 |
-| 遊戲內推薦的心相 | [立於風暴脊（非官方）](/zh-tw/psychubes/atop-the-tempest/) |
+| 遊戲內推薦的心相 | [立於風暴脊](/zh-tw/psychubes/atop-the-tempest/) |
 | 中國大陸版上線 | 2026-09-24 |
-| 國際版上線 | 尚未上線 |
+| 國際版上線 | 2026-12-17 |
 | 衣著 | [虹色冠冕](/zh-tw/garments/store/) |
+| 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/huntsworn-lilya/profile/) |
 
 ## 屬性
 
@@ -64,7 +63,69 @@ sources:
 
 每次洞悉增加 1 級數值的 13.4%（無條件捨去），表中數值已計入。心相與共鳴在這些基礎數值之上另外加成。
 
+## 咒語
+
+### 極限俯衝
+
+**1 階**：單體攻擊，造成200%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）
+
+若處於【雷鳴引擎】狀態中，額外造成400%現實創傷，攻擊造成傷害提升10%；
+
+若處於【極限速度】狀態中，額外造成800%現實創傷，攻擊造成傷害提升20%
+
+**2 階**：單體攻擊，造成400%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）
+
+若處於【雷鳴引擎】狀態中，額外造成800%現實創傷，攻擊造成傷害提升20%；
+
+若處於【極限速度】狀態中，額外造成1600%現實創傷，攻擊造成傷害提升40%
+
+**3 階**：單體攻擊，造成600%現實創傷，根據自身吟誦狀態觸發額外效果（每回合限1次【極限俯衝】）
+
+若處於【雷鳴引擎】狀態中，額外造成1200%現實創傷，攻擊造成傷害提升30%
+
+若處於【極限速度】狀態中，額外造成2400%現實創傷，攻擊造成傷害提升60%
+
+### 眼鏡蛇機動
+
+**1 階**：自我吟誦，進入【雷鳴引擎】狀態；
+
+若處於【雷鳴引擎】則變為獲得1層【彈藥裝填】
+
+若處於【極限速度】則變為獲得2層【彈藥裝填】
+
+**2 階**：自我吟誦，進入【雷鳴引擎】狀態；
+
+若處於【雷鳴引擎】則變為獲得2層【彈藥裝填】
+
+若處於【極限速度】則變為獲得4層【彈藥裝填】
+
+**3 階**：自我吟誦，進入【雷鳴引擎】狀態；
+
+若處於【雷鳴引擎】則變為獲得3層【彈藥裝填】
+
+若處於【極限速度】則變為獲得6層【彈藥裝填】
+
+## 至終的儀式：試試殺手鐧
+
+群體攻擊，對敵方全體造成900%現實創傷，對主目標額外造成900%現實創傷；
+
+消耗6層【彈藥裝填】令本次攻擊額外造成1800%現實創傷，儀式威力提升100%，暴擊創傷提升100%，穿透率提升20%；
+
+【極限速度】狀態中釋放至終的儀式會填充4個【星系洞知點】，每次【極限速度】期間至多觸發1次
+
 ## 傳承
+
+**洞悉 0・先覺**：進入戰鬥時獲得【洞知眼】並填充4個【星系洞知點】
+
+**洞悉 1・永動引擎**：【雷鳴引擎】期間每回合首次【極限俯衝】攻擊後賦予自身1層【增壓】；
+
+進入【極限速度】時使自身激情+2，【極限速度】期間每回合開始時生成1張3階【預備-極限俯衝】；
+
+**洞悉 2・永動引擎Ⅱ**：進入戰鬥時，造成傷害提升8%
+
+**洞悉 3・永動引擎Ⅲ**：進入戰鬥後首次使用【眼鏡蛇機動】時賦予自身3層【增壓】與6層【彈藥裝填】，並使自身激情+1；
+
+自身每在【弱點洞穿】階段中行動1次，賦予自身1層【彈藥裝填】
 
 | 洞悉 | 等級上限 | 材料 |
 | --- | --- | --- |
@@ -72,11 +133,61 @@ sources:
 | 2 | 50 | 利齒子兒 40,000；星升典孤卷 ×10；不休輪 ×5；翼造門匙 ×6 |
 | 3 | 60 | 利齒子兒 200,000；星升典全章 ×16；銀光子彈 ×6；分別善惡之果 ×3 |
 
+## 塑造
+
+**塑造 1**：**先覺**進入戰鬥後填充的【星系洞知點】提升至6個；
+
+**先覺**洞知技能組【擊毀】強化：
+
+【洞知咒語】造成的現實創傷提升至1500%;
+
+【洞知能力-1】每第三次強化攻擊造成的現實創傷提升至3200%;
+
+【洞知能力-2】終結攻擊造成的現實創傷提升至5000%，己方全體每行動1次，額外造成的現實創傷提升至250%
+
+**塑造 2**：**先覺**【雷鳴引擎】期間，每回合首次【極限俯衝】攻擊後賦予自身的【增壓】提升至2層；進入戰鬥後首次使用【眼鏡蛇機動】賦予自身的【增壓】提升至5層；
+
+**極限俯衝**在1/2/3階時，造成的現實創傷提升至300%/600%/900%;
+
+在處於【雷鳴引擎】狀態中額外造成的現實創傷提升至600%/1200%/1800%，造成傷害提升至30%/40%/50%
+
+在處於【極限速度】狀態中額外造成的現實創傷提升至1200%/2400%/3600%，造成傷害提升至60%/80%/100%
+
+**塑造 3**：**試試殺手鐧**造成的現實創傷提升至1800%，對主目標額外造成的現實創傷提升至1800%；
+
+消耗【彈藥裝填】時，額外造成的現實創傷提升至3600%，儀式威力提升至180%，暴擊創傷提升至180%，穿透率提升至50%
+
+**塑造 4**：**眼鏡蛇機動**【雷鳴引擎】術法威力提升至100%，【極限速度】術法威力提升至200%，【增壓】每層術法威力提升至10%，【彈藥裝填】每層儀式威力提升至5%
+
+**塑造 5**：**試試殺手鐧**在處於【極限速度】中施放時填充的【星系洞知點】提升至5個；
+
+**先覺**洞知技能組【擊毀】強化：
+
+【洞知咒語】造成的現實創傷提升至2200%，攻擊時暴擊創傷提升至80%；
+
+【洞知能力-1】每第三次強化攻擊造成的現實創傷提升至4800%，攻擊時暴擊創傷提升至100%；
+
+【洞知能力-2】終結攻擊造成的現實創傷提升至7000%，己方全體每行動1次，額外造成的現實創傷提升至350%，攻擊時暴擊創傷提升至125%
+
+## 狀態
+
+- **雷鳴引擎**：術法威力+60%，回合結束時獲得3點【增壓】，回合開始時若【增壓】達到10層，【雷鳴引擎】變為【極限速度】，持續2回合
+- **極限速度**：術法威力+120%，持續時間結束時清空全部【增壓】
+- **彈藥裝填**：儀式威力+2.5%（效果可疊加，至多疊加20層，不可驅散）
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **增壓**：術法威力+6%（效果可疊加，至多疊加10層，不可驅散）
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
+- **洞知點**：至多存儲15點
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+
 ## 名稱
 
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
-| Huntsworn Lilya | 狩勋女巫红弩箭 | 狩勳女巫紅弩箭（非官方） | 狩勲の魔女リーリャ（非官方） | 사냥 훈장의 마녀 릴리아（非官方） |
+| Huntsworn Lilya | 狩勋女巫红弩箭 | 狩勳女巫紅弩箭 | 狩勲ウィッチ リーリャ | 사냥 서약의 마녀 릴리아 |
 
 ## 機制細節
 

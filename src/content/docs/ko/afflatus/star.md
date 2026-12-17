@@ -1,7 +1,7 @@
 ---
 title: "천체 영감 마도학자"
 description: "리버스: 1999의 천체 영감 마도학자는 29명이다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "글로벌 출시가 출시 전인 마도학자는 중국 본토 서비스에만 나와 있다. 중국 본토 서비스는 약 두 버전 앞서 있다."
 lastVerified: 2026-11-22
 aliases:
@@ -10,23 +10,23 @@ aliases:
   - "星本源の神秘学家"
   - "星灵感神秘学家"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom): 출시일"
     url: https://reverse1999.fandom.com/
 ---
 
 | 마도학자 | 희귀도 | 피해 유형 | 광상 | 중국 본토 출시 | 글로벌 출시 |
 | --- | --- | --- | --- | --- | --- |
-| [37](/ko/arcanists/37/) | 6성 | 정신 | 중국 본토만 | 2023-10-19 | 2024-02-29 |
+| [37](/ko/arcanists/37/) | 6성 | 정신 | 있음 | 2023-10-19 | 2024-02-29 |
 | [바르카롤라](/ko/arcanists/barcarola/) | 6성 | 정신 | 없음 | 2024-12-12 | 2025-03-27 |
 | [정화광](/ko/arcanists/cheng-heguang/) | 6성 | 현실 | 없음 | 2026-02-12 | 2026-05-07 |
 | [에지오 아디토레](/ko/arcanists/ezio-auditore/) | 6성 | 현실 | 없음 | 2025-08-07 | 2025-08-07 |
 | [에즈라](/ko/arcanists/ezra/) | 6성 | 정신 | 있음 | 2023-12-21 | 2024-05-09 |
 | [플러터 페이지](/ko/arcanists/flutterpage/) | 6성 | 현실 | 없음 | 2024-11-21 | 2025-03-06 |
-| [사냥 훈장의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/) | 6성 | 현실 | 없음 | 2026-09-24 | 출시 전 |
+| [사냥 서약의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/) | 6성 | 현실 | 없음 | 2026-09-24 | 2026-12-17 |
 | [키페리나](/ko/arcanists/kiperina/) | 6성 | 정신 | 없음 | 2025-04-24 | 2025-07-24 |
 | [양월](/ko/arcanists/liang-yue/) | 6성 | 현실 | 있음 | 2025-01-16 | 2025-04-24 |
 | [릴리아](/ko/arcanists/lilya/) | 6성 | 현실 | 있음 | 2023-05-31 | 2023-10-26 |

@@ -1,7 +1,7 @@
 ---
 title: "塞梅爾維斯"
 description: "塞梅爾維斯是 6 星岩靈感神秘學家，消耗生命造成現實創傷並增益全隊；她有狂想。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "她的至終的儀式讓每名隊友都失去當下生命的 20%，不只她自己；接著她的血紅之域把損失的生命轉為創傷加成。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "圖片檔，2024-06-03 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/0d/Semmelweis.png/revision/latest?cb=20240603154457
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
@@ -137,8 +137,14 @@ sources:
 - **血紅之域**：【術陣】效果：己方角色受創減免+20%，且己方角色攻擊時每損失10%最大生命，創傷加成額外+5%（上限為40%）
 - **野性**：若回合結束時仍處於該狀態，則釋放1次咒語【真實顯露】
 - **真實顯露**：群體攻擊，對敵方全體造成80%的現實創傷
-- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
 - **術陣**：戰場效果，能夠持續影響場上角色（敵我雙方同時只能存在1種術陣）
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 

@@ -1,7 +1,7 @@
 ---
 title: "Kassandra profile"
 description: "Kassandra has 2 garments and 40 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "カサンドラ プロフィール"
   - "카산드라 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -170,7 +170,7 @@ Kassandra: That was their choice. Not mine.
 | Intimacy | When I finally saw my mater again, my heartbeat was louder than the waves. I was afraid, afraid that I was ... not good enough. But my fears were for nothing. She stood there and opened her arms to me. I thank all the gods for granting me that moment. |
 | Chitchat I | Malaka! You don't know how much trouble Markos brought me— cleaning up his messes was a greater labor than cleaning the Augean Stables! I've been too long away from Kephallonia. I may not miss the Cyclops, but I do miss Markos' vineyard. |
 | Chitchat II | When the Cult took Alexios, they became the source of all our pain. But I will never give up on him. One day, I will cleave my brother out of this Deimos and bring him home. |
-| Monologue | I have seen too many wars, too many people dying, and witnessed the death of too many civilizations. People are born, they live and they die, and at last their souls will return to the ground. Γαία, μάτηρ παντός, χαίρε. |
+| Monologue | I have seen too many wars, too many people dying, and witnessed the death of too many civilizations. People are born, they live and they die, and at last their souls will return to the ground. Earth, mother of all, I greet you. |
 | Deployment | I am ready. |
 | Pre-Battle | For Sparta! |
 | Select Incantation I | I'll show you. |

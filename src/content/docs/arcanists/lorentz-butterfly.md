@@ -1,7 +1,7 @@
 ---
 title: "Lorentz Butterfly"
 description: "Lorentz Butterfly is a 6-star Intellect arcanist who deals Mental DMG and supports Lingering Glow teams."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Her team bonus to DMG Bonus and Incantation Might grows with the number of Lingering Glow allies (1, 2 or 3) and counts at most 600 Lingering Glow."
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "Image file, uploaded 2026-03-25"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/51/Lorentz_Butterfly.png/revision/latest?cb=20260325210807
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character and skill tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: character and skill tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, mainland client 113.0.1455: character_level.json"
@@ -89,7 +89,7 @@ Self buff. Gains \[Continuous Action I\] for 1 round. Before casting, selects 1 
 
 ## Inheritance
 
-**Insight 0 · Nonperiodic Flow**: Accumulates \[Lingering Glow\] (mutually exclusive with \[Bloodtithe\]) whenever an enemy is inflicted with \[Burn\] or \[Halo\].
+**Insight 0 · Nonperiodic Flow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\].
 
 **Insight 1 · Nonperiodic Flow**: Right before the AP Area resolves, each of Lorentz Butterfly's basic incantations gains rank +1 for every other basic incantation of the same type in the AP Area.
 
@@ -136,12 +136,15 @@ When 1/2/3 \[Lingering Glow\] allies are present: at the start of the round, for
 - **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
 - **Static Genesis DMG**: This type of Genesis DMG is not affected by relevant stat bonuses.
 - **The Igniting Wingbeat**: When attacking, additionally inflicts 1 stack of \[Burn\].
-- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
 - **Continuous Action I**: AP +1.
 - **Precast Incantation**: A \[Precast Incantation\] is regarded as an incantation of the same name. At the end of the round, all unused \[Precast Incantation\] are removed.
 - **Fractal Dimension**: Rewrites the incantation's surface. When the incantation is played, it does not cost AP and does not grant Moxie. The incantation cannot be merged. (Does not stack with other effects that rewrite the incantation's surface.)
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
 - **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 

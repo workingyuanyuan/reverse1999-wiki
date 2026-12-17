@@ -1,7 +1,7 @@
 ---
 title: "누아르"
 description: "누아르는 정신 피해를 주며, 최종 술식이 적의 상태 이상에 따라 강해지는 6성 나무 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "누아르의 광상은 최종 술식의 무작위 재발동을 없앤다. 그때부터 귀재의 영감은 샘솟는 발상 스택으로 바뀌며, 이 스택은 누아르의 열정이 5일 때만 턴 시작 때 얻는다."
 lastVerified: 2026-11-22
 aliases:
@@ -14,10 +14,10 @@ art:
   - title: "이미지 파일, 2025-01-17 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/67/Noire.png/revision/latest?cb=20250117081953
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"

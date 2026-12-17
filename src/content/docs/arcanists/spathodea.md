@@ -1,7 +1,7 @@
 ---
 title: "Spathodea"
 description: "Spathodea is a 6-star Beast arcanist who deals Reality DMG, stacks Burn and builds on critical hits."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Her Ultimate gains its second Critical DMG bonus only against a target with 15 or more stacks of Burn."
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "Image file, uploaded 2023-11-30"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/22/Spathodea.png/revision/latest?cb=20231130233804
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, mainland client 113.0.1455: character_level.json"
@@ -115,7 +115,7 @@ Each Insight stage adds 13.4% of the level 1 value, rounded down; the rows inclu
 
 ## Euphoria
 
-**Epiphany 1, level 1**: Accumulates \[Lingering Glow\] (mutually exclusive with \[Bloodtithe\]) whenever an enemy is inflicted with \[Burn\] or \[Halo\].
+**Epiphany 1, level 1**: New Effects: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\].
 
 When entering battle, inflicts 6 stacks of Burn on all enemies.
 
@@ -139,10 +139,13 @@ Spathodea can reserve up to 2 excess Moxie (replenished at the end of the round 
 - **Preparation - Spathodea II**: At the start of the next round, generates one 2-star Precast Incantation: Little Boxer. Each round, Spathodea can only gain 1 \[Precast Incantation\] through Preparation.
 - **Preparation - Spathodea III**: At the start of the next round, generates one 3-star Precast Incantation: Little Boxer. Each round, Spathodea can only gain 1 \[Precast Incantation\] through Preparation.
 - **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
-- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated.
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
 - **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
 - **Precast Incantation**: A \[Precast Incantation\] is regarded as an incantation of the same name. At the end of the round, all unused \[Precast Incantation\] are removed.
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 

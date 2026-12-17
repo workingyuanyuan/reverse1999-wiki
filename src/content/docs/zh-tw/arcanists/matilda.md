@@ -1,8 +1,8 @@
 ---
 title: "瑪蒂爾達"
 description: "瑪蒂爾達是 5 星星靈感神秘學家，造成精神創傷，持有增益時暴擊率提高。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
-caveat: "她與貝麗爾搭配的第二個閃念只在中國大陸版上線。"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+caveat: "她的第二個閃念與貝麗爾搭配：貝麗爾在隊時，洞悉Ⅲ的效果讓她在貝麗爾主動使用晶狀體之災後額外釋放咒語，等級更高時貝麗爾的另外兩個技能後也會觸發。"
 lastVerified: 2026-11-22
 aliases:
   - "Matilda"
@@ -15,20 +15,20 @@ art:
   - title: "圖片檔，2023-10-25 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c7/Matilda.png/revision/latest?cb=20231025021031
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Matilda，修訂版 85020"
     url: https://reverse1999.fandom.com/wiki/Matilda?oldid=85020
 ---
@@ -121,18 +121,36 @@ sources:
 
 **閃念 1・等級 4**：釋放**一瞬洞見的預示**後，若【即興咒語】的啟示大於等於10，則必定暴擊
 
+**閃念 2・等級 1**：**驕傲之星**洞悉Ⅰ新增效果：任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】；瑪蒂爾達攻擊前賦予目標3層【光暈】
+
+**閃念 2・等級 2**：**驕傲之星**洞悉Ⅲ新增效果：若隊伍中存在貝麗爾，貝麗爾主動使用【晶狀體之災】後瑪蒂爾達將會額外釋放1階**天才習作**
+
+**天才習作**效果增強：額外造成相當於基礎精神創傷200%的精神創傷；目標的【光暈】若達到5/10/20/30層，則使己方全體暴擊率提升25%/50%/75%/100%，持續3回合
+
+**閃念 2・等級 3**：**驕傲之星**洞悉Ⅲ新增效果：若隊伍中存在貝麗爾，貝麗爾主動使用【無驚喜一刻】後瑪蒂爾達將會額外釋放1階**眾望矚目**
+
+**眾望矚目**效果增強：額外造成相當於基礎精神創傷200%的精神創傷；主目標的【光暈】若達到5/10/20/30層，則使自身攻擊力提升15%/25%/50%/80%，持續3回合
+
+**閃念 2・等級 4**：**驕傲之星**洞悉Ⅲ新增效果：若隊伍中存在貝麗爾，貝麗爾主動使用【波光粼粼之夜】後瑪蒂爾達將會額外釋放**一瞬洞見的預示**
+
+**一瞬洞見的預示**效果增強：額外造成相當於基礎精神創傷200%的精神創傷；攻擊後賦予目標【偏折】，持續3回合
+
 ## 狀態
 
 - **明昧**：抗暴率-25%（效果可疊加，每層時間獨立計算）
 - **啟示**：每消耗1點靈光會累計1點啟示；每回合開始時隨機分配給普通咒語（每張普通咒語最多分配5點，回合結束時未使用的咒語所攜帶的啟示將被清除）；主動使用攜帶【啟示】的咒語，將在咒語序列最後追加【即興咒語】，且咒語會將其攜帶的啟示計入本次【即興咒語】
 - **即興咒語**：單體攻擊，對隨機1名敵方目標造成200%精神創傷，本次攻擊額外造成15%\*計入啟示數量的精神創傷，當計入的啟示大於等於3/6/12/20時，攻擊次數+1/2/3/5（即興咒語造成傷害時使用己方全體的平均屬性進行計算）
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **偏折**：受創減免降低30%；回合結束時，結算失去的【光暈】層數轉化為200%層數【燃燒】，且每轉化1層【光暈】，使目標精神防禦降低1.6%，持續1回合
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Matilda | 玛蒂尔达 | 瑪蒂爾達 | マチルダ | 마틸다 |
-
-## 版本差異
-
-- 瑪蒂爾達的閃念 2 只在中國大陸版上線。

@@ -1,7 +1,7 @@
 ---
 title: "菲林士多"
 description: "菲林士多是 6 星木靈感神秘學家，造成精神創傷；至終的儀式隨敵人的狀態異常增強。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "菲林士多的狂想取消至終的儀式的隨機再次施放：鬼才靈感改為轉成思如湧泉的層數，且只在她有 5 點激情時於回合開始獲得。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,10 +14,10 @@ art:
   - title: "圖片檔，2025-01-17 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/67/Noire.png/revision/latest?cb=20250117081953
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"

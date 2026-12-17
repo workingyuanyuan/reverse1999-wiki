@@ -1,7 +1,7 @@
 ---
 title: "ノワール"
 description: "ノワールは★6の木本源の神秘学家で、メンタルダメージを与え、アルティメットは敵の状態異常で強くなる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "狂想はアルティメットのランダムな再発動をなくす。鬼才の着想は湧き出る着想のスタックに変わり、それを得るのはノワールがモキシーを5持つときのターン開始時だけである。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,10 +14,10 @@ art:
   - title: "画像ファイル、2025-01-17 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/67/Noire.png/revision/latest?cb=20250117081953
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"

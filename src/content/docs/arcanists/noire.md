@@ -1,7 +1,7 @@
 ---
 title: "Noire"
 description: "Noire is a 6-star Plant arcanist who deals Mental DMG; her Ultimate grows with the Neg Status on enemies."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Noire's Euphoria takes away the random recast of her Ultimate: Genius Idea then becomes stacks of Endless Inspiration, gained at the start of a round only while she has 5 Moxie."
 lastVerified: 2026-11-22
 aliases:
@@ -14,10 +14,10 @@ art:
   - title: "Image file, uploaded 2025-01-17"
     url: https://static.wikia.nocookie.net/reverse1999/images/6/67/Noire.png/revision/latest?cb=20250117081953
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, mainland client 113.0.1455: character_level.json"

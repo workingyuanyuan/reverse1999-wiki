@@ -1,7 +1,7 @@
 ---
 title: "Release dates"
 description: "Most Reverse: 1999 arcanists reach the global service 78 to 209 days after the mainland China service."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "The global service has brought arcanists between 0 and 209 days after the mainland service; an arcanist out only on the mainland service has no global date until one is announced."
 lastVerified: 2026-11-23
 aliases:
@@ -16,24 +16,21 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom): release dates in each arcanist's infobox, read 2026-11-22"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global, global client 111.0.1077: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, global client 112.0.1112: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## Days between the services
 
-Of the 130 arcanists out on both services, 5 came to the global service on the same day as the mainland service: [Alexios](/arcanists/alexios/), [Ezio Auditore](/arcanists/ezio-auditore/), [Kassandra](/arcanists/kassandra/), [NORA](/arcanists/nora/), [The Twins](/arcanists/the-twins/). The others came 78 to 209 days later, 140 days at the median; for those released on the mainland since 2025-06-01, the median is 84 days.
+Of the 133 arcanists out on both services, 5 came to the global service on the same day as the mainland service: [Alexios](/arcanists/alexios/), [Ezio Auditore](/arcanists/ezio-auditore/), [Kassandra](/arcanists/kassandra/), [NORA](/arcanists/nora/), [The Twins](/arcanists/the-twins/). The others came 78 to 209 days later, 133 days at the median; for those released on the mainland since 2025-06-01, the median is 84 days.
 
 ## Out only on the mainland service
 
 | Arcanist | Rarity | Afflatus | Damage | Mainland release |
 | --- | --- | --- | --- | --- |
-| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) (狩勋女巫红弩箭) | 6 stars | Star | Reality | 2026-09-24 |
 | [Perchta](/arcanists/perchta/) (佩施塔) | 6 stars | Star | Reality | 2026-11-05 |
 | Evelyn (伊芙琳) | 6 stars | Beast | Reality | 2026-11-26 |
-| [Drake](/arcanists/drake/) (德雷克) | 6 stars | Beast | Mental | version 4.0 |
-| [Glyndŵr](/arcanists/glyndwr/) (格林杜尔) | 4 stars | Beast | Reality | version 4.0 |
 
 ## Release dates of every arcanist
 
@@ -41,7 +38,9 @@ Of the 130 arcanists out on both services, 5 came to the global service on the s
 | --- | --- | --- | --- | --- |
 | Evelyn | 6 stars | 2026-11-26 | not yet | — |
 | [Perchta](/arcanists/perchta/) | 6 stars | 2026-11-05 | not yet | — |
-| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) | 6 stars | 2026-09-24 | not yet | — |
+| [Drake](/arcanists/drake/) | 6 stars | 2026-10-16 | 2027-01-07 | 83 |
+| [Glyndŵr](/arcanists/glyndwr/) | 4 stars | 2026-09-24 | 2026-12-17 | 84 |
+| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) | 6 stars | 2026-09-24 | 2026-12-17 | 84 |
 | [Narcissus](/arcanists/narcissus/) | 6 stars | 2026-09-03 | in the global client | — |
 | [Hedone](/arcanists/hedone/) | 6 stars | 2026-08-13 | 2026-11-05 | 84 |
 | [NORA](/arcanists/nora/) | 4 stars | 2026-07-23 | 2026-07-23 | 0 |
@@ -175,6 +174,4 @@ Of the 130 arcanists out on both services, 5 came to the global service on the s
 | [aliEn T](/arcanists/alien-t/) | 3 stars | 2023-05-31 | 2023-10-26 | 148 |
 | [Зима](/arcanists/zima/) | 4 stars | 2023-05-31 | 2023-10-26 | 148 |
 | [An-an Lee](/arcanists/an-an-lee/) | 6 stars | 2023-03-31 | 2023-10-26 | 209 |
-| [Drake](/arcanists/drake/) | 6 stars | version 4.0 | not yet | — |
-| [Glyndŵr](/arcanists/glyndwr/) | 4 stars | version 4.0 | not yet | — |
 | [Lady by the Lake](/arcanists/lady-by-the-lake/) | 4 stars | — | in the global client | — |

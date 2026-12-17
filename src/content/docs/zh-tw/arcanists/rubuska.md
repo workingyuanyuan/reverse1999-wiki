@@ -1,7 +1,7 @@
 ---
 title: "野樹莓"
 description: "野樹莓是 6 星岩靈感治療與薪血輔助角色，依自身最大生命造成現實創傷。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "野樹莓在場期間，影子玩伴每回合開始都會消耗每名隊友當下生命的 10%；這部分生命損失會轉化為影子行頭與薪血。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "圖片檔，2026-03-11 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/89/Rubuska.png/revision/latest?cb=20260311162440
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：角色與技能資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
@@ -147,8 +147,14 @@ sources:
   該狀態提供的額外【影子行頭】獲得的暴擊創傷/儀式威力收益為正常收益的80%；
 
   該狀態結束時，額外【影子行頭】消失
-- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
 - **野樹莓一世的恩典**：擁有者受到致命攻擊時不會退場，並回復野樹莓最大生命\*30%的生命，生效後消失，不可疊加，不可驅散
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 
@@ -181,5 +187,4 @@ sources:
 
 ## 版本差異
 
-- 中國大陸版中，隊伍無法同時持有薪血與餘輝或洞知眼；國際版文字沒有這項條款。
 - 野樹莓的狂想只在中國大陸版上線。

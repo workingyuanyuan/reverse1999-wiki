@@ -1,7 +1,7 @@
 ---
 title: "Sentinel"
 description: "Sentinel is a 6-star Mineral arcanist who deals Reality DMG based on Max HP and gives allies Dread Bullets."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Sentinel's Retribution attacks and the Dread Bullets count their damage from 20% of Max HP instead of ATK."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "Image file, uploaded 2025-06-27"
     url: https://static.wikia.nocookie.net/reverse1999/images/9/91/Sentinel.png/revision/latest?cb=20250627014815
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character and skill tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, global client 112.0.1112: character and skill tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1455: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1455: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Sentinel, revision 91285"
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
@@ -125,7 +125,7 @@ When an ally triggers \[Dread Bullet\], they gain DMG Bonus +(carrier's Max HP x
 
 - **Retribution**: Deals DMG based on 20% of the user's Max HP instead of ATK.
 - **Fresh Wound**: At the start of the round, loses (own Max HP x1.5% x the number of stacks of this status) HP. Gains 50% increased points of Bloodtithe gained by this HP loss (stackable up to 20 times; the HP loss cannot exceed Current HP).
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
 - **Hour of Repentance**: At the start of the round, gains 2 stacks of \[Locked On\]. After an enemy takes an action, consumes 1 stack of \[Locked On\] to cast rank 1 \[Expiation\] on them 1 time.
 
   At the end of the enemy round, consumes all stacks of \[Locked On\]. For every stack consumed, casts rank 1 \[Expiation\] on a random enemy (boss prioritized) 1 time.
@@ -135,7 +135,13 @@ When an ally triggers \[Dread Bullet\], they gain DMG Bonus +(carrier's Max HP x
   This channel status ends when using up \[Dread Bullet\] after attacking.
 - **Dread Bullet**: When attacking, deals 75% additional Reality/Mental DMG (based on user's DMG type). This DMG is based on 20% of the user's Max HP instead of ATK. -1 stack after attacking.
 - **Locked On**: Consumed to trigger certain effects.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
 - **Expiation**: 1-target attack. Deals 130% Reality DMG. This attack counts as a \[Retribution\]. After attacking, gains 2 stacks of \[Fresh Wound\]; gains an extra \[Bloodtithe\] +1 if actively used.
+- **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 

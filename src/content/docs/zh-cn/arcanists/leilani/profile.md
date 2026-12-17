@@ -1,7 +1,7 @@
 ---
 title: "莉拉妮 档案"
 description: "莉拉妮在国际版客户端有 2 套衣着、33 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "レイラニ プロフィール"
   - "레일라니 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -108,6 +108,16 @@ sources:
 ### 远峰的巡游
 
 > 错误的登山路线，正确的观赏落日时间。
+
+莉拉妮绑好登山绳，一如在演习前上紧弓弦。她攥紧登山杖，仿如对待自己信赖的长弓。最终，在翻越一片片岩壁后，莉拉妮攀上了顶峰，正好赶在太阳落下之前。
+
+设置三脚架，定好快门时间——落日的景象被镜头捕捉，就像在演习的高地上插旗一样简单！莉拉妮迫不及待地想要找到一家邮局，将自己“登顶最高峰”的好消息寄给学院里的伙伴。
+
+这时，一支全副武装的登山小队刚好路过。“Aloha!”莉拉妮跑上前去，打算为陌生的朋友带去夏威夷的热情。登山小队告诉了一个完全超出莉拉妮意料的消息：这里根本不是“世界之巅”。
+
+“哈？这只是一座无名的小山峰？”
+
+错愕之后，莉拉妮知道自己又搞错了。垂暮的无名山峰间回荡着爽朗的笑声。
 
 #### “轻松旅途”便携登山杖
 

@@ -1,7 +1,7 @@
 ---
 title: "星灵感神秘学家"
 description: "重返未来：1999 星灵感的神秘学家共 29 位。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "国际版上线栏写尚未上线的神秘学家只在中国大陆版推出；中国大陆版的进度约领先两个版本。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,23 +10,23 @@ aliases:
   - "천체 영감 마도학자"
   - "星靈感神秘學家"
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：上线日期"
     url: https://reverse1999.fandom.com/
 ---
 
 | 神秘学家 | 稀有度 | 创伤类型 | 狂想 | 中国大陆版上线 | 国际版上线 |
 | --- | --- | --- | --- | --- | --- |
-| [37](/zh-cn/arcanists/37/) | 6 星 | 精神 | 仅中国大陆版 | 2023-10-19 | 2024-02-29 |
+| [37](/zh-cn/arcanists/37/) | 6 星 | 精神 | 有 | 2023-10-19 | 2024-02-29 |
 | [芭卡洛儿](/zh-cn/arcanists/barcarola/) | 6 星 | 精神 | 无 | 2024-12-12 | 2025-03-27 |
 | [程和光](/zh-cn/arcanists/cheng-heguang/) | 6 星 | 现实 | 无 | 2026-02-12 | 2026-05-07 |
 | [艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/) | 6 星 | 现实 | 无 | 2025-08-07 | 2025-08-07 |
 | [爱兹拉](/zh-cn/arcanists/ezra/) | 6 星 | 精神 | 有 | 2023-12-21 | 2024-05-09 |
 | [纸信圈儿](/zh-cn/arcanists/flutterpage/) | 6 星 | 现实 | 无 | 2024-11-21 | 2025-03-06 |
-| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) | 6 星 | 现实 | 无 | 2026-09-24 | 尚未上线 |
+| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) | 6 星 | 现实 | 无 | 2026-09-24 | 2026-12-17 |
 | [库珀花环](/zh-cn/arcanists/kiperina/) | 6 星 | 精神 | 无 | 2025-04-24 | 2025-07-24 |
 | [梁月](/zh-cn/arcanists/liang-yue/) | 6 星 | 现实 | 有 | 2025-01-16 | 2025-04-24 |
 | [红弩箭](/zh-cn/arcanists/lilya/) | 6 星 | 现实 | 有 | 2023-05-31 | 2023-10-26 |

@@ -1,8 +1,8 @@
 ---
 title: "マチルダ"
 description: "マチルダは★5の星本源の神秘学家で、メンタルダメージを与え、バフを持つ間クリティカル率が上がる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
-caveat: "ベリルと組む2つ目の瞬想は中国本土版にのみ実装されている。"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+caveat: "2つ目の瞬想はベリルと組むもので、ベリルがチームにいると、洞察Ⅲの効果でベリルが自ら水晶体の災いを使用した後にマチルダがスペルを追加で発動し、段階が上がるとベリルの残り2つのスキルの後にも発動する。"
 lastVerified: 2026-11-22
 aliases:
   - "Matilda"
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2023-10-25 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c7/Matilda.png/revision/latest?cb=20231025021031
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Matilda、版 85020"
     url: https://reverse1999.fandom.com/wiki/Matilda?oldid=85020
 ---
@@ -121,18 +121,36 @@ sources:
 
 **瞬想 1・レベル 4**：**一瞬の予知**の発動後、【即興スペル】に蓄積された啓示が10点以上の場合、必ずクリティカルが発生する。
 
+**瞬想 2・レベル 1**：**孤高の星**洞察Ⅰに効果追加：任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。マチルダの攻撃前、対象に【光輪】を3スタック付与する。
+
+**瞬想 2・レベル 2**：**孤高の星**洞察Ⅲに効果追加：チームにベリルがいる場合、ベリルが自ら【水晶体の災い】を使用した後、マチルダが追加でランク1**天才の習作**を発動する。
+
+**天才の習作**の効果強化：追加で元のダメージの200%分のメンタルダメージを与え、対象の【光輪】が5/10/20/30スタック以上の場合、3ターンの間、味方全員のクリティカル率が25%/50%/75%/100%アップする。
+
+**瞬想 2・レベル 3**：**孤高の星**洞察Ⅲに効果追加：チームにベリルがいる場合、ベリルが自ら【到来すべき瞬間】を使用した後、マチルダが追加でランク1**注目の的**を発動する。
+
+**注目の的**の効果強化：追加で元のダメージの200%分のメンタルダメージを与え、メインターゲットの【光輪】が5/10/20/30スタック以上の場合、3ターンの間、自身の攻撃力が15%/25%/50%/80%アップする。
+
+**瞬想 2・レベル 4**：**孤高の星**洞察Ⅲに効果追加：チームにベリルがいる場合、ベリルが自ら【湖光の夜】を使用した後、マチルダが追加で**一瞬の予知**を発動する。
+
+**一瞬の予知**の効果強化：追加で元のダメージの200%分のメンタルダメージを与え、攻撃後、対象に3ターンの【屈折】を付与する。
+
 ## 状態
 
 - **朦朧**：クリティカル耐性率-25%。（スタック可。各スタックの持続時間は単独で計算される）
 - **啓示**：消費した1ひらめきにつき、啓示を1点獲得する。毎ターン開始時、ランダムで通常スペルに配分される（各通常スペルは最大5点まで。ターン終了時、使用されなかったスペルの啓示が失われる）。【啓示】付きのスペルを自ら使用すると、スペル行列の最後に【即興スペル】が追加される。さらに、使用した啓示はこのターンの【即興スペル】に蓄積される。
 - **即興スペル**：単体攻撃。ランダムな敵1体に200%のメンタルダメージを与える。この攻撃時、追加で蓄積された啓示数×15%分のメンタルダメージを与える。蓄積された啓示が3/6/12/20点以上の場合、攻撃回数がそれぞれ+1/2/3/5。（即興スペルの与ダメージは、味方全員の平均ステータスによって算出される）
+- **燃焼**：被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **光輪**：被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **残光**：任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。【残光】は【血の薪】【炯眼】と同時に存在不可。
+- **屈折**：ダメージ軽減が30%ダウンする。ターン終了時、失った【光輪】のスタック数を集計し、その合計の200%分を【燃焼】に変換する。変換した【光輪】1スタックにつき、1ターンの間、所持者のメンタル防御力を1.6%ダウンさせる。
+- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1（ただし、攻撃で受けたダメージは、30%分のみが換算される）。【残光】【炯眼】と同時に存在不可。
+- **炯眼**：【洞見ポイント】が6点以上の場合、スペル使用前に専用ボタンから手動で発動でき、【炯眼開眼】段階に移行可能。【残光】【血の薪】と同時に存在不可。
+- **洞見ポイント**：最大15個保存可能。
+- **炯眼開眼**：最大10点の【洞見ポイント】をこの段階に持ち込み可能。【洞見ポイント】を消費し、同じ本源を持つ【洞見】系キャラの【洞見スペル】を発動できる。
 
 ## 名前
 
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Matilda | 玛蒂尔达 | 瑪蒂爾達 | マチルダ | 마틸다 |
-
-## 版による違い
-
-- マチルダの瞬想 2 は中国本土版にのみ実装されている。

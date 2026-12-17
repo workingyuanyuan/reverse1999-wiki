@@ -1,7 +1,7 @@
 ---
 title: "智靈感神秘學家"
 description: "重返未來：1999 智靈感的神秘學家共 13 位。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "國際版上線欄寫尚未上線的神秘學家只在中國大陸版推出；中國大陸版的進度約領先兩個版本。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "지능 영감 마도학자"
   - "智灵感神秘学家"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：上線日期"
     url: https://reverse1999.fandom.com/
 ---
@@ -22,7 +22,7 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | [6](/zh-tw/arcanists/6/) | 6 星 | 精神 | 有 | 2023-11-09 | 2024-03-28 |
 | [阿萊夫](/zh-tw/arcanists/aleph/) | 6 星 | 精神 | 無 | 2025-03-20 | 2025-06-19 |
-| [貝麗爾](/zh-tw/arcanists/beryl/) | 6 星 | 精神 | 僅中國大陸版 | 2025-10-30 | 2026-01-20 |
+| [貝麗爾](/zh-tw/arcanists/beryl/) | 6 星 | 精神 | 有 | 2025-10-30 | 2026-01-20 |
 | [告死鳥](/zh-tw/arcanists/corvus/) | 6 星 | 精神 | 無 | 2025-10-09 | 2026-01-01 |
 | [啞謎](/zh-tw/arcanists/enigma/) | 6 星 | 現實 | 無 | 2026-04-09 | 2026-07-02 |
 | [洛倫茲蝴蝶](/zh-tw/arcanists/lorentz-butterfly/) | 6 星 | 精神 | 無 | 2026-03-05 | 2026-05-28 |

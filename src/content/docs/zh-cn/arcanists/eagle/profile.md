@@ -1,7 +1,7 @@
 ---
 title: "小春雀儿 档案"
 description: "小春雀儿在国际版客户端有 3 套衣着、34 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "リトルイーグル プロフィール"
   - "이글 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -106,6 +106,14 @@ sources:
 ### 第六感
 
 > 只工作，不玩闹，聪明雀儿也……
+
+大人有事离开几天，旅馆现在属于孩子们。这本该是欢闹的时刻，小春雀儿却感到一丝不安：这间旅馆很大，大到能藏起许多恶意；它又太小，小到孩子们无处可躲。
+
+一名优秀的童子军应当相信直觉，却不依赖直觉。墙上画框的位置会悄悄改变，房间的布置总被打乱，小春雀儿将挪动过的物品一样不漏地记在自己的笔记本上，用理性对抗这种未知的威胁。
+
+白天，小春雀儿从伙伴那里收集大家看到的“奇怪”事情，晚上则悄悄地调查整个旅馆。她轻轻敲打可疑的墙壁，寻找着消防图上没有写明的密道；她将许多房间的物品放在容易碰倒的位置，推理出那股神秘力量触及的区域。
+
+最终，危机降临时，小春雀儿带着孩子们逃出旅馆，找到了接到她的电话赶来援助的大人们。不论旅馆里的力量是什么，作为一名“侦察兵”，她完美地完成了任务。
 
 #### 红色丝带
 

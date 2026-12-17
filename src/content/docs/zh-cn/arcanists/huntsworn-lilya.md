@@ -1,38 +1,36 @@
 ---
 title: "狩勋女巫红弩箭"
-description: "狩勋女巫红弩箭是 6 星星灵感的洞知输出角色，造成现实创伤，只在中国大陆版上线。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版）；国际版客户端 111.0.1077（3.9 版）"
-caveat: "狩勋女巫红弩箭只在中国大陆版上线：国际版客户端 111.0.1077 里没有她。她的技能说明只有中国大陆版的简体中文原文。她和两版都已上线的 6 星星灵感神秘学家红弩箭是不同角色。"
+description: "狩勋女巫红弩箭是 6 星星灵感的洞知输出角色，造成现实创伤。"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+caveat: "狩勋女巫红弩箭和另一位 6 星星灵感神秘学家红弩箭是不同角色。"
 lastVerified: 2026-11-22
 aliases:
   - "Huntsworn Lilya"
   - "狩勳女巫紅弩箭"
-  - "狩勲の魔女リーリャ"
-  - "사냥 훈장의 마녀 릴리아"
+  - "狩勲ウィッチ リーリャ"
+  - "사냥 서약의 마녀 릴리아"
 art:
   - title: "Reverse: 1999 Wiki (Fandom)，File:Huntsworn Lilya.png"
     url: https://reverse1999.fandom.com/wiki/File:Huntsworn_Lilya.png
   - title: "图片档，2026-10-16 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/7/75/Huntsworn_Lilya.png/revision/latest?cb=20261016200009
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：skill.json 与 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077（没有狩勋女巫红弩箭的条目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "Reverse: 1999 Wiki (Fandom)，Huntsworn Lilya，修订版 101270"
-    url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=101270
-  - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
-    url: https://re.bluepoch.com/
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "Reverse: 1999 Wiki (Fandom)，Huntsworn Lilya，修订版 113912"
+    url: https://reverse1999.fandom.com/wiki/Huntsworn_Lilya?oldid=113912
   - title: "狩勋女巫红弩箭机制测试（NGA，欧米嘉·风焰，2026-09-24）"
     url: https://bbs.nga.cn/read.php?tid=47617442
 ---
@@ -47,10 +45,11 @@ sources:
 | 标签 | 输出、洞知、吟诵 |
 | 生日 | 11 月 14 日 |
 | 共鸣调频 | [十字形组](/zh-cn/systems/resonance/)：洞彻、赤诚、恍然惊诧、希冀、瞬息迷狂 |
-| 游戏内推荐的心相 | [立于风暴脊（非官方）](/zh-cn/psychubes/atop-the-tempest/) |
+| 游戏内推荐的心相 | [立于风暴脊](/zh-cn/psychubes/atop-the-tempest/) |
 | 中国大陆版上线 | 2026-09-24 |
-| 国际版上线 | 尚未上线 |
+| 国际版上线 | 2026-12-17 |
 | 衣着 | [虹色冠冕](/zh-cn/garments/store/) |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/huntsworn-lilya/profile/) |
 
 ## 属性
 
@@ -188,7 +187,7 @@ sources:
 
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
-| Huntsworn Lilya | 狩勋女巫红弩箭 | 狩勳女巫紅弩箭（非官方） | 狩勲の魔女リーリャ（非官方） | 사냥 훈장의 마녀 릴리아（非官方） |
+| Huntsworn Lilya | 狩勋女巫红弩箭 | 狩勳女巫紅弩箭 | 狩勲ウィッチ リーリャ | 사냥 서약의 마녀 릴리아 |
 
 ## 机制细节
 

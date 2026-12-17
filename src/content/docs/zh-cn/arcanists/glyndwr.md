@@ -1,13 +1,13 @@
 ---
 title: "格林杜尔"
-description: "格林杜尔是 4 星兽灵感神秘学家，搭配老鹰追击造成现实创伤，只在中国大陆版上线。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版）；国际版客户端 111.0.1080（3.9 版）"
-caveat: "格林杜尔只在中国大陆版上线：国际版客户端 111.0.1080 里没有格林杜尔。其名称在国际版还没有官方译名，技能说明只有中国大陆版的简体中文原文。"
+description: "格林杜尔是 4 星兽灵感神秘学家，搭配老鹰追击造成现实创伤。"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+caveat: "老鹰的追击与额外行动创伤加成都需要勇士尘酿鹰在场；勇士尘酿鹰不在场时，格林杜尔的至终的仪式会召唤它。"
 lastVerified: 2026-11-22
 aliases:
   - "Glyndŵr"
   - "格林杜爾"
-  - "グリンドゥール"
+  - "グリンドゥル"
   - "글린두르"
 art:
   - title: "Reverse: 1999 Wiki (Fandom)，File:Glyndŵr.png"
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2026-08-18 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c9/Glynd%C5%B5r.png/revision/latest?cb=20260818172956
 sources:
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：skill.json 与 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1080（没有格林杜尔的条目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/character.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
@@ -29,10 +29,8 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
   - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "Reverse: 1999 Wiki (Fandom)，Glyndŵr，修订版 101416"
-    url: https://reverse1999.fandom.com/wiki/Glyndŵr?oldid=101416
-  - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
-    url: https://re.bluepoch.com/
+  - title: "Reverse: 1999 Wiki (Fandom)，Glyndŵr，修订版 113913"
+    url: https://reverse1999.fandom.com/wiki/Glyndŵr?oldid=113913
 ---
 
 ![格林杜尔全身立绘](/art/characters/glyndwr.webp)
@@ -46,8 +44,9 @@ sources:
 | 生日 | 9 月 19 日 |
 | 共鸣调频 | [十字形组](/zh-cn/systems/resonance/)：洞彻、赤诚、恍然惊诧、希冀、瞬息迷狂 |
 | 游戏内推荐的心相 | [天助自助](/zh-cn/psychubes/luck-be-a-lady/) |
-| 中国大陆版上线 | 4.0 版 |
-| 国际版上线 | 尚未上线 |
+| 中国大陆版上线 | 2026-09-24 |
+| 国际版上线 | 2026-12-17 |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/glyndwr/profile/) |
 
 ## 属性
 
@@ -134,4 +133,4 @@ sources:
 
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
-| Glyndŵr | 格林杜尔 | 格林杜爾（非官方） | グリンドゥール（非官方） | 글린두르（非官方） |
+| Glyndŵr | 格林杜尔 | 格林杜爾 | グリンドゥル | 글린두르 |

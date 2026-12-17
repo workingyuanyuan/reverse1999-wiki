@@ -1,7 +1,7 @@
 ---
 title: "5성 공격 의지"
 description: "리버스: 1999 공격이나 피해 보너스를 올리는 5성 의지는 19개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "추가 스탯은 최대 레벨의 값이다. 이름에 비공식이라고 적힌 의지는 중국 본토 클라이언트에만 있다."
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "★5の攻撃心相"
   - "5 星输出心相"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: equip.json과 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: equip.json과 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 의지 | 추가 스탯 | 게임 내 추천 |

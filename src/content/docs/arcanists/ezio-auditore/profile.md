@@ -1,7 +1,7 @@
 ---
 title: "Ezio Auditore profile"
 description: "Ezio Auditore has 2 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "エツィオ プロフィール"
   - "에지오 아디토레 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -149,14 +149,14 @@ Ezio Auditore: Perhaps I've just wandered too far in thought.
 
 | Voice | Line |
 | --- | --- |
-| First Encounter | Agiamo nell'ombra per servire la luce. We are Assassins. |
+| First Encounter | We work in the dark to serve the light. We are Assassins. |
 | Suitcase Climate | In my memories it was always sunny in Monteriggioni. Days like these remind me of the humid air of Venice. |
 | To the Future | I can't see into my own future ... But there is one thing I know for certain. What I've gone through, the battles I've fought. My days of family and comfort are over. My life belongs to the Brotherhood. |
 | Idle | Weapons wear and rust with time, and so do men. Whenever I need maintenance, for my weapons or myself, I find my way to Leonardo's door— the man is a genius in every art and science known to man and yet also a good and faithful friend. |
 | Greetings | Don't think I haven't noticed you looking to pay me a visit out in the Wilderness. Usually, those who seek to find me are looking for trouble. I'm glad you're one of the exceptions. So ... Buongiorno, signorina. |
 | Morning | You must savor the moment when you open your eyes in the morning. It's a privilege denied many that lived just one day before. |
 | Bond: Morning | Oh ... Grazie. Of course, I'd love to have an apple for breakfast, it may not be quite as juicy as your friend, but it is far better than most apples I see—this one is free of Canterella. |
-| Night | Non temete l'oscurità—accettate il suo abbraccio. Per quanto sia penoso il trapasso, lieto sarà il tuo sonno. Requiescat in pace. |
+| Night | Fear not the darkness—but welcome its embrace. Though the passing may be painful, it will be a gentle sleep. Rest in peace. |
 | Bond: Night | There are those that claim to seek peace and order in this world whose true designs are shrouded in darkness and oppression. While others dream of peace, but must fight every day to protect freedom and light. |
 | Hat and Hair | The hood can cause unusual looks—I know. But many that might be curious are disappointed when they glimpse beneath it. There is no great mystery, just a man like any other, except for the scar that Vieri de' Pazzi gave me. |
 | Sleeves and Hands | That blade is sharp, my friend. Watch your fingers, I wouldn't want you to lose any accidentally. |
@@ -173,13 +173,13 @@ Ezio Auditore: Perhaps I've just wandered too far in thought.
 | Select Incantation II | Wait for the right moment. |
 | Select 3-star Incantation | Leave it to an Assassin. |
 | Select Ultimate | Run all you like ... |
-| Cast Arcane Skill I | Non voltarti indietro. |
-| Cast Arcane Skill I | Addio, straniero. |
-| Cast Arcane Skill II | Liberato dal fardello. |
-| Cast Arcane Skill II | Liberato dalla paura. |
-| Cast Ultimate | Abbraccia la morte. |
+| Cast Arcane Skill I | Don't look back. |
+| Cast Arcane Skill I | Farewell, stranger. |
+| Cast Arcane Skill II | Freed from burden. |
+| Cast Arcane Skill II | Freed from fear. |
+| Cast Ultimate | Embrace the inevitable death. |
 | Attacked I | \*grunts out of pain\* |
 | Attacked II | Cazzo! |
-| Battle Victory | Che la morte ti dia la pace che cercavi. Requiescat in Pace. |
+| Battle Victory | May death provide the peace you sought. Rest in peace. |
 | Insight | Hmm, a new hidden blade and ... an upgraded pistol? Did you move Leonardo's workshop here? |
 | Bottom of Insight | I do not remember making the decision to become an Assassin. This life, it chose me. |

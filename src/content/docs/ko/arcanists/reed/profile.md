@@ -1,7 +1,7 @@
 ---
 title: "노초결 프로필"
 description: "글로벌 클라이언트에서 노초결의 의상은 2벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "芦草结 档案"
   - "リードノット プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -93,7 +93,7 @@ UTTU에서 직원에게 지급하는 사무용품 중 하나로, 매달 첫 번�
 
 노초결: 아, 그 기록들은 새로운 세기에 들어서면서 배로 늘어나 완벽히 흡수하는 데에는 시간이 좀 걸려요.
 
-노초결: 그래도 네트워크에 접속하는 법이나, 매월 경비를 청구하는 법, 그리고 바로 직전의 제가 가장 좋아하는 아웃도어 의상 브랜드와 긴 추천 관광지 리스트라면 알고 있어요!
+노초결: 그래도 바람 그물에 접속하는 법이나, 매월 경비를 청구하는 법, 그리고 바로 직전의 제가 가장 좋아하는 아웃도어 의상 브랜드와 긴 추천 관광지 리스트라면 알고 있어요!
 
 노초결: 그리고 한 가지 더! 제 몸이 영양을 흡수하는 데에는 고체 형태의 음식보다 액체 형태가 더 낫다는 것도 알고 있어요.
 

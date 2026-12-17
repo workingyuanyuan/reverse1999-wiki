@@ -1,8 +1,8 @@
 ---
 title: "센츄리온"
 description: "센츄리온은 보유한 열정에 따라 현실 피해가 오르는 6성 야수 영감 마도학자이며, 광상이 있다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
-caveat: "센츄리온의 두 번째 발상은 중국 본토 서비스에만 출시되었다."
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
+caveat: "두 번째 발상부터 센츄리온은 열정 포인트 대신 맥 포인트를 모으고, 열정 포인트를 세던 효과는 모두 그 포인트를 센다."
 lastVerified: 2026-11-22
 aliases:
   - "Centurion"
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2023-10-19 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/5d/Centurion.png/revision/latest?cb=20231019201633
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Centurion, 판 84965"
     url: https://reverse1999.fandom.com/wiki/Centurion?oldid=84965
 ---
@@ -137,17 +137,42 @@ sources:
 
 **발상 1 · 레벨 4**: **리얼리티 쇼** 열정 소모 없이 자신이 \[하늘의 은총\]에 진입, 3턴간 지속
 
+**발상 2 · 레벨 1**: **핫소스 전문가**통찰Ⅰ 추가 효과:
+
+열정 포인트가 맥 포인트로 교체, 열정 포인트를 기반으로 효과를 획득하던 자신의 스킬은 맥 포인트를 기반으로 획득하도록 변경, 최종 술식은 아군 주문 획득 수량 최대치에 포함되지 않음
+
+턴 시작 시 자신의 위치 외 랜덤 위치에 \[맥: 하늘이 내린 재물\] 1개 생성(위치마다 최대 4개 맥 생성)
+
+**백전백승 장군**추가 효과: 시전 후 앞으로 1칸 이동
+
+**아웃도어 스타**추가 효과: 시전 후 뒤로 1칸 이동
+
+**발상 2 · 레벨 2**: **백전백승 장군**효과 강화: 추가로 기본 현실 피해 100%에 해당하는 현실 피해를 줌
+
+**아웃도어 스타**효과 강화: 추가로 기본 현실 피해 100%에 해당하는 현실 피해를 줌
+
+**발상 2 · 레벨 3**: **리얼리티 쇼**추가 효과: 추가로 자신 맥 포인트×기본 현실 피해 400%에 해당하는 현실 피해를 줌
+
+**발상 2 · 레벨 4**: **핫소스 전문가**통찰Ⅲ 추가 효과: 전투 진입 시 자신의 맥 포인트 +3
+
+**리얼리티 쇼**추가 효과: 시전 시 4/5/6 맥 포인트를 보유한 경우, 모든 아군 캐릭터 \[대운\] 1/2/3스택 획득
+
 ## 상태
 
 - **쇠약**: 공격 시 피해 보너스 -25%(적용 후 1스택 감소)
 - **하늘의 은총**: 최종 술식 획득 불가, 추가 현실 피해를 주는 열정 소모 0까지 감소, 치명타율 30% 증가, 치명타 피해 60% 증가, 상태 종료 시 열정 제거
+- **맥: 하늘이 내린 재물**: 센츄리온 전용 맥.
+
+  센츄리온이 위치에 있을 시 맥 포인트가 가득 차지 않은 경우, 최대한 습득, 습득 시마다 맥 포인트 +1.
+
+  턴 시작 시 센츄리온의 맥 포인트가 2 이상이면 최종 술식 획득.
+
+  센츄리온이 최종 술식 시전 시 모든 맥 포인트 소모, 1포인트를 소모할 때마다 모든 아군이 \[버프 집합\] 중 1가지 획득, 3턴간 지속
+- **대운**: 맥 포인트 획득 후 자신의 위치 외 랜덤 위치에 자신 전용 맥 1개 생성(적용 후 1스택 감소)
+- **버프 집합**: 총 6가지 효과: 피해 보너스 +20%, 치명타율 +20%, 치명타 피해 +20%, 마법 위력 +30%, 술식 위력 +30%, 방어 무시율 +10%(미보유한 효과 우선 부여)
 
 ## 이름
 
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Centurion | 百夫长 | 百夫長 | ケントゥリオン | 센츄리온 |
-
-## 판본 차이
-
-- 센츄리온의 발상 2는 중국 본토 서비스에만 출시되었다.

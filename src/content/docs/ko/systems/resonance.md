@@ -1,7 +1,7 @@
 ---
 title: "공명"
 description: "리버스: 1999 공명은 통찰 1에 열리며, 5·6성은 최대 레벨 15, 나머지는 10이다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "공명 레벨 11부터 15는 5성과 6성 마도학자에게만 있고 통찰 3이 필요하다. 2, 3, 4성 마도학자는 레벨 10까지다."
 lastVerified: 2026-11-23
 aliases:
@@ -19,18 +19,18 @@ aliases:
   - "察知"
   - "감지"
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: talent_style.json과 재료, 변조 이름"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/talent_style.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_talent.json, talent_mould.json, talent_style.json, talent_style_cost.json, talent_cube_attr.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: talent_style.json과 재료, 변조 이름"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/talent_style.json
   - title: "BWIKI, 十四行诗, 판 26647 (공명과 변조 재료)"
     url: https://wiki.biligame.com/reverse1999/%E5%8D%81%E5%9B%9B%E8%A1%8C%E8%AF%97?oldid=26647
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(생각 수치 계산; getHeroType, 유형이 바뀌는 통찰 단계)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: CharacterTalentChessView.lua(생각 수치 표시)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: CharacterEnum.lua(heroType 6은 감지로 표시)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/defines/CharacterEnum.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(생각 수치 계산; getHeroType, 유형이 바뀌는 통찰 단계)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: CharacterTalentChessView.lua(생각 수치 표시)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/view/CharacterTalentChessView.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: CharacterEnum.lua(heroType 6은 감지로 표시)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/defines/CharacterEnum.lua
   - title: "春风满马가 「【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议」에 남긴 댓글(Bilibili, 2023-12-22)"
     url: https://www.bilibili.com/video/BV1qb4y1V7Uh/#reply199696020720
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
@@ -153,7 +153,7 @@ sources:
 | 그룹 | 마도학자 |
 | --- | --- |
 | Z자형 | 6, A 나이트, J, TTT, X, 갈기 모래, 갈라보나, 곡랑, 데저트 플란넬, 드레이크, 드루비스, 디거스, 디케, 레일라니, 마샤, 메스머 주니어, 멜라니아, 몰디르, 무아상, 문, 바니바니, 버디 페어차일드, 베티, 보이저, 브룸, 빨간 망토, 센티널, 소더비, 아르고스, 아브구스트, 안조 날라, 에릭, 올리버 포그, 윈드송, 윌로우, 이졸데, 이터니티, 정화광, 제멜바이스, 존 티토, 칸지라, 코너스톤, 콘블룸, 클릭, 피클즈, 헤도네, 호러피디아 |
-| 십자형 | 37, 글린두르, 노티카, 던컨, 라모나, 레콜레타, 로렌츠 버터플라이, 로렐라이, 로페라, 루시, 릴리아, 마릴린, 마틸다, 머큐리아, 미스 스트레인저, 베릴, 블로니, 사냥 훈장의 마녀 릴리아, 사츠키, 센츄리온, 쌍둥이, 알렉시오스, 양월, 어니언, 에블린, 에즈라, 에지오 아디토레, 울리히, 이고르, 이글, 카산드라, 코르부스, 코펠리아, 테넌트, 투스 페어리, 플러터 페이지, 히사베스 |
+| 십자형 | 37, 글린두르, 노티카, 던컨, 라모나, 레콜레타, 로렌츠 버터플라이, 로렐라이, 로페라, 루시, 릴리아, 마릴린, 마틸다, 머큐리아, 미스 스트레인저, 베릴, 블로니, 사냥 서약의 마녀 릴리아, 사츠키, 센츄리온, 쌍둥이, 알렉시오스, 양월, 어니언, 에블린, 에즈라, 에지오 아디토레, 울리히, 이고르, 이글, 카산드라, 코르부스, 코펠리아, 테넌트, 투스 페어리, 플러터 페이지, 히사베스 |
 | T자형 | APPLe, 《호숫가의 여인》, 갈천, 겨울, 네크롤로지스트, 노라, 노사전, 노초결, 누아르, 라 수르스, 레굴루스, 레이비스, 로거헤드, 마커스, 바르카롤라, 스파토데아, 안안 리, 알레프, 울루, 은빛 이글, 제시카, 찰리, 튜즈데이, 파비아, 파투투 |
 | U자형 | 광대, 나르키소스, 네임데이, 뉴바벨, 닉 보텀, 다그닥 달리, 루부스카, 리사&루이스, 리아논, 메디슨 포켓, 미스 라디오, 바바라, 벌룬 파티, 베이비 블루, 빌라, 소네트, 스푸트니크, 슬라우치 햇, 에버에코, 에일리언 T, 예니세이, 이니그마, 카론, 카카니아, 크리스탈로, 키페리나, 파이오니어, 페르히타, 폴터가이스트, 화이트 럼 |
 

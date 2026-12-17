@@ -1,8 +1,8 @@
 ---
 title: "百夫長"
 description: "百夫長是 6 星獸靈感神秘學家，現實創傷隨持有的激情提高；她有狂想。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
-caveat: "百夫長的第二個閃念只在中國大陸版上線。"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+caveat: "從第二個閃念起，百夫長累積的是脈絡點而不是激情點，所有看激情點的效果都改看脈絡點。"
 lastVerified: 2026-11-22
 aliases:
   - "Centurion"
@@ -15,20 +15,20 @@ art:
   - title: "圖片檔，2023-10-19 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/5d/Centurion.png/revision/latest?cb=20231019201633
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Centurion，修訂版 84965"
     url: https://reverse1999.fandom.com/wiki/Centurion?oldid=84965
 ---
@@ -125,17 +125,42 @@ sources:
 
 **閃念 1・等級 4**：**真人秀火熱開場**不消耗激情，使自身進入【豐宴天賜】，持續3回合
 
+**閃念 2・等級 1**：**辣醬專家**洞悉Ⅰ新增效果：
+
+激情點替換為脈絡點，基於激情點獲得收益的自身技能改為基於脈絡點獲得收益，至終的儀式不占己方咒語獲取數量上限；
+
+回合開始時，在自身位置以外的隨機位置生成1個【脈絡：天賜之財】（每個位置至多存在4個脈絡）
+
+**全勝將軍**新增效果：釋放後，向前位移1位
+
+**戶外明星**新增效果：釋放後，向後位移1位
+
+**閃念 2・等級 2**：**全勝將軍**效果增強：額外造成基於基礎現實創傷100%的現實創傷
+
+**戶外明星**效果增強：額外造成基於基礎現實創傷100%的現實創傷
+
+**閃念 2・等級 3**：**真人秀火熱開場**新增效果：額外造成自身脈絡點\*基礎現實創傷400%的現實創傷
+
+**閃念 2・等級 4**：**辣醬專家**洞悉Ⅲ新增效果：進入戰鬥時，自身脈絡點+3
+
+**真人秀火熱開場**新增效果：釋放時若持有4/5/6點脈絡，則使己方全體角色獲得1/2/3層【鴻運】
+
 ## 狀態
 
 - **虛弱**：攻擊時，創傷加成-25%（生效後減少1層）
 - **豐宴天賜**：無法獲得至終的儀式，造成額外現實創傷的激情消耗降至0，暴擊率提升30%，暴擊創傷提升60%，狀態結束時清空激情
+- **脈絡：天賜之財**：百夫長專屬脈絡；
+
+  百夫長處於位置時若脈絡點未滿，則盡可能進行拾取，每次拾取脈絡點+1；
+
+  回合開始時，百夫長的脈絡點不少於2則獲得至終的儀式；
+
+  百夫長釋放至終的儀式時消耗全部脈絡點，每消耗1點使己方全體獲得【增益集合】中的1種，持續3回合
+- **鴻運**：獲得脈絡點後，在自身位置以外的隨機位置生成1個自身專屬脈絡（生效後減少1層）
+- **增益集合**：共有6種效果：創傷加成+20%，暴擊率+20%，暴擊創傷+20%，術法威力+30%，儀式威力+30%，穿透率+10%（優先賦予未擁有的效果）
 
 ## 名稱
 
 | 英文 | 簡體中文 | 繁體中文 | 日文 | 韓文 |
 | --- | --- | --- | --- | --- |
 | Centurion | 百夫长 | 百夫長 | ケントゥリオン | 센츄리온 |
-
-## 版本差異
-
-- 百夫長的閃念 2 只在中國大陸版上線。

@@ -1,7 +1,7 @@
 ---
 title: "Balloon Party profile"
 description: "Balloon Party has 3 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "バルーンパーティー プロフィール"
   - "벌룬 파티 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -132,6 +132,16 @@ Balloon Party: Sure! It's never easy to prepare for a party! But it's what I lik
 ### Folk Song of the Silver Butterfly
 
 > Quiet, do you hear that? Oh my... It's a flurry of butterflies!
+
+The festivities carry on well into the night, just as they always do. Silver ornaments jingle in the girls' headdresses as they sing in rounds. Before long, the spirited crowd heads to the bullfighting arena or joins the drum dance. Even the elders are determined to celebrate until daybreak.
+
+But where are all the children?
+
+The littlest ones, not yet steady on their feet, are still babbling in their mothers' arms. The older children, meanwhile, are chasing after Little Basket and the fluttering butterflies, slipping quietly into the night. The kid with the brightest voice falls silent, and even their sweetest bamboo flute is tucked away. Hand in hand, shoulder to shoulder, they venture on, accompanied by little more than the faint chirring of insects and the delicate scent of medicinal herbs.
+
+As they go, their steps grow lighter. The kid who once feared the dark now walks up front. The one who dreaded falling skips briskly over stone paths and steps. And the one who hates being called on in public finally speaks up in a small voice: "Where are we off to for our adventure?"
+
+Little Basket turns around. A silvery glimmer flickers in the moonlight, obscuring her face. "Shh ... Tonight, we're having a feast of our own. Don't tell the grown-ups!"
 
 #### Bamboo Bone Kite
 

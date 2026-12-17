@@ -1,7 +1,7 @@
 ---
 title: "洛倫茲蝴蝶"
 description: "洛倫茲蝴蝶是 6 星智靈感神秘學家，造成精神創傷，輔助餘輝隊伍。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1080（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "她給全隊的創傷加成與術法威力隨餘輝隊友的人數（1、2 或 3 名）提高，且最多計入 600 點餘輝。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "圖片檔，2026-03-25 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/51/Lorentz_Butterfly.png/revision/latest?cb=20260325210807
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：角色與技能資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色與技能資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
@@ -89,7 +89,7 @@ sources:
 
 ## 傳承
 
-**洞悉 0・非週期流動**：任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】，與【薪血】無法同時存在
+**洞悉 0・非週期流動**：任意敵方被賦予【燃燒】【光暈】時將累計【餘輝】
 
 **洞悉 1・非週期流動**：行動區咒語生效前，每張洛倫茲蝴蝶的普通咒語，在行動區每有1張其他同類別普通咒語則該咒語階次+1
 
@@ -136,12 +136,15 @@ sources:
 - **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
 - **穩態本源創傷**：該類型的本源創傷不會受到屬性加成影響
 - **始動之翼**：攻擊時會額外施加1層【燃燒】
-- **餘輝**：任意敵方被賦予【燃燒】【光暈】將積累【餘輝】，怪物數量越少，積累的【餘輝】越多
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
 - **連續行動Ⅰ**：行動點+1
 - **預備咒語**：預備咒語使用時視作其同名咒語。回合結束時所有未使用的預備咒語移除
 - **分維**：改寫咒語表面，打出時不消耗行動點並且不會獲得激情，無法進行合成（無法和其他改寫咒語表面的效果疊加）
 - **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
-- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 

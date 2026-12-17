@@ -1,8 +1,8 @@
 ---
 title: "ケントゥリオン"
-description: "ケントゥリオンは狂想を持つ★6の獣本源の神秘学家で、持つモキシーに応じてリアルダメージが伸びる。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
-caveat: "ケントゥリオンの2つ目の瞬想は中国本土版にのみ実装されている。"
+description: "ケントゥリオンは狂想を持つ★6の獣本源の神秘学家で、持つMPに応じてリアルダメージが伸びる。"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+caveat: "2つ目の瞬想以降、ケントゥリオンが貯めるのはMPではなく脈絡ポイントになり、MPを数えていた効果はすべてそのポイントを数える。"
 lastVerified: 2026-11-22
 aliases:
   - "Centurion"
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2023-10-19 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/5d/Centurion.png/revision/latest?cb=20231019201633
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Centurion、版 84965"
     url: https://reverse1999.fandom.com/wiki/Centurion?oldid=84965
 ---
@@ -125,19 +125,44 @@ sources:
 
 **瞬想 1・レベル 4**：**リアリティーショー・スタート**！はMPを消費せず、自身が3ターンの【豊穣の天恵】状態になる。
 
+**瞬想 2・レベル 1**：**チリソースマスター**洞察Ⅰに効果追加：
+
+MPの代わりに脈絡ポイントを獲得する。これまでMPに基づいていた効果は、脈絡ポイントを参照するようになる。また、アルティメットは毎ターンのスペル獲得上限に含まれない。
+
+ターン開始時、自身の位置を除くランダムな位置に【脈絡アイテム：天から賜りし富】を1個生成する（各位置に存在できる脈絡アイテムは最大4個まで）。
+
+**全勝将軍**に効果追加：発動後、自身が1つ前の位置に移動する。
+
+**アウトドア・スター**に効果追加：発動後、自身が1つ後ろの位置に移動する。
+
+**瞬想 2・レベル 2**：**全勝将軍**は追加で同量のリアルダメージを与える。
+
+**アウトドア・スター**は追加で同量のリアルダメージを与える。
+
+**瞬想 2・レベル 3**：**リアリティーショー・スタート**！に効果追加：追加で自身の脈絡ポイント×元のダメージの400%分のリアルダメージを与える。
+
+**瞬想 2・レベル 4**：**チリソースマスター**洞察Ⅲに効果追加：バトル開始時、自身の脈絡ポイント+3。
+
+**リアリティーショー・スタート**！に効果追加：発動時、脈絡ポイントが4/5/6点の場合、味方全員に【強運】を1/2/3スタック付与する。
+
 ## 状態
 
 - **虚弱**：攻撃する時、ダメージボーナス-25%。（発動すると1スタック減少）
 - **豊穣の天恵**：アルティメットを獲得できなくなる。【全勝将軍】【アウトドア・スター】の発動はMPを消費せず、クリティカル率+30%、クリティカルダメージ+60%。状態の終了時、MPが0にリセットされる。
+- **脈絡アイテム：天から賜りし富**：ケントゥリオン専用の脈絡アイテム。
+
+  ケントゥリオンが脈絡アイテムの位置にいる時、脈絡ポイントが最大ではない場合、できるだけ多く回収する。回収するたびに、脈絡ポイント+1。
+
+  ターン開始時、ケントゥリオンの脈絡ポイントが2点以上の場合、アルティメットを獲得する。
+
+  ケントゥリオンがアルティメットを発動すると、脈絡ポイントをすべて消費する。消費した1点につき、味方全員に3ターンの【バフの集合】の効果を1種類付与する。
+- **強運**：脈絡ポイントの獲得後、自身の位置を除くランダムな位置に自身の専用脈絡アイテムを1個生成する。（効果発生後、1スタック減少）
 - **全勝将軍**：単体攻撃。180%のリアルダメージを与え、追加で自身のMP×8%のリアルダメージを与える。
 - **アウトドア・スター**：範囲攻撃。敵2体に150%のリアルダメージを与える。
+- **バフの集合**：合計6種類の効果がある：ダメージボーナス+20%、クリティカル率+20%、クリティカルダメージ+20%、スペル威力+30%、アルティメット威力+30%、貫通率+10%。（未所持の効果が優先的に付与される）
 
 ## 名前
 
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
 | Centurion | 百夫长 | 百夫長 | ケントゥリオン | 센츄리온 |
-
-## 版による違い
-
-- ケントゥリオンの瞬想 2 は中国本土版にのみ実装されている。

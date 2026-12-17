@@ -1,7 +1,7 @@
 ---
 title: "クリティカルの心相"
 description: "リバース：1999 のクリティカル率かクリティカルダメージを上げる心相は30個。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "追加ステータスは最大レベルの値。名前に非公式とある心相は中国本土版クライアントにのみ収録されている。"
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "치명타 의지"
   - "暴击心相"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：equip.json と equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：equip.json と equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 心相 | レア度 | 追加ステータス | ゲーム内のおすすめ |
@@ -42,11 +42,11 @@ sources:
 | [沈黙のアンセム](/ja/psychubes/the-silent-anthem/) | ★6 | クリティカルダメージ +24% | コッペリア |
 | [予言されし千万の運命](/ja/psychubes/the-thousandfold-fate/) | ★6 | クリティカル率 +16% | ベリル |
 | [万雷の拍手](/ja/psychubes/thunderous-applause/) | ★6 | クリティカル率 +16% | アルゴス、チャーリー、リーリャ、レグルス |
-| [宿命に背いて（非公式）](/ja/psychubes/to-choose-against-fate/) | ★6 | クリティカルダメージ +24% | ドレイク |
+| [定めに抗う選択](/ja/psychubes/to-choose-against-fate/) | ★6 | クリティカルダメージ +24% | ドレーク |
 | [私が「私」になるまで](/ja/psychubes/until-i-am-me/) | ★6 | クリティカル率 +16% | ストレンジャー |
 | [天地悠遊](/ja/psychubes/wayfarer-of-the-dao/) | ★6 | クリティカルダメージ +24% | 鷺切 |
 | [光と影の棲家](/ja/psychubes/where-light-and-shadows-rest/) | ★6 | クリティカル率 +16% | コーナーストーン |
 | [午後の休憩](/ja/psychubes/an-afternoon-nap/) | ★5 | クリティカル率 +13% | — |
-| [今この時の喜び（非公式）](/ja/psychubes/living-in-the-moment/) | ★5 | クリティカル率 +13% | — |
+| [この瞬間の歓び](/ja/psychubes/living-in-the-moment/) | ★5 | クリティカル率 +13% | — |
 | [別れの嘆き](/ja/psychubes/partings-quiet-lament/) | ★5 | クリティカルダメージ +20% | — |
 | [明日も同じ](/ja/psychubes/tomorrow-also/) | ★5 | クリティカルダメージ +20% | — |

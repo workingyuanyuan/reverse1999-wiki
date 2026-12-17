@@ -1,7 +1,7 @@
 ---
 title: "Recoleta profile"
-description: "Recoleta has 4 garments and 50 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+description: "Recoleta has 4 garments and 49 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Recoleta wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "レコレータ プロフィール"
   - "레콜레타 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -177,15 +177,14 @@ She always has a pen in hand, ready to catch the bright moments that capture the
 | Suitcase Climate | Like ghosts, rain has always lingered over this land ... Oh, I mean, it's featured in so many works: "It's raining on Santiago." "It rained in Mocando for four years, eleven months, and two days." "Lima's winters are trapped in a misty drizzle." They all have a melancholy loneliness to them ... |
 | To the Future | When I was in Mexico City, I met a poet at a Gandhi bookstore who said we should leave the café and wander the world. He told me that the most important thing isn't to write poetry but to "live the life of a poet." After that, I got it in my head that I'd become some kind of gun-slinging cowboy! |
 | Idle | ... Oh, it's nothing. I just have this creeping feeling that we're still trapped in a ghost town, or aboard a foolish ship, drifting eternally in restless waters. I suppose this feeling won't fade easily, will it? |
-| Greetings | Vertin abrió la puerta de golpe. Llevaba una expresión que sugería que se había desconectado de la realidad en la que estábamos ... Oh, hey there. Is there something you need? |
-| Greetings (The Weight of Words) | "Vertin abrió la puerta de golpe. Llevaba una expresión que sugería que se había desconectado de la realidad en la que estábamos ... " Oh, hey there. Is there something you need? |
+| Greetings | "Vertin abruptly pushed the door open. She wore an expression that suggested she had detached herself from the reality we were in ..." Oh, hey there. Is there something you need? |
 | Morning | Buenos días! For me, morning is the least suitable time for writing, but it's perfect for a cup of coffee, a nice chat, or a board game session! So, why don't we get to work after lunch? |
 | Bond: Morning | I've been collecting feedback for my new novel, *Ruinas Gloriosas y directrices de metáforas*. Marcus gave some very detailed critique, but after sleeping on it, I've decided not to change a single word. |
 | Night | This is a night made up of hunger, tipsiness, and a poem describing the amber eyes of a jackal amid the endless horizon of the Sonoran Desert. Sure, it's enough to get you energized, but it doesn't mean all that much in the end. |
 | Bond: Night | On an evening as simple yet complex as this, it's only natural for the bonds between our feelings and reality to become messy. There's no shame in admitting the loneliness in our hearts—it's not a bad thing. |
 | Hat and Hair | I've always seen this hat that I bought in Mexico City as a symbol of the traveler. Actually, it's not so different from yours or the Paracausality Researcher's! We can swap if you like! |
 | Sleeves and Hands | Yep, my new notebook's identical to the last one, and I'll write my heart and soul into it, just as I did before. But something still feels different ... Maybe it just needs some time to adapt—or maybe I do. |
-| Clothing and Torso | Hmm? Oh, I'm stronger than you think. I've waitressed at busy restaurants, picked grapes in vineyards, and even woven yarn in a textile factory— ¡tienes que mantenerte viva si quieres seguir escribiendo poesía, mi amiga! |
+| Clothing and Torso | Hmm? Oh, I'm stronger than you think. I've waitressed at busy restaurants, picked grapes in vineyards, and even woven yarn in a textile factory— you've got to stay alive if you want to keep writing poetry, my friend! |
 | Hobby | Look, a grenade just exploded right before your eyes! Now, how would you describe the condition and course of all its fragments in that moment? Hah! This is what I've been researching these days— how to shatter everyone and everything in a single chapter and send them all moving in different directions! |
 | Praise | Hmm, I'm still not sure what kind of person "Vertin" should be in my new story. No matter how I write her, it always feels like there's something missing ... Oh, actually, I'm liking this direction: the origin of all regret, yes ... |
 | Intimacy | I'll never forget *La Cuerda Blanca* magazine, even though I never received the issue with my short story in it. The publisher went under six months later, you see. Still, I heard that issue sold a whopping 80 copies! |
@@ -196,24 +195,24 @@ She always has a pen in hand, ready to catch the bright moments that capture the
 | Deployment (The Knight of La Mancha) | Oh, I see it clear as day—a metaphor seamlessly woven into the check! |
 | Pre-Battle | I have all the essentials for writing poetry—you, me, and our opponent. |
 | Pre-Battle (The Knight of La Mancha) | Feast your eyes on the chivalric anti-romance of this renegade knight! |
-| Select Incantation I | En todos los momentos ... |
+| Select Incantation I | In all moments ... |
 | Select Incantation I (The Knight of La Mancha) | Draw strength from the heroes of yore. |
-| Select Incantation II | Más allá del concepto mundano del tiempo ... |
+| Select Incantation II | Beyond the mundane concept of time ... |
 | Select Incantation II (The Knight of La Mancha) | Stand firm against the tide of egotism. |
-| Select 3-star Incantation | Los enredos de la vida ... |
+| Select 3-star Incantation | The tangled messes of life ... |
 | Select 3-star Incantation (The Knight of La Mancha) | Onward—into the breach of fractured imagery! |
-| Select Ultimate | El camino a Tlön ... |
-| Select Ultimate (The Knight of La Mancha) | Ahora solo tengo un único lugar al que ir. |
-| Cast Arcane Skill I | Cosmología, filosofía clásica, el fundamento del mundo ... |
-| Cast Arcane Skill I | Idealismo, vuelos de fantasía, patrones ocultos ... |
+| Select Ultimate | The road to Tlön ... |
+| Select Ultimate (The Knight of La Mancha) | Now I have but one place to go. |
+| Cast Arcane Skill I | Cosmology, classical philosophy, the foundation of the world ... |
+| Cast Arcane Skill I | Idealism, flights of fancy, hidden patterns ... |
 | Cast Arcane Skill I (The Knight of La Mancha) | I pledge my loyalty—to you and my folly. |
 | Cast Arcane Skill I (The Knight of La Mancha) | Duel lunacy with a dream in your heart! |
-| Cast Arcane Skill II | Nuestro adversario es el tiempo. |
-| Cast Arcane Skill II | Nuestro aliado es la verdad. |
+| Cast Arcane Skill II | Our foe is time. |
+| Cast Arcane Skill II | Our friend is truth. |
 | Cast Arcane Skill II (The Knight of La Mancha) | Henceforth, virtue alone shall be my guide. |
 | Cast Arcane Skill II (The Knight of La Mancha) | If laughter is their weapon, then let them strike! |
-| Cast Ultimate | En la acumulación de laberintos, suéltalo todo una vez más. |
-| Cast Ultimate (The Knight of La Mancha) | Avanza con una pasión inquebrantable! |
+| Cast Ultimate | In the aggregation of mazes, let go of it all once again. |
+| Cast Ultimate (The Knight of La Mancha) | Charge forward with unwavering passion! |
 | Attacked I | Hey, don't interrupt me! |
 | Attacked I (The Knight of La Mancha) | Arbiter, foul move! |
 | Attacked II | Not a fan of my work, I take it? |
@@ -221,5 +220,5 @@ She always has a pen in hand, ready to catch the bright moments that capture the
 | Battle Victory | I haven't had a eureka moment like this in a while. The poem I just wrote is amazing! Huh? Wait ... you weren't listening, were you? Then, let's do this again! |
 | Battle Victory (The Knight of La Mancha) | Ah, what a victory! And what a metaphor! I have to put quill to paper and send this off to the publishers ... |
 | Insight | When all the timelines and storylines converge, we'll have to leave everything behind and move forward once again. I'm just glad that this time, you'll be here with me, mi amiga! |
-| Insight (The Knight of La Mancha) | Knight—qué título sobrevalorado! Tan a menudo glorificado con charlas de honor, gallardía y justicia. Pero, qué hay del peso de la armadura o del barro en los cascos de los caballos? Recordemos, amigo mío, que la literatura debe reflejar de alguna manera la verdad de la vida. |
+| Insight (The Knight of La Mancha) | "Knight"—what an overpraised title! So often glorified with talk of honor, gallantry, and justice. But what about the weight of the armor or the muck on the horses' hooves? Let's remember, my friend, that literature must in some way reflect the truth of life! |
 | Bottom of Insight | The kind of person "I" aspire to become— an embodiment of the dream to wander, a foolishly brave protagonist— must also be a knight who fights for literature, don't you think? |

@@ -1,7 +1,7 @@
 {
 	"build": {
 		"cn": "113.0.1455",
-		"gl": "111.0.1080"
+		"gl": "112.0.1112"
 	},
 	"arcanists": [
 		{
@@ -10044,7 +10044,7 @@
 			"online": true,
 			"birthday": "7/27",
 			"euphoria": true,
-			"euphoriaGlobal": false,
+			"euphoriaGlobal": true,
 			"insight": [
 				{
 					"insight": 1,
@@ -21082,7 +21082,7 @@
 			"online": true,
 			"birthday": "12/21",
 			"euphoria": true,
-			"euphoriaGlobal": false,
+			"euphoriaGlobal": true,
 			"insight": [
 				{
 					"insight": 1,
@@ -24316,7 +24316,10 @@
 			"slug": "huntsworn-lilya",
 			"names": {
 				"zh-CN": "狩勋女巫红弩箭",
-				"en": "Huntsworn Lilya"
+				"en": "Huntsworn Lilya",
+				"ja": "狩勲ウィッチ リーリャ",
+				"ko": "사냥 서약의 마녀 릴리아",
+				"zh-TW": "狩勳女巫紅弩箭"
 			},
 			"stars": 6,
 			"afflatus": "Star",
@@ -24326,7 +24329,7 @@
 				"洞知",
 				"吟诵"
 			],
-			"inGlobal": false,
+			"inGlobal": true,
 			"online": true,
 			"birthday": "11/14",
 			"euphoria": false,
@@ -24886,7 +24889,10 @@
 			"slug": "drake",
 			"names": {
 				"zh-CN": "德雷克",
-				"en": "Drake"
+				"en": "Drake",
+				"ja": "ドレーク",
+				"ko": "드레이크",
+				"zh-TW": "德雷克"
 			},
 			"stars": 6,
 			"afflatus": "Beast",
@@ -24897,7 +24903,7 @@
 				"输出",
 				"吟诵"
 			],
-			"inGlobal": false,
+			"inGlobal": true,
 			"online": true,
 			"birthday": "4/18",
 			"euphoria": false,
@@ -25861,7 +25867,10 @@
 			"slug": "glyndwr",
 			"names": {
 				"zh-CN": "格林杜尔",
-				"en": "Glyndŵr"
+				"en": "Glyndŵr",
+				"ja": "グリンドゥル",
+				"ko": "글린두르",
+				"zh-TW": "格林杜爾"
 			},
 			"stars": 4,
 			"afflatus": "Beast",
@@ -25872,7 +25881,7 @@
 				"额外行动",
 				"追击"
 			],
-			"inGlobal": false,
+			"inGlobal": true,
 			"online": true,
 			"birthday": "9/19",
 			"euphoria": false,

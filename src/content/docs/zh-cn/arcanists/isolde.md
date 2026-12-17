@@ -1,7 +1,7 @@
 ---
 title: "伊索尔德"
 description: "伊索尔德是 6 星灵灵感神秘学家，叠加燃烧并触发追击，造成现实创伤。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "伊索尔德只在幕间曲或终曲、燃烧层数最多的敌人有 6 层以上时自行释放间奏曲；在序曲阶段、热度未满 15 时，间奏曲只来自她的至终的仪式。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "图片档，2024-03-03 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/1/15/Isolde.png/revision/latest?cb=20240303195744
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1080：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
@@ -166,7 +166,3 @@ sources:
 - 1.7 版中，间奏曲每层燃烧额外造成的 10% 现实创伤计入技能倍率，至终的仪式使燃烧溢出所给的术法威力则是另一个乘区，与之相乘。[^1]
 
 [^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现（Bilibili，春风满马，2024-02-22）](https://www.bilibili.com/video/BV15v421C7AR/)
-
-## 版本差异
-
-- 中国大陆版中，余辉无法与薪血或洞知眼同时存在；国际版文字只写薪血。

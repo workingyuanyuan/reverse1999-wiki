@@ -1,7 +1,7 @@
 ---
 title: "모집과 천장"
 description: "리버스: 1999 모집 확률과 천장: 6성 기본 확률 1.5%, 60회 연속 미획득 시 상승, 70회 이내 6성 확정."
-appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전)와 글로벌 클라이언트 111.0.1080(3.9 버전). 양쪽에 있는 모집 유형의 규칙은 같다"
+appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전)와 글로벌 클라이언트 112.0.1112(3.9 버전). 양쪽에 있는 모집 유형의 규칙은 같다"
 caveat: "한정 캐릭터 모집만 확정 횟수를 공유하고 다음 한정 캐릭터 모집으로 이월한다. 이 규칙은 횟수와 오른 확률을 명시하며, 픽뚫 후 확정은 해당 모집의 픽업 캐릭터를 가리킨다."
 lastVerified: 2026-12-16
 aliases:
@@ -21,10 +21,10 @@ aliases:
 sources:
   - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -63,7 +63,7 @@ sources:
 | 콜라보 모집 | 자체 계산 | 초기화 | 50%, 실패 시 다음 확정 |
 | 기타 한정 이벤트 모집(풍요의 호수, 호수의 약속, 호수의 예우, 호수의 계시, 호수의 선물, 호수의 승낙, 도삭비경) | 자체 계산 | 초기화 | 각 모집 안내에 따름 |
 
-도삭절 한정 모집, 애니버서리 한정 모집, 순례 한정 모집의 마도학자는 다른 유형의 모집에 추가되지 않으며, 이후 같은 종류의 모집이나 한정 복각 모집에서 다시 등장한다. 이 모집들에서는 1회 모집마다 비밀의 소리 1개도 함께 얻으며, 모집 상점에서 한정 마도학자, 픽업 5성 또는 재료로 교환할 수 있다. 비밀의 소리는 상점이 닫히면 만료된다.
+도삭절 한정 모집, 애니버서리 한정 모집, 순례 한정 모집의 마도학자는 다른 유형의 모집에 추가되지 않으며, 이후 같은 종류의 모집이나 한정 복각 모집에서 다시 등장한다. 이 중 규칙에 비밀의 소리가 명시된 모집에서는 1회 모집마다 비밀의 소리 1개도 함께 얻으며, 비밀 상점에서 한정 마도학자 또는 재료로 교환할 수 있고, 일부 모집에서는 픽업 5성으로도 교환할 수 있다. 비밀의 소리는 상점이 닫히면 만료된다. 같은 종류의 다른 모집에서는 얻을 수 없다.
 
 모집의 종류는 규칙에 괄호로 표시된 종류로 정해진다(예: 【限时角色征集】). 한정 이벤트 모집(限时活动征集)이라는 이름의 모집 중 일부는 한정 캐릭터 모집 종류에 속해 횟수를 공유하고, 다른 이벤트 모집은 공유하지 않는다.
 

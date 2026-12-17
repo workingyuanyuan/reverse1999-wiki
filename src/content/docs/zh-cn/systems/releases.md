@@ -1,7 +1,7 @@
 ---
 title: "上线日期"
 description: "重返未来：1999 多数神秘学家在国际版上线的时间比中国大陆版晚 78 到 209 天。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "国际版的神秘学家比中国大陆版晚 0 到 209 天上线；只在中国大陆版推出的神秘学家，在公布之前没有国际版日期。"
 lastVerified: 2026-11-23
 aliases:
@@ -16,24 +16,21 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom)：各神秘学家信息框的上线日期，2026-11-22 读取"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## 两版上线相隔天数
 
-两个版本都已上线的 130 位神秘学家中，有 5 位在国际版与中国大陆版同一天上线：[阿利克西欧斯](/zh-cn/arcanists/alexios/)、[艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/)、[卡珊德拉](/zh-cn/arcanists/kassandra/)、[诺拉](/zh-cn/arcanists/nora/)、[双生舞伶](/zh-cn/arcanists/the-twins/)。其余晚 78 到 209 天，中位数 140 天；2025-06-01 以后在中国大陆版上线的，中位数 84 天。
+两个版本都已上线的 133 位神秘学家中，有 5 位在国际版与中国大陆版同一天上线：[阿利克西欧斯](/zh-cn/arcanists/alexios/)、[艾吉奥·奥迪托雷](/zh-cn/arcanists/ezio-auditore/)、[卡珊德拉](/zh-cn/arcanists/kassandra/)、[诺拉](/zh-cn/arcanists/nora/)、[双生舞伶](/zh-cn/arcanists/the-twins/)。其余晚 78 到 209 天，中位数 133 天；2025-06-01 以后在中国大陆版上线的，中位数 84 天。
 
 ## 仅中国大陆版
 
 | 神秘学家 | 稀有度 | 灵感 | 创伤类型 | 中国大陆版上线 |
 | --- | --- | --- | --- | --- |
-| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) (Huntsworn Lilya) | 6 星 | 星 | 现实 | 2026-09-24 |
 | [佩施塔](/zh-cn/arcanists/perchta/) (Perchta) | 6 星 | 星 | 现实 | 2026-11-05 |
 | 伊芙琳 (Evelyn) | 6 星 | 兽 | 现实 | 2026-11-26 |
-| [德雷克](/zh-cn/arcanists/drake/) (Drake) | 6 星 | 兽 | 精神 | 4.0 版 |
-| [格林杜尔](/zh-cn/arcanists/glyndwr/) (Glyndŵr) | 4 星 | 兽 | 现实 | 4.0 版 |
 
 ## 全部神秘学家的上线日期
 
@@ -41,7 +38,9 @@ sources:
 | --- | --- | --- | --- | --- |
 | 伊芙琳 | 6 星 | 2026-11-26 | 尚未上线 | — |
 | [佩施塔](/zh-cn/arcanists/perchta/) | 6 星 | 2026-11-05 | 尚未上线 | — |
-| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) | 6 星 | 2026-09-24 | 尚未上线 | — |
+| [德雷克](/zh-cn/arcanists/drake/) | 6 星 | 2026-10-16 | 2027-01-07 | 83 |
+| [格林杜尔](/zh-cn/arcanists/glyndwr/) | 4 星 | 2026-09-24 | 2026-12-17 | 84 |
+| [狩勋女巫红弩箭](/zh-cn/arcanists/huntsworn-lilya/) | 6 星 | 2026-09-24 | 2026-12-17 | 84 |
 | [纳西索斯](/zh-cn/arcanists/narcissus/) | 6 星 | 2026-09-03 | 已在国际版客户端中 | — |
 | [赫多涅](/zh-cn/arcanists/hedone/) | 6 星 | 2026-08-13 | 2026-11-05 | 84 |
 | [诺拉](/zh-cn/arcanists/nora/) | 4 星 | 2026-07-23 | 2026-07-23 | 0 |
@@ -175,6 +174,4 @@ sources:
 | [星之眼](/zh-cn/arcanists/alien-t/) | 3 星 | 2023-05-31 | 2023-10-26 | 148 |
 | [冬](/zh-cn/arcanists/zima/) | 4 星 | 2023-05-31 | 2023-10-26 | 148 |
 | [泥鯭的士](/zh-cn/arcanists/an-an-lee/) | 6 星 | 2023-03-31 | 2023-10-26 | 209 |
-| [德雷克](/zh-cn/arcanists/drake/) | 6 星 | 4.0 版 | 尚未上线 | — |
-| [格林杜尔](/zh-cn/arcanists/glyndwr/) | 4 星 | 4.0 版 | 尚未上线 | — |
 | [《湖边的女人》](/zh-cn/arcanists/lady-by-the-lake/) | 4 星 | — | 已在国际版客户端中 | — |

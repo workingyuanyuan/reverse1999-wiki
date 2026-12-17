@@ -1,12 +1,12 @@
 ---
 title: "德雷克"
-description: "德雷克是 6 星兽灵感余辉神秘学家，通过燃烧造成精神创伤，仅在中国大陆版上线。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版）；国际版客户端 111.0.1077（3.9 版）"
-caveat: "德雷克只在中国大陆版上线：国际版客户端 111.0.1077 里没有他。他的技能说明只有中国大陆版的简体中文原文。"
+description: "德雷克是 6 星兽灵感余辉神秘学家，通过燃烧造成精神创伤。"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+caveat: "德雷克的至终的仪式是吟诵：心火不可囚只在叛逆之行状态中施放，而叛逆之行要等进度值累积到 100 后的下一回合开始才会进入。"
 lastVerified: 2026-11-22
 aliases:
   - "Drake"
-  - "ドレイク"
+  - "ドレーク"
   - "드레이크"
 art:
   - title: "Reverse: 1999 Wiki (Fandom)，File:Drake.png"
@@ -14,24 +14,22 @@ art:
   - title: "图片档，2026-10-17 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/d/da/Drake.png/revision/latest?cb=20261017235736
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：skill.json 与 skill_effect.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077（没有德雷克的条目）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
-  - title: "Reverse: 1999 Wiki (Fandom)，Drake，修订版 101381"
-    url: https://reverse1999.fandom.com/wiki/Drake?oldid=101381
-  - title: "中国大陆版官方网站：4.1 版，2026-11-05 更新"
-    url: https://re.bluepoch.com/
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "Reverse: 1999 Wiki (Fandom)，Drake，修订版 113914"
+    url: https://reverse1999.fandom.com/wiki/Drake?oldid=113914
   - title: "【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春风满马，2026-10-15）"
     url: https://www.bilibili.com/video/BV117JC6EEAr/
   - title: "德雷克机制测试（NGA，欧米嘉·风焰，2026-10-15）"
@@ -48,9 +46,10 @@ sources:
 | 标签 | 辅助、余辉、输出、吟诵 |
 | 生日 | 4 月 18 日 |
 | 共鸣调频 | [Z 形组](/zh-cn/systems/resonance/)：洞彻、赤诚、怜悯、安恬泰然、循序平衡 |
-| 游戏内推荐的心相 | [宿命之向背（非官方）](/zh-cn/psychubes/to-choose-against-fate/) |
-| 中国大陆版上线 | 4.0 版 |
-| 国际版上线 | 尚未上线 |
+| 游戏内推荐的心相 | [宿命之向背](/zh-cn/psychubes/to-choose-against-fate/) |
+| 中国大陆版上线 | 2026-10-16 |
+| 国际版上线 | 2027-01-07 |
+| 档案 | [封面、单品、文化、衣着与语音](/zh-cn/arcanists/drake/profile/) |
 
 ## 属性
 
@@ -146,7 +145,7 @@ sources:
 
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
-| Drake | 德雷克 | 德雷克（非官方） | ドレイク（非官方） | 드레이크（非官方） |
+| Drake | 德雷克 | 德雷克 | ドレーク | 드레이크 |
 
 ## 机制细节
 

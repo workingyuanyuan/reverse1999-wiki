@@ -1,7 +1,7 @@
 ---
 title: "X 档案"
 description: "X在国际版客户端有 3 套衣着、34 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "X プロフィール"
   - "X 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -106,6 +106,14 @@ X：～♪～
 ### 沉默的呼吸
 
 > 现在，你终于知道为什么电话一直打不通了。
+
+这样的手法，警员们第一次遇见。
+
+钥匙落入致命的浴缸，左轮手枪从猫眼中射击，万圣节服装大白天出现，突然挂断的电话，合不拢的衣柜……眼下的被害人，都死于一个个设计复杂到不切实际的机关。无论怎么推理，都通向同一个结论：若非受害者自愿配合，这些案件根本不会发生。
+
+对此，警员们各执己见：或许还存在其他关键的线索，但已被设计销毁；或许凶手并不在案发现场，而是布下陷阱，让受害者自取灭亡……直到他们突入凶手的住所，满墙的图纸才告诉警员们：让这些设计成立的，除了精妙的机械结构，还有通过漫长的观察得知的、人性的弱点。
+
+背后的铁门轰然关上，警员们才听到一阵愉悦的笑声——来自那个从未被怀疑过的面具少年。
 
 #### 破碎的面具
 

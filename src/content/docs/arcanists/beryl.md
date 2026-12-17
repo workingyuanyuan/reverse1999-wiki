@@ -1,8 +1,8 @@
 ---
 title: "Beryl"
 description: "Beryl is a 6-star Intellect arcanist who deals Mental DMG, spreads Halo and casts the follow-up Destined Doom."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
-caveat: "Beryl's Euphoria is out only on the mainland China service; the global client 111.0.1080 does not have it."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+caveat: "Beryl's Euphoria lets each Emanation spend 3 stacks of Vision to strengthen Destined Doom; its last level strengthens Destined Doom outright."
 lastVerified: 2026-11-22
 aliases:
   - "貝麗爾"
@@ -15,10 +15,10 @@ art:
   - title: "Image file, uploaded 2026-01-29"
     url: https://static.wikia.nocookie.net/reverse1999/images/9/98/Beryl.png/revision/latest?cb=20260129135005
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, mainland client 113.0.1455: character_level.json"
@@ -87,9 +87,9 @@ Mass attack. Deals 600% Mental DMG to all enemies. Before attacking, redistribut
 
 ## Inheritance
 
-**Insight 0 · Precognition**: Accumulates \[Lingering Glow\] (mutually exclusive with \[Bloodtithe\]) whenever an enemy is inflicted with \[Burn\] or \[Halo\].
+**Insight 0 · Precognition**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\].
 
-When entering battle, if Vessel of Radiance is present, Beryl selects up to 2 Emanation crystals and up to 2 of each type.
+When entering battle, if \[Lingering Glow\] is active, Beryl selects up to 2 Emanation crystals and up to 2 of each type.
 
 For every 150 points of \[Lingering Glow\] accumulated, after any allied action, Beryl casts \[Destined Doom\] 1 time.
 
@@ -121,12 +121,29 @@ At the end of the round, if there are at least 60 points of \[Lingering Glow\], 
 
 **Portrait 5**: **Precognition**: The number of selectable Emanation crystals at the start of the battle increased to 4 (up to 3 of each kind). \[Halo\] stack limit increased to 40.
 
+## Euphoria
+
+**Epiphany 1, level 1**: **Nothing Unexpected** now grants an additional (base number of stacks x100%) stacks of \[Vision\] and grants \[Prevision\] for 2 rounds.
+
+**Epiphany 1, level 2**: \[Clairvoyant Prism\] New Effects:
+
+\[Emanation of Blue\]: Consumes 3 stacks of \[Vision\] to enable \[Destined Doom\] to deal an additional (original base Mental DMG x35%) Mental DMG for the round, up to 1/2/3 times at rank 1/2/3. At the end of the round, gains Moxie +1.
+
+\[Emanation of Purple\]: Extends the duration of \[Prevision\] by 1/1/2 rounds. Consumes 3 stacks of \[Vision\] to increase \[Destined Doom\]'s additional Mental DMG dealt for each point of \[Lingering Glow\] by 100%, up to 1/2/3 times at rank 1/2/3. At the end of the round, gains Moxie +1.
+
+\[Emanation of Green\]: Consumes 3 stacks of \[Vision\] to increase rank 1/2/3 \[Destined Doom\]'s additional Mental DMG dealt by 150%, up to 1/2/3 times at rank 1/2/3. At the end of the round, gains Moxie +1.
+
+**Epiphany 1, level 3**: **A Shimmering Night** now deals an additional (base Mental DMG x100%) Mental DMG and gains new effects: This attack benefits from Incantation Might at a 100% rate. For each point of \[Lingering Glow\], deals an additional 2% Mental DMG. After attacking, gains 10 stacks of \[Vision\].
+
+**Precognition** New Effect: When entering battle, gains 10 stacks of \[Vision\].
+
+**Epiphany 1, level 4**: \[Destined Doom\] now deals an additional (base Mental DMG x20%) Mental DMG. For each stack of \[Vision\], this attack gains ATK +0.2% (counting up to 20 stacks).
+
 ## Statuses
 
 - **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
 - **Vision**: The accumulation count of \[Lingering Glow\] required to cast \[Destined Doom\] is reduced by 50 (unstackable). -1 stack upon casting \[Destined Doom\]. Undispellable.
-- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated.
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
 - **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
 - **Destined Doom**: Mass attack. Deals 500% Mental DMG to all enemies; deals an additional 500% Mental DMG to the enemy with the highest \[Halo\] stacks. For every stack of \[Vision\] held, this follow-up attack gains Incantation Might +1% (counts up to 20 stacks). Enhancements from each Emanation crystal:
 
@@ -154,8 +171,13 @@ At the end of the round, if there are at least 60 points of \[Lingering Glow\], 
 
   The generated incantation is a \[Sovereign Incantation\].
 - **Destined Doom · Emanation of Blue**: Mass attack. Deals 100% Mental DMG to all enemies; deals an additional 100% Mental DMG to the enemy with the highest \[Halo\] stacks. Only subject to \[Emanation of Blue\]. For every \[Emanation of Blue\] selected, deals an additional 120% Mental DMG (additionally +120% Mental DMG to the enemy with the highest \[Halo\] stacks). For every stack of \[Vision\] held, this follow-up attack gains Incantation Might +1% (counts up to 20 stacks).
+- **Prevision**: At the end of the round, gains a number of \[Vision\] stacks equal to the \[Vision\] stacks granted by rank 1 \[Nothing Unexpected\] at base.
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
 - **Force Field**: The holder is granting effects to the relevant characters. Disappears when defeated.
 - **Sovereign Incantation**: Casting this incantation counts as the character actively taking an action.
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 
@@ -175,7 +197,3 @@ At the end of the round, if there are at least 60 points of \[Lingering Glow\], 
 - In version 3.2, before its damage A Shimmering Night removes all Halo and inflicts it again, which accumulates Lingering Glow; because this happens before the damage, enemies the attack defeats do not waste that Lingering Glow.[^1]
 
 [^1]: [贝丽尔机制测试 (NGA, 欧米嘉·风焰, 2025-10-30)](https://bbs.nga.cn/read.php?tid=45468098)
-
-## Edition differences
-
-- Beryl's Euphoria is out only on the mainland China service.

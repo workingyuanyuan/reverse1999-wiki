@@ -1,8 +1,8 @@
 ---
 title: "Centurion"
 description: "Centurion is a 6-star Beast arcanist whose Reality DMG grows with the Moxie she holds; she has Euphoria."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
-caveat: "Centurion's second Epiphany is out only on the mainland China service."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+caveat: "From her second Epiphany on, Centurion builds Nexus Points instead of Moxie, and every effect that counted Moxie counts those points."
 lastVerified: 2026-11-22
 aliases:
   - "百夫長"
@@ -15,20 +15,20 @@ art:
   - title: "Image file, uploaded 2023-10-19"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/5d/Centurion.png/revision/latest?cb=20231019201633
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1455: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1455: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Centurion, revision 84965"
     url: https://reverse1999.fandom.com/wiki/Centurion?oldid=84965
 ---
@@ -125,17 +125,42 @@ Mass attack. Deals 300% Reality DMG. On hit, inflicts 1 stack of \[Weakness\] on
 
 **Epiphany 1, level 4**: **Reality Show Premiere** no longer consumes Moxie. It grants \[Heaven's Bounty\] status to self for 3 rounds.
 
+**Epiphany 2, level 1**: **Hot Sauce Expert** Insight I New Effects:
+
+Replaces Moxie with Nexus Points. Centurion's Moxie-based skill effects now scale off of Nexus Points instead. Ultimate does not take up the allied Incantation Limit.
+
+At the start of the round, generates 1 \[Nexus: Heaven's Fortune\] at a random position other than Centurion's current position (each position can hold up to 4 Nexus Objects at a time).
+
+**Victorious General** New Effect: Shifts 1 position forward.
+
+**Outdoor Superstar** New Effect: Shifts 1 position backward.
+
+**Epiphany 2, level 2**: **Victorious General** Enhancement: Deals an additional (base Reality DMG x100%) Reality DMG.
+
+**Outdoor Superstar** Enhancement: Deals an additional (base Reality DMG x100%) Reality DMG.
+
+**Epiphany 2, level 3**: **Reality Show Premiere** New Effect: Deals an additional (Nexus Points x base Reality DMG x400%) Reality DMG.
+
+**Epiphany 2, level 4**: **Hot Sauce Expert** Insight III New Effect: When entering battle, gains Nexus Point +3.
+
+**Reality Show Premiere** New Effect: If at 4/5/6 Nexus Points when cast, grants 1/2/3 stacks of \[Hot Hand\] to all allies.
+
 ## Statuses
 
 - **Weakness**: DMG Bonus -25% when attacking (reduced by 1 stack on trigger).
 - **Heaven's Bounty**: Cannot gain Ultimate. Moxie consumed to deal additional Reality DMG is reduced to 0. Critical Rate +30%. Critical DMG +60%. When this status ends, removes all Moxie.
+- **Nexus: Heaven's Fortune**: Centurion's Nexus Object.
+
+  When Centurion is in the same position as this object and her Nexus Points are not full, she will collect as many of these objects as possible. For each collected, Centurion gains Nexus Point +1.
+
+  At the start of the round, Centurion gains her Ultimate if she has at least 2 Nexus Points.
+
+  When casting an Ultimate, Centurion consumes all of her Nexus Points. For each Nexus Point consumed, grants 1 effect from \[Collection of Buffs\] to all allies for 3 rounds.
+- **Hot Hand**: After gaining Nexus Points, spawns 1 personal Nexus Object at a random position other than the current position (-1 stack after trigger).
+- **Collection of Buffs**: There are 6 effects: DMG Bonus +20%, Critical Rate +20%, Critical DMG +20%, Incantation Might +30%, Ultimate Might +30%, and Penetration Rate +10%. Prioritizes effects not yet applied.
 
 ## Names
 
 | English | Simplified Chinese | Traditional Chinese | Japanese | Korean |
 | --- | --- | --- | --- | --- |
 | Centurion | 百夫长 | 百夫長 | ケントゥリオン | 센츄리온 |
-
-## Edition differences
-
-- Centurion's Epiphany 2 is out only on the mainland China service.

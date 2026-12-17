@@ -1,7 +1,7 @@
 ---
 title: "征集与保底"
 description: "重返未来：1999 征集概率与保底：6 星基础概率 1.5%，60 次未出起递增，70 次内必出 6 星。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版）与国际版客户端 111.0.1080（3.9 版）；两版都有的征集类型规则相同"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版）与国际版客户端 112.0.1112（3.9 版）；两版都有的征集类型规则相同"
 caveat: "只有限时角色征集共享保底次数并继承至下一个；该规则写明继承次数与提升后的概率，歪后的保证则指向本期概率提升的神秘学家。"
 lastVerified: 2026-12-16
 aliases:
@@ -21,10 +21,10 @@ aliases:
 sources:
   - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -63,7 +63,7 @@ sources:
 | 联动征集 | 独立计算 | 清零 | 50%，未中则下次必中 |
 | 其他限时活动征集（湖的丰饶、湖的许诺、湖的礼遇、湖的启示、湖的馈赠、湖的应许、度朔飞琼） | 独立计算 | 清零 | 依各征集说明为准 |
 
-度朔节限定征集、周年限定征集与巡游限定征集的神秘学家不会加入其他类型征集，只会在日后的同类征集或限定复刻征集中回归。在这些征集中每次征集还会获得 1 个秘闻之声，可在该征集的商店兑换限定神秘学家、概率提升 5 星或材料；秘闻之声在商店关闭时过期。
+度朔节限定征集、周年限定征集与巡游限定征集的神秘学家不会加入其他类型征集，只会在日后的同类征集或限定复刻征集中回归。其中规则列出秘闻之声的征集，每次征集还会获得 1 个秘闻之声，可在该征集的商店兑换限定神秘学家或材料，部分征集也能兑换概率提升 5 星；秘闻之声在商店关闭时过期。其他同类征集不会给秘闻之声。
 
 征集属于哪一类，以其规则中括号标示的类型为准，例如【限时角色征集】。部分名为限时活动征集的征集属于限时角色征集，与其共享次数；其他活动征集则不共享。
 

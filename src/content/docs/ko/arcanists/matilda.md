@@ -1,8 +1,8 @@
 ---
 title: "마틸다"
 description: "마틸다는 정신 피해를 주고 버프를 가진 동안 치명타율이 오르는 5성 천체 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
-caveat: "베릴과 짝을 이루는 마틸다의 두 번째 발상은 중국 본토 서비스에만 출시되었다."
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
+caveat: "마틸다의 두 번째 발상은 베릴과 짝을 이루며, 베릴이 팀에 있으면 통찰Ⅲ 효과로 베릴이 직접 결정체의 재앙을 사용한 뒤 마틸다가 주문을 추가로 시전하고, 단계가 오르면 베릴의 나머지 두 스킬 뒤에도 시전한다."
 lastVerified: 2026-11-22
 aliases:
   - "Matilda"
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2023-10-25 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/c7/Matilda.png/revision/latest?cb=20231025021031
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Matilda, 판 85020"
     url: https://reverse1999.fandom.com/wiki/Matilda?oldid=85020
 ---
@@ -135,18 +135,36 @@ sources:
 
 **발상 1 · 레벨 4**: **눈 깜짝할 사이의 예시** 시전 후, \[즉흥 주문\]의 계시가 10 이상인 경우 반드시 치명타
 
+**발상 2 · 레벨 1**: **자부심의 별**통찰Ⅰ 추가 효과: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적. 마틸다 공격 전 목표에게 \[빛무리\] 3스택 부여
+
+**발상 2 · 레벨 2**: **자부심의 별**통찰Ⅲ 추가 효과: 부대에 베릴이 존재할 경우, 베릴이 직접 \[결정체의 재앙\] 사용 후 마틸다가 추가로 1단계 **천재의 습작** 시전
+
+**천재의 습작**효과 강화: 추가로 기본 정신 피해 200%에 해당하는 정신 피해를 줌. 목표의 \[빛무리\]가 5/10/20/30스택에 도달할 경우, 모든 아군의 치명타율 25%/50%/75%/100% 증가, 3턴간 지속
+
+**발상 2 · 레벨 3**: **자부심의 별**통찰Ⅲ 추가 효과: 부대에 베릴이 존재할 경우, 베릴이 직접 \[예견된 모든 순간\] 사용 후 마틸다가 추가로 1단계 **모두 주목** 시전
+
+**모두 주목**효과 강화: 추가로 기본 정신 피해 200%에 해당하는 정신 피해를 줌. 주 목표의 \[빛무리\]가 5/10/20/30스택에 도달할 경우, 자신의 공격력 15%/25%/50%/80% 증가, 3턴간 지속
+
+**발상 2 · 레벨 4**: **자부심의 별**통찰Ⅲ 추가 효과: 부대에 베릴이 존재할 경우, 베릴이 직접 \[반짝이는 밤\] 사용 후 마틸다가 추가로 **눈 깜짝할 사이의 예시** 시전
+
+**눈 깜짝할 사이의 예시**효과 강화: 추가로 기본 정신 피해 200%에 해당하는 정신 피해를 줌. 공격 후 목표에게 \[굴절\] 부여, 3턴간 지속
+
 ## 상태
 
 - **의식 혼란**: 치명타 저항률 -25%(효과 중첩 가능, 스택당 시간 개별 계산)
 - **계시**: 신기한 빛 1포인트 소모할 때마다 계시가 1포인트씩 누적. 턴 시작 시마다 무작위로 일반 주문에 계시가 배분(각 일반 주문은 최대 5포인트까지 배분 가능하며, 턴 종료 시 사용하지 않은 주문이 보유한 계시는 초기화된다). \[계시\]를 보유한 주문을 직접 사용 시 주문 대기열 마지막에 \[즉흥 주문\] 추가되고, 해당 주문이 보유한 계시를 이번 \[즉흥 주문\]에 부여
 - **즉흥 주문**: 단일 공격, 랜덤 적군 목표 1명에게 200%의 정신 피해를 줌, 해당 공격으로 15%×누적 계시 수의 정신 피해를 추가로 줌, 축적된 계시 수가 3/6/12/20 이상일 시, 공격 횟수 +1/2/3/5(즉흥 주문이 피해를 줄 때 모든 아군의 평균 속성으로 계산 진행)
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **여광**: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **굴절**: 피해 감면 30% 감소. 턴 종료 시 잃은 \[빛무리\] 스택을 200% 스택의 \[연소\]로 전환하여 결산하고, 전환한 \[빛무리\] 1스택당 목표의 정신 방어 1.6% 감소, 1턴간 지속
+- **신혈**: 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **간파의 눈**: 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음
+- **간파 포인트**: 최대 15포인트 저장
+- **약점 간파**: 해당 단계까지 \[간파 포인트\] 최대 10개 유지 가능, \[간파 포인트\]를 소모해 영감이 동일한 \[간파\] 캐릭터의 \[간파 주문\] 시전 가능
 
 ## 이름
 
 | 영어 | 간체 중국어 | 번체 중국어 | 일본어 | 한국어 |
 | --- | --- | --- | --- | --- |
 | Matilda | 玛蒂尔达 | 瑪蒂爾達 | マチルダ | 마틸다 |
-
-## 판본 차이
-
-- 마틸다의 발상 2는 중국 본토 서비스에만 출시되었다.
