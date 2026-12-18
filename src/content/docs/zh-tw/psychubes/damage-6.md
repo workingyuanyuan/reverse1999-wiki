@@ -1,7 +1,7 @@
 ---
 title: "6 星輸出心相"
 description: "重返未來：1999 附加攻擊或創傷加成的 6 星心相共 20 個。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "附加屬性為滿級數值；名稱標示非官方的心相只收錄在中國大陸版用戶端。"
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "6성 공격 의지"
   - "6 星输出心相"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：equip.json 與 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：equip.json 與 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 心相 | 附加屬性 | 遊戲內推薦 |
@@ -25,10 +25,10 @@ sources:
 | [功名塵與土](/zh-tw/psychubes/all-honor-is-but-dust/) | 攻擊 +10% | 程和光 |
 | [史詩的終點](/zh-tw/psychubes/an-epics-end/) | 攻擊 +10% | 卡珊卓 |
 | [鐘響於暮色](/zh-tw/psychubes/as-the-bell-tolls/) | 攻擊 +10% | 埃齊歐·奧迪托雷 |
-| [立於風暴脊（非官方）](/zh-tw/psychubes/atop-the-tempest/) | 攻擊 +10% | 狩勳女巫紅弩箭 |
+| [立於風暴脊](/zh-tw/psychubes/atop-the-tempest/) | 攻擊 +10% | 狩勳女巫紅弩箭 |
 | [惶然的貝殼](/zh-tw/psychubes/cracks-in-the-shell/) | 攻擊 +10% | 圖圖石子、兔毛手袋 |
 | [世界多喧鬧](/zh-tw/psychubes/drown-out-the-hustle/) | 攻擊 +10% | 拉莫納 |
-| [靈知當齊一（非官方）](/zh-tw/psychubes/flows-in-all-things-alike/) | 攻擊 +10% | — |
+| [靈知當齊一](/zh-tw/psychubes/flows-in-all-things-alike/) | 攻擊 +10% | — |
 | [第二次生命](/zh-tw/psychubes/her-second-life/) | 攻擊 +10% | 阿夫西維、嬰兒藍、寬簷帽、芭妮芭妮、噠噠達利、沙絲絨、槲寄生、莉拉妮、命名日、訃告人、尼克·波頓、霧行者、十四行詩、弄臣、和平烏魯、X、冬 |
 | [必要的記錄](/zh-tw/psychubes/his-bounden-duty/) | 創傷加成 +12% | 紅斗篷 |
 | [雙焦點問答](/zh-tw/psychubes/never-ending-q-a/) | 攻擊 +10% | 嚼嚼松果、冷週六、莫莉德爾、可燃點 |

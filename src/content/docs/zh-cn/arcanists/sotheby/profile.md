@@ -1,7 +1,7 @@
 ---
 title: "苏芙比 档案"
 description: "苏芙比在国际版客户端有 4 套衣着、49 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "标签后括号内写有衣着名的语音，只在苏芙比换上该衣着时播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "サザビー プロフィール"
   - "소더비 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -114,6 +114,12 @@ sources:
 ### 帷幔深处
 
 > 一位完美的女主角，母亲最好的女儿。
+
+历史悠久的芭蕾舞学校迎来了一位年轻转校生。这里的黑森林阴雨连绵，却浇不灭她稚嫩的热情——每部舞剧都是独特的故事，她多想用自己的舞步来演绎它们！
+
+随着演出的日子一天天临近，学校里的同学却接连离校、失踪，甚至遭遇意外。作为一名成熟的淑女，苏芙比此时理当保护同学、解开学校的秘密！一次次探索将她引向地下室那扇紧闭的门，然而推开门后，却只有阵阵阴风从空无一人的帷幔后吹来。
+
+神秘的声音许诺她主角的身份，但在苏芙比心中，稚拙的勇气还是胜过了成为“主角”的渴望。她举起孔雀羽翎，刺向那无形的躯体。于是，就像童话里写的那样，以恐惧为食的女巫，败给了战胜恐惧的公主。
 
 #### 鸢蓝头冠
 

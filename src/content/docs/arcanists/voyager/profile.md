@@ -1,8 +1,8 @@
 ---
 title: "Voyager profile"
-description: "Voyager has 4 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
-caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
+description: "Voyager has 5 garments and 50 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
+caveat: "A voice line with a garment name in brackets after its label plays only while Voyager wears that garment."
 lastVerified: 2026-11-24
 aliases:
   - "遠旅 檔案"
@@ -10,12 +10,12 @@ aliases:
   - "ボイジャー プロフィール"
   - "보이저 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -191,6 +191,38 @@ Before the interview, we heard a rumor that when no one is watching her directly
 
 Sadly, we weren't able to confirm this during the interview.
 
+### With the Surge of the Cosmic Tide
+
+> In the space where night-deep darkness reigns, billions of stars glimmer with life.
+
+She once believed the universe was a silent ocean.
+
+The first stars breathed like translucent mayflies adrift in the void, their faint glow setting them apart from the darkness. They murmured indistinctly, their wordless whispers brushing and resonating between spinning planets, overlapping into an endless silence.
+
+Until, amid that eternal night, she found a melody.
+
+It was the sound of waves—the sound that turns the Milky Way into a silver river, sending ripples through the nebulae. It was wind and thunder, birdsong and whale song, cutting through the noise and loneliness of the cosmos. It carried a warm, recurring refrain of golden strings that, though answered by no one, still cried out with all its might for curiosity and longing.
+
+She carefully gathered it up. Starlight became her bow; spectra became her strings. How wonderful. The universe was no longer silent. Now, one little star had a song to sing for her new friends.
+
+#### "The Flowing Strings"
+
+A stringed instrument inspired by a golden record, playing a solo that wanders through the galaxy.
+
+We tried to learn more about the instrument's story, but the interviewee answered only with music. Perhaps the flowing notes are the instrument's most sincere confession.
+
+#### Jellyfish Organza Overskirt
+
+An overskirt inspired by the deep cosmos and shaped like a jellyfish, woven from silk organza and worn over the interviewee's evening gown.
+
+It drifts gently as she performs, making us wonder—when she travels through the cosmic currents, would it float alongside her, catching the faint glimmers of light along the way?
+
+#### "Interstellar Voyage"
+
+Perhaps drawn to the way she performs, these wandering stardust particles gather into a ring around her.
+
+Yet when the writer asks what she thinks of the ring, she merely lowers her head, smiles, and plays a passage from a Bruckner symphony.
+
 ## Voice
 
 | Voice | Line |
@@ -209,23 +241,39 @@ Sadly, we weren't able to confirm this during the interview.
 | Clothing and Torso | Hee hee. |
 | Hobby | Woof ... "Meow" ... "Coo coo" ... |
 | Praise | \*a cheerful piece\* |
+| Praise (With the Surge of the Cosmic Tide) | \*a cheerful piece\* |
 | Intimacy | \*humming\* |
 | Chitchat I | Hm ... |
 | Chitchat II | Heh heh. |
 | Monologue | I ... can't over exaggerate my gratitude for that planetary alignment. It ... brought me that letter. |
 | Deployment | \*a piece of music symbolizing her trying\* |
+| Deployment (With the Surge of the Cosmic Tide) | \*a smooth, far-reaching string melody\* |
 | Pre-Battle | \*a set of lively notes\* |
+| Pre-Battle (With the Surge of the Cosmic Tide) | \*a few skittering notes\* |
 | Select Incantation I | \*a set of evenly-divided notes\* |
+| Select Incantation I (With the Surge of the Cosmic Tide) | \*a twinkling string melody\* |
 | Select Incantation II | \*a set of agitated notes\* |
+| Select Incantation II (With the Surge of the Cosmic Tide) | \*a lingering string melody\* |
 | Select 3-star Incantation | Heh heh ... |
+| Select 3-star Incantation (With the Surge of the Cosmic Tide) | ♪ ... |
 | Select Ultimate | \*a brisk piece\* |
+| Select Ultimate (With the Surge of the Cosmic Tide) | \*a weightless, drifting melody\* |
 | Cast Arcane Skill I | Please ... listen. |
 | Cast Arcane Skill I | Beating ... |
+| Cast Arcane Skill I (With the Surge of the Cosmic Tide) | Drifting ... |
+| Cast Arcane Skill I (With the Surge of the Cosmic Tide) | Wandering ... |
 | Cast Arcane Skill II | \*a lento piece\* |
 | Cast Arcane Skill II | For everyone ... |
+| Cast Arcane Skill II (With the Surge of the Cosmic Tide) | \*a swirling, sprightly melody\* |
+| Cast Arcane Skill II (With the Surge of the Cosmic Tide) | With ... stars ... |
 | Cast Ultimate | Stars. |
+| Cast Ultimate (With the Surge of the Cosmic Tide) | Flow ... to me ... |
 | Attacked I | Urgh ... |
+| Attacked I (With the Surge of the Cosmic Tide) | Ugh ...! |
 | Attacked II | Please don't ... |
+| Attacked II (With the Surge of the Cosmic Tide) | Urm. |
 | Battle Victory | Phew ... Yes, great. |
+| Battle Victory (With the Surge of the Cosmic Tide) | Heart ... Full of joy. |
 | Insight | \*a piece soaked in moonlight\* |
+| Insight (With the Surge of the Cosmic Tide) | \*a moonlit, quietly surging melody\* |
 | Bottom of Insight | It's a secret. |

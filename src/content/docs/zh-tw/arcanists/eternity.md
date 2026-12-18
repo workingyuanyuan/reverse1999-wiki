@@ -1,7 +1,7 @@
 ---
 title: "溫妮弗雷德"
 description: "溫妮弗雷德是 6 星岩靈感神秘學家，消耗自身生命發動現實創傷攻擊，並靠吸血率回復。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "她的兩個咒語在每一階都會先消耗當前生命的 10%；至終的儀式不消耗生命，並以吸血率 +50% 回復自身。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "圖片檔，2023-10-21 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/3/38/Eternity.png/revision/latest?cb=20231021220432
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Eternity，修訂版 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春風滿馬，2023-09-02）"
@@ -137,7 +137,13 @@ sources:
 - **中毒**：回合結束時，受到基於釋放者攻擊的本源創傷（可以疊加）
 - **長生之血**：少量提升創傷加成和受創回復
 - **永生之血**：創傷加成+25%，受創回復+25%；不會受到【屬性削弱】影響（不可驅散）
-- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 

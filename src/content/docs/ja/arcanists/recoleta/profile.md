@@ -1,7 +1,7 @@
 ---
 title: "レコレータ プロフィール"
-description: "レコレータはグローバル版クライアントにコスチューム4着、ボイス50件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+description: "レコレータはグローバル版クライアントにコスチューム4着、ボイス49件がある。"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "ラベルの後の括弧にコスチューム名があるボイスは、レコレータがそのコスチュームを着ているときだけ流れる。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "虚构集 档案"
   - "레콜레타 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -178,7 +178,6 @@ sources:
 | 未来へ | メキシコシティのガンディ書店で、ひとりの詩人と出会ったの。彼が言うには、カフェから出て色んな場所を放浪したほうがいいって。詩人にとって一番大事なのは詩を書くことじゃなくて、「詩人らしく生きること」らしいんだ。だから、未来のわたしは百発百中のカウガールになっていると思う！ |
 | 放置 | …あ、ううん、なんでもない。ただ、まだコマラの船に乗りながら、永遠に不安な水域を漂ってるような気がして。こういうのって、簡単に消えるものじゃないから。ね？ |
 | 挨拶 | 「そこで、ヴェルティは勢いよくドアを押した。その時の彼女は、わたしたちがいる現実から逸脱してるかのような表情をしていて」――あ！　いらっしゃい。何か用？ |
-| 挨拶（言葉の重み） | 「そこで、ヴェルティは勢いよくドアを押した。その時の彼女は、わたしたちがいる現実から逸脱してるかのような表情をしていて」――あ！　いらっしゃい。何か用？ |
 | 朝 | おはよう！　執筆に向いてない時間だけど、コーヒーを飲んだり、雑談したり、ボードゲームしたりするのには最適だね。お昼ごはんを食べて、少し休んでから仕事を始めようか。 |
 | 信頼‐朝 | 最近、色んな人にわたしの書いた小説『栄光の廃墟とメタファーの指南（ルイナス・デ・グロリア・イ・ギア・デ・メタフォラ）』の評価をしてもらっているの。マーカスが一番詳しく書いてくれて…でも、今日起きた時、やっぱり加筆修正はやめようと決めたんだ。 |
 | 夜 | 今宵は抑えきれない飢餓感と、幽体離脱しそうになる酔いと、豺狼の琥珀色の目を描写した詩で構成されている…うーん、ソノラ砂漠の無限に広がる地平線も入れてみようかな。ふふ…興奮するけど、何かが足りない気がする。 |

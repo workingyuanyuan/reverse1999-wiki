@@ -1,7 +1,7 @@
 ---
 title: "로렐라이 프로필"
-description: "글로벌 클라이언트에서 로렐라이의 의상은 2벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+description: "글로벌 클라이언트에서 로렐라이의 의상은 3벌, 음성은 34개다."
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "罗蕾莱 档案"
   - "ローレライ プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -106,6 +106,36 @@ sources:
 ### 랭크 업 스킨
 
 > 사방에서 찾아온 사람들이 샘물가에서 잠을 청한다.
+
+### 백골 산호초의 노래
+
+> 손마디로, 노랫소리로, 영혼의 자태로... 걸음을 멈추고 귀를 기울이며, 황홀함에 취한 채 그 자리에 좌초한다.
+
+벽돌담 안에서 양육자는 사랑을 속삭이지만, 무거운 대문은 햇빛을 가로막았다. 따뜻한 손이 그녀를 안아주면서도, 동시에 그녀를 단단히 옭아맨다.
+
+그러다가 그 서늘하고 맑은 목소리가 울려 퍼져 그녀에게 자유의 의미를 가르쳐 주었고, 마음껏 노래하게 해주겠다며 약속했다. 노래를 불러봐, 그 목소리가 말했다. 더 많은 동료를 찾아봐.
+
+새하얀 소라고둥이 소리를 내고, 감미로운 노랫가락이 그에 맞춰 사뿐히 춤춘다. 파도 소리 속에서 무지갯빛 비눗방울들이 하나둘 떠오른다. 사회의 규율, 도덕적 굴레, 심지어 생명 그 자체까지, 이 모든 굴레가 햇빛 아래 녹아내린다. 그리고 이 순간, 그녀는 그 무엇도 신경 쓸 필요 없다. 그저 노래를 부르고, 또 다음 노래를 부르면 될 뿐.
+
+파도가 밀려들고, 고둥 소리가 울려 퍼진다. 길 잃은 영혼들은 이곳에서 귀 기울이며, 노랫소리 안에서 그녀가 아낌없이 나누어 준 자유를 찾아낸다. 보라, 그들은 이미 생명에서 벗어나, 이 해안에서 영원토록 그녀의 곁에 머물고 있으니.
+
+#### 응결된 소리
+
+영롱하게 반짝이는 소라. 칠흑 같은 심해에서 건져 올려, 달빛을 머금은 진주들로 엮어냈다.
+
+그녀가 텅 빈 소라를 울려 찬가를 연주하기 전까지, 그것들은 마치 장식 띠처럼 그녀의 몸에 조용히 응결되어 있었다.
+
+#### 구속, 또는 각성
+
+금빛 손가락뼈가 새틴 리본과 함께 목을 단단히 옭아매고 있다.
+
+다른 이들에게는 이것이 충성과 맹세의 속박이겠지만, 인터뷰 대상자에게는 오히려 본성의 해방에 가깝다. 그녀는 더 이상 불안정한 혈통과 환각을 걱정할 필요 없이, 그저 마음 가는 대로 선율을 자아내며 한없이 자유롭게 노래하기만 하면 되니까.
+
+#### 망자를 달래는 비단
+
+차가운 회색빛 비단 장갑, 푸른빛의 편광 실로 문양을 수놓았다.
+
+그녀의 노랫소리가 생명을 불러들이고, 그녀의 두 손이 망자의 넋을 어루만져 용모를 정돈해 주니, 그 백골들은 영원히 이곳에 머무르게 되었다.
 
 ## 음성
 

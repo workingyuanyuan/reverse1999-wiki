@@ -1,7 +1,7 @@
 ---
 title: "Isolde"
 description: "Isolde is a 6-star Spirit arcanist who deals Reality DMG by stacking Burn and setting off follow-up attacks."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Isolde casts Intermezzo by herself only in Interlude or Finale, when the enemy with the most Burn has 6 or more stacks; in Prelude, before 15 Heat, it comes only from her Ultimate."
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "Image file, uploaded 2024-03-03"
     url: https://static.wikia.nocookie.net/reverse1999/images/1/15/Isolde.png/revision/latest?cb=20240303195744
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, mainland client 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, mainland client 113.0.1455: character_level.json"
@@ -119,7 +119,7 @@ When holding 15 stacks of \[Heat\], the \[Prelude\] status changes to the \[Inte
 
 ## Euphoria
 
-**Epiphany 1, level 1**: New Effects Added: Accumulates \[Lingering Glow\] (mutually exclusive with \[Bloodtithe\]) whenever an enemy is inflicted with \[Burn\] or \[Halo\].
+**Epiphany 1, level 1**: New Effects Added: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\].
 
 **Desired Freedom** now reduces both Reality DEF and Mental DEF.
 
@@ -144,13 +144,16 @@ When holding 15 stacks of \[Heat\], the \[Prelude\] status changes to the \[Inte
 - **Intermezzo**: Deals 50% Reality DMG to all enemies. For each stack of \[Burn\] on the target, this attack deals 10% additional Reality DMG.
 - **Prelude**: At the start of the round, grants 3 stacks of \[Preignition\] to all allies (undispellable).
 - **Heat**: Converted from resolved \[Burn\] stacks
-- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated.
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
 - **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
 - **Power Burst**: DMG Bonus +25% when attacking (-1 stack after trigger).
 - **Acciaccatura**: DMG Dealt +18%.
 - **Appoggiatura**: DMG Dealt +18% (additionally +0.3% for every point of \[Lingering Glow\], up to 300 points).
 - **Preignition**: Before attacking, for each stack, inflicts 1 stack of \[Burn\] on the target (remove all after trigger).
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 
@@ -164,7 +167,3 @@ When holding 15 stacks of \[Heat\], the \[Prelude\] status changes to the \[Inte
 - In version 1.7, the extra 10% Reality DMG per Burn stack of Intermezzo raises its skill multiplier, while the Incantation Might it gains for each excess Burn stack from the Ultimate is a separate multiplier that multiplies with it.[^1]
 
 [^1]: [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现 (Bilibili, 春风满马, 2024-02-22)](https://www.bilibili.com/video/BV15v421C7AR/)
-
-## Edition differences
-
-- On the mainland client Lingering Glow cannot be held together with Bloodtithe or 洞知眼 (a status of the mainland client only); the global client's text names Bloodtithe only.

@@ -778,7 +778,9 @@
 		},
 		"drake": {
 			"page": "Drake",
-			"revid": 101381
+			"revid": 113914,
+			"cn": "2026-10-16",
+			"global": "2027-01-07"
 		},
 		"evelyn": {
 			"page": "Evelyn",
@@ -787,7 +789,9 @@
 		},
 		"glyndwr": {
 			"page": "Glyndŵr",
-			"revid": 101416
+			"revid": 113913,
+			"cn": "2026-09-24",
+			"global": "2026-12-17"
 		},
 		"hedone": {
 			"page": "Hedone",
@@ -797,8 +801,9 @@
 		},
 		"huntsworn-lilya": {
 			"page": "Huntsworn Lilya",
-			"revid": 101270,
-			"cn": "2026-09-24"
+			"revid": 113912,
+			"cn": "2026-09-24",
+			"global": "2026-12-17"
 		},
 		"nora": {
 			"page": "NORA",

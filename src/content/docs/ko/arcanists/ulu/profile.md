@@ -1,7 +1,7 @@
 ---
 title: "울루 프로필"
 description: "글로벌 클라이언트에서 울루의 의상은 2벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,16 +10,16 @@ aliases:
   - "和平乌鲁 档案"
   - "ウル プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
-마도학자 예술품으로 전시 일시 미상, 출품 기간 미상, 1월 12일 여름 탄생. 아직 미성숙한 어린 손 한 쌍에 의해 이름이 알려지지 않은 붉은 대지에 출품되었다.
+마도학자 예술품으로 전시 일시 미상, 출품 기간 미상, 1월 12일 여름 탄생. 아직 이름조차 없던 붉은 대지 위, 어느 어린 두 손 안에서 출품되었다.
 
 규격: 86 7/32×42 33/64×7 3/32in.
 
@@ -27,7 +27,7 @@ sources:
 
 조향 노트: 우드향, 구아이악우드, 레드커런트, 체스트넛, 앰버
 
-영감: 붉은 암석의 심장 \[암석\] 원시 불꽃
+영감: 붉은 암석의 심장 \[암석\] 태초의 성화
 
 ## 물품
 

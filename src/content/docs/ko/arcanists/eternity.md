@@ -1,7 +1,7 @@
 ---
 title: "이터니티"
 description: "이터니티는 HP를 소모해 현실 피해를 주고 흡혈률로 회복하는 6성 암석 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "두 주문은 모든 단계에서 남은 HP의 10%를 소모한다. 최종 술식은 HP를 소모하지 않으며 흡혈률 +50%로 HP를 회복한다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2023-10-21 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/3/38/Eternity.png/revision/latest?cb=20231021220432
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Eternity, 판 89894"
     url: https://reverse1999.fandom.com/wiki/Eternity?oldid=89894
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
@@ -147,7 +147,13 @@ sources:
 - **중독**: 턴 종료 시 사용자 공격에 따른 고정 피해를 받음(중첩 가능)
 - **장생의 피**: 피해 보너스와 피해 회복 소량 증가.
 - **영생의 피**: 피해 보너스 +25%, 피해 회복 +25%. \[속성 감소\]의 영향을 받지 않음(해제 불가)
-- **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
+- **신혈**: 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **여광**: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **간파의 눈**: 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **간파 포인트**: 최대 15포인트 저장
+- **약점 간파**: 해당 단계까지 \[간파 포인트\] 최대 10개 유지 가능, \[간파 포인트\]를 소모해 영감이 동일한 \[간파\] 캐릭터의 \[간파 주문\] 시전 가능
 
 ## 이름
 

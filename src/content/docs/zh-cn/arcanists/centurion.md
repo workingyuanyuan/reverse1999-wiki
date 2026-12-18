@@ -1,8 +1,8 @@
 ---
 title: "百夫长"
 description: "百夫长是 6 星兽灵感神秘学家，现实创伤随持有的激情提高；她有狂想。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
-caveat: "百夫长的第二个闪念只在中国大陆版上线。"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+caveat: "从第二个闪念起，百夫长累积的是脉络点而不是激情点，所有看激情点的效果都改看脉络点。"
 lastVerified: 2026-11-22
 aliases:
   - "Centurion"
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2023-10-19 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/5/5d/Centurion.png/revision/latest?cb=20231019201633
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色、技能与狂想资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色、技能与狂想资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Centurion，修订版 84965"
     url: https://reverse1999.fandom.com/wiki/Centurion?oldid=84965
 ---
@@ -125,17 +125,42 @@ sources:
 
 **闪念 1・等级 4**：**真人秀火热开场**不消耗激情，使自身进入【丰宴天赐】，持续3回合
 
+**闪念 2・等级 1**：**辣酱专家**洞悉Ⅰ新增效果：
+
+激情点替换为脉络点，基于激情点获得收益的自身技能改为基于脉络点获得收益，至终的仪式不占己方咒语获取数量上限；
+
+回合开始时，在自身位置以外的随机位置生成1点【脉络：天赐之财】（每个位置至多存在4点脉络点）
+
+**全胜将军**新增效果：释放后，向前位移1位
+
+**户外明星**新增效果：释放后，向后位移1位
+
+**闪念 2・等级 2**：**全胜将军**效果增强：额外造成基于基础现实创伤100%的现实创伤
+
+**户外明星**效果增强：额外造成基于基础现实创伤100%的现实创伤
+
+**闪念 2・等级 3**：**真人秀火热开场**新增效果：额外造成自身脉络点\*基础现实创伤400%的现实创伤
+
+**闪念 2・等级 4**：**辣酱专家**洞悉Ⅲ新增效果：进入战斗时，自身脉络点+3
+
+**真人秀火热开场**新增效果：释放时若持有4/5/6点脉络点，则使己方全体角色获得1/2/3层【鸿运】
+
 ## 状态
 
 - **虚弱**：攻击时，创伤加成-25%（生效后减少1层）
 - **丰宴天赐**：无法获得至终的仪式，造成额外现实创伤的激情消耗降至0，暴击率提升30%，暴击创伤提升60%，状态结束时清空激情
+- **脉络：天赐之财**：百夫长专属脉络；
+
+  百夫长处于位置时若脉络点未满，则尽可能进行拾取，每次拾取脉络点+1；
+
+  回合开始时，百夫长的脉络点不少于2则获得至终的仪式；
+
+  百夫长释放至终的仪式时消耗全部脉络点，每消耗1点使己方全体获得【增益集合】中的1种，持续3回合
+- **鸿运**：获得脉络点后，在自身位置以外的随机位置生成1个自身专属脉络（生效后减少1层）
+- **增益集合**：共有6种效果：创伤加成+20%，暴击率+20%，暴击创伤+20%，术法威力+30%，仪式威力+30%，穿透率+10%（优先赋予未拥有的效果）
 
 ## 名称
 
 | 英文 | 简体中文 | 繁体中文 | 日文 | 韩文 |
 | --- | --- | --- | --- | --- |
 | Centurion | 百夫长 | 百夫長 | ケントゥリオン | 센츄리온 |
-
-## 版本差异
-
-- 百夫长的闪念 2 只在中国大陆版上线。

@@ -1,7 +1,7 @@
 ---
 title: "Nautika"
 description: "Nautika is a 6-star Spirit Bloodtithe arcanist who spends her own HP to deal Reality DMG based on Max HP."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "Nautika's Ultimate does not use Moxie: it opens at 8 Faith, and she gains 1 Faith each time the team's Bloodtithe rises."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "Image file, uploaded 2025-05-16"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/27/Nautika.png/revision/latest?cb=20250516021018
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character, skill and Euphoria tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1422: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1422: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, global client 112.0.1112: character, skill and Euphoria tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1455: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1455: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Nautika, revision 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2025-05-15)"
@@ -187,11 +187,17 @@ Each stack of \[Higge\] now grants an additional DMG Bonus +1%.
 - **Mother Spirit's Guidance**: After being attacked, gains 1 stack of \[Higge\]. Healing Taken +10%. For every 10% Missing HP, Healing Taken +5% additionally, up to +40%.
 - **Adversity I**: DMG Taken Reduction and DMG Bonus +10%. For every 10% Missing HP, DMG Taken Reduction and DMG Bonus +2.5% additionally, up to +20%.
 - **Blood Sacrifice**: At the end of the round, consumes as much \[Bloodtithe\] as possible; for every 8 points of \[Bloodtithe\] consumed, gains 3 points of \[Blood Sacrifice\], up to 24 points of \[Blood Sacrifice\]. If carrying at least 3 points of \[Blood Sacrifice\], casts \[A Thousand Scars\]; otherwise, casts \[A Thousand Springs\] instead. Cannot act while channeling.
-- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of \[Bloodtithe\]; HP lost from being attacked accumulates \[Bloodtithe\] at only 30% efficiency.
+- **Bloodtithe**: Whenever allies lose 3000 HP combined, accumulate 1 point of Bloodtithe; HP lost from being attacked accumulates Bloodtithe at only 30% efficiency. Mutually exclusive with \[Lingering Glow\] and \[Pursuit Scope\].
 - **Mouth of the Mother**: Mass attack. Loses (Current HP x20%) HP to deal 150% Reality DMG to all enemies. This attack also deals 100% Reality DMG based on 15% of the user's Max HP instead of ATK.
 - **Reborn**: Survive a lethal attack, dispel all negative effects from self, and recover (Max HP x30%) HP (disappears after trigger, unstackable).
 - **A Thousand Scars**: Mass attack. Deals a number of hits equal to the points of \[Blood Sacrifice\]. Each hit deals 100% Reality DMG based on 25% of the user's Max HP instead of ATK to a random enemy; then deals 100% Reality DMG based on 50% of the user's Max HP instead of ATK to all enemies. Recovers HP equal to (\[Blood Sacrifice\] points consumed x5%) Max HP.
 - **A Thousand Springs**: Mass attack. Deals 500% Reality DMG to all enemies. This attack also deals 100% Reality DMG based on 25% of the user's Max HP instead of ATK; recovers (own Max HP x15%) HP.
+- **Lingering Glow**: Accumulates \[Lingering Glow\] whenever an enemy is inflicted with \[Burn\] or \[Halo\]. The fewer enemies there are, the more \[Lingering Glow\] is accumulated. Mutually exclusive with \[Bloodtithe\] and \[Pursuit Scope\].
+- **Pursuit Scope**: Before casting incantations, if there are at least \[Pursuit Point\] x6, the Pursuit Scope can be activated to enter a \[Full Pursuit\]. Mutually exclusive with \[Lingering Glow\] and \[Bloodtithe\].
+- **Burn**: Healing Taken -15% (unstackable). At the end of the round, takes (the holder's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Burn is regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Halo**: Healing Taken -25% (unstackable). At the end of the round, takes (the inflicter's ATK x4%) Genesis DMG (stackable up to 30 times, multiple stacks of Halo are regarded as 1 \[Neg Status\], removes 50% of the stacks when triggered).
+- **Pursuit Point**: Up to 15 points can be stored at a time.
+- **Full Pursuit**: During this phase, \[Pursuit\] characters can consume \[Pursuit Point\] of their Afflatus to cast their \[Pursuit Incantation\] (up to \[Pursuit Point\] x10 per Full Pursuit).
 
 ## Names
 
@@ -228,7 +234,3 @@ Each stack of \[Higge\] now grants an additional DMG Bonus +1%.
 [^5]: [欧米嘉·风焰's reply in 诺谛卡机制测试及薪血队行动轴 (NGA, 2025-06-20)](https://bbs.nga.cn/read.php?pid=828611021)
 [^6]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 [^7]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式 (NGA, 欧米嘉·风焰, 2026-05-26)](https://bbs.nga.cn/read.php?tid=46855976)
-
-## Edition differences
-
-- On the mainland client a team cannot hold Bloodtithe together with Lingering Glow or 洞知眼 (a status of the mainland client only); the global client's text has no such clause.

@@ -1,7 +1,7 @@
 ---
 title: "未鏽鎧 檔案"
 description: "未鏽鎧在國際版用戶端有 4 套衣著、49 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "標籤後括號內寫有衣著名的語音，只在未鏽鎧換上該衣著時播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ナイト プロフィール"
   - "A 나이트 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -114,6 +114,26 @@ sources:
 ### 策馬行山河
 
 > 劍尖之上，黃沙之下，一場如常英勇的夢。
+
+黃沙驚亂鐵馬，執轡坐聽琮琤。慶功宴間，戰友問及未鏽鎧的身世，未鏽鎧謙遜地回答：一介不知名的流浪騎士。
+
+何為騎士？戰友又問。
+
+——幫助弱小與無助。
+
+戰友點頭稱讚，說這是仁。
+
+——懲戒邪惡與黑暗。
+
+戰友遞來烤熟的肉，說這是義。
+
+——守護國家與信仰。
+
+戰友們紛紛舉杯，說這是忠。
+
+那你們的信條呢？未鏽鎧問道。
+
+戰友們摟住他空蕩蕩的鎧甲，大笑起來——方才不是剛說過一遍嗎？
 
 #### 蝴蝶鱗粉
 

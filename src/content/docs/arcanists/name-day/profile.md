@@ -1,7 +1,7 @@
 ---
 title: "Name Day profile"
 description: "Name Day has 3 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ネイムデー プロフィール"
   - "네임데이 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -195,7 +195,7 @@ Through carving, memory resists time's slow fade. When the past drifts far enoug
 | Morning | St. Petersburg was always foggy before sunrise; that cold soggy air was a miserable commute for all the early birds ... We're quite the lucky ones; at least we get to eat breakfast before going out on a mission. |
 | Bond: Morning | Do you like video games too? I was up all night with this one, it took me ten hours and 43 minutes to finish. It's kind of like Leap King, only upside down. I just kept jumping down over and over until I finally made it to the ground! There wasn't a reward or anything, but it did feel a sense of pride and accomplishment. |
 | Night | People should take a break before moving on; they always should. |
-| Bond: Night | Я предпочитаю просматривать свою коллекцию ночью. Мягкое освещение в темноте скрывает их ржавые края и придает им немного больше блеска, понимаешь? о, что делает вещь красивой или нет, не обязательно зависит от ее конструкции. Иногда такие аспекты, как освещение — или даже просто название, — придают разницу между мусором и сокровищем. |
+| Bond: Night | I prefer looking at my collection during the night. The soft lighting in the darkness hides their rusty edges and gives them a bit more glow, see? What makes a thing look good or bad is not necessarily their construction. Sometimes aspects like lighting—or even just their name, make the difference between trash and treasure. |
 | Hat and Hair | Braiding hair is so time-consuming, but I'm used to it. When you have siblings and have braided their hair since childhood like I did, you learn not to let your skills get rusty. |
 | Sleeves and Hands | Look at this knife. It's so shiny yet not even a little sharp. All it's good for is stabbing meat off the grill. Still, a nice little gewgaw. |
 | Clothing and Torso | Looking for something? I don't think you'll find it in my pockets. Only a few old photos from Sergiyev Posad and some wooden dolls, that's all. I used to make these dolls for my siblings. Of course, my skills have improved a lot since then. Still, they loved them, I guess because we didn't have much else to play with during those long, dark winters. |
@@ -213,11 +213,11 @@ Through carving, memory resists time's slow fade. When the past drifts far enoug
 | Select Ultimate | The reasons don't matter anymore. |
 | Cast Arcane Skill I | It knows where to go. |
 | Cast Arcane Skill I | It'll come back. |
-| Cast Arcane Skill II | Коротко но ясно. |
+| Cast Arcane Skill II | Short but sweet. |
 | Cast Arcane Skill II | A snowflake with sharp edges. |
 | Cast Ultimate | \*calling whistle\* |
-| Attacked I | Бедняжка. |
+| Attacked I | Poor thing. |
 | Attacked II | It can be hard to reach an understanding. |
 | Battle Victory | I'm glad our employee evaluations take combat results into consideration too. Everyone likes a victory. I'm no exception. |
-| Insight | Basically, it was my own decision that made me who I am now. The "Storm" and so-called fate only played a small part in my life ... ...Я стал Именинником в тот момент, когда написал это в своем заявлении. |
+| Insight | Basically, it was my own decision that made me who I am now. The "Storm" and so-called fate only played a small part in my life ... I became Name Day the moment I wrote it down on my application form. |
 | Bottom of Insight | Do you think this golden rabbit would like some friends? I've thought about making more, but I don't have the same kind of wood anymore. I worry that they might never form a natural bond, like ... ever. |

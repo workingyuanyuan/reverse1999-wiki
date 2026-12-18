@@ -1,7 +1,7 @@
 ---
 title: "愛茲拉"
 description: "愛茲拉是 6 星星靈感輔助角色，消耗生命為全隊提供護盾，並種植能增益或削弱的蘑菇。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "愛茲拉的兩個咒語都會消耗自身一部分當前生命：1 階與 2 階消耗 15%，3 階消耗 10%。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "圖片檔，2023-12-12 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/e/e0/Ezra.png/revision/latest?cb=20231212091320
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色、技能與狂想資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Ezra，修訂版 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
   - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-12-22）"
@@ -163,9 +163,15 @@ sources:
 - **電能**：科技的產物，用來使用精密器械（可以疊加，最多疊加30層，不可驅散）
 - **電湧增幅**：當蘑菇處於【湧動電場lv2】【湧動電場lv3】下，回合開始會立刻生長至成熟
 - **疊加護盾**：額外使己方全體獲得同等於2階【勉勵以精神】賦予的【護盾】，若目標已持有護盾，將【勉勵以精神】的護盾值疊加至原護盾上，不超過自身最大生命\*60%
-- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）
+- **薪血**：己方隊伍每累計損失3000生命，薪血+1（受到攻擊損失的生命僅記錄30%）；與【餘輝】【洞知眼】無法同時存在
 - **湧動電場lv2**：己方角色術法威力+25%，創傷加成+15%，持續3回合
 - **湧動電場lv3**：己方角色儀式威力+35%，術法威力+25%，創傷加成+15%，持續2回合
+- **餘輝**：任意敵方被賦予【燃燒】【光暈】將累積【餘輝】，怪物數量越少，累積的【餘輝】越多；與【薪血】【洞知眼】無法同時存在
+- **洞知眼**：在使用咒語前，若至少擁有6個【洞知點】，可進入【弱點洞穿】階段；與【餘輝】【薪血】無法同時存在
+- **燃燒**：受到治療效果降低15%（效果不疊加)；回合結束時受到基於攜帶者攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層燃燒僅視為1個【狀態異常】，生效後扣除一半層數)
+- **光暈**：受到治療效果降低25%（效果不疊加)；回合結束時受到基於初始來源攻擊\*4%的本源創傷（效果可疊加，最多可疊加30層，多層光暈僅視為1個【狀態異常】，生效後扣除一半層數)
+- **洞知點**：至多存儲15點
+- **弱點洞穿**：至多將10個【洞知點】帶入此階段，可消耗【洞知點】釋放相同靈感的【洞知】角色的【洞知咒語】
 
 ## 名稱
 
@@ -181,7 +187,3 @@ sources:
 - 1.5 版中，勉勵以精神給予的護盾不受受治療效果降低的影響，且這種護盾無法疊加。[^1]
 
 [^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-12-22）](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
-
-## 版本差異
-
-- 中國大陸版中，隊伍無法同時持有薪血與餘輝或洞知眼；國際版文字沒有這項條款。

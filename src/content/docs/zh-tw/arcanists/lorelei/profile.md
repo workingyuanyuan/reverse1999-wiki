@@ -1,7 +1,7 @@
 ---
 title: "羅蕾萊 檔案"
-description: "羅蕾萊在國際版用戶端有 2 套衣著、34 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+description: "羅蕾萊在國際版用戶端有 3 套衣著、34 句語音。"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ローレライ プロフィール"
   - "로렐라이 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -106,6 +106,36 @@ sources:
 ### 進階皮膚
 
 > 人們從四面八方來，於水泉邊沉沉入夢。
+
+### 礁骨迴響
+
+> 以指節，以歌聲，以魂靈的儀容……駐足聆聽，如癡如醉地擱淺。
+
+磚牆內，撫養者訴說愛意，厚重的大門卻阻擋了陽光。溫暖的手掌將懷抱著她，卻也將她緊緊束縛。
+
+直到那清冷的聲音響起，教會她自由的含義，給予她盡情歌唱的承諾。唱一首歌吧，那個聲音說，尋找更多的夥伴。
+
+潔白的海螺鳴響，悅耳的歌謠隨之輕舞。浪花聲中，一個個彩虹色的泡泡浮現——社會的規訓、道德的約束、甚至是生命本身，這些牢籠都在陽光的照耀下融化。而此時此刻，她無需在意這一切，只需要唱歌，再下一首歌。
+
+海浪往復，螺號鳴響。迷茫的靈魂於此側耳傾聽，在歌聲中尋得那份被她慷慨分享的自由。你看——他們已從生命中解脫，在這片海岸陪伴著她，直至永遠。
+
+#### 凝結的聲音
+
+流光溢彩的海螺——從黑色的海底撈起，再用月光所輝照的珍珠串聯。
+
+在她震動空腔吹奏頌歌之前，它們如綬帶般安靜地凝結在她的身上。
+
+#### 禁錮，抑或喚醒
+
+金色的指骨，緊縛著緞帶與咽喉。
+
+於他者而言，這是對忠誠與誓言的束縛；於受訪者而言，這更像一次天性的釋放——她不需要再擔心不穩定的血統與幻覺，只需隨心編織曲調，無拘無束地唱下去。
+
+#### 撫慰亡者的絲綢
+
+一雙冷灰色的綢緞手套，以偏光藍線繡製紋飾。
+
+她的歌聲引來生命，她的雙手為亡魂整理儀容，於是它們的白骨永遠駐足在此。
 
 ## 語音
 

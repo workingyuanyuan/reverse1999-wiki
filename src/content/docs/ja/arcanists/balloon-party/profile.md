@@ -1,7 +1,7 @@
 ---
 title: "バルーンパーティー プロフィール"
 description: "バルーンパーティーはグローバル版クライアントにコスチューム3着、ボイス34件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "テキストはグローバル版クライアント 3.9 のもの。中国本土版は 2 バージョン先行している。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "气球派对 档案"
   - "벌룬 파티 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -136,6 +136,16 @@ sources:
 ### 銀翅の唄
 
 > しー…あれは？わぁ、ちょうちょだ！
+
+盛大な祭りの熱気は、例年どおり夜まで続いている。少女たちの冠に揺れる銀の飾りがちりんちりんと涼やかな音を立て、ひとしきり歌の掛け合いが終わると、今度は勇ましい若者たちが闘牛場へ、あるいは脚鼓の踊りの輪へと繰り出していく。お年寄りたちでさえ、今夜ばかりは夜明けまで共に笑い明かすのだ。
+
+だが、子どもたちはどこに行ったのだろうか。
+
+まだ歩けないほど小さな子たちは、母親の腕に抱かれてあどけない声を上げている。それより少し大きな子どもたちは、小さな背負い籠とひらひら舞う蝶の後を追い、こっそりと夜の闇に紛れ込んでいった。村で一番澄んだ声を持つ子は口をつぐみ、最も美しい音色を響かせる笛も懐にしまわれる。手を取り、肩を並べて進む彼らの道行きに寄り添うのは、かすかな虫の音と、幽かな薬草の香りばかりだ。
+
+歩みを進めるうちに、子どもたちの足取りはどんどん軽やかになっていく。暗がりを恐れていた子が今では先頭を歩き、転ぶのを怖がっていた子が石板や石段をぴょんぴょんと跳び越えていく。人前で声をかけられるのさえ怯えていた子も小さな声で、「ねえ、これからどこに冒険に行くの？」と尋ねる。
+
+前を歩いていた小さな背負い籠がふと振り返る。月明かりに照らされて銀の影がきらりと光り、その顔はよく見えない。「しっ、今夜はわたしたちだけの宴があるの。大人たちには、絶対に内緒だからね」
 
 #### 油紙の凧
 

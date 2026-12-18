@@ -1,7 +1,7 @@
 ---
 title: "레콜레타 프로필"
-description: "글로벌 클라이언트에서 레콜레타의 의상은 4벌, 음성은 50개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+description: "글로벌 클라이언트에서 레콜레타의 의상은 4벌, 음성은 49개다."
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 레콜레타에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "虚构集 档案"
   - "レコレータ プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -178,7 +178,6 @@ sources:
 | 미래에 관하여 | 멕시코시티의 간디 서점에서 한 시인을 만났는데, 가장 중요한 건 시를 짓는 게 아니라 ‘언제나 시인의 삶을 사는 것’이라면서 카페를 벗어나 여기저기 떠돌아다녀야 한다고 그러더라고요. 그때 전 생각했죠. 미래에 저는 카우보이가 될 수도, 명사수가 될 수도 있다는 것을요! |
 | 혼자일 때 | 아뇨... 아무것도 아니에요. 그냥 아직도 불안감이 끊이지 않는 바다 위를 표류하는 카밀라의 배에 있다는 착각이 들었을 뿐이에요. 이런 착각은 사라지지 않을 것 같네요. 그렇죠? |
 | 인사 | 버틴이 문을 벌컥 열고 들어왔는데, 그녀는 우리가 처한 현실 속에서 벗어난 것 같은 표정을 짓고 있었다. 오! 어서 오세요. 무슨 일로 찾아오셨어요? |
-| 인사 (문자, 그 시작과 끝) | 버틴이 문을 벌컥 열고 들어왔는데, 그녀는 우리가 처한 현실 속에서 벗어난 것 같은 표정을 짓고 있었다. 오! 어서 오세요. 무슨 일로 찾아오셨어요? |
 | 아침 | 좋은 아침이에요! 글을 쓰기에는 가장 적합하지 않은 시간이지만, 커피를 마시거나, 수다를 떨거나, 보드게임을 하기에는 딱이네요. 일은 점심시간이 끝난 후에 재개해야겠어요. |
 | 신뢰-아침 | 요즘 \<영광의 폐허와 은유의 안내서\>에 관한 평가를 수집하고 있는데, 그중에서는 마커스가 쓴 게 가장 자세했어요. 하지만 오늘 일어나 생각해 보니 역시 한 글자도 고치지 않는 게 좋겠더라고요. |
 | 밤 | 오늘 밤은 억누를 수 없는 허기, 영혼까지 취할 것 같은 술, 그리고 승냥이의 호박색 눈과 소노라 사막의 끝없는 지평선을 묘사한 시로 이루어져 있어요. 네. 사람을 다소 광분하게 만들지만, 동시에 아무 의미가 없기도 하죠. |

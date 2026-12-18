@@ -1,7 +1,7 @@
 ---
 title: "スヴィスティ プロフィール"
 description: "スヴィスティはグローバル版クライアントにコスチューム5着、ボイス51件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "ラベルの後の括弧にコスチューム名があるボイスは、スヴィスティがそのコスチュームを着ているときだけ流れる。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "北方哨歌 档案"
   - "윈드송 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -151,7 +151,7 @@ sources:
 
 優秀な吸血鬼ハンターには、鋭い嗅覚と真実を見抜く目が求められる。幸運にも、彼女はその両方を兼ね備えている。
 
-彼女がこの地へ来た理由は二つある。一つは、理線学の研究費に充てるに十分な懸賞金。そしてもう一つは、ある華やかで謎めいた招待状だ。
+彼女がこの地へ来た理由は二つある。一つは、理線学の研究費に充てるのに十分な懸賞金。そしてもう一つは、ある華やかで謎めいた招待状だ。
 
 危険と言っても、暴れる地脈の乱気流を見た彼女にとって、取るに足らない話だ。
 

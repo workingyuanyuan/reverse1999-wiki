@@ -1,7 +1,7 @@
 ---
 title: "槲寄生 檔案"
 description: "槲寄生在國際版用戶端有 4 套衣著、49 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "標籤後括號內寫有衣著名的語音，只在槲寄生換上該衣著時播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ドルーヴィスⅢ プロフィール"
   - "드루비스 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -114,6 +114,18 @@ sources:
 ### 鬧蛾兒
 
 > 正是春歸時。
+
+長安的街頭巷尾，人人都遇見了她。
+
+她的飄帶飛舞，如同金黃的雲跡，珍珠墜飾飛轉之間勝似流星。她舞過花團錦簇的庭園，任憑文人墨客為她題詩作畫；她舞過人潮湧動的集市，卻從不為自己引起的喧鬧或寂靜而駐足。
+
+朝堂的眼線向上急報：忽然現身的胡人女子，來此究竟有何深意？是為了討一份封賞，還是意圖在同夥作亂之前，蒙蔽人們的雙眼？
+
+而她只是跳一支胡旋。
+
+她蹁躚、迴旋，越過觥籌交錯，越過勾心鬥角，越過讚美，越過企圖，越過猜忌。這一支舞蹈，從不為任何人的期待，只為自己的靈魂——為它和旋律長久、深遠的共鳴。
+
+她從來都是自由的，不論是在橡樹枝頭，還是在遙遠的夢境之中。
 
 #### 撚金雪柳鬧蛾冠
 

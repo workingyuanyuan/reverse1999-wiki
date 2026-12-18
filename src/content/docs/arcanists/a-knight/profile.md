@@ -1,7 +1,7 @@
 ---
 title: "A Knight profile"
 description: "A Knight has 4 garments and 49 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while A Knight wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ナイト プロフィール"
   - "A 나이트 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -114,6 +114,26 @@ A Knight: Dost thee desire using thy arcane skill to open a mouth on this armor,
 ### Galloping Across Time
 
 > His bravery endures in the dream, on his sword, on the new battlefield.
+
+Iron steeds gallop through the yellow sands, stirring up storms of dust. A Knight sits at ease, reins still in hand, listening to the delicate ringing of melodies. At the victory feast, a comrade asks about A Knight's origins. A Knight humbly replies that he is but an unknown wandering knight.
+
+"What does it mean to be a knight?" his comrade asks.
+
+"To aid the weak and the helpless."
+
+His comrade nods in approval. "That is benevolence."
+
+"To punish evil and drive back the darkness."
+
+His comrade offers him a piece of roasted meat. "That is righteousness."
+
+"To defend one's homeland and faith."
+
+One by one, his comrades raise their cups. "That is loyalty."
+
+"And what, then, is your creed?" A Knight asks.
+
+His comrades throw their arms around his empty suit of armor and burst into laughter. "Didn't we just go over it?"
 
 #### Butterfly Scale Powder
 

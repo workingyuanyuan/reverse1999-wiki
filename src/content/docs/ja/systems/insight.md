@@ -1,7 +1,7 @@
 ---
 title: "洞察とレベル"
 description: "リバース：1999 の洞察：★5・★6は洞察3でレベル60、★2〜★4はレベル50まで。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "洞察するとレベル1に戻り、上限が上がる。★2、★3、★4の神秘学家は洞察2のレベル50が最大。"
 lastVerified: 2026-11-23
 aliases:
@@ -17,16 +17,16 @@ aliases:
   - "咬噛銭貨"
   - "톱니 동전"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_cosume.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_cosume.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroConfig.lua（レベルアップ消費の計算）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/HeroConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（洞察で上がるステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_rank.json と素材名"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_cosume.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_cosume.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroConfig.lua（レベルアップ消費の計算）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/HeroConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（洞察で上がるステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_rank.json と素材名"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character_rank.json
   - title: "Reverse: 1999 Wiki (Fandom)、Insight、版 20796"
     url: https://reverse1999.fandom.com/wiki/Insight?oldid=20796
 ---

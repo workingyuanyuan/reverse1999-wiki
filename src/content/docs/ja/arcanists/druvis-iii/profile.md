@@ -1,7 +1,7 @@
 ---
 title: "ドルーヴィスⅢ プロフィール"
 description: "ドルーヴィスⅢはグローバル版クライアントにコスチューム4着、ボイス49件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "ラベルの後の括弧にコスチューム名があるボイスは、ドルーヴィスⅢがそのコスチュームを着ているときだけ流れる。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "槲寄生 档案"
   - "드루비스 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -116,6 +116,18 @@ sources:
 ### 華舞の羅裙
 
 > 春が帰す頃に。
+
+長安の大通りから路地裏に至るまで、その姿を目にしなかった者はいない。
+
+舞い上がる帯は黄金の雲のようにたなびき、揺れ動く真珠は流星のごとく輝く。花咲く庭園で舞えば文人たちが競い描くが、賑やかな街を舞い抜ける彼女は、自らが呼んだ喧騒にも静寂にも留まることはなかった。
+
+朝廷の密偵から、上層部に急報が届く。「突如現れた胡人の女、その真の狙いは何か？　恩賞を得るためか、それとも仲間が騒乱を起こす前に、人々の目を逸らす企みか？」
+
+だが彼女は、ただ胡旋の舞を舞うだけだ。
+
+軽やかに舞い、くるりと回る。行き交う盃も、醜い争いも越えて――称賛も、企みも、疑いの視線さえも越えていく。この舞は、誰かの期待に応えるためのものではない。ただ己の魂のため、久遠の旋律と深く共鳴し続けるために。
+
+彼女はいつでも自由なのだ。オークの枝の上にいる時も、遥かな夢に微睡む時も。
 
 #### 金と雪柳の閙蛾冠
 

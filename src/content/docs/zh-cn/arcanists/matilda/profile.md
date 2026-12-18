@@ -1,7 +1,7 @@
 ---
 title: "玛蒂尔达 档案"
 description: "玛蒂尔达在国际版客户端有 3 套衣着、34 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "マチルダ プロフィール"
   - "마틸다 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -118,6 +118,12 @@ sources:
 ### 天才假日
 
 > 你最该领略的风景就在这里。
+
+“好好领略它的杰出、优雅和伟大吧！”——明信片上的笔迹似乎格外用力，墨水在纸面上洇开了一小片蓝紫色。
+
+哪怕在假期中，真正的第一名也心系基金会的使命。与明信片一起寄出的，还有简塔·曼塔天文台的各项数据、不同角度的照片，以及玛蒂尔达作为占卜学天才的专业意见。
+
+所有的内容被她一并塞进邮筒，除了内心的雀跃与躁动。玛蒂尔达拭去因炎热而渗出的汗水，她说服自己，所做的一切都是为了让自己的专业能力得到认可，绝非因为心中藏着一些想要分享的、属于旅途中的愉快。
 
 #### 吉祥金铃
 

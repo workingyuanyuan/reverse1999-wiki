@@ -1,7 +1,7 @@
 ---
 title: "Barcarola profile"
 description: "Barcarola has 3 garments and 50 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Barcarola wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "バルカローラ プロフィール"
   - "바르카롤라 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -173,7 +173,7 @@ The interviewee eagerly asks if we noticed the changes to this curious contrapti
 | Hobby | On the "Free Breeze," I met people from all around the world. The way they spoke and the music they sang always made me wonder: What must life be like where they're from? |
 | Praise | Your command is precise, polished, and poised— you would make for an amazing conductor! |
 | Intimacy | I very much enjoy visiting others here in the suitcase. Each one of them brings their own rhythms; music from different cultures across time and space ... You know what? We should prepare a concert—no, that's too small! Let's arrange a world tour! |
-| Chitchat I | Sul mare luccica, l'astro d'argento. Placida è l'onda, prospero è il vento. Venite all'agile, barchetta mia. Santa Lucia, Santa Lucia. |
+| Chitchat I | Silver stars shine upon the sea. Feel the gentle waves and warm breeze. Sail with me beneath the stars. Santa Lucia, Santa Lucia. |
 | Chitchat II | If you ever consider remodeling your suitcase, I would be happy to assist you in improving the acoustic environment. With the right design, we could make this a place fit for beautiful music. Naturally, we might want to add some sound insulation so that a certain rock star here can be as loud as she likes. |
 | Monologue | I wonder what the people back in Cremona think about me. I never told anyone about my music or my job on the "Free Breeze." I wonder how Papà and Mamma would react. Would they invite me back like they would all those virtuoso violinists? And if they did ... would I go? |
 | Deployment | The performance is about to start. Please sit back, relax, and enjoy. |

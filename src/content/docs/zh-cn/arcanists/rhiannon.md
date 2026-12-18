@@ -1,7 +1,7 @@
 ---
 title: "小瑞安侬"
 description: "小瑞安侬是 6 星兽灵感辅助角色，造成精神创伤、增益全队并给予队伍额外行动回合。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1112（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
 caveat: "使役通感初始能量为 0%，要充满到 100% 才能给予队伍额外回合；洞悉三会让它从 70% 开始。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "图片档，2026-05-20 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/bf/Rhiannon.png/revision/latest?cb=20260520190022
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"

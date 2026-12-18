@@ -1,7 +1,7 @@
 ---
 title: "氣球派對 檔案"
 description: "氣球派對在國際版用戶端有 3 套衣著、34 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "バルーンパーティー プロフィール"
   - "벌룬 파티 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -136,6 +136,16 @@ sources:
 ### 銀翅謠
 
 > 噓，那是？啊呀——是一簇蝶！
+
+這場盛會如常舉行到晚上。姑娘們的帽飾上碎銀叮噹，一輪對歌罷了，英姿勃勃的身影們又出現在鬥牛場和踩鼓舞會。即使是上了年紀的人，今夜也要一同熱鬧到天明。
+
+但孩子們哪裡去了？
+
+最小的那些尚未學步，還在母親懷裡咿咿呀呀。而大一點的孩子們，追著小背簍和忽閃忽閃的蝴蝶，悄悄地隱入了夜色之中。嗓音最亮的孩子噤了聲，村裡最婉轉的竹笛也被揣進了口袋裡。他們手牽手、肩並肩，一路只有微弱的蟲鳴和清幽的藥香。
+
+走著走著，孩子們的腳步輕快起來。那個怕黑的孩子如今走在前面；那個害怕跌倒的孩子一蹦一跳地越過石板和臺階；那個害怕被當眾點名的孩子小聲開了口，他問，我們這是要去哪裡冒險呀？
+
+領路的小背簍轉過身來，月光下銀影忽閃，看不清她的容顏——噓，今夜我們有自己的盛宴，誰也不許告訴大人。
 
 #### 竹骨紙面箏
 

@@ -1,7 +1,7 @@
 ---
 title: "召喚と天井"
 description: "リバース：1999 の召喚確率と天井：★6の基礎確率は1.5%、60回連続未出現で上昇し、70回以内に★6確定。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）とグローバル版クライアント 111.0.1080（バージョン 3.9）。両版にある召喚の種類のルールは同一"
+appliesTo: "リバース：1999、中国本土版クライアント 113.0.1455（バージョン 4.1）とグローバル版クライアント 112.0.1112（バージョン 3.9）。両版にある召喚の種類のルールは同一"
 caveat: "天井の回数を共有し次へ引き継ぐのは期間限定キャラ召喚のみ。このルールが挙げるのは回数と上昇した確率で、すり抜け後の確定はその召喚のピックアップキャラを指す。"
 lastVerified: 2026-12-16
 aliases:
@@ -21,10 +21,10 @@ aliases:
 sources:
   - title: "re1999-data, mainland client 113.0.1455: const.json (summon rules), summon_pool.json, summon_pool_detail.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global, global client 111.0.1080: const.json and summon_pool_detail.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, global client 112.0.1112: const.json and summon_pool_detail.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "Reverse: 1999 Wiki (Fandom), Summons, revision 91812"
     url: https://reverse1999.fandom.com/wiki/Summons?oldid=91812
 ---
@@ -63,7 +63,7 @@ sources:
 | コラボ召喚 | 独自 | リセット | 50%、外れた場合は次が確定 |
 | その他の期間限定イベント召喚（湖の豊穣、湖の契約、湖の礼遇、湖の啓示、湖の贈り物、湖の約束、朔日の飛雪） | 独自 | リセット | 各召喚のルールどおり |
 
-朔日祭限定召喚、周年限定召喚、パレード限定召喚の神秘学家は他の種類の召喚には追加されず、後の同種召喚か限定復刻召喚で再登場する。これらの召喚では1回ごとにシークレットボイスを1個獲得し、召喚ショップで限定神秘学家、ピックアップ★5、または素材と交換できる。シークレットボイスはショップ終了時に期限切れとなる。
+朔日祭限定召喚、周年限定召喚、パレード限定召喚の神秘学家は他の種類の召喚には追加されず、後の同種召喚か限定復刻召喚で再登場する。このうちルールにシークレットボイスが記された召喚では1回ごとにシークレットボイスを1個獲得し、シークレットショップで限定神秘学家または素材と交換できる。一部の召喚ではピックアップ★5とも交換できる。シークレットボイスはショップ終了時に期限切れとなる。同じ種類のほかの召喚では獲得できない。
 
 召喚の種類は、ルールに括弧で示された種類で決まる（例：【限时角色征集】）。期間限定イベント召喚（限时活动征集）という名前の召喚の一部は期間限定キャラ召喚の種類に属し、回数を共有する。ほかのイベント召喚は共有しない。
 

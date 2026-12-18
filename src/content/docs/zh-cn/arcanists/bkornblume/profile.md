@@ -1,7 +1,7 @@
 ---
 title: "柏林以东 档案"
 description: "柏林以东在国际版客户端有 3 套衣着、34 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1422（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
 caveat: "简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "コーンブルメ プロフィール"
   - "콘블룸 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -132,6 +132,14 @@ sources:
 ### 铅红的真相
 
 > 近一些，再近一些。最终，最后。
+
+年轻的记者穿梭于大街小巷，在钢筋混凝土的森林中追寻案件的气息。然而，当她抓住线索、赶去证实之时，却往往只来得及看到受害者胸口绽放的鲜红。
+
+难道一名记者应该就此放弃吗？不。为了把真相的花瓣夹进笔记本中，她需要付出更多。记者小姐走访相关人士，拼凑混乱的发言，勘查现场的线索，试图找出真正的答案。但她不知道的是，四下奔走之际，罪恶的视线已将她紧紧盯住，准备让这名看似普通的年轻记者成为下一个受害者——
+
+凶手靠上前去，却发现记者小姐早从镜中注视着自己。记者小姐转过身来，手里的透明袋装着一把手枪。
+
+“小心点，我懂得如何使用手枪——作为探长的老朋友，我有幸以案件记者的身份，替他保管这件证物。现在请您站在原地别动，警察马上就到。”
 
 #### 调查套装
 

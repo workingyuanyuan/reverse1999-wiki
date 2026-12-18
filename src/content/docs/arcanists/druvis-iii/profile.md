@@ -1,7 +1,7 @@
 ---
 title: "Druvis III profile"
 description: "Druvis III has 4 garments and 49 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Druvis III wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ドルーヴィスⅢ プロフィール"
   - "드루비스 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -104,6 +104,18 @@ Druvis III: Perhaps, we can only truly understand what the American Dream is aft
 ### Lady With Nao'E
 
 > Spring has returned.
+
+In the streets and alleys of Chang'an, everyone has crossed paths with her.
+
+Her ribbons flutter like trails of golden clouds, her pearl pendants spinning like shooting stars. She dances through flower-laden gardens, where poets and scholars compete to immortalize her in verse and paint. She dances through bustling markets, never stopping to acknowledge the commotion—or the silence—she leaves in her wake.
+
+An urgent report reaches the court: What brings this foreign lady, who has appeared out of nowhere, to Chang'an? Is she here to seek a reward, or to distract the people before her accomplices stir up trouble?
+
+But she is simply performing the Sogdian Whirl.
+
+She twirls and spins, beyond clinking goblets and tangled intrigues, beyond praise and plotting, beyond suspicion and schemes. This dance has never been about living up to anyone else's expectations. It is for her own soul alone—to its enduring, profound resonance with the melody.
+
+She has always been free, whether perched upon an oak branch or wandering through some distant dream.
 
 #### Nao'E Willow Tiara
 

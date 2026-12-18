@@ -1,7 +1,7 @@
 ---
 title: "Star arcanists"
 description: "Reverse: 1999 has 29 arcanists of the Star Afflatus."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "An arcanist whose global release says not yet is out only on the mainland China service; the mainland service runs about two versions ahead."
 lastVerified: 2026-11-22
 aliases:
@@ -10,23 +10,23 @@ aliases:
   - "천체 영감 마도학자"
   - "星灵感神秘学家"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global, global client 111.0.1077: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global, global client 112.0.1112: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom): release dates"
     url: https://reverse1999.fandom.com/
 ---
 
 | Arcanist | Rarity | Damage | Euphoria | Mainland release | Global release |
 | --- | --- | --- | --- | --- | --- |
-| [37](/arcanists/37/) | 6 stars | Mental | mainland only | 2023-10-19 | 2024-02-29 |
+| [37](/arcanists/37/) | 6 stars | Mental | yes | 2023-10-19 | 2024-02-29 |
 | [Barcarola](/arcanists/barcarola/) | 6 stars | Mental | no | 2024-12-12 | 2025-03-27 |
 | [Cheng Heguang](/arcanists/cheng-heguang/) | 6 stars | Reality | no | 2026-02-12 | 2026-05-07 |
 | [Ezio Auditore](/arcanists/ezio-auditore/) | 6 stars | Reality | no | 2025-08-07 | 2025-08-07 |
 | [Ezra](/arcanists/ezra/) | 6 stars | Mental | yes | 2023-12-21 | 2024-05-09 |
 | [Flutterpage](/arcanists/flutterpage/) | 6 stars | Reality | no | 2024-11-21 | 2025-03-06 |
-| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) | 6 stars | Reality | no | 2026-09-24 | not yet |
+| [Huntsworn Lilya](/arcanists/huntsworn-lilya/) | 6 stars | Reality | no | 2026-09-24 | 2026-12-17 |
 | [Kiperina](/arcanists/kiperina/) | 6 stars | Mental | no | 2025-04-24 | 2025-07-24 |
 | [Liang Yue](/arcanists/liang-yue/) | 6 stars | Reality | yes | 2025-01-16 | 2025-04-24 |
 | [Lilya](/arcanists/lilya/) | 6 stars | Reality | yes | 2023-05-31 | 2023-10-26 |

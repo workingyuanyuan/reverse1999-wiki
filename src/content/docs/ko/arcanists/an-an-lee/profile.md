@@ -1,7 +1,7 @@
 ---
 title: "안안 리 프로필"
 description: "글로벌 클라이언트에서 안안 리의 의상은 4벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "泥鯭的士 档案"
   - "リー・アンアン プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -116,6 +116,12 @@ sources:
 ### 송운지간
 
 > 날 없는 검이라, 바로 이거야!
+
+베갯머리에서 신선을 만나고, 구름 아래서 웃으며 솔바람을 마시네. 꿈에 빠져들 때만 해도, 안안은 같은 일을 하면서도 이토록 다른 기분을 느낄 수 있으리라고는 생각지 못했다.
+
+산속에 은거하면 수도 요금도, 전기 요금도, 집세도 걱정할 필요가 없다. 도를 닦아 신선이 되는 길에 들어서면, 그때부터는 바람과 이슬만 먹고 살 테니 하루 세 끼 배를 채우느라 분주할 일도 없다. 무엇보다 단약을 빚고 약을 지어 사람들을 치료하든, 부적을 그리고 도술을 부려 귀신과 마귀를 쫓든, 모두 제 마음 내키는 대로 할 수 있다. 구름 사이에서 검을 휘두르고, 소나무 아래서 자연의 도를 닦는 삶이라니. 하나같이 이곳저곳 손님을 찾아다니며 비위를 맞추는 것보다 만 배는 더 자유롭고 멋지지 않은가!
+
+잠에서 깨어 보니 익숙한 풍경이 다시 눈앞에 펼쳐졌다. 안안은 침대에 누운 채 한숨을 내쉬었지만, 이내 몸을 일으켜 벌떡 일어났다. 그래도 이 도시에는 자기가 사랑하는 초콜릿과 굴전이 있으니까!
 
 #### 여의 연꽃 화관
 

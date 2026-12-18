@@ -1,7 +1,7 @@
 ---
 title: "Lorelei profile"
-description: "Lorelei has 2 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+description: "Lorelei has 3 garments and 34 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ローレライ プロフィール"
   - "로렐라이 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -106,6 +106,36 @@ Lorelei: And I wish you many blessings, my kind interviewer!
 ### Advanced Skin
 
 > From every corner of the world they come, to dream deeply by the fountain's side.
+
+### Song of the Skeletal Reefs
+
+> In tapping, in humming, in the spirit's enrapturing visage, one is lost to the Klein Blue sea.
+
+Behind brick walls, her caretakers spoke of love, yet heavy doors kept the sunlight out. Warm hands held her close, but they held her captive, too.
+
+Until a cool, distant voice spoke, teaching her what freedom meant and promising that she could sing to her heart's content. "Sing a song," the voice said. "Find more companions."
+
+A white conch sounded, and a sweet melody danced upon its call. Amid the sound of the waves, rainbow-colored bubbles began to rise—social conventions, moral constraints, even life itself. All those cages melted beneath the sunlight. And in that moment, she didn't need to care about any of it. She only needed to sing, one song after another.
+
+The waves rolled back and forth, and the conch rang out. Lost souls stopped to listen, finding in her song the freedom she so freely shared. Look—they have escaped the confines of life itself, and now they remain here with her on this shore, forever.
+
+#### Voice Given Shape
+
+Lustrous seashells—drawn from the black depths of the sea and strung together with pearls bathed in moonlight.
+
+Before she sets their hollow chambers singing her hymn, they rest quietly against her body like ribbons.
+
+#### Freedom in Confinement
+
+Golden finger bones, tightly bound to her throat with ribbons.
+
+To others, they are restraints of loyalty and vows. To the interviewee, they are more like a release of her true nature—she no longer needs to fear an unstable bloodline or hallucinations. She only needs to weave melodies as she pleases and sing on, free from all restraint.
+
+#### Spirit-Soothing Silk
+
+A pair of cool gray silk gloves embroidered with iridescent blue thread.
+
+Her song calls forth life; her hands tend to the dead. And so, these bones remain here forever.
 
 ## Voice
 

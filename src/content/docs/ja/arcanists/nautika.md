@@ -1,7 +1,7 @@
 ---
 title: "ノーティカ"
 description: "ノーティカは★6の霊本源の血の薪神秘学家で、自身のHPを消費し最大HPに基づくリアルダメージを与える。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "ノーティカのアルティメットはモキシーを使わない。信仰が8に達すると発動でき、チームの血の薪が増えるたびに信仰を1得る。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2025-05-16 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/27/Nautika.png/revision/latest?cb=20250516021018
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Nautika、版 101999"
     url: https://reverse1999.fandom.com/wiki/Nautika?oldid=101999
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili、春风满马、2025-05-15）"
@@ -189,11 +189,17 @@ MPの代わりに信仰を獲得する。【血の薪】が増加するたびに
 - **地母神の加護**：攻撃を受けると、【温もり】を1スタック獲得する。被回復効果+10%。自身の失ったHPの10%につき、追加で被回復効果+5%（最大40%まで）。
 - **逆境Ⅰ**：ダメージ軽減とダメージボーナス+10%。自身の失った最大HPの10%につき、追加でダメージ軽減とダメージボーナス+2.5%（最大20%まで）。
 - **生贄**：ターン終了時、【血の薪】をできるだけ多く消費する。消費した【血の薪】8点につき、【生贄】ポイントを3点獲得する。【生贄】ポイントが3点以上の場合、【千万もの傷痕】を発動する。そうでない場合は【千万もの春】を発動する。（チャネル中は行動不可、【生贄】ポイントは最大24点まで獲得可能）
-- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1。（ただし、攻撃で受けたダメージは、30%分のみが換算される）
+- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1（ただし、攻撃で受けたダメージは、30%分のみが換算される）。【残光】【炯眼】と同時に存在不可。
 - **地母神の口づけ**：範囲攻撃。残りHPの20%を失い、敵全員に150%のリアルダメージを与え、追加で自身の最大HP×15%を攻撃力として、100%のリアルダメージを与える。
 - **帰還**：HPが0になる攻撃を受けても踏み止まり、自身のマイナス効果をすべて解除し、発動者の最大HP×30%分のHPを回復する。（効果発生後に解除される。スタック不可）
 - **千万もの傷痕**：範囲攻撃。【生贄】ポイントと同じ回数の攻撃を与える。毎回、ランダムな対象1体に自身の最大HP×25%を攻撃力として、100%のリアルダメージを与える。その後、敵全員に自身の最大HP×50%を攻撃力として、100%のリアルダメージを与え、さらに消費した【生贄】ポイント1点につき、自身のHPを最大HP×5%分回復する。
 - **千万もの春**：範囲攻撃。敵全員に500%のリアルダメージを与える。その後、追加で敵全員に自身の最大HP×25%を攻撃力として、100%のリアルダメージを与え、さらに自身のHPを最大HP×15%分回復する。
+- **残光**：任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。【残光】は【血の薪】【炯眼】と同時に存在不可。
+- **炯眼**：【洞見ポイント】が6点以上の場合、スペル使用前に専用ボタンから手動で発動でき、【炯眼開眼】段階に移行可能。【残光】【血の薪】と同時に存在不可。
+- **燃焼**：被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **光輪**：被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **洞見ポイント**：最大15個保存可能。
+- **炯眼開眼**：最大10点の【洞見ポイント】をこの段階に持ち込み可能。【洞見ポイント】を消費し、同じ本源を持つ【洞見】系キャラの【洞見スペル】を発動できる。
 
 ## 名前
 
@@ -230,7 +236,3 @@ MPの代わりに信仰を獲得する。【血の薪】が増加するたびに
 [^5]: [欧米嘉·风焰による「诺谛卡机制测试及薪血队行动轴」での返信（NGA、2025-06-20）](https://bbs.nga.cn/read.php?pid=828611021)
 [^6]: [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-06-26）](https://www.bilibili.com/video/BV1uEKdzgEHx/)
 [^7]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式（NGA、欧米嘉·风焰、2026-05-26）](https://bbs.nga.cn/read.php?tid=46855976)
-
-## 版による違い
-
-- 中国本土版では、チームは血の薪を残光や洞知眼（中国本土版だけの状態）と同時に持てない。グローバル版のテキストにはこの条項がない。

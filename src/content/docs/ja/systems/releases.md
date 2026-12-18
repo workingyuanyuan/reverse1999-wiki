@@ -1,7 +1,7 @@
 ---
 title: "実装日"
 description: "リバース：1999 の神秘学家の多くは、中国本土版の78〜209日後にグローバル版へ実装される。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "グローバル版の実装は中国本土版の 0 日後から 209 日後まで。中国本土版にのみ実装された神秘学家には、発表されるまでグローバル版の日付がない。"
 lastVerified: 2026-11-23
 aliases:
@@ -16,24 +16,21 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom)：各神秘学家のインフォボックスの実装日、2026-11-22 に読んだもの"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## 両版の実装の間隔
 
-両方の版に実装された 130 人の神秘学家のうち、5 人はグローバル版にも中国本土版と同じ日に実装された：[アレクシオス](/ja/arcanists/alexios/)、[エツィオ](/ja/arcanists/ezio-auditore/)、[カサンドラ](/ja/arcanists/kassandra/)、[ノラ](/ja/arcanists/nora/)、[双子](/ja/arcanists/the-twins/)。ほかは 78 日後から 209 日後で、中央値は 140 日。2025-06-01 以降に中国本土版に実装された神秘学家では、中央値は 84 日。
+両方の版に実装された 133 人の神秘学家のうち、5 人はグローバル版にも中国本土版と同じ日に実装された：[アレクシオス](/ja/arcanists/alexios/)、[エツィオ](/ja/arcanists/ezio-auditore/)、[カサンドラ](/ja/arcanists/kassandra/)、[ノラ](/ja/arcanists/nora/)、[双子](/ja/arcanists/the-twins/)。ほかは 78 日後から 209 日後で、中央値は 133 日。2025-06-01 以降に中国本土版に実装された神秘学家では、中央値は 84 日。
 
 ## 中国本土版のみ
 
 | 神秘学家 | レア度 | 本源 | ダメージタイプ | 中国本土版の実装 |
 | --- | --- | --- | --- | --- |
-| [狩勲の魔女リーリャ](/ja/arcanists/huntsworn-lilya/)（狩勋女巫红弩箭） | ★6 | 星 | リアル | 2026-09-24 |
 | [ペルヒタ](/ja/arcanists/perchta/)（佩施塔） | ★6 | 星 | リアル | 2026-11-05 |
 | エヴリン（伊芙琳） | ★6 | 獣 | リアル | 2026-11-26 |
-| [ドレイク](/ja/arcanists/drake/)（德雷克） | ★6 | 獣 | メンタル | バージョン 4.0 |
-| [グリンドゥール](/ja/arcanists/glyndwr/)（格林杜尔） | ★4 | 獣 | リアル | バージョン 4.0 |
 
 ## すべての神秘学家の実装日
 
@@ -41,7 +38,9 @@ sources:
 | --- | --- | --- | --- | --- |
 | エヴリン | ★6 | 2026-11-26 | 未実装 | — |
 | [ペルヒタ](/ja/arcanists/perchta/) | ★6 | 2026-11-05 | 未実装 | — |
-| [狩勲の魔女リーリャ](/ja/arcanists/huntsworn-lilya/) | ★6 | 2026-09-24 | 未実装 | — |
+| [ドレーク](/ja/arcanists/drake/) | ★6 | 2026-10-16 | 2027-01-07 | 83 |
+| [グリンドゥル](/ja/arcanists/glyndwr/) | ★4 | 2026-09-24 | 2026-12-17 | 84 |
+| [狩勲ウィッチ リーリャ](/ja/arcanists/huntsworn-lilya/) | ★6 | 2026-09-24 | 2026-12-17 | 84 |
 | [ナルキッソス](/ja/arcanists/narcissus/) | ★6 | 2026-09-03 | グローバル版クライアントに収録 | — |
 | [ヘドネ](/ja/arcanists/hedone/) | ★6 | 2026-08-13 | 2026-11-05 | 84 |
 | [ノラ](/ja/arcanists/nora/) | ★4 | 2026-07-23 | 2026-07-23 | 0 |
@@ -175,6 +174,4 @@ sources:
 | [ギベオンズアイ](/ja/arcanists/alien-t/) | ★3 | 2023-05-31 | 2023-10-26 | 148 |
 | [ズィマー](/ja/arcanists/zima/) | ★4 | 2023-05-31 | 2023-10-26 | 148 |
 | [リー・アンアン](/ja/arcanists/an-an-lee/) | ★6 | 2023-03-31 | 2023-10-26 | 209 |
-| [ドレイク](/ja/arcanists/drake/) | ★6 | バージョン 4.0 | 未実装 | — |
-| [グリンドゥール](/ja/arcanists/glyndwr/) | ★4 | バージョン 4.0 | 未実装 | — |
 | [『湖畔の女性』](/ja/arcanists/lady-by-the-lake/) | ★4 | — | グローバル版クライアントに収録 | — |

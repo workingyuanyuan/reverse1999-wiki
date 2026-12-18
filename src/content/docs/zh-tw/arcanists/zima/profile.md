@@ -1,7 +1,7 @@
 ---
 title: "冬 檔案"
 description: "冬在國際版用戶端有 3 套衣著、34 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ズィマー プロフィール"
   - "겨울 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -118,6 +118,22 @@ sources:
 ### 山中一日
 
 > 此處有一首詩。
+
+哪怕在夢境中，他的思緒也都停留在相似之物上——幾篇詩文，半幕山水，一隻山雀。
+
+於是回應似的，山雀從山水中飛出來，落在負著詩文的肩頭。
+
+朋友，朋……友。你也在這裡歇腳？文人問道。你的翅膀，比我有力……去到的地方，也遠比我……要多。
+
+山雀嘰喳，驕傲地拍了拍翅膀。
+
+少有人駐足……這裡。帽子們，奔向京城的大慶殿，聖彼得堡的冬宮……他們的宴舞，不如你的輕啼……
+
+山雀轉動腦袋，眨了眨眼，一曲婉轉的歌謠迴盪在山谷間。這旋律曾飛越西伯利亞的雪原，又穿過蜀地的山川。
+
+好朋友，你是對的……簪戴的花與花並沒有……品級的分別。
+
+如此，只是……取一抹亮色，靜待山野之友相和。
 
 #### 竹製書篋
 

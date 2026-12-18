@@ -1,7 +1,7 @@
 ---
 title: "Kiperina profile"
-description: "Kiperina has 4 garments and 51 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+description: "Kiperina has 5 garments and 49 voice lines in the global client."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Kiperina wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "カイパリーナ プロフィール"
   - "키페리나 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -197,20 +197,46 @@ It allows the interviewee to cast aside her usual caution, leaving spontaneous s
 
 After all, this is how stars and clouds are scattered across the canvas of the cosmos—just as nostalgia and longing settle into her blue eyes.
 
+### Star Shepherdess
+
+> Keep going, little shepherdess, and your flock of stars shall never be lost.
+
+Do the stars keep spinning forever, even if they shine on nothing at all?
+
+No. That's not how it works. The stars aren't arranged in such perfectly stable orbits as people imagine. Hungry celestial bodies sometimes pull their companions close enough to swallow them, while comet tails are often blown askew by their jets. The first time the girl heard these stories, she couldn't help but worry—would someone straighten a fallen ring of stars, the way she tidies scattered props? Would someone guide a fallen star back into its constellation, the way she leads her little lambs home?
+
+A lost star deserves a guide to help it find its way back to the right orbit. And a child who walks among the stars can do just that. In time, these carefully arranged trails of stars will point the way for the next traveler who loses their path.
+
+She believed this. She hoped for it. That night, in her dreams, she wandered among her flock and bent down to cradle a patch of starlight just as it was about to slip beyond her sight.
+
+#### Shepherdess's Crook
+
+A shepherdess's crook adorned with brass stars and little sheep pendants. It has hooked the legs of straying sheep and guided animals along their way. The interviewee admits she instinctively holds it horizontally, a habit left over from her former career as a high-wire performer.
+
+#### Tiny Tent Peak
+
+A pointed hat painted with golden stars and topped with a winged horse ornament. Its shape always reminds her of a circus tent peak, or haystacks flashing past in fields as the caravan moves on—sometimes, they keep her company as she gazes up at the stars.
+
+Now that she travels beneath a far vaster sky, this hat serves as a tiny tent she carries with her.
+
+#### "Hope"
+
+An apron decorated with daffodil embroidery and wing-shaped knots. The interviewee loves what its design represents: "Even if it briefly falls dormant, the daffodil waits for the right moment to bloom, just as quiet wings will catch the wind when you run."
+
+"Though sometimes, you run into little problems like this." As she spoke, the interviewee rescued her overly long train from a lamb's mouth.
+
 ## Voice
 
 | Voice | Line |
 | --- | --- |
 | First Encounter | In the Utrennyaya we have something called a "suitcase trick." We would put a suitcase down over a hidden trapdoor, and one by one we'd disappear into it. The audience loved it ... This trick though, is much, much better. Do we all leave from the suitcase as well? |
 | Suitcase Climate | I remember Ms. Windsong took me out on a day like this and taught me how to measure the angle of the solar zenith. She said I had a natural talent for it! It was amazing to discover that light and distance could be measured so easily! |
-| To the Future | Теперь Алия, тебе пора начать вести себя как взрослая. И первое что делают взрослые, - это находят работу. Но сначала мне понадобится подходящий наряд, бант и новые туфли... Hmmm, думаю мне нужна помощь. |
-| Idle | Рамка может запереть вас внутри, когда вы не смотрите. Риск становится еще выше, когда рядом никого нет. Это мне напоминает волшебный ящик, который мы использовали в цирке, только у нас была кнопка для его управления... Я должна убедиться,  что никто не останется здесь один. |
-| Idle (A Utopia in Painted Glass) | "Рамка может запереть вас внутри, когда вы не смотрите. Риск становится еще выше, когда рядом никого нет." Это мне напоминает волшебный ящик, который мы использовали в цирке, только у нас была кнопка для его управления ... Я Должна убедиться что никто не останется здесь один. |
+| To the Future | Now, Alia, it is high time that you started acting like an adult. And the first thing adults do is find a job. Oh, but then first I'll need a proper outfit, and a bowknot, and some new shoes ... Hmm, I think I need some help. |
+| Idle | "The frame can trap you inside when you're not looking. The risk is even higher when no one else is around." It reminds me of the magic box we used in the circus, only we had a button to control it ... I must make sure no one stands here alone. |
 | Greetings | Look. I've just ironed my favorite dress. It's looking almost as good as new now. I know it's a little old, but I love it so much. |
 | Morning | I'm glad I'm not the only early riser here. Back in the circus, we'd be out of bed while the stars were still twinkling in the twilight. Then it was straight to the sink; nothing better to wake you up than some ice-cold water ... |
 | Bond: Morning | The circus moved a lot, and sometimes we didn't have time to set up before the first big show. Then we'd have to put our costumes on right over our pajamas. They always bunched up around the sleeves, and it'd look sooo messy ... What a nightmare. |
-| Night | Однажды ночью, когда я пошла проведать Машу, моего медвежонка, я увидела, как она плакала у костра... Скучала ли она по своей маме? |
-| Night (The Universe in the Rook's Shell) | Однажды ночью, когда я пошла проведать Машу, моего медвежонка, я увидела как он плакал у костра... Скучал ли он по своей маме? |
+| Night | One night, when I went to check on Masha, my bear cub, I saw it wailing by the fire ... Did it miss its mother? |
 | Bond: Night | When I first started training, I thought there'd be a wire in the rocket that I could hang on to while I was in space, but it turned out that I was all on my own up there. So I had to imagine one; it took a lot of practice. I'm still a little clumsy finding my balance in zero-g, but I'm sure I'll get better and better. |
 | Hat and Hair | That's so sweet of you. That reminds me of something that happened in space. Everything was silent ... the stars were twinkling all around me ... Then suddenly it felt like they became this big hand, patting me on my head just like you did. |
 | Sleeves and Hands | Where I'm from, the air gets bitterly cold in the winter. My hands would get so dry and swollen. I haven't felt that once since I moved in. It always seems warm here, though I don't think I'll ever forget that itchy, awful pain. \*gasp\* |
@@ -219,11 +245,11 @@ After all, this is how stars and clouds are scattered across the canvas of the c
 | Praise | I think your hat must be happy it's on your head, not mine. When you defy gravity as much as I do, top hats are out of the question, no matter how cool. It's made for someone like you; someone that stands firmly on the ground. |
 | Intimacy | When I was younger, I always wished I had a friend ... someone just like you. We would have shared our toys, braided each other's hair, tried on clothes together, and then we'd get to grow up together ... |
 | Chitchat I | There is a story I heard when I was young about a paradise far away in the north. A place with an eternal spring under a golden sun. They told me everyone finds their way there—eventually. I don't know if it's true, but it gives me hope when I am scared. That one day I'll see all my family again. |
-| Chitchat II | I used to worry about Ms. Lorelei and Ms. Cristallo's health, but I guess they seem happy with their lives. Ms. Lorelei taught me how to listen to her conch, and Ms. Cristallo likes to read her hometown's fairy tale to me. Все, кто живут в чемодане, относятся к жизни очень серьезно... Но, по крайней мере, для них жизнь кажется прекрасной. |
+| Chitchat II | I used to worry about Ms. Lorelei and Ms. Cristallo's health, but I guess they seem happy with their lives. Ms. Lorelei taught me how to listen to her conch, and Ms. Cristallo likes to read her hometown's fairy tale to me. Everyone in the suitcase takes life so seriously ... But for them at least, life seems lovely. |
 | Monologue | Mr. Kozlov would always paint my face before each show. He told me I had to show the crowd a bright smile. It's hard to smile when you're trying to keep your balance, but I learned. Now—thanks to you, I don't need to worry about falling when I want to smile. |
 | Deployment | I'll keep an eye on everyone. |
 | Deployment (A Utopia in Painted Glass) | As Ms. Windsong says, "Art carries a knowledge no other study can." |
-| Pre-Battle | Держись, Алия. |
+| Pre-Battle | You can do it, Alia. |
 | Pre-Battle (A Utopia in Painted Glass) | Step one: prime the canvas. |
 | Select Incantation I | Hold your breath ... |
 | Select Incantation I (A Utopia in Painted Glass) | Apply a thick coat of paint. |
@@ -238,10 +264,10 @@ After all, this is how stars and clouds are scattered across the canvas of the c
 | Cast Arcane Skill I (A Utopia in Painted Glass) | Take note of the cloud's shape. |
 | Cast Arcane Skill I (A Utopia in Painted Glass) | This should've been saved for the canvas. |
 | Cast Arcane Skill II | I've got your back. |
-| Cast Arcane Skill II | Так ярко и тепло. |
+| Cast Arcane Skill II | So bright and warm. |
 | Cast Arcane Skill II (A Utopia in Painted Glass) | The universe could use a little more color. |
 | Cast Arcane Skill II (A Utopia in Painted Glass) | A world of color on the tip of my brush. |
-| Cast Ultimate | Даже далеко в космосе все всё равно здесь со мной. |
+| Cast Ultimate | Even far off in space, everyone is still here with me. |
 | Cast Ultimate (A Utopia in Painted Glass) | Here in the world of art, my furry friends are with me. |
 | Attacked I | Why? |
 | Attacked I (A Utopia in Painted Glass) | \*easel knocked over\* Ugh! |
@@ -249,6 +275,6 @@ After all, this is how stars and clouds are scattered across the canvas of the c
 | Attacked II (A Utopia in Painted Glass) | Is my work not good enough? |
 | Battle Victory | Was I able to take care of everyone? |
 | Battle Victory (A Utopia in Painted Glass) | I'll keep practicing until my hands are as steady as my feet on a wire. |
-| Insight | Моя семья вывела меня из большого шатра на металлическую крышу Лапласа, а мои друзья забрали меня оттуда и отправили в космос... Я не знаю если был ли это когда-либо мой выбор, но у меня есть ощущение, что в дальнейшем я наконец-то смогу принимать решения для себя. |
+| Insight | My family took me out of the big top to the metal roof of Laplace, and my friends took me from there and sent me to space ... I don't know whether any of it was ever my choice, but I have a feeling that going forward I will finally get to make decisions for myself. |
 | Insight (A Utopia in Painted Glass) | Making art takes much paint and even more time. So, when a piece is finished, the moment it captures is already long gone. That's what makes it beautiful—it preserves the past for the future ... |
 | Bottom of Insight | Everyone holds their breath when I'm up on the wire, but as soon as I get to the other end, they burst out with cheers and applause. I like to think my act inspires them to face the challenges in their own lives. |

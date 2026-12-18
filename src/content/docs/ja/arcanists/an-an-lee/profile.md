@@ -1,7 +1,7 @@
 ---
 title: "リー・アンアン プロフィール"
 description: "リー・アンアンはグローバル版クライアントにコスチューム4着、ボイス34件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "テキストはグローバル版クライアント 3.9 のもの。中国本土版は 2 バージョン先行している。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "泥鯭的士 档案"
   - "안안 리 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -116,6 +116,12 @@ sources:
 ### 松雲の狭間
 
 > ほこさき無きつるぎ？もってこいだ！
+
+枕辺に仙客を訪ね、雲の下で松風を笑いながら味わう。眠りに落ちた時、リー・アンアンは想像もしなかった。同じ生業であるはずなのに、これほどまったく異なる体験をすることになろうとは。
+
+山にこもって暮らせば、水道代も電気代も、家賃の心配さえいらない。修行の道に進んで仙人になれば、あとは風と露だけで生きていけるから、毎日三食こしらえてお腹を満たす手間ともおさらばだ。そして何より嬉しいのは、丹薬を作って人々を治療するのも、お札を描いて悪霊や魔物を退治するのも、全部自分の気分で決められること。雲の合間で剣を舞わせ、松の木陰で自然の道を修める。そんな暮らし方が、あちこち駆け回って営業し、お客さんの機嫌を取るより、何万倍もカッコよくて気楽じゃないか！
+
+目を覚ますと、そこにはいつもの見慣れた景色が広がっている。リー・アンアンはベッドの上でひとつため息をつくと、すぐに勢いよく飛び起きた。だってこの街には、彼女の大好きなチョコレートと牡蠣オムレツがあるのだから！
 
 #### 如意蓮花冠
 

@@ -7,8 +7,8 @@
 	},
 	"gl": {
 		"repo": "St-Pavlov-Foundation/re1999-data-global",
-		"commit": "e489b59dc9a0cb3446de577d133656726b322fc9",
-		"build": "111.0.1080",
+		"commit": "f62368e408c79bc76cfcb35af3209aa4caed9380",
+		"build": "112.0.1112",
 		"server": "gl"
 	}
 }

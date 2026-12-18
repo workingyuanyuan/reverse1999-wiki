@@ -1,21 +1,21 @@
 ---
-title: "今この時の喜び"
-description: "今この時の喜びは光輪を使うチーム向けの★5クリティカル・サポート系心相で、中国本土版にのみ実装。"
-appliesTo: "リバース：1999、中国本土版クライアント 113.0.1422（バージョン 4.1）。グローバル版クライアント 111.0.1077（バージョン 3.9）"
-caveat: "味方全員のクリティカルダメージは1ターン続き、ターン開始時に残光が120以上必要。日本語名は公式名ではなく、非公式の訳である。"
+title: "この瞬間の歓び"
+description: "この瞬間の歓びは光輪を使うチーム向けの★5クリティカル・サポート系心相。"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+caveat: "味方全員のクリティカルダメージは1ターン続き、ターン開始時に残光が120以上必要。"
 lastVerified: 2026-11-23
 aliases:
   - "Living in the Moment"
   - "當下之喜"
   - "当下之喜"
-  - "지금 이 순간의 기쁨"
+  - "지금의 기쁨"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：equip.json と equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：equip.json と equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | 項目 | 内容 |
@@ -28,10 +28,32 @@ sources:
 | 最大レベルのリアル防御力 | 120 |
 | 最大レベルのメンタル防御力 | 120 |
 | 最大レベルの追加ステータス | クリティカル率 +13% |
-| グローバル版クライアント | なし、中国本土版クライアントのみ |
+| グローバル版クライアント | 収録 |
+
+## 効果
+
+**増幅1**：記憶者の攻撃時、対象の【光輪】1スタックにつき、対象の被ダメージを0.6%アップさせる。
+
+ターン開始時、【残光】が120点以上の場合、1ターンの間、味方全員のクリティカルダメージが8%アップする。
+
+**増幅2**：記憶者の攻撃時、対象の【光輪】1スタックにつき、対象の被ダメージを0.8%アップさせる。
+
+ターン開始時、【残光】が120点以上の場合、1ターンの間、味方全員のクリティカルダメージが8%アップする。
+
+**増幅3**：記憶者の攻撃時、対象の【光輪】1スタックにつき、対象の被ダメージを0.8%アップさせる。
+
+ターン開始時、【残光】が120点以上の場合、1ターンの間、味方全員のクリティカルダメージが13%アップする。
+
+**増幅4**：記憶者の攻撃時、対象の【光輪】1スタックにつき、対象の被ダメージを1%アップさせる。
+
+ターン開始時、【残光】が120点以上の場合、1ターンの間、味方全員のクリティカルダメージが13%アップする。
+
+**増幅5**：記憶者の攻撃時、対象の【光輪】1スタックにつき、対象の被ダメージを1%アップさせる。
+
+ターン開始時、【残光】が120点以上の場合、1ターンの間、味方全員のクリティカルダメージが18%アップする。
 
 ## 名前
 
 | 英語 | 簡体字中国語 | 繁体字中国語 | 日本語 | 韓国語 |
 | --- | --- | --- | --- | --- |
-| Living in the Moment（非公式） | 当下之喜 | 當下之喜（非公式） | 今この時の喜び（非公式） | 지금 이 순간의 기쁨（非公式） |
+| Living in the Moment | 当下之喜 | 當下之喜 | この瞬間の歓び | 지금의 기쁨 |

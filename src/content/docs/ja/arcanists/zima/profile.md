@@ -1,7 +1,7 @@
 ---
 title: "ズィマー プロフィール"
 description: "ズィマーはグローバル版クライアントにコスチューム3着、ボイス34件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
 caveat: "テキストはグローバル版クライアント 3.9 のもの。中国本土版は 2 バージョン先行している。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "冬 档案"
   - "겨울 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 表紙
 
@@ -116,6 +116,26 @@ sources:
 ### 山中の一日
 
 > ここに、詩ありて。
+
+夢の中でも、彼の思いはいつも似たものに留まっている――いくつかの詩、山水の一景、そして一羽のエナガ。
+
+まるで見えない呼び声に応じるかのように、エナガは絵の中から飛び出し、詩を纏う彼の肩に舞い降りた。
+
+友、よ。君も、ここで一息ついているの、ですか？
+
+文人は問いかけた。
+
+君の翼は、僕よりもずっと強く…訪れた場所も、僕よりずっと多いのでしょうね。
+
+エナガはチチと鳴くと、得意げに翼をはためかせた。
+
+ここに、立ち止まる者は…あまりいません。帽子を被った人は皆、都の大慶殿や、サンクトペテルブルクの冬宮殿へ、急ぐばかりで…でも、あの人たちの宴の舞も、君の軽やかなさえずりには、到底及びません…
+
+エナガが小さく首を傾げ、ぱちりと瞬きをすると、清らかな歌声が山間に響き渡った。その調べは、かつてシベリアの雪原を越え、蜀の山河をも越えてやってきたものだった。
+
+大切な友よ、本当に、君の言うとおりですね…髪に飾る花に、身分の違いなど、ありません。
+
+僕はただ…ひとさしの彩りを添えて、山野の友が応えてくれるのを、静かに待つとしましょう…
 
 #### 竹製の本箱
 

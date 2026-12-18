@@ -1,7 +1,7 @@
 ---
 title: "Critical Psychubes"
 description: "Reverse: 1999 has 30 Psychubes that add Critical Rate or Critical DMG."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "The extra stat is the value at max level; a Psychube whose name says not yet official is in the mainland China client only."
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "치명타 의지"
   - "暴击心相"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: equip.json and equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 112.0.1112: equip.json and equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | Psychube | Rarity | Extra stat | Recommended in game for |
@@ -42,11 +42,11 @@ sources:
 | [The Silent Anthem](/psychubes/the-silent-anthem/) | 6 stars | Critical DMG +24% | Coppélia |
 | [The Thousandfold Fate](/psychubes/the-thousandfold-fate/) | 6 stars | Critical Rate +16% | Beryl |
 | [Thunderous Applause](/psychubes/thunderous-applause/) | 6 stars | Critical Rate +16% | Argus, Charlie, Lilya, Regulus |
-| [To Choose Against Fate (not yet official)](/psychubes/to-choose-against-fate/) | 6 stars | Critical DMG +24% | Drake |
+| [To Choose Against Fate](/psychubes/to-choose-against-fate/) | 6 stars | Critical DMG +24% | Drake |
 | [Until I Am Me](/psychubes/until-i-am-me/) | 6 stars | Critical Rate +16% | Ms. Stranger |
 | [Wayfarer of the Dao](/psychubes/wayfarer-of-the-dao/) | 6 stars | Critical DMG +24% | Paper Heron |
 | [Where Light and Shadows Rest](/psychubes/where-light-and-shadows-rest/) | 6 stars | Critical Rate +16% | Cornerstone |
 | [An Afternoon Nap](/psychubes/an-afternoon-nap/) | 5 stars | Critical Rate +13% | — |
-| [Living in the Moment (not yet official)](/psychubes/living-in-the-moment/) | 5 stars | Critical Rate +13% | — |
+| [Living in the Moment](/psychubes/living-in-the-moment/) | 5 stars | Critical Rate +13% | — |
 | [Parting's Quiet Lament](/psychubes/partings-quiet-lament/) | 5 stars | Critical DMG +20% | — |
 | [Tomorrow Also](/psychubes/tomorrow-also/) | 5 stars | Critical DMG +20% | — |

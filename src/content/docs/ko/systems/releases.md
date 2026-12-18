@@ -1,7 +1,7 @@
 ---
 title: "출시일"
 description: "리버스: 1999 마도학자 대부분은 중국 본토보다 78~209일 늦게 글로벌 서비스에 나온다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "글로벌 서비스의 출시는 중국 본토 서비스보다 0일에서 209일 늦었다. 중국 본토 서비스에만 나온 마도학자는 발표되기 전까지 글로벌 날짜가 없다."
 lastVerified: 2026-11-23
 aliases:
@@ -16,24 +16,21 @@ aliases:
 sources:
   - title: "Reverse: 1999 Wiki (Fandom): 각 마도학자 정보 상자의 출시일, 2026-11-22에 읽음"
     url: https://reverse1999.fandom.com/
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
 ---
 ## 두 서비스 사이의 출시 간격
 
-두 서비스에 모두 나온 마도학자 130명 중 5명은 글로벌 서비스에도 중국 본토와 같은 날 나왔다: [알렉시오스](/ko/arcanists/alexios/), [에지오 아디토레](/ko/arcanists/ezio-auditore/), [카산드라](/ko/arcanists/kassandra/), [노라](/ko/arcanists/nora/), [쌍둥이](/ko/arcanists/the-twins/). 나머지는 78일에서 209일 늦었고 중앙값은 140일이다. 2025-06-01 이후 중국 본토에 나온 마도학자의 중앙값은 84일이다.
+두 서비스에 모두 나온 마도학자 133명 중 5명은 글로벌 서비스에도 중국 본토와 같은 날 나왔다: [알렉시오스](/ko/arcanists/alexios/), [에지오 아디토레](/ko/arcanists/ezio-auditore/), [카산드라](/ko/arcanists/kassandra/), [노라](/ko/arcanists/nora/), [쌍둥이](/ko/arcanists/the-twins/). 나머지는 78일에서 209일 늦었고 중앙값은 133일이다. 2025-06-01 이후 중국 본토에 나온 마도학자의 중앙값은 84일이다.
 
 ## 중국 본토 한정
 
 | 마도학자 | 희귀도 | 영감 | 피해 유형 | 중국 본토 출시 |
 | --- | --- | --- | --- | --- |
-| [사냥 훈장의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/) (狩勋女巫红弩箭) | 6성 | 천체 | 현실 | 2026-09-24 |
 | [페르히타](/ko/arcanists/perchta/) (佩施塔) | 6성 | 천체 | 현실 | 2026-11-05 |
 | 에블린 (伊芙琳) | 6성 | 야수 | 현실 | 2026-11-26 |
-| [드레이크](/ko/arcanists/drake/) (德雷克) | 6성 | 야수 | 정신 | 4.0 버전 |
-| [글린두르](/ko/arcanists/glyndwr/) (格林杜尔) | 4성 | 야수 | 현실 | 4.0 버전 |
 
 ## 모든 마도학자의 출시일
 
@@ -41,7 +38,9 @@ sources:
 | --- | --- | --- | --- | --- |
 | 에블린 | 6성 | 2026-11-26 | 출시 전 | — |
 | [페르히타](/ko/arcanists/perchta/) | 6성 | 2026-11-05 | 출시 전 | — |
-| [사냥 훈장의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/) | 6성 | 2026-09-24 | 출시 전 | — |
+| [드레이크](/ko/arcanists/drake/) | 6성 | 2026-10-16 | 2027-01-07 | 83 |
+| [글린두르](/ko/arcanists/glyndwr/) | 4성 | 2026-09-24 | 2026-12-17 | 84 |
+| [사냥 서약의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/) | 6성 | 2026-09-24 | 2026-12-17 | 84 |
 | [나르키소스](/ko/arcanists/narcissus/) | 6성 | 2026-09-03 | 글로벌 클라이언트에 있음 | — |
 | [헤도네](/ko/arcanists/hedone/) | 6성 | 2026-08-13 | 2026-11-05 | 84 |
 | [노라](/ko/arcanists/nora/) | 4성 | 2026-07-23 | 2026-07-23 | 0 |
@@ -175,6 +174,4 @@ sources:
 | [에일리언 T](/ko/arcanists/alien-t/) | 3성 | 2023-05-31 | 2023-10-26 | 148 |
 | [겨울](/ko/arcanists/zima/) | 4성 | 2023-05-31 | 2023-10-26 | 148 |
 | [안안 리](/ko/arcanists/an-an-lee/) | 6성 | 2023-03-31 | 2023-10-26 | 209 |
-| [드레이크](/ko/arcanists/drake/) | 6성 | 4.0 버전 | 출시 전 | — |
-| [글린두르](/ko/arcanists/glyndwr/) | 4성 | 4.0 버전 | 출시 전 | — |
 | [《호숫가의 여인》](/ko/arcanists/lady-by-the-lake/) | 4성 | — | 글로벌 클라이언트에 있음 | — |

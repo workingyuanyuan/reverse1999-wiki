@@ -1,7 +1,7 @@
 ---
 title: "獸靈感神秘學家"
 description: "重返未來：1999 獸靈感的神秘學家共 30 位。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版）與中國大陸版用戶端 113.0.1422（4.1 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版）與中國大陸版用戶端 113.0.1455（4.1 版）"
 caveat: "國際版上線欄寫尚未上線的神秘學家只在中國大陸版推出；中國大陸版的進度約領先兩個版本。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "야수 영감 마도학자"
   - "兽灵感神秘学家"
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：上線日期"
     url: https://reverse1999.fandom.com/
 ---
@@ -23,7 +23,7 @@ sources:
 | [天使娜娜](/zh-tw/arcanists/anjo-nala/) | 6 星 | 精神 | 有 | 2024-09-19 | 2025-01-09 |
 | [灰調藍](/zh-tw/arcanists/brume/) | 6 星 | 精神 | 無 | 2025-11-20 | 2026-02-12 |
 | [百夫長](/zh-tw/arcanists/centurion/) | 6 星 | 現實 | 有 | 2023-05-31 | 2023-10-26 |
-| [德雷克](/zh-tw/arcanists/drake/) | 6 星 | 精神 | 無 | 4.0 版 | 尚未上線 |
+| [德雷克](/zh-tw/arcanists/drake/) | 6 星 | 精神 | 無 | 2026-10-16 | 2027-01-07 |
 | 伊芙琳 | 6 星 | 現實 | 無 | 2026-11-26 | 尚未上線 |
 | [葛天](/zh-tw/arcanists/getian/) | 6 星 | 現實 | 有 | 2024-02-01 | 2024-06-20 |
 | [伊戈爾](/zh-tw/arcanists/igor/) | 6 星 | 現實 | 無 | 2026-01-01 | 2026-03-26 |
@@ -45,7 +45,7 @@ sources:
 | [瑪麗蓮](/zh-tw/arcanists/sweetheart/) | 5 星 | 現實 | 無 | 2023-05-31 | 2023-10-26 |
 | [坦南特](/zh-tw/arcanists/tennant/) | 5 星 | 現實 | 有 | 2023-05-31 | 2023-10-26 |
 | [芭妮芭妮](/zh-tw/arcanists/bunny-bunny/) | 4 星 | 現實 | 無 | 2023-05-31 | 2023-10-26 |
-| [格林杜爾](/zh-tw/arcanists/glyndwr/) | 4 星 | 現實 | 無 | 4.0 版 | 尚未上線 |
+| [格林杜爾](/zh-tw/arcanists/glyndwr/) | 4 星 | 現實 | 無 | 2026-09-24 | 2026-12-17 |
 | [尼克·波頓](/zh-tw/arcanists/nick-bottom/) | 4 星 | 精神 | 無 | 2023-05-31 | 2023-10-26 |
 | [狼群](/zh-tw/arcanists/pavia/) | 4 星 | 精神 | 無 | 2023-05-31 | 2023-10-26 |
 | [噠噠達利](/zh-tw/arcanists/darley-clatter/) | 3 星 | 精神 | 無 | 2023-05-31 | 2023-10-26 |

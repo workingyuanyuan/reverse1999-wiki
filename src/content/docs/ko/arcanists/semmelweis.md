@@ -1,7 +1,7 @@
 ---
 title: "제멜바이스"
 description: "제멜바이스는 HP를 소모해 현실 피해를 주고 팀을 강화하는 6성 암석 영감 마도학자로, 광상이 있다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "제멜바이스의 최종 술식은 자신만이 아니라 아군 전체에게서 현재 HP의 20%를 빼앗으며, 이어서 핏빛 구역이 잃은 HP를 피해 보너스로 바꾼다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,10 +15,10 @@ art:
   - title: "이미지 파일, 2024-06-03 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/0d/Semmelweis.png/revision/latest?cb=20240603154457
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
@@ -137,8 +137,14 @@ sources:
 - **핏빛 구역**: \[술진\] 효과: 아군 캐릭터 피해 감면 +20%, 또한 아군 캐릭터가 공격할 때 최대 HP 10% 차감마다 피해 보너스 추가로 +5%(최대 40%)
 - **야성**: 턴 종료 시 여전히 해당 상태일 경우 주문 \[드러난 진실\] 1회 시전
 - **드러난 진실**: 광역 공격, 모든 적군에게 80%의 현실 피해를 줌.
-- **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
+- **신혈**: 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음
 - **술진**: 필드 효과, 필드 위 캐릭터에게 주는 영향 지속 가능(적군과 아군 모두에 1종의 술진만 존재 가능).
+- **여광**: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **간파의 눈**: 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **간파 포인트**: 최대 15포인트 저장
+- **약점 간파**: 해당 단계까지 \[간파 포인트\] 최대 10개 유지 가능, \[간파 포인트\]를 소모해 영감이 동일한 \[간파\] 캐릭터의 \[간파 주문\] 시전 가능
 
 ## 이름
 

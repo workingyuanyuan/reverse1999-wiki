@@ -1,7 +1,7 @@
 ---
 title: "드루비스 프로필"
 description: "글로벌 클라이언트에서 드루비스의 의상은 4벌, 음성은 49개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 드루비스에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "槲寄生 档案"
   - "ドルーヴィスⅢ プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 표지
 
@@ -118,6 +118,18 @@ Lugus가 아일랜드 드루비스
 ### 요아
 
 > 봄이 돌아올 때가 되었다.
+
+장안의 거리 곳곳에서, 사람들은 모두 그녀와 마주쳤다.
+
+휘날리는 그녀의 비단 띠는 금빛 구름이 남긴 자취 같았고, 빙글빙글 도는 진주 장식은 유성보다도 눈부셨다. 그녀는 꽃이 만발한 정원을 누비며 춤추었고, 문인들이 그녀를 두고 시를 짓고 그림을 그려도 개의치 않았다. 인파로 북적이는 저잣거리에서도 춤추었지만, 자신이 불러일으킨 소란에도, 정적에도 결코 걸음을 멈추지 않았다.
+
+조정의 밀정들은 다급히 윗선에 고했다. 홀연히 나타난 서역 여인은 대체 무슨 속셈으로 이곳에 왔단 말인가? 포상을 노리는가, 아니면 한패가 난을 일으키기 전에 사람들의 눈을 가리려는 것인가?
+
+하지만 그녀는 그저 호선무를 출 뿐이었다.
+
+사뿐히 춤추고, 빙글빙글 돌며, 그녀는 술잔이 오가는 연회도, 치열한 암투도, 찬사도, 속셈도, 의심도 모두 넘어섰다. 이 춤은 결코 누군가의 기대를 위한 것이 아니었다. 오직 자신의 영혼을 위한 춤이었다... 그 영혼과 선율이 오래도록, 깊이 함께 울리기를 바라며.
+
+그녀는 언제나 자유로웠다. 참나무 가지 끝에서도, 아득한 꿈속에서도.
 
 #### 금빛 버들 나방 왕관
 

@@ -1,7 +1,7 @@
 ---
 title: "エズラ"
 description: "エズラは★6の星本源のサポートで、HPを消費して味方にシールドを張り、バフやデバフをもたらすキノコを植える。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "エズラのスペルはどちらも自身の残りHPを消費する。消費量はランク1と2で 15%、ランク3で 10% である。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2023-12-12 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/e/e0/Ezra.png/revision/latest?cb=20231212091320
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Ezra、版 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
   - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-12-22）"
@@ -163,9 +163,15 @@ sources:
 - **電力**：科学技術の産物で、精密機器の使用に使う。（最大30回までスタック可能、解除不可）
 - **泳動増幅**：【泳動電場Lv.2】【泳動電場Lv.3】が配置されている場合、キノコはターン開始時に即座に成熟する。
 - **シールドスタック**：味方全員が追加でランク2【精神の激励】が付与する分の【シールド】を獲得する。対象にすでにシールドがある場合、【精神の激励】のシールド値を元のシールドにスタックする（自身の最大HP×60%分まで）。
-- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1。（ただし、攻撃で受けたダメージは、30%分のみが換算される）
+- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1（ただし、攻撃で受けたダメージは、30%分のみが換算される）。【残光】【炯眼】と同時に存在不可。
 - **泳動電場Lv.2**：3ターンの間、味方キャラのスペル威力+25%、ダメージボーナス+15%。
 - **泳動電場Lv.3**：2ターンの間、味方キャラのアルティメット威力+35%、スペル威力+25%、ダメージボーナス+15%。
+- **残光**：任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。【残光】は【血の薪】【炯眼】と同時に存在不可。
+- **炯眼**：【洞見ポイント】が6点以上の場合、スペル使用前に専用ボタンから手動で発動でき、【炯眼開眼】段階に移行可能。【残光】【血の薪】と同時に存在不可。
+- **燃焼**：被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **光輪**：被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **洞見ポイント**：最大15個保存可能。
+- **炯眼開眼**：最大10点の【洞見ポイント】をこの段階に持ち込み可能。【洞見ポイント】を消費し、同じ本源を持つ【洞見】系キャラの【洞見スペル】を発動できる。
 
 ## 名前
 
@@ -181,7 +187,3 @@ sources:
 - バージョン 1.5 では、精神の激励が付与するシールドは被回復効果低下の影響を受けず、このシールドは重ねがけできない。[^1]
 
 [^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-12-22）](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
-
-## 版による違い
-
-- 中国本土版では、チームは血の薪を残光や洞知眼（中国本土版だけの状態）と同時に持てない。グローバル版のテキストにはこの条項がない。

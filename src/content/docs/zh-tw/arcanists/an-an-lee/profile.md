@@ -1,7 +1,7 @@
 ---
 title: "泥鯭的士 檔案"
 description: "泥鯭的士在國際版用戶端有 4 套衣著、34 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 111.0.1077（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
 caveat: "文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "リー・アンアン プロフィール"
   - "안안 리 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，國際版用戶端 111.0.1077：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1422：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## 封面
 
@@ -116,6 +116,12 @@ sources:
 ### 松雲之間
 
 > 無鋒之劍？恰到好處。
+
+枕上尋來仙客，雲下笑飲松風——入夢之際，安安從未想過，自己做著同樣的工作，卻有著截然不同的體驗。
+
+隱居山上，水費、電費還有房租，全都不用操心。踏上修真成仙之路，從此吸風飲露，告別折騰一日三餐填飽肚子的麻煩。最重要的是，不論煉丹製藥、醫治百姓，還是畫符做法、驅鬼除魔，全看自己心意。雲間起劍勢，松下修自然，哪一個都比四處招攬生意、討好顧客來得瀟灑！
+
+一覺醒來，熟悉的景色回歸眼前。安安躺在床上嘆了口氣，但很快就翻身爬起。畢竟，這座城市裡，還有她愛著的朱古力和煎蠔烙咧！
 
 #### 如意蓮花冠
 

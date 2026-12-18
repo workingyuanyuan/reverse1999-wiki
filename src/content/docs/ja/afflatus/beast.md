@@ -1,7 +1,7 @@
 ---
 title: "獣本源の神秘学家"
 description: "リバース：1999 の獣本源の神秘学家は30人。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "グローバル版の実装が未実装の神秘学家は中国本土版にのみ実装されている。中国本土版はおよそ2バージョン先行している。"
 lastVerified: 2026-11-22
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "야수 영감 마도학자"
   - "兽灵感神秘学家"
 sources:
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/character.json
   - title: "Reverse: 1999 Wiki (Fandom)：実装日"
     url: https://reverse1999.fandom.com/
 ---
@@ -23,7 +23,7 @@ sources:
 | [アンジョナナ](/ja/arcanists/anjo-nala/) | ★6 | メンタル | あり | 2024-09-19 | 2025-01-09 |
 | [グレイッシュブルー](/ja/arcanists/brume/) | ★6 | メンタル | なし | 2025-11-20 | 2026-02-12 |
 | [ケントゥリオン](/ja/arcanists/centurion/) | ★6 | リアル | あり | 2023-05-31 | 2023-10-26 |
-| [ドレイク](/ja/arcanists/drake/) | ★6 | メンタル | なし | バージョン 4.0 | 未実装 |
+| [ドレーク](/ja/arcanists/drake/) | ★6 | メンタル | なし | 2026-10-16 | 2027-01-07 |
 | エヴリン | ★6 | リアル | なし | 2026-11-26 | 未実装 |
 | [葛天](/ja/arcanists/getian/) | ★6 | リアル | あり | 2024-02-01 | 2024-06-20 |
 | [イゴール](/ja/arcanists/igor/) | ★6 | リアル | なし | 2026-01-01 | 2026-03-26 |
@@ -45,7 +45,7 @@ sources:
 | [スイートハート](/ja/arcanists/sweetheart/) | ★5 | リアル | なし | 2023-05-31 | 2023-10-26 |
 | [テナント](/ja/arcanists/tennant/) | ★5 | リアル | あり | 2023-05-31 | 2023-10-26 |
 | [バニーバニー](/ja/arcanists/bunny-bunny/) | ★4 | リアル | なし | 2023-05-31 | 2023-10-26 |
-| [グリンドゥール](/ja/arcanists/glyndwr/) | ★4 | リアル | なし | バージョン 4.0 | 未実装 |
+| [グリンドゥル](/ja/arcanists/glyndwr/) | ★4 | リアル | なし | 2026-09-24 | 2026-12-17 |
 | [ニック・ボトム](/ja/arcanists/nick-bottom/) | ★4 | メンタル | なし | 2023-05-31 | 2023-10-26 |
 | [パヴィア](/ja/arcanists/pavia/) | ★4 | メンタル | なし | 2023-05-31 | 2023-10-26 |
 | [ダーレータッタ](/ja/arcanists/darley-clatter/) | ★3 | メンタル | なし | 2023-05-31 | 2023-10-26 |

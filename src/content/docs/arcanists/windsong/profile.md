@@ -1,7 +1,7 @@
 ---
 title: "Windsong profile"
 description: "Windsong has 5 garments and 51 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Windsong wears that garment."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "スヴィスティ プロフィール"
   - "윈드송 프로필"
 sources:
-  - title: "re1999-data-global, global client 111.0.1077: character_data.json, character_voice.json and skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language
-  - title: "re1999-data, mainland client 113.0.1422: the same tables with the Simplified Chinese text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
+  - title: "re1999-data-global, global client 112.0.1112: character_data.json, character_voice.json and skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
+  - title: "re1999-data, mainland client 113.0.1455: the same tables with the Simplified Chinese text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
 ---
 ## Cover
 
@@ -151,15 +151,15 @@ At night, the interviewee lifts the thin veil to admire the moon shattered in ri
 
 A true vampire hunter needs a keen sense of smell and eyes that can pierce through lies. Fortunately, she has both.
 
-Two things drew her here: a generous bounty—one sufficient to sustain her studies in ley lines, and an ornate and yet abstruse invitation.
+It was a handsome bounty that drew her to this place—one sufficient to sustain her studies in ley lines, as well as an ornate yet cryptic invitation letter.
 
 Danger? She's faced the furious outburst of wild ley energy before.
 
-Excitement? Perhaps, since she has never walked the halls of such a bizarre mansion.
+Excitement? Perhaps so. She has simply never walked the halls of a mansion so strange.
 
-Dark emerald shadows dance in silence. The twisted pendulum sways to and fro. A black cat perches on the clock, its golden eyes fixed upon her. Blood-red moonlight pours down, a cold shroud upon her skin.
+Emerald shadows dance in silence. The twisted pendulum sways to and fro. A black cat perches on the clock, its golden eyes fixed upon her. Blood-red moonlight pours down, cold and pale upon her skin.
 
-A phantom masquerade, eerie yet beautiful. She alone stands out, like an uninvited guest. Yes, every dance must come to an end—a curtain call requires a moment of subtle transition with the power to feed the imagination.
+A phantom masquerade, eerie yet beautiful. Only she stands out of place, like an uninvited guest. After all, every dance must come to an end, a moment of subtle transition with the power to feed the imagination.
 
 And so, she slowly raises the gun in her hand—her sights fixed on that single flash of red amid the shades.
 

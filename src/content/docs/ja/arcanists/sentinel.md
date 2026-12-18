@@ -1,7 +1,7 @@
 ---
 title: "センティネル"
 description: "センティネルは★6の岩本源の神秘学家で、最大HPに基づくリアルダメージを与え、味方に戦慄バレットを渡す。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1077（バージョン 3.9）と中国本土版クライアント 113.0.1422（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
 caveat: "センティネルの伏罪の攻撃と戦慄バレットは、攻撃力の代わりに最大HPの 20% を基準にダメージを計算する。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2025-06-27 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/9/91/Sentinel.png/revision/latest?cb=20250627014815
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクターとスキルのテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1422：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクターとスキルのテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Sentinel、版 91285"
     url: https://reverse1999.fandom.com/wiki/Sentinel?oldid=91285
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-06-26）"
@@ -131,7 +131,7 @@ sources:
 
 - **伏罪**：この攻撃のダメージ計算では、自身の最大HP×20%を攻撃力として扱う。（元の攻撃力はダメージ計算に含まれない）
 - **新しい傷**：ターン開始時、1スタックにつき、自身が最大HP×1.5%分のHPを失う。このHPを失う効果で獲得する血の薪が追加で+50%。（最大20スタック。失うHPは残りHPを超えることはない）
-- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1。（ただし、攻撃で受けたダメージは、30%分のみが換算される）
+- **血の薪**：味方キャラが合計で失った3000HPにつき、血の薪+1（ただし、攻撃で受けたダメージは、30%分のみが換算される）。【残光】【炯眼】と同時に存在不可。
 - **懺悔せよ**：ターン開始時、【監視】を2スタック獲得する。
 
   敵の行動後、【監視】を1スタック消費し、行動した敵にランク1【償い】を発動する。敵ターン終了時、【監視】をすべて消費する。消費した【監視】1スタックにつき、ランダムな対象（ボスを優先）にランク1【償い】を発動する。
@@ -141,7 +141,13 @@ sources:
   攻撃後、自身の【戦慄バレット】がなくなった場合、チャネルが終了する。
 - **戦慄バレット**：攻撃時、追加で75%の対応タイプのダメージを与える。（このダメージ計算では、所有者の最大HP×20%を攻撃力として扱う。攻撃後、1スタック解除される）
 - **監視**：チャネル中に消費される。敵の行動後、この状態を1スタック消費して敵に反撃する。敵ターン終了時、この状態をすべて消費して敵に攻撃する。
+- **残光**：任意の敵が【燃焼】【光輪】を付与されると、【残光】を獲得する。敵の数が少ないほど、獲得する【残光】が多くなる。【残光】は【血の薪】【炯眼】と同時に存在不可。
+- **炯眼**：【洞見ポイント】が6点以上の場合、スペル使用前に専用ボタンから手動で発動でき、【炯眼開眼】段階に移行可能。【残光】【血の薪】と同時に存在不可。
 - **償い**：単体攻撃。130%のリアルダメージを与える。この攻撃は1回の【伏罪】とみなされる。攻撃後、自身が【新しい傷】を2スタック獲得する。自ら攻撃した場合、さらに【血の薪】+1。
+- **燃焼**：被回復効果が15%ダウンする（この効果は累積不可）。ターン終了時、所持者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の燃焼は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **光輪**：被回復効果が25%ダウンする（この効果は累積不可）。ターン終了時、初期発動者の攻撃力×4%分のジェネシスダメージを受ける。（最大30スタック。複数の光輪は1つの【状態異常】と見なされ、効果発生後、スタック数が半分差し引かれる）
+- **洞見ポイント**：最大15個保存可能。
+- **炯眼開眼**：最大10点の【洞見ポイント】をこの段階に持ち込み可能。【洞見ポイント】を消費し、同じ本源を持つ【洞見】系キャラの【洞見スペル】を発動できる。
 
 ## 名前
 

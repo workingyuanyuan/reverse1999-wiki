@@ -1,7 +1,7 @@
 ---
 title: "6-star damage Psychubes"
 description: "Reverse: 1999 has 20 6-star Psychubes that add ATK or DMG Bonus."
-appliesTo: "Reverse: 1999, global client 111.0.1077 (version 3.9) and mainland China client 113.0.1422 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
 caveat: "The extra stat is the value at max level; a Psychube whose name says not yet official is in the mainland China client only."
 lastVerified: 2026-11-23
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "6성 공격 의지"
   - "6 星输出心相"
 sources:
-  - title: "re1999-data, mainland client 113.0.1422: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json
-  - title: "re1999-data-global, global client 111.0.1077: equip.json and equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, global client 111.0.1077: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1455: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, global client 112.0.1112: equip.json and equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, global client 112.0.1112: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
 ---
 
 | Psychube | Extra stat | Recommended in game for |
@@ -25,10 +25,10 @@ sources:
 | [All Honor is but Dust](/psychubes/all-honor-is-but-dust/) | ATK +10% | Cheng Heguang |
 | [An Epic's End](/psychubes/an-epics-end/) | ATK +10% | Kassandra |
 | [As the Bell Tolls](/psychubes/as-the-bell-tolls/) | ATK +10% | Ezio Auditore |
-| [Atop the Tempest (not yet official)](/psychubes/atop-the-tempest/) | ATK +10% | Huntsworn Lilya |
+| [Atop the Tempest](/psychubes/atop-the-tempest/) | ATK +10% | Huntsworn Lilya |
 | [Cracks in the Shell](/psychubes/cracks-in-the-shell/) | ATK +10% | Fatutu, Medicine Pocket |
 | [Drown Out the Hustle](/psychubes/drown-out-the-hustle/) | ATK +10% | Ramona |
-| [Flows in All Things Alike (not yet official)](/psychubes/flows-in-all-things-alike/) | ATK +10% | — |
+| [Flows in All Things Alike](/psychubes/flows-in-all-things-alike/) | ATK +10% | — |
 | [Her Second Life](/psychubes/her-second-life/) | ATK +10% | Avgust, Baby Blue, Brimley, Bunny Bunny, Darley Clatter, Desert Flannel, Druvis III, Leilani, Name Day, Necrologist, Nick Bottom, Oliver Fog, Sonetto, The Fool, Ulu, X, Зима |
 | [His Bounden Duty](/psychubes/his-bounden-duty/) | DMG Bonus +12% | Mondlicht |
 | [Never-Ending Q&A](/psychubes/never-ending-q-a/) | ATK +10% | Buddy Fairchild, Hissabeth, Moldir, Spathodea |

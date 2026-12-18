@@ -1,7 +1,7 @@
 ---
 title: "에즈라"
 description: "에즈라는 HP를 소모해 팀에 보호막을 주고 버프나 디버프를 거는 버섯을 심는 6성 천체 영감 서포터다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1077(3.9 버전)와 중국 본토 클라이언트 113.0.1422(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
 caveat: "에즈라의 두 주문 모두 자신의 현재 HP를 소모한다. 1단계와 2단계에서는 15%, 3단계에서는 10%를 잃는다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2023-12-12 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/e/e0/Ezra.png/revision/latest?cb=20231212091320
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1422: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터, 스킬, 광상 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Ezra, 판 84989"
     url: https://reverse1999.fandom.com/wiki/Ezra?oldid=84989
   - title: "【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)"
@@ -163,9 +163,15 @@ sources:
 - **전력**: 과학 기술의 산물, 정밀 기계 사용에 활용(중첩 가능, 최대 30스택 중첩, 해제 불가).
 - **서지 증폭**: 버섯이 \[전기장 폭주 Lv.2\] \[전기장 폭주 Lv.3\] 상태일 경우 턴 시작 시 즉시 성장
 - **보호막 중첩**: 추가로 모든 아군이 2단계 \[정신 격려\]가 부여한 것과 동일한 \[보호막\] 획득, 목표가 보호막을 보유한 경우 \[정신 격려\]의 보호막이 기존 보호막에 중첩, 자신 최대 HPx60%를 초과하지 않음
-- **신혈**: 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록)
+- **신혈**: 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음
 - **전기장 폭주 Lv.2**: 아군 캐릭터 마법 위력 +25%, 피해 보너스 +15%, 3턴간 지속
 - **전기장 폭주 Lv.3**: 아군 캐릭터 술식 위력 +35%, 마법 위력 +25%, 피해 보너스 +15%, 2턴간 지속
+- **여광**: 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음
+- **간파의 눈**: 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음
+- **연소**: 받는 치료 효과 15% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 연소는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **빛무리**: 받는 치료 효과 25% 감소(효과 중첩 불가). 턴 종료 시 부여자의 공격×4%에 해당하는 고정 피해를 줌(효과 중첩 가능, 최대 30스택 중첩. 모든 빛무리는 \[상태 이상\] 1개로 간주. 적용 후 스택 절반 차감).
+- **간파 포인트**: 최대 15포인트 저장
+- **약점 간파**: 해당 단계까지 \[간파 포인트\] 최대 10개 유지 가능, \[간파 포인트\]를 소모해 영감이 동일한 \[간파\] 캐릭터의 \[간파 주문\] 시전 가능
 
 ## 이름
 
@@ -181,7 +187,3 @@ sources:
 - 1.5 버전에서 정신 격려가 부여하는 보호막은 받는 치료 효과 감소의 영향을 받지 않으며, 이 보호막은 중첩되지 않는다.[^1]
 
 [^1]: [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-12-22)](https://www.bilibili.com/video/BV1qb4y1V7Uh/)
-
-## 판본 차이
-
-- 중국 본토 클라이언트에서는 팀이 신혈을 여광이나 洞知眼(중국 본토 클라이언트에만 있는 상태)과 동시에 가질 수 없다. 글로벌 클라이언트의 텍스트에는 이 조항이 없다.

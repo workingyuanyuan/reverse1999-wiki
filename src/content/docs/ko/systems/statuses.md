@@ -1,7 +1,7 @@
 ---
 title: "상태 효과"
 description: "리버스: 1999의 상태 효과는 긍정과 부정으로 나뉘며, 긍정 효과는 해제로, 부정 효과는 정화로 없어진다."
-appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전). 글로벌 클라이언트 111.0.1080(3.9 버전)"
+appliesTo: "리버스: 1999, 중국 본토 클라이언트 113.0.1455(4.1 버전). 글로벌 클라이언트 112.0.1112(3.9 버전)"
 caveat: "석화는 보유자가 현실 피해 공격을 받으면, 빙결은 정신 피해 공격을 받으면 끝나므로, 해당 유형의 공격이 제어된 적을 풀어 준다."
 lastVerified: 2026-11-23
 aliases:
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: skill_eff_desc.json(상태)과 모든 마도학자의 스킬 텍스트"
     url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: skill_eff_desc.json과 언어별 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/skill_eff_desc.json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: loading_text.json(작전 매뉴얼 팁)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/json/loading_text.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: skill_eff_desc.json과 언어별 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/skill_eff_desc.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: loading_text.json(작전 매뉴얼 팁)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/loading_text.json
   - title: "【重返未来1999】上限不够？远旅0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-06-27)"
     url: https://www.bilibili.com/video/BV1KM4y1J7zQ/
   - title: "【重返未来1999】夜色陷阱？洁西卡0塑造全面评测丨共鸣 技能 组合搭配 培养建议 (Bilibili, 春风满马, 2023-08-17)"
@@ -113,18 +113,18 @@ sources:
 
 ## 팀 메커니즘
 
-중국 본토 클라이언트에서 신혈, 여광, 간파의 눈은 동시에 활성화될 수 없다. 글로벌 클라이언트의 신혈과 여광 텍스트에는 이 조항이 없으며, 간파는 중국 본토 서비스에만 나와 있다.
+신혈, 여광, 간파의 눈은 동시에 활성화될 수 없다.
 
 | 상태 | 효과 | 스킬에 이 상태가 나오는 마도학자 |
 | --- | --- | --- |
-| 신혈 | 아군 부대가 HP 누적 3000 잃을 때마다 신혈 +1(공격받아 잃은 HP는 30%만 기록) | [이터니티](/ko/arcanists/eternity/), [에즈라](/ko/arcanists/ezra/), [노티카](/ko/arcanists/nautika/), [루부스카](/ko/arcanists/rubuska/), [제멜바이스](/ko/arcanists/semmelweis/), [센티널](/ko/arcanists/sentinel/) |
-| 여광 | 임의 적에게 \[연소\] \[빛무리\] 부여 시 \[여광\] 누적, 몬스터 수량이 적을수록 \[여광\]이 더 많이 누적 | [베릴](/ko/arcanists/beryl/), [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/) |
-| 간파의 눈 (비공식) | 글로벌 클라이언트에는 아직 없음 | [37](/ko/arcanists/37/), [사냥 훈장의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/), [페르히타](/ko/arcanists/perchta/) |
+| 신혈 | 아군 부대가 잃은 HP 누적 3000당 신혈 +1(공격받아 잃은 HP는 30%만 기록). \[여광\] \[간파의 눈\]과 동시에 존재할 수 없음 | [이터니티](/ko/arcanists/eternity/), [에즈라](/ko/arcanists/ezra/), [노티카](/ko/arcanists/nautika/), [루부스카](/ko/arcanists/rubuska/), [제멜바이스](/ko/arcanists/semmelweis/), [센티널](/ko/arcanists/sentinel/) |
+| 여광 | 적군에게 \[연소\] \[빛무리\]가 부여될 시 \[여광\] 누적, 몬스터 수가 적을수록 쌓이는 \[여광\]이 많아짐. \[신혈\] \[간파의 눈\]과 동시에 존재할 수 없음 | [베릴](/ko/arcanists/beryl/), [드레이크](/ko/arcanists/drake/), [이졸데](/ko/arcanists/isolde/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/), [마샤](/ko/arcanists/marsha/), [마틸다](/ko/arcanists/matilda/), [스파토데아](/ko/arcanists/spathodea/) |
+| 간파의 눈 | 주문 사용 전 \[간파 포인트\]를 6개 이상 보유한 경우, \[약점 간파\] 단계 진입 가능. \[여광\] \[신혈\]과 동시에 존재할 수 없음 | [37](/ko/arcanists/37/), [사냥 서약의 마녀 릴리아](/ko/arcanists/huntsworn-lilya/), [페르히타](/ko/arcanists/perchta/) |
 | 계시 | 신기한 빛 1포인트 소모할 때마다 계시가 1포인트씩 누적. 턴 시작 시마다 무작위로 일반 주문에 계시가 배분(각 일반 주문은 최대 5포인트까지 배분 가능하며, 턴 종료 시 사용하지 않은 주문이 보유한 계시는 초기화된다). \[계시\]를 보유한 주문을 직접 사용 시 주문 대기열 마지막에 \[즉흥 주문\] 추가되고, 해당 주문이 보유한 계시를 이번 \[즉흥 주문\]에 부여 | [알레프](/ko/arcanists/aleph/), [안안 리](/ko/arcanists/an-an-lee/), [바르카롤라](/ko/arcanists/barcarola/), [키페리나](/ko/arcanists/kiperina/), [마틸다](/ko/arcanists/matilda/), [노사전](/ko/arcanists/paper-heron/), [레굴루스](/ko/arcanists/regulus/), [투스 페어리](/ko/arcanists/tooth-fairy/), [보이저](/ko/arcanists/voyager/) |
 | 즉흥 주문 | 단일 공격, 랜덤 적군 목표 1명에게 200%의 정신 피해를 줌, 해당 공격으로 15%×누적 계시 수의 정신 피해를 추가로 줌, 축적된 계시 수가 3/6/12/20 이상일 시, 공격 횟수 +1/2/3/5(즉흥 주문이 피해를 줄 때 모든 아군의 평균 속성으로 계산 진행) | [알레프](/ko/arcanists/aleph/), [안안 리](/ko/arcanists/an-an-lee/), [바르카롤라](/ko/arcanists/barcarola/), [키페리나](/ko/arcanists/kiperina/), [마틸다](/ko/arcanists/matilda/), [노사전](/ko/arcanists/paper-heron/), [레굴루스](/ko/arcanists/regulus/), [투스 페어리](/ko/arcanists/tooth-fairy/), [보이저](/ko/arcanists/voyager/) |
 | 전력 | 과학 기술의 산물, 정밀 기계 사용에 활용(중첩 가능, 최대 30스택 중첩, 해제 불가). | [브룸](/ko/arcanists/brume/), [카론](/ko/arcanists/charon/), [코르부스](/ko/arcanists/corvus/), [이니그마](/ko/arcanists/enigma/), [에즈라](/ko/arcanists/ezra/), [루시](/ko/arcanists/lucy/), [울리히](/ko/arcanists/ulrich/) |
 | 전기장 폭주 | 턴 시작 시 전기장 폭주는 주입한 \[전력\] 스택에 따라 레벨업: 주입한 \[전력\]이 50 이상일 시 술진은 \[전기장 폭주 Lv.2\]로 레벨업, 주입한 \[전력\]이 120 이상일 시 술진은 \[전기장 폭주 Lv.3\]으로 레벨업(전기장 폭주 소멸 시 주입한 \[전력\]도 함께 초기화) | [브룸](/ko/arcanists/brume/), [카론](/ko/arcanists/charon/), [코르부스](/ko/arcanists/corvus/), [이니그마](/ko/arcanists/enigma/), [에즈라](/ko/arcanists/ezra/), [루시](/ko/arcanists/lucy/), [울리히](/ko/arcanists/ulrich/) |
-| 마도구 | 교감 에너지를 사용하면 마도구에 에너지가 충전됩니다. 행동 대기열 마지막에 마도구가 순환 작동하며 교감 에너지를 소모해 주문을 시전합니다. | [코펠리아](/ko/arcanists/coppelia/), [에버에코](/ko/arcanists/everecho/), [헤도네](/ko/arcanists/hedone/), [레굴루스](/ko/arcanists/regulus/), [쌍둥이](/ko/arcanists/the-twins/) |
+| 마도구 | 교감 에너지를 사용하면 마도구에 에너지가 충전됩니다. 행동 대기열 마지막에 마도구가 순환 작동하며 교감 에너지를 소모해 주문을 시전합니다. | [코펠리아](/ko/arcanists/coppelia/), [에버에코](/ko/arcanists/everecho/), [헤도네](/ko/arcanists/hedone/), [갈라보나](/ko/arcanists/kaalaa-baunaa/), [레굴루스](/ko/arcanists/regulus/), [쌍둥이](/ko/arcanists/the-twins/) |
 | 예의 | 술식 위력 3% 증가(효과 중첩 가능, 최대 100스택 중첩, 해제 불가, 최종 술식 시전 후 소멸). | [라 수르스](/ko/arcanists/la-source/), [릴리아](/ko/arcanists/lilya/), [던컨](/ko/arcanists/mr-duncan/), [네임데이](/ko/arcanists/name-day/), [갈기 모래](/ko/arcanists/shamane/) |
 | 메인 특수 주문 | 해당 주문 시전 시 캐릭터가 직접 행동한 것으로 간주 | [베릴](/ko/arcanists/beryl/), [히사베스](/ko/arcanists/hissabeth/), [카산드라](/ko/arcanists/kassandra/), [미스 스트레인저](/ko/arcanists/ms-stranger/) |
 | 안정 고정 피해 | 해당 유형의 고정 피해는 속성 보너스의 영향을 받지 않음 | [헤도네](/ko/arcanists/hedone/), [카카니아](/ko/arcanists/kakania/), [로렌츠 버터플라이](/ko/arcanists/lorentz-butterfly/) |
