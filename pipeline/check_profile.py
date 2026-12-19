@@ -14,7 +14,7 @@ headings (the garments section and the column of lines); anything else is text t
 have. Strings of the tables that the page lacks are not faults: the writer leaves out
 mainland-only skins and lines, and unlabelled home-screen touches.
 
-The zh-cn Insight materials check reads committed records and runs even without cache/.
+The arcanist name and zh-cn Insight materials checks run even without cache/.
 Exit 0: all available checks pass. 1: a page differs from the records or game data.
 """
 import json
@@ -58,6 +58,27 @@ def covered(seg, strings):
 	return ok[-1]
 
 
+def check_names(argv, arcs):
+	"""Indexes and system pages need names even before an arcanist has a page."""
+	sys.path.insert(0, str(ROOT / 'pipeline'))
+	import scaffold
+	faults = checked = 0
+	for slug, a in arcs.items():
+		if argv and slug not in argv:
+			continue
+		checked += 1
+		for lang in DIRS:
+			try:
+				name = a['names']['zh-CN'] if lang == 'zh-cn' else scaffold.name(a, lang)
+			except KeyError:
+				name = None
+			if not name or not name.strip():
+				print(f'{slug}: missing arcanist name for {lang}')
+				faults += 1
+	print(f'check_profile: {checked} arcanists, {faults} missing names')
+	return faults
+
+
 def check_cn_materials(argv, arcs):
 	"""Check the table skipped by check_kits against the mainland item and currency names."""
 	faults = pages = 0
@@ -83,12 +104,12 @@ def check_cn_materials(argv, arcs):
 
 def main(argv):
 	arcs = {a['slug']: a for a in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}
-	material_faults = check_cn_materials(argv, arcs)
+	record_faults = check_names(argv, arcs) + check_cn_materials(argv, arcs)
 	gl = ROOT / 'cache' / 'gl' / PINS['gl']['commit']
 	cn = ROOT / 'cache' / 'cn' / PINS['cn']['commit']
 	if not (gl / 'data' / 'json' / 'skin.json').exists() or not (cn / 'data' / 'json' / 'skin.json').exists():
 		print('check_profile: remaining checks skipped, the pinned tables are not in cache/ (python3 -I pipeline/fetch_data.py)')
-		return 1 if material_faults else 0
+		return 1 if record_faults else 0
 	tab = lambda base, t: json.loads((base / 'data' / 'json' / f'{t}.json').read_text())
 	text = {lang: {r['key']: r['content'] for r in json.loads((gl / 'data' / 'configs' / 'language' / f'language_{code}.json').read_text())}
 		for lang, code in LANG_FILE.items()}
@@ -140,7 +161,7 @@ def main(argv):
 	cube_faults = check_psychubes(argv, gl, cn)
 	status_faults = 0 if argv else check_statuses(gl, cn)
 	stat_faults = check_stats(argv, gl, cn, arcs)
-	return 1 if faults or material_faults or kit_faults or cube_faults or status_faults or stat_faults else 0
+	return 1 if faults or record_faults or kit_faults or cube_faults or status_faults or stat_faults else 0
 
 
 def check_stats(argv, gl, cn, arcs):

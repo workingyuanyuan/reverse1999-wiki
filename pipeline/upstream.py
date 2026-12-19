@@ -101,10 +101,10 @@ def facts(pins):
 				'stats': [sorted(stat_rows.get(hid, [])), [[e for e in (r['effect'] or '').split('|') if e.startswith(('1#', '4#'))] for r in ranks]]},
 			'zh-CN': cn.kit(hid),
 		}
+		rec['record']['names'] = br.global_names(c, gls)
 		if in_gl:
 			for lang, side in gls.items():
 				rec[lang] = side.kit(hid)
-				rec['record'][f'name-{lang}'] = br.plain(side.text(side.char[hid]['name']))
 		out['arcanists'][slug] = rec
 		if not in_gl:
 			out['mainland-only'][slug] = br.plain(c['name'])
@@ -274,6 +274,10 @@ def main():
 				parts = diff_parts(a, b)
 				if parts:
 					lines.append(f'arcanists/{slug}: changed in {", ".join(parts)}')
+			# The indexes use localized names even for arcanists without their own page.
+			for slug in sorted((old['mainland-only'].keys() & new['mainland-only'].keys()) - pages):
+				if old['arcanists'][slug]['record']['names'] != new['arcanists'][slug]['record']['names']:
+					lines.append(f'index.md: {slug} global name changed')
 			for slug in diff_parts(old['mainland-only'], new['mainland-only']):
 				what = 'now in the global client' if slug in old['mainland-only'] else 'new, mainland client only'
 				lines.append(f'index: {slug} ({new["mainland-only"].get(slug) or old["mainland-only"][slug]}) {what}')

@@ -19,6 +19,7 @@ One line per difference, naming the page:
 | `arcanists/<slug>: changed in zh-CN, en, …` | the game's text of the kit changed in those languages | compare `cache/source/<slug>.json` before and after the rebuild; restate the change |
 | `index: <slug> now in the global client` | an arcanist out only on the mainland service reached the global client | remove it from the mainland-only table of every home page; its own page gets the official names and the global release |
 | `index: <slug> new, mainland client only` | a new arcanist in the mainland client | add it to the mainland-only table; a page needs the owner's go-ahead |
+| `index.md: <slug> global name changed` | a localized name changed for a mainland-only arcanist without a page | check `GLOBAL_NAME_KEYS` in `pipeline/build_records.py` against the global language tables before rebuilding the records |
 | `community: new arcanist <slug>` | a new arcanist in the mainland client, so a new game version | look for guides of that version where the players publish (`pnpm scout search`, `../COMMUNITY.md`); add the guides that are found, as new records in `records/community/` |
 | `systems/summoning: <client> banner type <id> changed` | the rule text of a banner type changed (markup and line breaks ignored) | read the text in `const.json` (id from `summon_pool_detail.json`) and correct the page |
 | `systems/summoning: <client> rates and pity changed` | a pool has new base rates or pity counts | correct the rate and pity tables |

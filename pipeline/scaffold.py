@@ -50,6 +50,7 @@ UNOFFICIAL = {
 	# The global client's Korean name of Lady by the Lake is empty.
 	'lady-by-the-lake': {'ko': '《호숫가의 여인》'},
 	'evelyn': {'zh-tw': '伊芙琳', 'ja': 'エヴリン', 'ko': '에블린'},
+	'ogail': {'zh-tw': '諾格青枝', 'ja': 'オーガイル', 'ko': '오가일'},
 }
 KEY = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 # A version with no date: the Fandom page text says the arcanist was introduced in that version.
