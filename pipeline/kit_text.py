@@ -11,7 +11,7 @@ table, the Portray levels and Euphoria. Every description is the game's text as 
 gives it (cache/source/<slug>.json, written by build_records.py): English, Japanese, Korean
 and Traditional Chinese from the global client, Simplified Chinese from the mainland client.
 Only the headings and the column labels are ours. zh-cn pages are converted from zh-tw by
-scripts/to-zh-cn.py and then get their kit from here, so run `write` after it.
+scripts/to-zh-cn.py, which then calls rewrite() for the mainland kit and Insight materials.
 
 The client's marks are resolved as the game shows them (checked against the Reverse: 1999
 Wiki on Fandom for Sonetto, Lucy, the Twins and Aleph): ▩0%s is the name of the arcanist's
@@ -180,10 +180,10 @@ def sections(slug, lang):
 	new paragraph. No table holds the game's text: its lines do not fit in a cell.
 	"""
 	kit = kit_of(slug, lang)
+	mats = sc.materials(slug, lang)
 	if not kit:
 		# An arcanist out on the mainland service only has no text in this language: the page keeps
 		# the Insight materials, a fact, and the zh-cn page has the kit.
-		mats = sc.blocks(slug, lang).get('materials')
 		if lang == 'zh-cn' or not mats:
 			raise SystemExit(f'{slug}: the game has no {lang} text')
 		return f'{sc.stats(slug, lang)}\n\n## {SEC[lang]["inh"]}\n\n{mats}'
@@ -233,7 +233,6 @@ def sections(slug, lang):
 	out += ['', f'## {sec["inh"]}']
 	for p in kit['passives']:
 		out += [''] + entry(f'{lab["ins"]} {p["insight"]}{dot}{t.term(p["name"])}', p['desc'])
-	mats = sc.blocks(slug, 'zh-tw' if lang == 'zh-cn' else lang).get('materials')
 	if mats:
 		out += ['', mats]
 	# Schneider, never released, has five Portrait levels with no text.

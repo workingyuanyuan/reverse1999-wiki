@@ -14,8 +14,8 @@ headings (the garments section and the column of lines); anything else is text t
 have. Strings of the tables that the page lacks are not faults: the writer leaves out
 mainland-only skins and lines, and unlabelled home-screen touches.
 
-The cache is not in the repository; without it the check prints that it was skipped.
-Exit 0: every page passes or the cache is missing. 1: a page has text that is not the game's.
+The zh-cn Insight materials check reads committed records and runs even without cache/.
+Exit 0: all available checks pass. 1: a page differs from the records or game data.
 """
 import json
 import math
@@ -58,17 +58,41 @@ def covered(seg, strings):
 	return ok[-1]
 
 
+def check_cn_materials(argv, arcs):
+	"""Check the table skipped by check_kits against the mainland item and currency names."""
+	faults = pages = 0
+	for slug, a in arcs.items():
+		if (argv and slug not in argv) or not a['insight'] or not (DOCS / 'arcanists' / f'{slug}.md').exists():
+			continue
+		path = DOCS / 'zh-cn' / 'arcanists' / f'{slug}.md'
+		pages += 1
+		want = ['| 洞悉 | 等级上限 | 材料 |', '| --- | --- | --- |']
+		for step in a['insight']:
+			costs = []
+			for m in step['materials']:
+				count = f'×{m["count"]}' if m['kind'] == 'item' else f'{m["count"]:,}'
+				costs.append(f'{m["names"]["zh-CN"]} {count}')
+			cap = step['levelCap'] - step['requiresLevel']
+			want.append(f'| {step["insight"]} | {cap} | {"；".join(costs)} |')
+		if not path.exists() or '\n'.join(want) not in path.read_text().strip().split('\n\n'):
+			faults += 1
+			print(f'{path.relative_to(ROOT)}: Insight materials differ from the zh-CN records')
+	print(f'check_profile: {pages} zh-cn Insight material tables, {faults} with faults')
+	return faults
+
+
 def main(argv):
+	arcs = {a['slug']: a for a in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}
+	material_faults = check_cn_materials(argv, arcs)
 	gl = ROOT / 'cache' / 'gl' / PINS['gl']['commit']
 	cn = ROOT / 'cache' / 'cn' / PINS['cn']['commit']
 	if not (gl / 'data' / 'json' / 'skin.json').exists() or not (cn / 'data' / 'json' / 'skin.json').exists():
-		print('check_profile: skipped, the pinned tables are not in cache/ (python3 -I pipeline/fetch_data.py)')
-		return 0
+		print('check_profile: remaining checks skipped, the pinned tables are not in cache/ (python3 -I pipeline/fetch_data.py)')
+		return 1 if material_faults else 0
 	tab = lambda base, t: json.loads((base / 'data' / 'json' / f'{t}.json').read_text())
 	text = {lang: {r['key']: r['content'] for r in json.loads((gl / 'data' / 'configs' / 'language' / f'language_{code}.json').read_text())}
 		for lang, code in LANG_FILE.items()}
 	tables = {srv: {t: tab(base, t) for t in ('character_data', 'skin', 'character_voice')} for srv, base in (('gl', gl), ('cn', cn))}
-	arcs = {a['slug']: a for a in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}
 	slugs = [s for s in argv if s in arcs] if argv else sorted(p.parent.name for p in (DOCS / 'arcanists').glob('*/profile.md'))
 	faults = pages = 0
 	for slug in slugs:
@@ -116,7 +140,7 @@ def main(argv):
 	cube_faults = check_psychubes(argv, gl, cn)
 	status_faults = 0 if argv else check_statuses(gl, cn)
 	stat_faults = check_stats(argv, gl, cn, arcs)
-	return 1 if faults or kit_faults or cube_faults or status_faults or stat_faults else 0
+	return 1 if faults or material_faults or kit_faults or cube_faults or status_faults or stat_faults else 0
 
 
 def check_stats(argv, gl, cn, arcs):
