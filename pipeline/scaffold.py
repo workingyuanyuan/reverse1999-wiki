@@ -64,7 +64,6 @@ L = {
 		afflatus={'Star': 'Star', 'Mineral': 'Mineral', 'Beast': 'Beast', 'Plant': 'Plant', 'Spirit': 'Spirit', 'Intellect': 'Intellect', 101: 'Mineral and Star'},
 		damage={'Reality': 'Reality', 'Mental': 'Mental'}, tagsep=', ',
 		version='version {v}', bday=lambda m, d: ('January February March April May June July August September October November December'.split()[m - 1] + f' {d}'), unknown='—', notyet='not yet', unplayable='not playable', inclient='in the global client',
-		mat=('Insight', 'Max level', 'Materials'), matsep='; ', num='{:,}',
 		names=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
 		unofficial='{n} (not yet official)', none='not yet official',
 		sec=dict(inc='Incantations', ult='Ultimate: {n}', inh='Inheritance', por='Portrait', eup='Euphoria', names='Names'),
@@ -92,7 +91,6 @@ L = {
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獸', 'Plant': '木', 'Spirit': '靈', 'Intellect': '智', 101: '岩與星'},
 		damage={'Reality': '現實', 'Mental': '精神'}, tagsep='、',
 		version='{v} 版', bday=lambda m, d: f'{m} 月 {d} 日', unknown='—', notyet='尚未上線', unplayable='未開放為可用角色', inclient='已在國際版用戶端中',
-		mat=('洞悉', '等級上限', '材料'), matsep='；', num='{:,}',
 		names=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
 		unofficial='{n}（非官方）', none='尚無官方譯名',
 		sec=dict(inc='咒語', ult='至終的儀式：{n}', inh='傳承', por='塑造', eup='狂想', names='名稱'),
@@ -120,7 +118,6 @@ L = {
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獣', 'Plant': '木', 'Spirit': '霊', 'Intellect': '知', 101: '岩と星'},
 		damage={'Reality': 'リアル', 'Mental': 'メンタル'}, tagsep='、',
 		version='バージョン {v}', bday=lambda m, d: f'{m}月{d}日', unknown='—', notyet='未実装', unplayable='プレイアブル未実装', inclient='グローバル版クライアントに収録',
-		mat=('洞察', '最大レベル', '素材'), matsep='、', num='{:,}',
 		names=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
 		unofficial='{n}（非公式）', none='公式名なし',
 		sec=dict(inc='スペル', ult='アルティメット：{n}', inh='伝承', por='塑造', eup='狂想', names='名前'),
@@ -148,7 +145,6 @@ L = {
 		afflatus={'Star': '천체', 'Mineral': '암석', 'Beast': '야수', 'Plant': '나무', 'Spirit': '영혼', 'Intellect': '지능', 101: '암석과 천체'},
 		damage={'Reality': '현실', 'Mental': '정신'}, tagsep=', ',
 		version='{v} 버전', bday=lambda m, d: f'{m}월 {d}일', unknown='—', notyet='출시 전', unplayable='플레이 불가', inclient='글로벌 클라이언트에 있음',
-		mat=('통찰', '최대 레벨', '재료'), matsep=', ', num='{:,}',
 		names=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
 		unofficial='{n} (비공식)', none='공식 명칭 없음',
 		sec=dict(inc='주문', ult='최종 술식: {n}', inh='계승', por='형상', eup='광상', names='이름'),
@@ -350,6 +346,34 @@ def stats(slug, lang):
 	return '\n'.join(lines)
 
 
+MATERIAL_L = {
+	'en': ('Insight | Max level | Materials', '; '),
+	'zh-tw': ('洞悉 | 等級上限 | 材料', '；'),
+	'zh-cn': ('洞悉 | 等级上限 | 材料', '；'),
+	'ja': ('洞察 | 最大レベル | 素材', '、'),
+	'ko': ('통찰 | 최대 레벨 | 재료', ', '),
+}
+
+
+def materials(slug, lang):
+	"""The kit rewrite replaces the converted table, so use mainland names directly for zh-cn."""
+	head, sep = MATERIAL_L[lang]
+	rows = []
+	for step in REC[slug]['insight']:
+		mats = []
+		for m in step['materials']:
+			if lang == 'zh-cn':
+				n = m['names']['zh-CN']
+				if not n:
+					raise SystemExit(f'{slug}: no mainland name for {m["kind"]} {m["id"]}')
+			else:
+				n = m['names'].get(KEY[lang]) or m['names']['en']
+			mats.append(f'{n} {m["count"]:,}' if m['kind'] == 'currency' else f'{n} ×{m["count"]}')
+		rows.append(f'| {step["insight"]} | {step["levelCap"] - step["requiresLevel"]} | {sep.join(mats)} |')
+	if rows:
+		return '\n'.join([f'| {head} |', '| --- | --- | --- |'] + rows)
+
+
 def blocks(slug, lang):
 	"""The parts of the page the records decide, as {name: text}."""
 	a, t = REC[slug], L[lang]
@@ -389,19 +413,11 @@ def blocks(slug, lang):
 		psychubes(slug, lang), mainland, glob, garments(slug, lang), profile_link(slug, lang))
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 		+ [f'| {k} | {v} |' for k, v in zip(t['rows'], vals) if v is not None])
-	# Insight materials
-	key = KEY[lang]
-	rows = []
-	for step in a['insight']:
-		mats = []
-		for m in step['materials']:
-			n = m['names'].get(key) or m['names']['en']
-			mats.append(f'{n} {t["num"].format(m["count"])}' if m['kind'] == 'currency' else f'{n} ×{m["count"]}')
-		rows.append(f'| {step["insight"]} | {step["levelCap"] - step["requiresLevel"]} | {t["matsep"].join(mats)} |')
-	if rows:
-		out['materials'] = '\n'.join([f'| {" | ".join(t["mat"])} |', '| --- | --- | --- |'] + rows)
+	if mats := materials(slug, lang):
+		out['materials'] = mats
 	out['stats'] = stats(slug, lang)
 	# Ultimate heading (official name where the client has one in this language)
+	key = KEY[lang]
 	ult = ((source(slug).get(key if gl else 'zh-CN') or {}).get('ultimate') or {}).get('name')
 	if gl and ult:
 		out['ultimate'] = f'## {t["sec"]["ult"].format(n=re.sub(r"<[^>]+>|[\"“”「」『』‘’]", "", ult))}'
