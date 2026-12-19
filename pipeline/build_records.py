@@ -39,10 +39,24 @@ def lang_map(code):
 # Names that give no ASCII slug of their own.
 SLUG_OVERRIDES = {3013: 'zima'}  # Зима, written in Cyrillic in the English text
 
+# Standalone names in the global language tables before the playable character rows arrive.
+GLOBAL_NAME_KEYS = {3161: 'language_10134671', 3167: 'language_10134669'}  # Aisling, Bozzetto
+
 
 def plain(name):
 	"""A name without the markup the client puts in some (`<i>Lady by the Lake</i>`)."""
 	return re.sub(r'<[^>]+>', '', name).strip()
+
+
+def global_names(c, gls):
+	"""Read names for both the generator and the upstream comparison. Prefer character rows."""
+	hid = c['id']
+	if hid in gls['en'].char:
+		return {lang: plain(side.text(side.char[hid]['name'])) for lang, side in gls.items()}
+	key = GLOBAL_NAME_KEYS.get(hid)
+	if not key:
+		return {}
+	return {lang: plain(side.text(key) or '') for lang, side in gls.items()}
 
 
 def slug_of(name):
@@ -187,9 +201,13 @@ def main():
 			continue
 		in_gl = hid in gl_en.char
 		names = {'zh-CN': plain(c['name']), 'en': plain(c['nameEng'])}
-		if in_gl:
-			for lang, side in gls.items():
-				names[lang] = plain(side.text(side.char[hid]['name']))
+		localized = global_names(c, gls)
+		# Reject a missing or reassigned key here, after the upstream comparison can report it.
+		if not in_gl and localized:
+			key = GLOBAL_NAME_KEYS[hid]
+			if localized['en'] != names['en'] or any(not n or n == key for n in localized.values()):
+				raise ValueError(f'character {hid}: check global name {key} against {names["en"]}')
+		names.update(localized)
 		slug = SLUG_OVERRIDES.get(hid) or slug_of(names['en'])
 		ranks = sorted(cn.rank.get(hid, []), key=lambda r: r['rank'])
 		rec = {

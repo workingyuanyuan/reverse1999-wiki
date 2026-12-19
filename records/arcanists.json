@@ -25458,7 +25458,10 @@
 			"slug": "aisling",
 			"names": {
 				"zh-CN": "爱丝琳",
-				"en": "Aisling"
+				"en": "Aisling",
+				"ja": "アシュリン",
+				"ko": "애슐링",
+				"zh-TW": "愛絲琳"
 			},
 			"stars": 6,
 			"afflatus": "Spirit",
@@ -26004,7 +26007,10 @@
 			"slug": "bozzetto",
 			"names": {
 				"zh-CN": "波泽蒂",
-				"en": "Bozzetto"
+				"en": "Bozzetto",
+				"ja": "ポツェッティ",
+				"ko": "보제토",
+				"zh-TW": "波澤蒂"
 			},
 			"stars": 5,
 			"afflatus": "Mineral",
