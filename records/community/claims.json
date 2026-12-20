@@ -68697,6 +68697,1090 @@
    "arcanist": "温妮弗雷德",
    "value": "T4",
    "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "狩勋女巫红弩箭",
+   "value": "T0",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "双生舞伶",
+   "value": "T0",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "佩施塔",
+   "value": "T0",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "赫多涅",
+   "value": "T0",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "小瑞安侬",
+   "value": "T0",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "贝丽尔",
+   "value": "T0",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "J",
+   "value": "T0",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "露西",
+   "value": "T0",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "37",
+   "value": "T0",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "德雷克",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "无名者",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "伊芙琳",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "爱丝琳",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "虚构集",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "珐琅眼",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "纸信圈儿",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "诺谛卡",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "菲林士多",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "梁月",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "纳西索斯",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "拉莫纳",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "哑谜",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "北方哨歌",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "伊戈尔",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "鬃毛沙砾",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "洛伦兹蝴蝶",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "回声谣",
+   "value": "T0.5",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "乌尔里希",
+   "value": "T0.5",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "莫莉德尔",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "玛尔纱",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "卡戎",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "告死鸟",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "鹭鸶剪",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "库珀花环",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "奠基石",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "塞梅尔维斯",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "野树莓",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "伊索尔德",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "蓝手帕",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "牙仙",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "灰调蓝",
+   "value": "T1",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "洛佩拉",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "伽菈波那",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "百夫长",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "6",
+   "value": "T1",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "环状水星",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "天使娜娜",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "可燃点",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "阿莱夫",
+   "value": "T2",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "程和光",
+   "value": "T2",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "冷周六",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "葛天",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "星锑",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "泥鯭的士",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "玛丽安娜",
+   "value": "T2",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "阿尔古斯",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "卡珊德拉",
+   "value": "T2",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "图图石子",
+   "value": "T2",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "梅兰妮",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "笃笃骨",
+   "value": "T2",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "艾吉奥·奥迪托雷",
+   "value": "T3",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "芭卡洛儿",
+   "value": "T3",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "马库斯",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "维拉",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "曲娘",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "卡卡尼亚",
+   "value": "T3",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "兔毛手袋",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "槲寄生",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "爱兹拉",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "远旅",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "未锈铠",
+   "value": "T3",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "皮克勒斯",
+   "value": "T4",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "红弩箭",
+   "value": "T4",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "洁西卡",
+   "value": "T4",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "新巴别塔",
+   "value": "T4",
+   "euphoria": false
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "苏芙比",
+   "value": "T4",
+   "euphoria": true
+  },
+  {
+   "source": "dd-tier-4.2",
+   "kind": "tier",
+   "at": 503,
+   "arcanist": "温妮弗雷德",
+   "value": "T4",
+   "euphoria": true
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "tip",
+   "at": 17,
+   "topic": "role",
+   "text": {
+    "en": "If you play a Bloodtithe team, unlocking her Euphoria is strongly recommended.",
+    "zh-tw": "要玩薪血隊，就強烈推薦開啟她的狂想。",
+    "ja": "血の薪編成を使うなら、彼女の狂想の解放を強くすすめる。",
+    "ko": "신혈 파티를 쓴다면 그녀의 광상 해방을 강력히 추천한다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 8,
+   "topic": "role",
+   "text": {
+    "en": "Her Euphoria raises her buffs and how often her Ultimate is up, and adds what she lacked: removing and blocking Control, Moxie storage for the team, and Ultimates of Bloodtithe allies that no longer fill the hand.",
+    "zh-tw": "她的狂想提高了增益數值與至終的儀式的覆蓋率，也補上了原本缺的功能：解控、免控、全隊激情存儲，以及薪血隊友的至終的儀式不再佔手牌上限。",
+    "ja": "狂想でバフの数値とアルティメットの稼働率が上がり、欠けていた機能も加わる：行動阻害の解除と無効、味方全体のモキシー保存、血の薪の味方のアルティメットが手札上限を占めないこと。",
+    "ko": "광상으로 버프 수치와 최종 술식 유지율이 오르고, 부족했던 기능도 더해진다. 제어 해제와 면역, 아군 전체의 열정 저장, 신혈 아군의 최종 술식이 보유 카드 최대치를 차지하지 않는 것이다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 59,
+   "topic": "skills",
+   "text": {
+    "en": "With her Euphoria, her Epiphany 3 makes the team immune to Control 4 times each round, with no condition beyond her being on the field.",
+    "zh-tw": "狂想後，她的閃念 3 讓隊伍每回合免疫 4 次控制，只要她在場就有，沒有其他前提。",
+    "ja": "狂想後は瞬想3により、彼女が場にいるだけで、味方は毎ターン4回まで行動阻害を無効にする。ほかに条件はない。",
+    "ko": "광상 후 발상 3으로, 그녀가 필드에 있기만 하면 아군이 매 턴 4회까지 제어에 면역된다. 다른 조건은 없다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 70,
+   "topic": "skills",
+   "text": {
+    "en": "Her second incantation now also removes Control, so a Bloodtithe team no longer has to bring {arc:图图石子} from outside when a stage calls for it.",
+    "zh-tw": "她的二技能也多了解控，薪血隊碰到需要解控的環境時，不必再被迫請{arc:图图石子}當外援。",
+    "ja": "2つ目のスペルにも行動阻害の解除が付き、解除が必要な環境でも血の薪編成が外から{arc:图图石子}を借りる必要はなくなった。",
+    "ko": "두 번째 주문에도 제어 해제가 붙어, 해제가 필요한 환경에서도 신혈 파티가 외부에서 {arc:图图石子}를 데려올 필요가 없어졌다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 83,
+   "topic": "skills",
+   "text": {
+    "en": "The passive that stored 3 overflow Moxie for herself alone now stores 3 Moxie for every ally.",
+    "zh-tw": "原本只能替自己存 3 點溢出激情的被動，現在變成替所有隊友各存 3 點激情。",
+    "ja": "自分にだけあふれたモキシーを3点保存していたパッシブが、味方全員に3点ずつ保存するようになった。",
+    "ko": "자신에게만 넘친 열정을 3점 저장하던 패시브가, 이제 아군 모두에게 3점씩 저장한다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 101,
+   "topic": "skills",
+   "text": {
+    "en": "Her Epiphany 3 keeps the Ultimates of all Bloodtithe allies out of the Incantation Limit, which ends the old trouble of Ultimates clogging the hand.",
+    "zh-tw": "她的閃念 3 讓我方全體薪血角色的至終的儀式不再佔手牌上限，告別了大招反覆卡手牌的痛苦。",
+    "ja": "瞬想3で味方の血の薪キャラ全員のアルティメットがスペル獲得上限に含まれなくなり、アルティメットで手札が詰まる悩みがなくなる。",
+    "ko": "발상 3으로 아군 신혈 캐릭터 전원의 최종 술식이 보유 카드 최대치에 포함되지 않아, 최종 술식으로 손패가 막히던 문제가 사라진다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 119,
+   "topic": "skills",
+   "text": {
+    "en": "Her first incantation now burns HP across the whole team instead of herself alone, so the once awkward card yields 4 Bloodtithe and ranks among the more efficient cards of a Bloodtithe team.",
+    "zh-tw": "她的一技能從燒自己的血改為燒全隊的血，原本牌效尷尬的小牌變成一張能收 4 點薪血的正常手牌，在薪血隊裡牌效甚至排得上前列。",
+    "ja": "1つ目のスペルは自分だけでなく味方全体のHPを削るようになり、扱いにくかったカードが1枚で血の薪を4点生む普通の札になった。血の薪編成の中でも効率は上位に入る。",
+    "ko": "첫 번째 주문이 자신만이 아니라 아군 전체의 HP를 깎게 되어, 애매하던 카드가 한 장으로 신혈 4점을 만드는 평범한 카드가 됐다. 신혈 파티 안에서도 효율이 상위권이다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 141,
+   "topic": "skills",
+   "text": {
+    "en": "Her 影子行头 now gives Ultimate Might for every 200 points instead of 300 and adds as much Incantation Might, lifting her Ultimate Might from about 15% to about 25% with the same Incantation Might on top.",
+    "zh-tw": "她的影子行頭改為每 200 點提供儀式威力（原本 300 點），還多給等量的術法威力，儀式威力從約 15% 提高到約 25%，另有等量術法威力。",
+    "ja": "影子行头のアルティメット威力は300点ごとから200点ごとになり、同じ量のスペル威力も加わる。アルティメット威力は約15%から約25%に上がり、同量のスペル威力も付く。",
+    "ko": "影子行头의 최종 술식 위력이 300점당에서 200점당으로 바뀌고 같은 양의 마법 위력도 붙는다. 최종 술식 위력은 약 15%에서 약 25%로 오르고 같은 양의 마법 위력이 더해진다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 172,
+   "topic": "skills",
+   "text": {
+    "en": "When her Ultimate grants 影子盛宴, it adds 12% DMG Bonus for every 4,000 Max HP she has, up to 60%, so 20,000 Max HP reaches the full bonus, easy even without Bloodtithe allies raising her HP.",
+    "zh-tw": "她開大給予影子盛宴時，每 4,000 生命上限追加 12% 創傷加成，最多 60%；只要 20,000 生命上限就能給滿，即使沒有薪血隊友加血量上限也很容易達成。",
+    "ja": "アルティメットで影子盛宴を与えるとき、最大HP4,000ごとにダメージボーナス12%を追加し、最大60%になる。最大HP20,000で満額に届き、血の薪の味方による最大HP増加がなくても容易だ。",
+    "ko": "최종 술식으로 影子盛宴을 줄 때 최대 HP 4,000마다 피해 보너스 12%를 더해 최대 60%가 된다. 최대 HP 20,000이면 최대치에 닿고, 신혈 아군이 최대 HP를 올려 주지 않아도 쉽게 달성한다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "tip",
+   "at": 193,
+   "topic": "play",
+   "text": {
+    "en": "Her Ultimate buff now lasts 2 rounds instead of 1; at Portray 1 it lasts 3, and the AP saved can go into more Bloodtithe.",
+    "zh-tw": "她的大招增益從 1 回合延長為 2 回合；1 塑造時可達 3 回合，省下的行動點可以換成更多薪血點數。",
+    "ja": "アルティメットのバフは1ターンから2ターンに延び、形象1なら3ターン続く。浮いた行動回数は血の薪を増やすのに使える。",
+    "ko": "최종 술식 버프가 1턴에서 2턴으로 늘었고, 형상 1이면 3턴 지속된다. 아낀 행동 횟수는 신혈을 더 모으는 데 쓸 수 있다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "reason",
+   "at": 222,
+   "topic": "role",
+   "text": {
+    "en": "For a single target her buffs come to 60% DMG Bonus, about 5,100 HP, about 27% Incantation and Ultimate Might, and about 27% Critical DMG.",
+    "zh-tw": "她對單體的增益合計：60% 創傷加成、約 5,100 生命值、約 27% 術法／儀式威力、約 27% 暴擊創傷。",
+    "ja": "単体への支援は、ダメージボーナス60%、HP約5,100、スペル威力とアルティメット威力が約27%、クリティカルダメージ約27%になる。",
+    "ko": "단일 대상 지원은 피해 보너스 60%, HP 약 5,100, 마법 위력과 최종 술식 위력 약 27%, 치명타 피해 약 27%다."
+   }
+  },
+  {
+   "source": "chunfeng-rubuska-euphoria",
+   "kind": "tip",
+   "at": 230,
+   "topic": "role",
+   "text": {
+    "en": "She is now the best survival pick for a Bloodtithe team and dependable outside it, since her protection, Moxie and buffs hardly rely on Bloodtithe allies and her Moxie storage, like that of {arc:佩施塔}, has no condition.",
+    "zh-tw": "她現在是薪血隊的最優生存位，在薪血隊外也相當可靠：保人、激情回轉與屬性增益幾乎不依賴薪血隊友，激情存儲也和{arc:佩施塔}一樣沒有條件。",
+    "ja": "今の彼女は血の薪編成で最良の生存役で、編成の外でも頼れる。守り、モキシー、ステータス支援は血の薪の味方にほとんど頼らず、モキシー保存も{arc:佩施塔}と同じく条件がない。",
+    "ko": "이제 그녀는 신혈 파티의 최고 생존 캐릭터이며 파티 밖에서도 믿을 만하다. 보호, 열정 회전, 스탯 지원이 신혈 아군에 거의 기대지 않고, 열정 저장도 {arc:佩施塔}처럼 조건이 없다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 24,
+   "topic": "role",
+   "text": {
+    "en": "Her second Euphoria makes her a Mineral main damage dealer for Conduit teams.",
+    "zh-tw": "她的第二個狂想讓她成為岩系的術具主 C。",
+    "ja": "2つ目の狂想で岩の術具メインアタッカーになる。",
+    "ko": "두 번째 광상으로 암석 계열 마도구 메인 딜러가 된다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 270,
+   "topic": "skills",
+   "text": {
+    "en": "Like {arc:双生舞伶}, she folds several follow-up attacks into one attack, and she no longer needs much care over the colour of her orbs, since a Conduit arcanist usually casts one kind of incantation a round.",
+    "zh-tw": "她和{arc:双生舞伶}一樣能把多次追擊融入一次攻擊，也不必太在意身旁小球的顏色，因為術具角色通常一回合只放一種小技能。",
+    "ja": "{arc:双生舞伶}と同じく複数の追撃を1回の攻撃にまとめられ、術具キャラは普通1ターンに1種類のスペルしか使わないので、周りの球の色をあまり気にしなくてよい。",
+    "ko": "{arc:双生舞伶}처럼 여러 번의 추격을 한 번의 공격에 담을 수 있고, 마도구 캐릭터는 보통 한 턴에 한 종류의 주문만 쓰므로 주변 구슬 색을 크게 신경 쓸 필요가 없다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 298,
+   "topic": "skills",
+   "text": {
+    "en": "Once her incantations have spent the Conduit energy and she has enough 同调值, she casts her Ultimate last, which uses that round's energy level in full, since her Ultimate's multiplier and Ultimate Might rise with it.",
+    "zh-tw": "小技能把能量打乾淨、同調值又夠時，她會把大招放在最後，好吃滿本回合的耗能等級，因為她的大招倍率和儀式威力都隨耗能等級提升。",
+    "ja": "スペルで術具のエネルギーを使い切り同调值が足りると、アルティメットを最後に撃つ。アルティメットの倍率とアルティメット威力はそのターンの消費段階で上がるので、それを最大限に生かせる。",
+    "ko": "주문으로 마도구 에너지를 다 쓰고 同调值가 충분하면 최종 술식을 마지막에 쓴다. 최종 술식의 배율과 최종 술식 위력이 그 턴의 소모 단계에 따라 오르므로 이를 최대로 활용한다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 326,
+   "topic": "skills",
+   "text": {
+    "en": "She casts her Ultimate every round: both incantations turn each energy into about 10 同调值 on average, and her Ultimate supplies energy of its own.",
+    "zh-tw": "她每回合都能開大：兩個小技能平均每點岩能量都換到約 10 點同調值，大招本身也額外提供能量。",
+    "ja": "毎ターンアルティメットを撃てる。2つのスペルはどちらもエネルギー1点あたり平均約10の同调值を生み、アルティメット自体もエネルギーを補給する。",
+    "ko": "매 턴 최종 술식을 쓸 수 있다. 두 주문 모두 에너지 1점당 평균 약 10의 同调值를 만들고, 최종 술식 자체도 에너지를 보충한다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 365,
+   "topic": "skills",
+   "text": {
+    "en": "Her Ultimate crushes her orbs and leaves two white ones; crushing three of one colour, the usual case, gives an AP-free card next round worth 2 energy plus 8% ATK and 10% Critical Rate that round.",
+    "zh-tw": "她的大招會捏碎身旁所有星球並生成兩顆白球；通常一次能捏碎三顆同色球，下回合得到一張不佔行動點的預備能量牌，提供 2 點能量，並在本回合加 8% 攻擊、10% 暴擊率。",
+    "ja": "アルティメットで周りの球をすべて砕き、白い球を2つ残す。普通は同色を3つ砕けるので、翌ターンに行動回数を使わない予備のエネルギーカードを得て、エネルギー2点とそのターンの攻撃力8%・クリティカル率10%を得る。",
+    "ko": "최종 술식이 주변 구슬을 모두 깨고 흰 구슬 2개를 남긴다. 보통 같은 색 3개를 깨므로 다음 턴에 행동 횟수를 쓰지 않는 예비 에너지 카드를 얻어, 에너지 2점과 그 턴의 공격 8%·치명타율 10%를 받는다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 385,
+   "topic": "skills",
+   "text": {
+    "en": "A white orb pushed out becomes a 3-round stack of 24% Incantation Might, up to 3 stacks, so once the loop runs she needs only 6 more energy a round to cast her Ultimate every round with up to 72% Incantation Might.",
+    "zh-tw": "白球被頂掉時會變成持續 3 回合、每層 24% 術法威力的增益，最多 3 層；循環一旦建立，每回合只要再出 6 點能量，她就能每回合開大並拿到最高 72% 術法威力。",
+    "ja": "押し出された白い球は1層あたりスペル威力24%・3ターン持続の強化になり、最大3層。循環ができれば、毎ターンあと6点のエネルギーを出すだけで毎ターンアルティメットを撃ち、最大72%のスペル威力を得る。",
+    "ko": "밀려난 흰 구슬은 중첩당 마법 위력 24%, 3턴 지속 강화가 되며 최대 3중첩이다. 순환이 갖춰지면 매 턴 에너지 6점만 더 내면 매 턴 최종 술식을 쓰고 최대 72% 마법 위력을 얻는다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 416,
+   "topic": "play",
+   "text": {
+    "en": "She enters battle with 40 同调值, so spending 6 energy on her at the start is enough to set the loop going.",
+    "zh-tw": "她進場就帶 40 點同調值，只要開局讓她消耗 6 點能量就能進入循環。",
+    "ja": "戦闘開始時に同调值を40持っているので、序盤に彼女で6点のエネルギーを使えば循環に入れる。",
+    "ko": "전투 시작 시 同调值 40을 갖고 있으므로, 초반에 그녀로 에너지 6점을 쓰면 순환에 들어간다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 437,
+   "topic": "skills",
+   "text": {
+    "en": "Her first incantation spends 2 energy on a 900% single-target hit for 20 同调值, and can spend up to 4 more energy, each 2 adding another 900% and 20 同调值 and creating a yellow orb before the hit lands.",
+    "zh-tw": "她的一技能消耗 2 點能量打出 900% 單體攻擊並得 20 點同調值，還可再多耗最多 4 點能量，每 2 點再加 900% 倍率與 20 點同調值，並在傷害結算前生成一顆黃球。",
+    "ja": "1つ目のスペルはエネルギー2点で900%の単体攻撃と同调值20を得て、さらに最大4点を追加で使える。2点ごとに倍率900%と同调值20が加わり、ダメージ計算の前に黄色の球が1つできる。",
+    "ko": "첫 번째 주문은 에너지 2점으로 900% 단일 공격과 同调值 20을 얻고, 최대 4점을 더 쓸 수 있다. 2점마다 배율 900%와 同调值 20이 더해지고, 피해 계산 전에 노란 구슬이 하나 생긴다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 478,
+   "topic": "skills",
+   "text": {
+    "en": "Her second incantation works the same way with a 675% hit on two targets and red orbs instead.",
+    "zh-tw": "她的二技能架構與一技能相同，只是換成 675% 倍率的二目標攻擊，生成的球換成紅球。",
+    "ja": "2つ目のスペルも仕組みは同じで、倍率675%の2体攻撃になり、できる球が赤になる。",
+    "ko": "두 번째 주문도 구조는 같고, 배율 675%의 2인 공격이 되며 생기는 구슬이 빨간색이 된다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "team",
+   "at": 504,
+   "key": "纯岩术具队",
+   "label": {
+    "en": "pure Mineral Conduit team",
+    "zh-tw": "純岩術具隊",
+    "ja": "岩だけの術具編成",
+    "ko": "순수 암석 마도구 파티"
+   },
+   "members": [
+    [
+     "伽菈波那"
+    ],
+    [
+     "回声谣"
+    ],
+    [
+     "赫多涅"
+    ],
+    [
+     "珐琅眼"
+    ]
+   ],
+   "note": {
+    "en": "Her best team: {arc:回声谣}, {arc:赫多涅} and {arc:珐琅眼} are the same Conduit trio that {arc:双生舞伶} uses.",
+    "zh-tw": "她的最優陣容：{arc:回声谣}、{arc:赫多涅}與{arc:珐琅眼}，和{arc:双生舞伶}用的是同一套術具鐵三角。",
+    "ja": "彼女の最適編成。{arc:回声谣}、{arc:赫多涅}、{arc:珐琅眼}は{arc:双生舞伶}と同じ術具の三本柱だ。",
+    "ko": "그녀의 최적 파티. {arc:回声谣}, {arc:赫多涅}, {arc:珐琅眼}은 {arc:双生舞伶}와 같은 마도구 삼인방이다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 507,
+   "topic": "team:纯岩术具队",
+   "text": {
+    "en": "At Portray 0, {arc:小瑞安侬} cannot replace {arc:赫多涅}, whose Energy refill and high buffs stand apart; and with {arc:小瑞安侬} in place of {arc:珐琅眼}, her Critical Rate falls below 50% and her expected damage drops sharply.",
+    "zh-tw": "同為 0 塑造時，{arc:小瑞安侬}撼動不了{arc:赫多涅}出色的補能量機制與高額加成；用{arc:小瑞安侬}換掉{arc:珐琅眼}的話，她的暴擊率會跌破 50%，期望傷害大打折扣。",
+    "ja": "同じ形象0なら、{arc:赫多涅}の優れたエネルギー補給と高い強化は{arc:小瑞安侬}では代えられない。{arc:珐琅眼}を{arc:小瑞安侬}に替えると、彼女のクリティカル率は50%を割り、期待ダメージが大きく落ちる。",
+    "ko": "같은 형상 0이라면 {arc:赫多涅}의 뛰어난 에너지 보충과 높은 강화는 {arc:小瑞安侬}이 대신할 수 없다. {arc:珐琅眼}를 {arc:小瑞安侬}으로 바꾸면 그녀의 치명타율이 50% 아래로 떨어져 기대 피해가 크게 준다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 532,
+   "team": "纯岩术具队",
+   "arcanist": "伽菈波那",
+   "psychubes": [
+    "圣歌应缄默"
+   ],
+   "note": {
+    "en": "She takes {arc:珐琅眼}'s signature Psychube.",
+    "zh-tw": "她帶{arc:珐琅眼}的專屬心相。",
+    "ja": "{arc:珐琅眼}専用の心相を持たせる。",
+    "ko": "{arc:珐琅眼}의 전용 의지를 장착한다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 532,
+   "team": "纯岩术具队",
+   "arcanist": "回声谣",
+   "psychubes": [
+    "光之外的梦"
+   ],
+   "note": {
+    "en": "Her own signature Psychube.",
+    "zh-tw": "帶自己的專屬心相。",
+    "ja": "自分専用の心相。",
+    "ko": "자신의 전용 의지."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 532,
+   "team": "纯岩术具队",
+   "arcanist": "赫多涅",
+   "psychubes": [
+    "宣告以弦鸣"
+   ],
+   "note": {
+    "en": "Her own signature Psychube.",
+    "zh-tw": "帶自己的專屬心相。",
+    "ja": "自分専用の心相。",
+    "ko": "자신의 전용 의지."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 532,
+   "team": "纯岩术具队",
+   "arcanist": "珐琅眼",
+   "psychubes": [
+    "碑文已逝"
+   ],
+   "note": {
+    "en": "She hands her own signature Psychube to {arc:伽菈波那}.",
+    "zh-tw": "她的專屬心相讓給{arc:伽菈波那}。",
+    "ja": "自分専用の心相は{arc:伽菈波那}に譲る。",
+    "ko": "자신의 전용 의지는 {arc:伽菈波那}에게 넘긴다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 543,
+   "topic": "psychube",
+   "text": {
+    "en": "Though {psy:圣歌应缄默} is a Conduit support Psychube, its self buff and its team buff, which the wearer also receives, add up; with 380 ATK, 24% Critical DMG and 16% DMG Bonus, no other Psychube rivals it, and Conduit teams have few good general damage Psychubes.",
+    "zh-tw": "{psy:圣歌应缄默}雖是術具輔助心相，但它給攜帶者的自增傷、攜帶者也吃得到的團隊增益都不能忽視；380 攻擊、24% 暴擊創傷與 16% 創傷加成，其他心相裡找不到能抗衡的，術具體系也沒有太多好用的通用輸出心相。",
+    "ja": "{psy:圣歌应缄默}は術具の支援用心相だが、装備者自身への強化と、装備者も受ける味方全体への強化は無視できない。攻撃力380、クリティカルダメージ24%、ダメージボーナス16%に、ほかの心相はどれも及ばず、術具編成には使いやすい汎用の火力心相も少ない。",
+    "ko": "{psy:圣歌应缄默}는 마도구 지원 의지지만, 장착자 자신의 강화와 장착자도 받는 아군 전체 강화를 무시할 수 없다. 공격 380, 치명타 피해 24%, 피해 보너스 16%에 맞설 다른 의지가 없고, 마도구 파티에는 쓸 만한 범용 딜 의지도 적다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 570,
+   "topic": "resonance",
+   "text": {
+    "en": "For her Resonance, keep Critical Rate at its cap and stack as much ATK as possible.",
+    "zh-tw": "共鳴在保證滿暴擊的前提下盡量堆高攻擊。",
+    "ja": "共鳴はクリティカル率を上限に保ったうえで攻撃力をできるだけ積む。",
+    "ko": "공명은 치명타율을 최대로 유지하면서 공격을 최대한 쌓는다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 577,
+   "topic": "resonance",
+   "text": {
+    "en": "For Resonance Patterns, Elucidation, which adds Ultimate Might, is recommended; Genuinity, which adds Incantation Might, is not the best but close, so a player who already unlocked it can keep it.",
+    "zh-tw": "共鳴調頻推薦開啟增加儀式威力的洞徹；已經開過增加術法威力的赤誠也可以接著用，雖不是最優，差距也不大。",
+    "ja": "共鳴の変調は、アルティメット威力を上げる通暁をすすめる。スペル威力を上げる誠実をすでに開けているなら、最適ではないが差は小さいのでそのまま使ってよい。",
+    "ko": "공명 변조는 최종 술식 위력을 올리는 이해를 추천한다. 마법 위력을 올리는 정성을 이미 열었다면 최적은 아니지만 차이가 크지 않아 그대로 써도 된다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 596,
+   "topic": "play",
+   "text": {
+    "en": "Follow a fixed three-round cycle: the energy needed is 8, 14 and 18 in rounds 1 to 3, then 12, 12 and 18 in rounds 4 to 6, which repeat, counting energy that skills add, such as the 2 from {arc:赫多涅}'s first incantation.",
+    "zh-tw": "公式化走三回合循環：第 1 至 3 回合的能量需求是 8、14、18，之後第 4 至 6 回合是 12、12、18 並重複，已算進技能提供的額外能量，例如{arc:赫多涅}一技能的 2 點。",
+    "ja": "3ターンの循環を型どおりに回す。必要なエネルギーは1〜3ターン目が8・14・18、以後4〜6ターン目が12・12・18で、これを繰り返す。{arc:赫多涅}の1つ目のスペルの2点など、スキルで加わる分は計算済みだ。",
+    "ko": "3턴 순환을 정해진 대로 돌린다. 필요한 에너지는 1~3턴 8·14·18, 이후 4~6턴 12·12·18이며 이를 반복한다. {arc:赫多涅} 첫 번째 주문의 2점처럼 스킬이 더해 주는 에너지는 계산에 넣었다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 620,
+   "topic": "play",
+   "text": {
+    "en": "She makes one AP-free 2-energy card each round; keep the one already in her deck for a burst round, where playing two such cards gives 16% ATK and 20% Critical Rate.",
+    "zh-tw": "她每回合都會生成一張不佔行動點的 2 能量特殊預備牌，卡組裡自帶的那張可以留到爆發回合，打兩張可得 16% 攻擊與 20% 暴擊率。",
+    "ja": "毎ターン行動回数を使わない2エネルギーの予備カードを1枚作る。デッキに最初からある1枚は爆発ターンまで取っておき、2枚使えば攻撃力16%とクリティカル率20%になる。",
+    "ko": "매 턴 행동 횟수를 쓰지 않는 2에너지 예비 카드를 1장 만든다. 덱에 원래 있는 1장은 폭딜 턴까지 아껴 두고, 2장을 쓰면 공격 16%와 치명타율 20%를 얻는다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 636,
+   "topic": "play",
+   "text": {
+    "en": "Her incantations spend energy in steps of 2, not 6, so with an awkward hand 8, 10 or 14 energy is fine; in ordinary rounds it is enough to build up her Ultimate.",
+    "zh-tw": "她的小技能以 2 點為單位耗能，不是以 6 點，手牌尷尬時不必硬湊 6 的倍數，打 8、10、14 點也可以；平常的小回合保證攢出大招即可。",
+    "ja": "スペルのエネルギー消費は6点単位でなく2点単位なので、手札が悪いときは6の倍数にこだわらず8・10・14点でもよい。普段のターンはアルティメットを溜められれば十分だ。",
+    "ko": "주문은 에너지를 6점이 아니라 2점 단위로 쓰므로, 손패가 애매하면 6의 배수를 고집하지 않고 8·10·14점을 써도 된다. 평소 턴에는 최종 술식을 모을 수 있으면 충분하다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 663,
+   "topic": "portray",
+   "text": {
+    "en": "With her Euphoria, Portray 2 raises the two 1-energy cards of her deck to 2 energy, adds self buffs to three kinds of her orbs and gives one more white orb, which brings one more energy at the start of each round and a chance at one more attack.",
+    "zh-tw": "狂想後，2 塑造把卡組中 2 張 1 點能量牌提升為 2 點，徹底消滅岩 1 能量，替三種占卜提供自增傷數值，大招給的白球也多一顆，每回合開始多得一點能量，有機會多打一發攻擊。",
+    "ja": "狂想後の形象2は、デッキにある1点のエネルギーカード2枚を2点に上げ、3種類の球に自己強化を付け、白い球も1つ増やす。毎ターン開始時にエネルギーが1点増え、攻撃を1回多く撃てることがある。",
+    "ko": "광상 후 형상 2는 덱에 있는 1점 에너지 카드 2장을 2점으로 올리고, 세 종류의 구슬에 자체 강화를 붙이며, 흰 구슬도 하나 늘린다. 매 턴 시작 시 에너지가 1점 늘어 공격을 한 번 더 할 기회가 생긴다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 697,
+   "topic": "portray",
+   "text": {
+    "en": "Under her Euphoria, Portray 1, 2 and 5 give somewhat larger gains than 3 and 4, but the curve is smooth overall.",
+    "zh-tw": "狂想下的塑造提升，1、2、5 塑造稍微大一些，但整體來看還算平滑。",
+    "ja": "狂想での形象の伸びは、形象1・2・5がやや大きいが、全体としてはなだらかだ。",
+    "ko": "광상에서의 형상 상승폭은 형상 1·2·5가 조금 더 크지만, 전체적으로는 완만하다."
+   }
+  },
+  {
+   "source": "chunfeng-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 712,
+   "topic": "role",
+   "text": {
+    "en": "Her Euphoria gives her ample multipliers and self buffs, smoother play and a strong Portray curve, making her the pick for Conduit main damage dealer for players who missed {arc:双生舞伶}.",
+    "zh-tw": "狂想讓她有充裕的倍率與自增傷、更順手的玩法和可觀的塑造強度，是錯過{arc:双生舞伶}還想玩術具隊的玩家的優選術具主 C。",
+    "ja": "狂想で倍率と自己強化が十分になり、扱いやすさも形象の伸びも良い。{arc:双生舞伶}を逃したが術具編成を使いたい人にとって、術具のメインアタッカーとして第一の選択肢だ。",
+    "ko": "광상으로 배율과 자체 강화가 넉넉해지고, 운용이 매끄러우며 형상 성장도 좋다. {arc:双生舞伶}를 놓쳤지만 마도구 파티를 쓰고 싶다면 마도구 메인 딜러로 가장 먼저 고를 캐릭터다."
+   }
   }
  ]
 }

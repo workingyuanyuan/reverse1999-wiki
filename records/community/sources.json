@@ -1188,6 +1188,77 @@
         "ja": "段階は绝不是dd個人による中国サーバー Ver.4.1 後半の見方で、凡例は T3 と T4 をまとめて「そのキャラクターが好きでなければ育成も入手もすすめない」と説明している。",
         "ko": "등급은 绝不是dd가 중국 서버 4.1 버전 후반을 두고 내린 개인 판단이며, 범례는 T3와 T4를 묶어 「그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음」이라고 설명한다."
       }
+    },
+    {
+      "id": "dd-tier-4.2",
+      "creator": "绝不是dd",
+      "platform": "Bilibili",
+      "title": "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！",
+      "url": "https://www.bilibili.com/video/BV1FSCLzME5d/",
+      "published": "2026-12-10",
+      "read": "2026-12-21",
+      "seconds": 507,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "tier-list",
+      "scale": [
+        "T0",
+        "T0.5",
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "conditions": {
+        "en": "The creator's own reading (\"主播个人理解\" on the chart), arcanist by arcanist. The chart's legend: T0 very strong, holds its value, a must for the version; T0.5 strong in the current version, a good pick; T1 fairly strong, enough for farming stages; T2 middling, worth building selectively; T3 and below not recommended to build or pull unless the player is a fan of the arcanist. A card marked 「狂」 rates the arcanist with their Euphoria.",
+        "zh-tw": "創作者個人的理解（圖上標「主播个人理解」），逐一評定每名角色。圖例：T0 強度極高、保值率極高、版本人權；T0.5 當前版本強勢、強度可觀、不錯的就業；T1 有一定強度、刷本夠用；T2 自身強度中規中矩、可以選擇性培養；T3 以下除非是真愛黨、XP 黨，不然不推薦培養和抽取。卡片標「狂」的角色，是含狂想評定的梯度。",
+        "ja": "投稿者個人の見方（図の注記は「主播个人理解」）で、キャラクターごとに付けた段階。凡例：T0 は強さも価値の持続も極めて高く、バージョンの必須枠；T0.5 は現バージョンで強く、十分な強さで活躍できる；T1 はそれなりに強く、周回には足りる；T2 は強さが標準的で、選んで育成してよい；T3 以下は、そのキャラクターが好きでなければ育成も入手もすすめない。「狂」の印が付いたカードは、そのキャラクターを狂想込みで評価した段階。",
+        "ko": "제작자 개인의 판단(그림에 「主播个人理解」라고 표기)으로 캐릭터마다 매긴 등급이다. 범례: T0은 매우 강하고 가치가 오래가며 버전의 필수 캐릭터, T0.5는 그 버전에서 강하고 충분히 쓸 만함, T1은 어느 정도 강하며 파밍에는 충분함, T2는 무난하여 골라서 육성할 만함, T3 이하는 그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음. 「狂」 표시가 붙은 카드는 그 캐릭터를 광상 포함으로 평가한 등급이다."
+      },
+      "caveat": {
+        "en": "The tiers are 绝不是dd's own reading for version 4.2 on the mainland server; the legend describes T3 and T4 together: not recommended to build or pull unless the player is a fan of the arcanist.",
+        "zh-tw": "梯度是绝不是dd對國服 4.2 版的個人理解；圖例把 T3 與 T4 合在一起說明：除非是真愛黨，不然不推薦培養和抽取。",
+        "ja": "段階は绝不是dd個人による中国サーバー Ver.4.2 の見方で、凡例は T3 と T4 をまとめて「そのキャラクターが好きでなければ育成も入手もすすめない」と説明している。",
+        "ko": "등급은 绝不是dd가 중국 서버 4.2 버전을 두고 내린 개인 판단이며, 범례는 T3와 T4를 묶어 「그 캐릭터를 좋아하는 것이 아니면 육성도 획득도 추천하지 않음」이라고 설명한다."
+      }
+    },
+    {
+      "id": "chunfeng-rubuska-euphoria",
+      "creator": "春风满马",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣",
+      "url": "https://www.bilibili.com/video/BV1EuC4zPEkp/",
+      "published": "2026-12-11",
+      "mirror": {
+        "platform": "YouTube",
+        "title": "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴",
+        "url": "https://www.youtube.com/watch?v=afrg5-vvA-U",
+        "published": "2026-12-13"
+      },
+      "read": "2026-12-21",
+      "seconds": 737,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "rubuska"
+    },
+    {
+      "id": "chunfeng-kaalaa-baunaa-euphoria",
+      "creator": "春风满马",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣",
+      "url": "https://www.bilibili.com/video/BV1EuC4zPEkp/",
+      "published": "2026-12-11",
+      "mirror": {
+        "platform": "YouTube",
+        "title": "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴",
+        "url": "https://www.youtube.com/watch?v=afrg5-vvA-U",
+        "published": "2026-12-13"
+      },
+      "read": "2026-12-21",
+      "seconds": 737,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "kaalaa-baunaa"
     }
   ]
 }
