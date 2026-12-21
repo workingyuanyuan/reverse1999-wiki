@@ -1,13 +1,13 @@
 ---
 title: "霊本源キャラクター攻略"
-description: "Bilibili、YouTubeの攻略動画 7 本による霊本源のキャラクター 7 人への助言。"
+description: "Bilibili、YouTubeの攻略動画 9 本による霊本源のキャラクター 8 人への助言。"
 aliases:
   - "Spirit arcanist guides"
   - "靈靈感角色攻略"
   - "영혼 영감 캐릭터 공략"
   - "灵灵感角色攻略"
-appliesTo: "バージョン 1.0〜3.0、中国サーバー；春风满马の攻略 7 件（Bilibili、YouTube、2023-06-12〜2025-07-17 投稿、2026-12-02 確認）"
-lastVerified: 2026-12-02
+appliesTo: "バージョン 1.0〜4.2、中国サーバー；春风满马、叫我棉被の攻略 9 件（Bilibili、YouTube、2023-06-12〜2026-12-10 投稿、2026-12-02、2026-12-22 確認）"
+lastVerified: 2026-12-22
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili、春风满马、2023-06-12）"
@@ -26,6 +26,12 @@ sources:
     url: https://www.youtube.com/watch?v=NhZJ3YVnBA0
   - title: "【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-07-17）"
     url: https://www.bilibili.com/video/BV15AgcziEnV/
+  - title: "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點（YouTube、春风满马、2026-12-12）"
+    url: https://www.youtube.com/watch?v=c6mQ_AmqBNA
+  - title: "【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili、春风满马、2026-12-10）"
+    url: https://www.bilibili.com/video/BV1KXC5zjE9M/
+  - title: "【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成（Bilibili、叫我棉被、2026-12-10）"
+    url: https://www.bilibili.com/video/BV188C7zZEDL/
 ---
 
 - [ナイト攻略](/ja/community/a-knight/)
@@ -35,6 +41,7 @@ sources:
 - [メェプル攻略](/ja/community/barbara/)
 - [ノーティカ攻略](/ja/community/nautika/)
 - [カローン攻略](/ja/community/charon/)
+- [アシュリン攻略](/ja/community/aisling/)
 
 ## 出典
 
@@ -47,3 +54,5 @@ sources:
 | 春风满马 | [【重返未来1999】独特牌权机制！数羊羔角色机制评测｜机制解读＆配队＆心相＆共鸣](https://www.bilibili.com/video/BV1SE421w7HM/) | 2024-08-09 | 中国サーバー | バージョン 2.1 | [メェプル](/ja/community/barbara/) |
 | 春风满马 | [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣](https://www.bilibili.com/video/BV1zFE1zRE5m/) | 2025-05-15 | 中国サーバー | バージョン 2.8 | [ノーティカ](/ja/community/nautika/) |
 | 春风满马 | [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV15AgcziEnV/)（[YouTube](https://www.youtube.com/watch?v=NhZJ3YVnBA0)） | 2025-07-17 | 中国サーバー | バージョン 3.0 | [カローン](/ja/community/charon/) |
+| 春风满马 | [【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1KXC5zjE9M/)（[YouTube](https://www.youtube.com/watch?v=c6mQ_AmqBNA)） | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
+| 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |

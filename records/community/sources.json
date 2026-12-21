@@ -1259,6 +1259,64 @@
       "version": "4.2",
       "server": "cn",
       "subject": "kaalaa-baunaa"
+    },
+    {
+      "id": "chunfeng-aisling",
+      "creator": "春风满马",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点",
+      "url": "https://www.bilibili.com/video/BV1KXC5zjE9M/",
+      "published": "2026-12-10",
+      "mirror": {
+        "platform": "YouTube",
+        "title": "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點",
+        "url": "https://www.youtube.com/watch?v=c6mQ_AmqBNA",
+        "published": "2026-12-12"
+      },
+      "read": "2026-12-22",
+      "seconds": 650,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "mianbei-aisling",
+      "creator": "叫我棉被",
+      "platform": "Bilibili",
+      "title": "【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成",
+      "url": "https://www.bilibili.com/video/BV188C7zZEDL/",
+      "published": "2026-12-10",
+      "read": "2026-12-22",
+      "seconds": 451,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "xueji-bozzetto",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析",
+      "url": "https://www.bilibili.com/video/BV1sZCjzSEvr/",
+      "published": "2026-12-10",
+      "read": "2026-12-22",
+      "seconds": 565,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "bozzetto"
+    },
+    {
+      "id": "xueji-rubuska-euphoria",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）",
+      "url": "https://www.bilibili.com/video/BV1GHCLzxEPx/",
+      "published": "2026-12-10",
+      "read": "2026-12-22",
+      "seconds": 268,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "rubuska"
     }
   ]
 }

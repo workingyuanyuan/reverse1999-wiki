@@ -113,3 +113,18 @@ Written by Claude Opus 5.5 in the unattended community stage. Three sources from
 Checked by Claude Sonnet 5.5 (a subagent that wrote none of it, given the frames, crops, transcripts and records): all 77 tier claims card by card and all 36 other claims against speech and frames. One flag: the T0 card reads 「SP红弩箭」, which is Huntsworn Lilya (狩勋女巫红弩箭), as in `dd-tier-4.1-2`; kept. Codex could not start in the run's sandbox (read-only home).
 
 `to-zh-cn.py` needs the game-data cache for its kit, Psychube and status steps, which the run's fresh clone lacks; it was run on a root holding only `zh-tw/community`, and the zh-cn community pages copied back. Regenerating also moved three ja/ko guide pages (Drake, Huntsworn Lilya) to Psychube names that became official in global 112.0.1112.
+
+## 2026-12-22: community watch, unattended run (version 4.2)
+
+Written by Claude Opus 5.5 in the unattended community stage. Four sources, 69 claims, all version 4.2 on the mainland server:
+
+- `chunfeng-aisling` (春风满马, BV1KXC5zjE9M, mirror YouTube c6mQ_AmqBNA, 650 s): 18 claims. The YouTube copy answered 403 to every download attempt, so the Bilibili copy was read; both last 650 s, and the claims' seconds are those of the Bilibili copy. Read from the speech (speech recognition, checked against the burned-in captions), frames every 10 s from 440 s and full-size frames of the team, slot choice, rotation chart and Psychube cards. The pinned comment gives the Tuning and the Portray advice (3 claims cite it) and a Resonance code, not recorded.
+- `mianbei-aisling` (叫我棉被, BV188C7zZEDL, 451 s): 25 claims, from speech, captions and frames of the rotation, Resonance, Psychube, team and Portray screens. The Portray gains are the creator's single-target chart. Version from the release period of Aisling and the tag 荒野或仙境 (the tags give no version number).
+- `xueji-bozzetto` (雪霁霁_, BV1sZCjzSEvr, 565 s): 19 claims. The speech recognition looped after 07:20, so the burned-in captions were read with `subs --ocr` for the whole video.
+- `xueji-rubuska-euphoria` (雪霁霁_, BV1GHCLzxEPx, 268 s): 7 claims, from speech, captions and the Euphoria screen.
+
+Aisling and Bozzetto get community pages although neither has an arcanist page yet; their names come from the records. Their own Psychube (食梦者之梦) has no page, so claims describe it without its name. New creators in `watch.json`: 叫我棉被 (mid 6014992) and 雪霁霁_ (mid 5866623).
+
+Checked by Claude Sonnet 5.5 (a subagent that wrote none of it, given the videos, transcripts, comments and claims): 71 claims checked, 67 confirmed. One was wrong (Rubuska's first incantation is for a short Ultimate cycle, not a short HP burn) and was fixed. Two were uncertain because their creator replies were too short to carry the sentence (Bozzetto's Psychube, Rubuska's Portray 2), so they were dropped. Rubuska's Euphoria number (400 Max HP in the narration against 4,000 on the screen) was taken out of the Resonance claim, and her Portray 1 claim was reworded. Codex was not used. Prose ledger: 250 units read by Claude Sonnet through `PROSE_READER`. 10 guide-page descriptions in the generated pattern were flagged and accepted.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the last run, because the game-data cache is missing; the zh-cn community pages were copied back.

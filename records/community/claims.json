@@ -69781,6 +69781,937 @@
     "ja": "狂想で倍率と自己強化が十分になり、扱いやすさも形象の伸びも良い。{arc:双生舞伶}を逃したが術具編成を使いたい人にとって、術具のメインアタッカーとして第一の選択肢だ。",
     "ko": "광상으로 배율과 자체 강화가 넉넉해지고, 운용이 매끄러우며 형상 성장도 좋다. {arc:双生舞伶}를 놓쳤지만 마도구 파티를 쓰고 싶다면 마도구 메인 딜러로 가장 먼저 고를 캐릭터다."
    }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 17,
+   "topic": "role",
+   "text": {
+    "en": "She joins the Bloodtithe team as a support and has what it takes to bring that team back to the top.",
+    "zh-tw": "她以薪血輔助的身分加入，確實有把薪血隊送回頂尖的實力。",
+    "ja": "血の薪編成のサポートとして加わり、この編成を再びトップに押し上げる力を持つ。",
+    "ko": "신혈 파티의 서포터로 합류하며, 이 파티를 다시 정상으로 끌어올릴 힘이 있다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "reason",
+   "at": 38,
+   "topic": "skills",
+   "text": {
+    "en": "Her most important support tool is the buff of her Ultimate, which grows much stronger once she has gathered both kinds of material it consumes.",
+    "zh-tw": "她最重要的輔助能力是大招的增益，收集到大招會消耗的兩種強化素材後會大幅增強。",
+    "ja": "サポートとして最も重要なのはアルティメットのバフで、アルティメットが消費する2種類の強化素材を集めると大きく強まる。",
+    "ko": "서포트에서 가장 중요한 것은 최종 술식의 버프로, 최종 술식이 소모하는 두 종류의 강화 재료를 모으면 크게 강해진다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "reason",
+   "at": 136,
+   "topic": "role",
+   "text": {
+    "en": "With a whole team's HP above 120,000, her fully powered Ultimate buff adds more than 4,800 ATK to HP-based attacks, close to a 50% gain even for {arc:诺谛卡}.",
+    "zh-tw": "全隊總生命在 12 萬以上時，滿強化的大招增益可為依生命換算攻擊的攻擊附加 4,800 以上攻擊力，即使對{arc:诺谛卡}也有將近 50% 的提升。",
+    "ja": "味方全体のHPが12万を超えると、全強化のアルティメットのバフはHP換算の攻撃に4,800以上の攻撃力を上乗せし、{arc:诺谛卡}でも50%近い伸びになる。",
+    "ko": "아군 전체 HP가 12만 이상이면, 완전 강화한 최종 술식 버프가 HP 기반 공격에 공격력 4,800 이상을 더해 {arc:诺谛卡}도 50% 가까이 강해진다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "reason",
+   "at": 202,
+   "topic": "skills",
+   "text": {
+    "en": "Gathering the material from allies' Ultimates is no trouble, since {arc:塞梅尔维斯} with Euphoria, {arc:野树莓} with Euphoria and above all {arc:诺谛卡} cast Ultimates readily; the material from enemies depends on how often the enemy casts its Ultimate.",
+    "zh-tw": "從己方大招取得素材毫無問題，因為狂想{arc:塞梅尔维斯}、狂想{arc:野树莓}，尤其是{arc:诺谛卡}都很能開大；來自敵方的素材則取決於敵方開大的頻率。",
+    "ja": "味方のアルティメットから得る素材は問題なく集まる。狂想の{arc:塞梅尔维斯}、狂想の{arc:野树莓}、そして何より{arc:诺谛卡}がアルティメットを撃ちやすいからだ。敵から得る素材は敵のアルティメットの頻度次第になる。",
+    "ko": "아군 최종 술식으로 얻는 재료는 문제없이 모인다. 광상 {arc:塞梅尔维斯}, 광상 {arc:野树莓}, 무엇보다 {arc:诺谛卡}가 최종 술식을 잘 쓰기 때문이다. 적에게서 얻는 재료는 적이 최종 술식을 쓰는 빈도에 달려 있다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "reason",
+   "at": 289,
+   "topic": "skills",
+   "text": {
+    "en": "The Max HP that her second incantation gives herself and her allies matters a great deal to a Bloodtithe team, which runs on HP.",
+    "zh-tw": "二技能為自己與隊友提供的生命上限，對一切都靠生命的薪血隊收益不小。",
+    "ja": "2つ目のスペルで自分と味方に付く最大HPは、すべてをHPに頼る血の薪編成にとって大きな利益になる。",
+    "ko": "두 번째 주문이 자신과 아군에게 주는 최대 HP는 모든 것을 HP에 의존하는 신혈 파티에 큰 이득이다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "reason",
+   "at": 448,
+   "topic": "role",
+   "text": {
+    "en": "Her place is in {arc:诺谛卡}'s team, whose Ultimate damage her extra ATK alone raises to 1.4 or even 1.5 times; with her other gains she is the support of the Bloodtithe team in this version.",
+    "zh-tw": "她的去處就是{arc:诺谛卡}的隊伍，單是額外攻擊力就讓{arc:诺谛卡}的大招傷害變為原本的 1.4 甚至 1.5 倍；加上其他收益，她是現版本的薪血核心輔助。",
+    "ja": "居場所は{arc:诺谛卡}の編成で、追加攻撃力だけで{arc:诺谛卡}のアルティメットのダメージは1.4倍、さらには1.5倍になる。ほかの利点も合わせ、現バージョンの血の薪編成のサポートだ。",
+    "ko": "그녀의 자리는 {arc:诺谛卡}의 파티로, 추가 공격력만으로 {arc:诺谛卡}의 최종 술식 피해가 1.4배, 나아가 1.5배가 된다. 다른 이득까지 더하면 현 버전 신혈 파티의 서포터다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "team",
+   "at": 450,
+   "key": "薪血队",
+   "label": {
+    "en": "Bloodtithe team",
+    "zh-tw": "薪血隊",
+    "ja": "血の薪編成",
+    "ko": "신혈 파티"
+   },
+   "members": [
+    [
+     "诺谛卡",
+     "波泽蒂"
+    ],
+    [
+     "塞梅尔维斯",
+     "小瑞安侬"
+    ],
+    [
+     "爱丝琳"
+    ],
+    [
+     "野树莓"
+    ]
+   ],
+   "note": {
+    "en": "{arc:诺谛卡}, {arc:塞梅尔维斯} and {arc:野树莓} with Euphoria; {arc:波泽蒂} is the 5-star Bloodtithe main damage dealer for newer players.",
+    "zh-tw": "{arc:诺谛卡}、{arc:塞梅尔维斯}、{arc:野树莓}皆為狂想；{arc:波泽蒂}是給新玩家的五星薪血主 C。",
+    "ja": "{arc:诺谛卡}、{arc:塞梅尔维斯}、{arc:野树莓}は狂想。{arc:波泽蒂}は始めて間もない人向けの星5の血の薪メインアタッカー。",
+    "ko": "{arc:诺谛卡}, {arc:塞梅尔维斯}, {arc:野树莓}는 광상. {arc:波泽蒂}는 신규 플레이어를 위한 5성 신혈 메인 딜러다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 490,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "With every member at Portray 0, {arc:塞梅尔维斯} with Euphoria has the edge: steady almost everywhere, and best in low- to mid-pressure fights with no Afflatus advantage.",
+    "zh-tw": "全員 0 塑造時，狂想{arc:塞梅尔维斯}勝算較大，幾乎在所有環境都穩定，更適合中低壓、無剋制的環境。",
+    "ja": "全員が形象0なら狂想の{arc:塞梅尔维斯}が有利で、ほぼどの環境でも安定し、中低圧で有利属性のない環境に特に向く。",
+    "ko": "전원이 형상 0일 때는 광상 {arc:塞梅尔维斯}가 유리하다. 거의 모든 환경에서 안정적이고, 중저압에 상성 우위가 없는 환경에 더 어울린다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 500,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "{arc:小瑞安侬} suits high-pressure fights, where enemy attacks build Bloodtithe, and fights where {arc:诺谛卡} has the Afflatus advantage.",
+    "zh-tw": "{arc:小瑞安侬}更適合能借敵方攻擊疊薪血的高壓環境，以及{arc:诺谛卡}能剋制敵方的關卡。",
+    "ja": "{arc:小瑞安侬}は、敵の攻撃で血の薪を溜められる高圧の環境と、{arc:诺谛卡}が敵に有利属性を取れる戦闘に向く。",
+    "ko": "{arc:小瑞安侬}은 적의 공격으로 신혈을 쌓을 수 있는 고압 환경과 {arc:诺谛卡}가 상성 우위를 갖는 전투에 더 어울린다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 541,
+   "topic": "play",
+   "text": {
+    "en": "Early in a fight, have her play her second incantation every round to stack the Max HP bonus quickly: one on {arc:塞梅尔维斯} for a stack of material from her Ultimate, the rest on {arc:诺谛卡}.",
+    "zh-tw": "開局盡量讓她每回合出一張二技能，盡早疊滿生命加成：其中一張給{arc:塞梅尔维斯}，借她的大招刷一層素材，其餘大多給{arc:诺谛卡}。",
+    "ja": "序盤はできるだけ毎ターン2つ目のスペルを使い、最大HPの上昇を早く重ねる。1枚は{arc:塞梅尔维斯}に渡して彼女のアルティメットで素材を1層得て、残りはほとんど{arc:诺谛卡}に渡す。",
+    "ko": "초반에는 가능한 한 매 턴 두 번째 주문을 써서 최대 HP 보너스를 빨리 쌓는다. 한 장은 {arc:塞梅尔维斯}에게 줘서 그녀의 최종 술식으로 재료를 1층 얻고, 나머지는 대부분 {arc:诺谛卡}에게 준다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 557,
+   "topic": "play",
+   "text": {
+    "en": "Where enemies cast Ultimates rarely, the creator's rotation has {arc:诺谛卡} save Bloodtithe in advance and cast her Ultimate in each of 3 rounds inside one Ultimate buff of {arc:爱丝琳}, with the Ultimate buff of {arc:野树莓} with Euphoria also covering that window.",
+    "zh-tw": "敵方開大頻率偏低時，作者整理的出牌軸是讓{arc:诺谛卡}提前攢足薪血，在{arc:爱丝琳}一輪大招增益內每回合都開一次大，連開 3 回合，同時讓狂想{arc:野树莓}的大招增益也覆蓋這段輸出窗口。",
+    "ja": "敵のアルティメット頻度が低い場合、作者の手順では{arc:诺谛卡}が先に血の薪を溜め、{arc:爱丝琳}のアルティメットのバフ1回分の間に毎ターン、3ターン続けてアルティメットを撃ち、狂想の{arc:野树莓}のアルティメットのバフもその時間に重ねる。",
+    "ko": "적의 최종 술식 빈도가 낮을 때, 제작자의 운용 순서는 {arc:诺谛卡}가 미리 신혈을 모아 두었다가 {arc:爱丝琳}의 최종 술식 버프 한 번 동안 매 턴, 3턴 연속으로 최종 술식을 쓰고, 광상 {arc:野树莓}의 최종 술식 버프도 그 구간에 겹치는 것이다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 545,
+   "topic": "play",
+   "text": {
+    "en": "In that rotation, rounds 7 and 8 are buffer rounds: a gap in her Ultimate there is no worry, as resources are saved for the 3-round burst.",
+    "zh-tw": "這套出牌軸裡第 7、8 回合是緩衝回合，她的大招在此斷檔不用擔心，留足資源等 3 連爆發。",
+    "ja": "この手順では7・8ターン目は緩衝のターンで、ここで彼女のアルティメットが途切れても問題なく、3連続の爆発に向けて資源を残す。",
+    "ko": "이 순서에서 7·8턴은 완충 턴이라 그녀의 최종 술식이 끊겨도 괜찮으며, 3연속 폭발을 위해 자원을 남겨 둔다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 590,
+   "topic": "psychube",
+   "text": {
+    "en": "Her own Psychube is the strong first choice, for its HP and a Crit DMG bonus that costs almost nothing in a Bloodtithe team; the only next best seems to be {psy:新旧歌谣}, but her own one is already strong at Amplification 0, so it is better used un-amplified than replaced.",
+    "zh-tw": "強烈推薦她的專屬心相，除了提供充足生命值，還有在薪血隊裡幾乎無代價的爆傷加成；下位替代似乎只有{psy:新旧歌谣}，但專屬心相 0 增幅就有很強的收益，與其找替代，不如直接用 0 增幅的專屬。",
+    "ja": "彼女専用の意志が強くおすすめで、十分なHPに加え、血の薪編成ではほぼ代償なしの会心ダメージ上昇が付く。代わりは{psy:新旧歌谣}くらいのようだが、専用意志は増幅0でも効果が大きいので、代わりを探すより増幅0のまま使う方がよい。",
+    "ko": "그녀의 전용 의지를 강력 추천한다. 넉넉한 HP에 더해 신혈 파티에서는 거의 대가 없는 치명 피해 보너스가 붙는다. 대안은 {psy:新旧歌谣} 정도로 보이지만, 전용 의지는 증폭 0에서도 효과가 커서 대안을 찾기보다 증폭 0으로 쓰는 편이 낫다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "at": 610,
+   "topic": "resonance",
+   "text": {
+    "en": "Her Resonance stacks HP as far as it goes, since everything she does runs on HP.",
+    "zh-tw": "共鳴方面，全靠生命吃飯的她把生命堆滿即可。",
+    "ja": "共鳴は、すべてをHPに頼る彼女なのでHPを最大限に積めばよい。",
+    "ko": "공명은 모든 것을 HP에 의존하는 그녀답게 HP를 최대한 쌓으면 된다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "tip",
+   "reply": 326589050112,
+   "topic": "resonance",
+   "text": {
+    "en": "For Tuning, the creator recommends 安恬泰然, which raises HP.",
+    "zh-tw": "調律推薦能增加生命值的安恬泰然。",
+    "ja": "調律は、HPを上げる安恬泰然がおすすめ。",
+    "ko": "튜닝은 HP를 올리는 安恬泰然을 추천한다."
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "gain",
+   "reply": 326589050112,
+   "item": {
+    "portray": 1
+   },
+   "value": {
+    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "zh-tw": "0 塑即可；有餘力可追的塑造之一",
+    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "gain",
+   "reply": 326589050112,
+   "item": {
+    "portray": 2
+   },
+   "value": {
+    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "zh-tw": "0 塑即可；有餘力可追的塑造之一",
+    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
+   }
+  },
+  {
+   "source": "chunfeng-aisling",
+   "kind": "gain",
+   "reply": 326589050112,
+   "item": {
+    "portray": 5
+   },
+   "value": {
+    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "zh-tw": "0 塑即可；有餘力可追的塑造之一",
+    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "reason",
+   "at": 3,
+   "topic": "role",
+   "text": {
+    "en": "She is a strong new support of the Bloodtithe team: she raises her own and the whole team's HP, which speeds up Bloodtithe gain, and her Ultimate gives allies Ultimate Might, Incantation Might and Crit Rate.",
+    "zh-tw": "她是薪血體系新晉的強力輔助，提升自身與全隊生命值以加快薪血獲取，大招則為隊友提供儀式威力、術法威力與暴擊率。",
+    "ja": "血の薪編成の強力な新サポートで、自分と味方全体のHPを上げて血の薪の獲得を早め、アルティメットで味方にアルティメット威力、スペル威力、クリティカル率を与える。",
+    "ko": "신혈 파티의 강력한 신규 서포터로, 자신과 아군 전체의 HP를 올려 신혈 획득을 빠르게 하고, 최종 술식으로 아군에게 최종 술식 위력, 마법 위력, 치명타율을 준다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 85,
+   "topic": "play",
+   "text": {
+    "en": "In the first four rounds, play her second incantation first: on another teammate in rounds 1 and 3, and on {arc:诺谛卡} in rounds 2 and 4, so that {arc:诺谛卡} has the damage bonus when she casts her Ultimate in round 4.",
+    "zh-tw": "前四回合一般優先放二技能：第 1、3 回合給其他隊友，第 2、4 回合給{arc:诺谛卡}，確保{arc:诺谛卡}在第 4 回合開大時吃到增傷。",
+    "ja": "最初の4ターンは2つ目のスペルを優先し、1・3ターン目はほかの味方に、2・4ターン目は{arc:诺谛卡}に使う。{arc:诺谛卡}が4ターン目にアルティメットを撃つときにダメージ上昇が乗るようにするためだ。",
+    "ko": "처음 4턴은 두 번째 주문을 우선하며, 1·3턴에는 다른 아군에게, 2·4턴에는 {arc:诺谛卡}에게 쓴다. {arc:诺谛卡}가 4턴에 최종 술식을 쓸 때 피해 증가를 받게 하기 위해서다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 97,
+   "topic": "play",
+   "text": {
+    "en": "In most Mane's Bulletin and ordinary stages the boss casts its Ultimate in round 5, so play her first incantation on the enemy in round 5 to gain both kinds of Ultimate material, then cast her Ultimate in round 6.",
+    "zh-tw": "絕大多數鬃毛郵報與常規副本的首領會在第 5 回合放大招，所以第 5 回合對敵人放一技能，讓她同時拿到兩種特殊增益，第 6 回合再開大。",
+    "ja": "たてがみ手配書や通常ステージの大半ではボスが5ターン目にアルティメットを撃つので、5ターン目に1つ目のスペルを敵に使って2種類の素材を両方得て、6ターン目に彼女のアルティメットを撃つ。",
+    "ko": "갈기의 게시판과 일반 스테이지 대부분에서 보스는 5턴에 최종 술식을 쓰므로, 5턴에 첫 번째 주문을 적에게 써서 두 종류의 재료를 모두 얻고 6턴에 그녀의 최종 술식을 쓴다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 179,
+   "topic": "play",
+   "text": {
+    "en": "Since she starts with one stack of each material, giving the mark to {arc:野树莓} with her second incantation in round 3 and letting {arc:野树莓} cast her Ultimate brings two stacks, and her Ultimate then gives the full buff for three rounds.",
+    "zh-tw": "由於她開局自帶一層飽餐之意與小零食，只要第 3 回合用二技能給{arc:野树莓}上印記，再讓{arc:野树莓}開大就能疊到兩層，此時她開大即可打出三回合完全體的儀式輔助。",
+    "ja": "彼女は各素材を1層ずつ持って始まるので、3ターン目に2つ目のスペルで{arc:野树莓}に印を付けて{arc:野树莓}にアルティメットを撃たせれば2層になり、そこで彼女のアルティメットを撃つと完全なバフが3ターン続く。",
+    "ko": "그녀는 각 재료를 1층씩 가지고 시작하므로, 3턴에 두 번째 주문으로 {arc:野树莓}에게 표식을 주고 {arc:野树莓}가 최종 술식을 쓰게 하면 2층이 되고, 이때 그녀가 최종 술식을 쓰면 완전한 버프가 3턴 동안 유지된다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 191,
+   "topic": "play",
+   "text": {
+    "en": "In Mane's Bulletin the boss usually casts its Ultimate in round 5 and, past 10 million points, once every three rounds, so she casts her Ultimate on rounds 3, 6 and 9, multiples of 3, keeping her buff up the whole time.",
+    "zh-tw": "鬃毛郵報的首領通常在第 5 回合開大，打到 1000 萬分以後則每三回合放一次，所以她也在 3、6、9 這些 3 的倍數回合開大，讓增益全程覆蓋。",
+    "ja": "たてがみ手配書のボスは普通5ターン目にアルティメットを撃ち、1000万点を超えると3ターンに1回撃つので、彼女も3・6・9という3の倍数のターンにアルティメットを撃ち、バフを切らさない。",
+    "ko": "갈기의 게시판의 보스는 보통 5턴에 최종 술식을 쓰고, 1000만 점을 넘기면 3턴마다 한 번 쓰므로, 그녀도 3·6·9처럼 3의 배수 턴에 최종 술식을 써서 버프를 계속 유지한다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 216,
+   "topic": "play",
+   "text": {
+    "en": "Play her second incantation once in each of rounds 1 to 4 to fill her Max HP stacks as early as possible.",
+    "zh-tw": "盡量在第 1 到 4 回合每回合放一次二技能，盡早疊滿她的生命值。",
+    "ja": "1〜4ターン目は毎ターン2つ目のスペルを1回使い、できるだけ早く最大HPを重ねきる。",
+    "ko": "1~4턴에는 매 턴 두 번째 주문을 한 번씩 써서 최대 HP 중첩을 최대한 빨리 채운다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 270,
+   "topic": "play",
+   "text": {
+    "en": "Her two materials together make her Ultimate's support considerable, so in real fights it is best to collect both before casting it.",
+    "zh-tw": "小零食與飽餐之意帶來的儀式輔助能力相當可觀，實戰中最好盡量收集到這兩種增益後再開大。",
+    "ja": "2種類の素材がそろうとアルティメットのサポート力がかなり大きくなるので、実戦では両方を集めてからアルティメットを撃つのがよい。",
+    "ko": "두 재료가 갖춰지면 최종 술식의 서포트 능력이 상당히 커지므로, 실전에서는 둘 다 모은 뒤 최종 술식을 쓰는 것이 좋다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "reason",
+   "at": 280,
+   "topic": "resonance",
+   "text": {
+    "en": "Her Resonance takes HP blocks first, then more HP blocks and Crit Rate and Crit DMG blocks, because her damage and her support both depend on her own HP: the higher it is, the more HP her teammates gain and the more Bloodtithe the team gets.",
+    "zh-tw": "共鳴優先堆提升生命的共鳴塊，再補部分生命塊與雙爆塊，因為她的輸出與輔助都和自身生命值相關：生命越高，隊友拿到的生命加成越高，全隊的薪血也越多。",
+    "ja": "共鳴はHPを上げるブロックを優先し、続いてHPのブロックと会心系のブロックを足す。彼女の火力もサポートも自分のHPに比例し、HPが高いほど味方のHP上昇も全体の血の薪も増えるからだ。",
+    "ko": "공명은 HP를 올리는 블록을 우선하고, 이어 HP 블록과 치명 계열 블록을 보충한다. 그녀의 딜과 서포트가 모두 자신의 HP에 달려 있어, HP가 높을수록 아군의 HP 보너스와 팀 전체의 신혈도 늘기 때문이다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 299,
+   "topic": "resonance",
+   "text": {
+    "en": "For Tuning, the creator recommends 安恬泰然, which raises her HP the most, raising both her support and the team's Bloodtithe gain.",
+    "zh-tw": "調律推薦安恬泰然，能最大程度提高她的生命值，有效提升輔助力與薪血獲取量。",
+    "ja": "調律は安恬泰然がおすすめで、HPを最も大きく上げ、サポート力と血の薪の獲得量を伸ばす。",
+    "ko": "튜닝은 安恬泰然을 추천한다. HP를 가장 크게 올려 서포트 능력과 신혈 획득량을 높인다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "reason",
+   "at": 309,
+   "topic": "psychube",
+   "text": {
+    "en": "From the creator's expected-damage calculation for every damage Psychube, her own Psychube, new in this version's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Crit DMG stacks each time an ally takes damage suit her.",
+    "zh-tw": "作者計算了所有輸出心相的期望傷害，綜合來看，當期版本活動商店可兌換的新心相、她的專屬心相理論上最優秀：針對靈屬性角色的生命上限提升，與我方每次受傷就疊加暴傷的效果都很適配她。",
+    "ja": "作者が火力系の意志すべての期待ダメージを計算した結果、このバージョンのイベントショップで交換できる新しい専用意志が理論上の最善で、霊属性への最大HP上昇も、味方が被弾するたびに会心ダメージが重なる効果も彼女に合う。",
+    "ko": "제작자가 모든 딜 의지의 기대 피해를 계산한 결과, 이번 버전 이벤트 상점에서 교환할 수 있는 새 전용 의지가 이론상 최선이다. 영 속성 대상 최대 HP 증가와 아군이 피해를 받을 때마다 치명 피해가 쌓이는 효과가 모두 그녀에게 맞는다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 334,
+   "topic": "psychube",
+   "text": {
+    "en": "That Psychube's amplification gains are modest: from no amplification to full it adds only about 5%.",
+    "zh-tw": "這件心相的增幅收益比較一般，從 0 增幅到滿增幅只有約 5% 的提升。",
+    "ja": "この意志の増幅による伸びはそれほどでもなく、増幅0から最大まで約5%しか伸びない。",
+    "ko": "이 의지의 증폭 이득은 평범해서, 증폭 0에서 최대까지 약 5%만 오른다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "team",
+   "at": 356,
+   "key": "薪血队",
+   "label": {
+    "en": "Bloodtithe team",
+    "zh-tw": "薪血隊",
+    "ja": "血の薪編成",
+    "ko": "신혈 파티"
+   },
+   "members": [
+    [
+     "诺谛卡"
+    ],
+    [
+     "塞梅尔维斯",
+     "玛丽安娜",
+     "小瑞安侬"
+    ],
+    [
+     "爱丝琳"
+    ],
+    [
+     "野树莓",
+     "图图石子",
+     "纳西索斯"
+    ]
+   ],
+   "note": {
+    "en": "{arc:诺谛卡}, {arc:塞梅尔维斯} and {arc:野树莓} with Euphoria.",
+    "zh-tw": "{arc:诺谛卡}、{arc:塞梅尔维斯}、{arc:野树莓}皆為狂想。",
+    "ja": "{arc:诺谛卡}、{arc:塞梅尔维斯}、{arc:野树莓}は狂想。",
+    "ko": "{arc:诺谛卡}, {arc:塞梅尔维斯}, {arc:野树莓}는 광상."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "build",
+   "at": 360,
+   "team": "薪血队",
+   "arcanist": "诺谛卡",
+   "psychubes": [
+    "心音墓志铭"
+   ]
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "build",
+   "at": 360,
+   "team": "薪血队",
+   "arcanist": "塞梅尔维斯",
+   "psychubes": [
+    "第三次信任",
+    "来自最深处",
+    "形影相随"
+   ]
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "build",
+   "at": 360,
+   "team": "薪血队",
+   "arcanist": "野树莓",
+   "psychubes": [
+    "流浪即兴曲"
+   ]
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "build",
+   "at": 380,
+   "team": "薪血队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "build",
+   "at": 388,
+   "team": "薪血队",
+   "arcanist": "图图石子",
+   "psychubes": [
+    "惶然的贝壳"
+   ]
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 359,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "{arc:野树莓} gives large heals that keep the team alive along with some support, {arc:爱丝琳} and {arc:塞梅尔维斯} give buffs and a good amount of Bloodtithe, and {arc:诺谛卡} carries most of the damage.",
+    "zh-tw": "{arc:野树莓}負責高額治療保障生存，同時提供一定輔助；{arc:爱丝琳}與{arc:塞梅尔维斯}負責提供增益並補充可觀的薪血點數；{arc:诺谛卡}作為主力輸出承擔絕大多數輸出。",
+    "ja": "{arc:野树莓}は大きな回復で生存を支えつつ多少のサポートもこなし、{arc:爱丝琳}と{arc:塞梅尔维斯}はバフとかなりの血の薪を供給し、{arc:诺谛卡}がダメージの大部分を担う。",
+    "ko": "{arc:野树莓}는 큰 치료로 생존을 책임지며 어느 정도 서포트도 하고, {arc:爱丝琳}과 {arc:塞梅尔维斯}는 버프와 넉넉한 신혈을 공급하며, {arc:诺谛卡}가 피해 대부분을 맡는다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 376,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Without {arc:塞梅尔维斯} with Euphoria, {arc:玛丽安娜} or {arc:小瑞安侬} can take her place: the team gains less Bloodtithe, but their support is still decent; without {arc:野树莓}, {arc:图图石子} or {arc:纳西索斯} are lesser substitutes in the survival slot.",
+    "zh-tw": "沒有狂想{arc:塞梅尔维斯}時，可用{arc:玛丽安娜}、{arc:小瑞安侬}等替代，薪血量會減少，但輔助能力還不錯；生存位沒有{arc:野树莓}時，可用{arc:图图石子}、{arc:纳西索斯}等作為下位替代。",
+    "ja": "狂想の{arc:塞梅尔维斯}がいなければ{arc:玛丽安娜}や{arc:小瑞安侬}で代えられる。血の薪は減るがサポート力はまずまずだ。生存枠に{arc:野树莓}がいなければ、{arc:图图石子}や{arc:纳西索斯}が下位の代わりになる。",
+    "ko": "광상 {arc:塞梅尔维斯}가 없으면 {arc:玛丽安娜}나 {arc:小瑞安侬}으로 대신할 수 있다. 신혈은 줄지만 서포트 능력은 괜찮다. 생존 자리에 {arc:野树莓}가 없으면 {arc:图图石子}나 {arc:纳西索斯}가 하위 대안이 된다."
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "gain",
+   "at": 400,
+   "item": {
+    "portray": 1
+   },
+   "value": {
+    "en": "about 18%",
+    "zh-tw": "約 18%",
+    "ja": "約18%",
+    "ko": "약 18%"
+   },
+   "cond": {
+    "en": "single target, on the creator's chart",
+    "zh-tw": "對單，作者圖表",
+    "ja": "単体、作者の図表",
+    "ko": "단일 대상, 제작자 도표"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "gain",
+   "at": 408,
+   "item": {
+    "portray": 2
+   },
+   "value": {
+    "en": "about 10%",
+    "zh-tw": "約 10%",
+    "ja": "約10%",
+    "ko": "약 10%"
+   },
+   "cond": {
+    "en": "single target, on the creator's chart",
+    "zh-tw": "對單，作者圖表",
+    "ja": "単体、作者の図表",
+    "ko": "단일 대상, 제작자 도표"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "gain",
+   "at": 400,
+   "item": {
+    "portray": 3
+   },
+   "value": {
+    "en": "a gain in fights with breakable weak points",
+    "zh-tw": "擊破環境有提升",
+    "ja": "撃破のある環境で伸びる",
+    "ko": "격파 환경에서 상승"
+   },
+   "cond": {
+    "en": "single target, on the creator's chart",
+    "zh-tw": "對單，作者圖表",
+    "ja": "単体、作者の図表",
+    "ko": "단일 대상, 제작자 도표"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "gain",
+   "at": 400,
+   "item": {
+    "portray": 4
+   },
+   "value": {
+    "en": "about 3%",
+    "zh-tw": "約 3%",
+    "ja": "約3%",
+    "ko": "약 3%"
+   },
+   "cond": {
+    "en": "single target, on the creator's chart",
+    "zh-tw": "對單，作者圖表",
+    "ja": "単体、作者の図表",
+    "ko": "단일 대상, 제작자 도표"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "gain",
+   "at": 416,
+   "item": {
+    "portray": 5
+   },
+   "value": {
+    "en": "about 30%",
+    "zh-tw": "約 30%",
+    "ja": "約30%",
+    "ko": "약 30%"
+   },
+   "cond": {
+    "en": "single target, on the creator's chart",
+    "zh-tw": "對單，作者圖表",
+    "ja": "単体、作者の図表",
+    "ko": "단일 대상, 제작자 도표"
+   }
+  },
+  {
+   "source": "mianbei-aisling",
+   "kind": "tip",
+   "at": 421,
+   "topic": "portray",
+   "text": {
+    "en": "To strengthen her further, consider Portray 1, then 2, then 5.",
+    "zh-tw": "想進一步提升她的強度，可以依序考慮塑造 1、塑造 2 和塑造 5。",
+    "ja": "さらに強くするなら、形象1、形象2、形象5の順に検討する。",
+    "ko": "더 강하게 하려면 형상 1, 형상 2, 형상 5 순으로 고려한다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "reason",
+   "at": 3,
+   "topic": "role",
+   "text": {
+    "en": "She is a 5-star Bloodtithe main damage dealer and a lesser substitute for {arc:诺谛卡}, not an equal one.",
+    "zh-tw": "她是五星薪血輸出主 C，是{arc:诺谛卡}的下位替代，做不到平替。",
+    "ja": "星5の血の薪メインアタッカーで、{arc:诺谛卡}の下位の代わりであり、同等の代わりにはならない。",
+    "ko": "5성 신혈 메인 딜러로, {arc:诺谛卡}의 하위 대안이며 동급 대체는 되지 못한다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 13,
+   "topic": "psychube",
+   "text": {
+    "en": "For her Psychube, simply take {arc:诺谛卡}'s own, {psy:心音墓志铭}.",
+    "zh-tw": "心相直接選{arc:诺谛卡}的專屬{psy:心音墓志铭}即可。",
+    "ja": "意志は{arc:诺谛卡}専用の{psy:心音墓志铭}をそのまま使えばよい。",
+    "ko": "의지는 {arc:诺谛卡} 전용인 {psy:心音墓志铭}을 그대로 쓰면 된다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 16,
+   "topic": "resonance",
+   "text": {
+    "en": "Her Resonance goes for HP, with the Tuning 恍然惊诧.",
+    "zh-tw": "共鳴走生命路線，調律選恍然驚詫。",
+    "ja": "共鳴はHP重視で、調律は恍然惊诧。",
+    "ko": "공명은 HP 위주로, 튜닝은 恍然惊诧를 쓴다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 51,
+   "topic": "role",
+   "text": {
+    "en": "The creator does not recommend building a Bloodtithe team for her, but recommends raising her if you already have one.",
+    "zh-tw": "作者不推薦為了她補薪血隊，但推薦在已有薪血隊的前提下培養她。",
+    "ja": "作者は彼女のために血の薪編成をそろえることはすすめないが、すでに編成があるなら育成をすすめる。",
+    "ko": "제작자는 그녀를 위해 신혈 파티를 갖추는 것은 권하지 않지만, 이미 파티가 있다면 육성을 권한다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "reason",
+   "at": 63,
+   "topic": "role",
+   "text": {
+    "en": "As a Mineral arcanist, she does very well against groups in the Focused Flashback stages where Mineral has the Afflatus advantage, so a free arcanist like her is worth raising once her teammates are there.",
+    "zh-tw": "她是岩屬性，在焦點閃回的岩屬性剋制關內打群體表現很不錯，所以免費角色在隊友齊的情況下一定建議培養。",
+    "ja": "岩属性なので、焦点回想で岩属性が有利な戦闘では対集団の戦いぶりがとても良い。無料のキャラなので、味方がそろっているなら育成をすすめる。",
+    "ko": "암 속성이라 포커스 플래시백에서 암 속성이 상성 우위인 전투의 광역 성능이 매우 좋다. 무료 캐릭터이니 아군이 갖춰졌다면 육성을 권한다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "team",
+   "at": 79,
+   "key": "薪血队",
+   "label": {
+    "en": "Bloodtithe team",
+    "zh-tw": "薪血隊",
+    "ja": "血の薪編成",
+    "ko": "신혈 파티"
+   },
+   "members": [
+    [
+     "波泽蒂"
+    ],
+    [
+     "玛丽安娜",
+     "塞梅尔维斯"
+    ],
+    [
+     "爱丝琳"
+    ],
+    [
+     "野树莓"
+    ]
+   ],
+   "note": {
+    "en": "Without {arc:诺谛卡}; {arc:野树莓} with Euphoria.",
+    "zh-tw": "沒有{arc:诺谛卡}時；{arc:野树莓}為狂想。",
+    "ja": "{arc:诺谛卡}がいない場合。{arc:野树莓}は狂想。",
+    "ko": "{arc:诺谛卡}가 없을 때. {arc:野树莓}는 광상."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "build",
+   "at": 14,
+   "team": "薪血队",
+   "arcanist": "波泽蒂",
+   "psychubes": [
+    "心音墓志铭"
+   ]
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "reason",
+   "at": 85,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Her kit gives a lot of crit, so in mechanics she favours {arc:玛丽安娜}; but a team that lacks both {arc:诺谛卡} and {arc:塞梅尔维斯} builds Bloodtithe very slowly, since it has little team-wide HP burning.",
+    "zh-tw": "她的機制提供大量暴擊，所以機制上更利好{arc:玛丽安娜}；但陣容同時缺少{arc:诺谛卡}與{arc:塞梅尔维斯}時，缺乏群體燒血手段，疊薪血的效率非常低。",
+    "ja": "彼女の仕組みはクリティカルを多く与えるので、仕組みの上では{arc:玛丽安娜}と相性が良い。ただし{arc:诺谛卡}と{arc:塞梅尔维斯}が両方いない編成は全体でHPを削る手段が乏しく、血の薪の溜まりがとても遅い。",
+    "ko": "그녀의 메커니즘은 치명타를 많이 주므로 메커니즘상 {arc:玛丽安娜}와 잘 맞는다. 다만 {arc:诺谛卡}와 {arc:塞梅尔维斯}가 모두 없는 파티는 전체 HP 소모 수단이 부족해 신혈이 매우 느리게 쌓인다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 183,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "{arc:玛丽安娜} suits short fights: with only two Ultimates in the fight, each should hit as hard as possible.",
+    "zh-tw": "{arc:玛丽安娜}適合短線：只能循環兩個儀式時就打兩輪大招，每輪大招傷害盡量高。",
+    "ja": "{arc:玛丽安娜}は短期戦向きで、アルティメットを2回しか回せない前提で2回撃ち、毎回のダメージをできるだけ高くする。",
+    "ko": "{arc:玛丽安娜}는 짧은 전투에 맞는다. 최종 술식을 두 번만 돌릴 수 있는 전제에서 두 번 쓰고, 매번 피해를 최대한 높인다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 199,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "In long fights, take {arc:塞梅尔维斯} for team-wide HP burning and damage reduction, so that {arc:波泽蒂} casts her Ultimate steadily every 3 rounds; one aims for the ceiling, the other for stability.",
+    "zh-tw": "長線戰鬥上{arc:塞梅尔维斯}，保證群體燒血與群體受創減免，讓{arc:波泽蒂}每輪穩定 3 回合開一次儀式；一個求上限，一個追穩定。",
+    "ja": "長期戦では{arc:塞梅尔维斯}を入れて全体のHP消費と被ダメージ軽減を確保し、{arc:波泽蒂}が3ターンごとに安定してアルティメットを撃てるようにする。一方は上限、もう一方は安定を狙う。",
+    "ko": "긴 전투에는 {arc:塞梅尔维斯}를 넣어 전체 HP 소모와 받는 피해 감소를 확보하고, {arc:波泽蒂}가 3턴마다 안정적으로 최종 술식을 쓰게 한다. 하나는 상한을, 하나는 안정을 노린다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 230,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Place {arc:玛丽安娜} to the right of {arc:波泽蒂}, so that she puts her bullet on {arc:波泽蒂}.",
+    "zh-tw": "{arc:玛丽安娜}一定要放在{arc:波泽蒂}的右側，給她掛上子彈。",
+    "ja": "{arc:玛丽安娜}は必ず{arc:波泽蒂}の右側に置き、弾を付けられるようにする。",
+    "ko": "{arc:玛丽安娜}는 반드시 {arc:波泽蒂}의 오른쪽에 두어 그녀에게 탄환을 걸게 한다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 264,
+   "topic": "play",
+   "text": {
+    "en": "With {arc:玛丽安娜}, card play is tighter than in the usual Bloodtithe team: the team must burn its own HP through the cards it plays, while with {arc:塞梅尔维斯}, whose Ultimate burns the whole team's HP, this matters less.",
+    "zh-tw": "上{arc:玛丽安娜}後整體出牌較緊張：傳統薪血隊開了增益該打就打，這套陣容則要靠手牌讓全隊耗血；上{arc:塞梅尔维斯}就不用那麼在意，她開大就讓全隊燒血。",
+    "ja": "{arc:玛丽安娜}を入れると手札の運用が窮屈になる。いつもの血の薪編成はバフを付けたら打つだけだが、この編成は手札で味方全体のHPを削る必要がある。{arc:塞梅尔维斯}ならアルティメットで全体のHPを削るので、そこまで気にしなくてよい。",
+    "ko": "{arc:玛丽安娜}를 넣으면 카드 운용이 빡빡해진다. 기존 신혈 파티는 버프를 켜면 치면 되지만, 이 파티는 손패로 아군 전체 HP를 깎아야 한다. {arc:塞梅尔维斯}라면 최종 술식으로 전체 HP를 깎으니 크게 신경 쓰지 않아도 된다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 300,
+   "topic": "play",
+   "text": {
+    "en": "Because this team lacks team-wide HP burning, {arc:野树莓}'s first incantation carries great weight: burning the whole team's HP is much better than burning only your own.",
+    "zh-tw": "這個陣容缺乏集體燒血手段，所以{arc:野树莓}的一技能權重很高：全隊燒血比只燒自己的血好很多。",
+    "ja": "この編成は全体のHPを削る手段に乏しいので、{arc:野树莓}の1つ目のスペルの比重がとても高い。自分だけでなく全体のHPを削る方がずっと良い。",
+    "ko": "이 파티는 전체 HP 소모 수단이 부족해 {arc:野树莓}의 첫 번째 주문의 비중이 매우 높다. 자기 HP만 깎는 것보다 전체 HP를 깎는 편이 훨씬 낫다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 313,
+   "topic": "play",
+   "text": {
+    "en": "Play as many of {arc:爱丝琳}'s buff cards as you can in the first rounds to reach her cap.",
+    "zh-tw": "{arc:爱丝琳}前幾回合盡量多開增益牌，以達到她的上限。",
+    "ja": "{arc:爱丝琳}は序盤にできるだけバフのカードを使い、上限まで重ねる。",
+    "ko": "{arc:爱丝琳}은 초반 몇 턴 동안 버프 카드를 최대한 써서 상한까지 쌓는다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 323,
+   "topic": "play",
+   "text": {
+    "en": "Her own buff card stacks up to 3 times, each stack lasting 3 rounds, and gives a large gain plus counterattacks, so play it nearly every round you have it.",
+    "zh-tw": "她自己的增益牌最多疊 3 層、每層持續 3 回合，提升很多還給反擊，所以基本上每回合有增益牌就放。",
+    "ja": "彼女自身のバフのカードは最大3層、各層3ターン続き、伸びが大きく反撃も付くので、手にあればほぼ毎ターン使う。",
+    "ko": "그녀 자신의 버프 카드는 최대 3층, 층마다 3턴 지속되고 상승폭이 크며 반격도 주므로, 있으면 거의 매 턴 쓴다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 357,
+   "topic": "play",
+   "text": {
+    "en": "With the remaining cards, play those that burn HP: once the bullet is on, {arc:野树莓}'s attack card carries great weight, as burning the whole team's HP is the key in this team.",
+    "zh-tw": "剩下的牌盡量出能燒血的卡，比如掛好子彈後，{arc:野树莓}的攻擊卡權重就非常高；這個陣容裡全隊燒血才是最大的關鍵。",
+    "ja": "残りの手札はHPを削るカードを優先する。弾を付けた後は{arc:野树莓}の攻撃カードの比重がとても高く、この編成では全体のHP消費が最大の鍵だ。",
+    "ko": "남은 카드는 HP를 깎는 카드를 우선한다. 탄환을 건 뒤에는 {arc:野树莓}의 공격 카드 비중이 매우 높으며, 이 파티에서는 전체 HP 소모가 가장 중요하다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 426,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Casting her Ultimate every 3 rounds, the team is fairly steady in short fights, but depends somewhat on enemy attacks; in long fights it is less steady than with {arc:塞梅尔维斯}.",
+    "zh-tw": "3 回合開一次大，在短線戰鬥內還算穩定，但相對有點吃敵人的攻擊；長線戰鬥確實不如上{arc:塞梅尔维斯}穩定。",
+    "ja": "3ターンに1回アルティメットを撃つ形で、短期戦ではまずまず安定するが、敵の攻撃にやや左右される。長期戦では{arc:塞梅尔维斯}を入れた方が安定する。",
+    "ko": "3턴마다 최종 술식을 쓰는 방식으로 짧은 전투에서는 꽤 안정적이지만, 적의 공격에 다소 좌우된다. 긴 전투에서는 {arc:塞梅尔维斯}를 넣는 편이 더 안정적이다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "reason",
+   "at": 496,
+   "topic": "role",
+   "text": {
+    "en": "She is a Bloodtithe damage dealer whose HP burning must come from her teammates; judged as a 5-star rather than by 6-star standards, her self-buffs and cycling make her a good design.",
+    "zh-tw": "她作為薪血 C，燒血能力需要隊友補足；以五星定位而非六星的標準來看，有這麼多自拐與循環手段，已是很不錯的設計。",
+    "ja": "血の薪のアタッカーとして、HP消費は味方に補ってもらう必要がある。星6ではなく星5の基準で見れば、自己強化と循環の手段が多く、よくできた設計だ。",
+    "ko": "신혈 딜러로서 HP 소모는 아군이 채워 줘야 한다. 6성이 아닌 5성 기준으로 보면 자체 버프와 순환 수단이 많아 훌륭한 설계다."
+   }
+  },
+  {
+   "source": "xueji-bozzetto",
+   "kind": "tip",
+   "at": 530,
+   "topic": "role",
+   "text": {
+    "en": "As a 5-star, she can serve for a transition period, and her team clears some stages without trouble.",
+    "zh-tw": "作為五星角色可以當作過渡，拿這個陣容打某些關卡完全沒有問題。",
+    "ja": "星5として、つなぎとして使え、この編成で一部のステージは問題なく攻略できる。",
+    "ko": "5성으로서 과도기에 쓸 수 있고, 이 파티로 일부 스테이지는 문제없이 깰 수 있다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "reason",
+   "at": 30,
+   "topic": "role",
+   "text": {
+    "en": "Her Euphoria raises her a great deal, but only to the level a new Bloodtithe healer should have, because she was so weak before, lacking both mechanics and numbers.",
+    "zh-tw": "狂想的增幅程度非常高，但其實只是把她提升到現在一位新薪血奶媽應有的強度，因為之前的她太弱，要機制沒機制、要數值沒數值。",
+    "ja": "狂想による伸びはとても大きいが、実際には今の血の薪のヒーラーとして当然の強さになっただけだ。以前の彼女は仕組みも数値も足りず弱すぎたからだ。",
+    "ko": "광상의 상승폭은 매우 크지만, 실은 지금의 신혈 힐러라면 갖춰야 할 강도가 되었을 뿐이다. 이전의 그녀는 메커니즘도 수치도 부족해 너무 약했기 때문이다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "tip",
+   "at": 71,
+   "topic": "role",
+   "text": {
+    "en": "By the creator's estimate, her Euphoria raises the damage of the Bloodtithe team by about 40% to 50% in total, a sizeable gain over before.",
+    "zh-tw": "作者的結論是：狂想後她對薪血隊內的傷害提升總量大約在 40% 到 50% 之間，比之前可謂相當不小。",
+    "ja": "作者の見積もりでは、狂想で血の薪編成のダメージは合計で約40〜50%上がり、以前と比べてかなり大きい。",
+    "ko": "제작자의 추산으로는 광상으로 신혈 파티의 피해가 합계 약 40~50% 오르며, 이전보다 상당히 크다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "tip",
+   "at": 84,
+   "topic": "portray",
+   "text": {
+    "en": "Her Euphoria grants part of what Portray 1 gives, and Portray 1 still raises damage normally; with both, the effect lasts 3 rounds.",
+    "zh-tw": "狂想直接送了一塑的部分效果，但一塑除了前兩行字，後面仍能正常提升傷害；兩者疊加後持續三回合。",
+    "ja": "狂想で形象1の効果の一部が付くが、形象1はそれ以外の部分で普通にダメージを伸ばす。両方そろうと効果は3ターン続く。",
+    "ko": "광상이 형상 1 효과의 일부를 주지만, 형상 1은 나머지 부분으로 여전히 피해를 올린다. 둘 다 있으면 효과가 3턴 지속된다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "reason",
+   "at": 137,
+   "topic": "skills",
+   "text": {
+    "en": "The key change is that Bloodtithe arcanists' Ultimates no longer count toward the hand limit: before, a full hand kept buff cards and {arc:诺谛卡}'s counter card from being played.",
+    "zh-tw": "關鍵點是體系內儀式不再佔用手牌上限：原本手裡的增益卡開不出來，{arc:诺谛卡}的反擊卡也開不了，非常難受。",
+    "ja": "最大の変更は、血の薪の味方のアルティメットが手札の上限を占めなくなったことだ。以前はバフのカードも{arc:诺谛卡}の反撃カードも出せず、とても窮屈だった。",
+    "ko": "가장 중요한 변화는 신혈 아군의 최종 술식이 손패 상한을 차지하지 않게 된 것이다. 예전에는 버프 카드도 {arc:诺谛卡}의 반격 카드도 쓰지 못해 매우 답답했다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "reason",
+   "at": 154,
+   "topic": "skills",
+   "text": {
+    "en": "Moxie storage now works for the whole team, which makes her more versatile and lets fast-cycling teammates such as {arc:玛丽安娜} and {arc:塞梅尔维斯} cast their Ultimates freely.",
+    "zh-tw": "激情存儲改為我方全體生效，一方面提升泛用性，另一方面讓循環過快的角色（例如{arc:玛丽安娜}、{arc:塞梅尔维斯}）的儀式可以隨便開。",
+    "ja": "モキシーの貯蔵が味方全体に効くようになり、汎用性が上がるうえ、{arc:玛丽安娜}や{arc:塞梅尔维斯}のように回転の速い味方もアルティメットを気兼ねなく撃てる。",
+    "ko": "열정 저장이 아군 전체에 적용되어 범용성이 오르고, {arc:玛丽安娜}나 {arc:塞梅尔维斯}처럼 순환이 빠른 아군도 최종 술식을 마음껏 쓸 수 있다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "tip",
+   "at": 186,
+   "topic": "play",
+   "text": {
+    "en": "Her first incantation now makes the whole team lose 10% of current HP, as {arc:诺谛卡}'s does; when the team is short on its Ultimate cycle, playing it gives the most.",
+    "zh-tw": "一技能現在和{arc:诺谛卡}同款，讓全體失去 10% 當前生命，帶來燒血的特點；缺循環時直接放一技能，收益最大。",
+    "ja": "1つ目のスペルは{arc:诺谛卡}と同じく味方全体の現在HPを10%削るようになった。アルティメットの循環が足りないときに使うと最も効果が大きい。",
+    "ko": "첫 번째 주문은 이제 {arc:诺谛卡}와 같이 아군 전체의 현재 HP를 10% 깎는다. 최종 술식 순환이 부족할 때 쓰면 이득이 가장 크다."
+   }
+  },
+  {
+   "source": "xueji-rubuska-euphoria",
+   "kind": "tip",
+   "at": 230,
+   "topic": "resonance",
+   "text": {
+    "en": "Raise her Resonance and Tuning toward HP: all her mechanics depend on Max HP, her Euphoria adds a damage bonus that grows with her Max HP, and she can only raise her own HP.",
+    "zh-tw": "非常建議提升她的共鳴並以調律加生命：她所有機制都與生命值掛鉤，狂想更依最大生命提升創傷加成，而她管不著別人，只能提升自己。",
+    "ja": "共鳴と調律はHPを上げる方向にするのがよい。仕組みはすべて最大HPに連動し、狂想では最大HPに応じてダメージボーナスが付くうえ、他人ではなく自分のHPしか上げられないからだ。",
+    "ko": "공명과 튜닝은 HP를 올리는 쪽으로 하는 것이 좋다. 모든 메커니즘이 최대 HP에 연동되고, 광상은 최대 HP에 따라 피해 보너스를 주며, 그녀는 남이 아닌 자신의 HP만 올릴 수 있기 때문이다."
+   }
   }
  ]
 }

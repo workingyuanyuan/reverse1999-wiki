@@ -1,13 +1,13 @@
 ---
 title: "Mineral arcanist guides"
-description: "Player guides: advice on 19 Mineral arcanists from 19 guide videos on Bilibili and YouTube."
+description: "Player guides: advice on 20 Mineral arcanists from 21 guide videos on Bilibili and YouTube."
 aliases:
   - "岩靈感角色攻略"
   - "岩本源キャラクター攻略"
   - "암석 영감 캐릭터 공략"
   - "岩灵感角色攻略"
-appliesTo: "Versions 1.1 to 4.2, CN server; 19 guides by 春风满马 (Bilibili and YouTube, published 2023-07-06 to 2026-12-11; read 2026-12-02, 2026-12-21)"
-lastVerified: 2026-12-21
+appliesTo: "Versions 1.1 to 4.2, CN server; 21 guides by 春风满马, 雪霁霁_ (Bilibili and YouTube, published 2023-07-06 to 2026-12-11; read 2026-12-02, 2026-12-21, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
@@ -34,6 +34,8 @@ sources:
     url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
   - title: "【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放 (Bilibili, 春风满马, 2025-08-28)"
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
+  - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版） (Bilibili, 雪霁霁_, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1GHCLzxEPx/
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
@@ -58,6 +60,8 @@ sources:
     url: https://www.youtube.com/watch?v=c-VXLiZrp0c
   - title: "【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法 (Bilibili, 春风满马, 2026-08-13)"
     url: https://www.bilibili.com/video/BV1Tign6vEXN/
+  - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析 (Bilibili, 雪霁霁_, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1sZCjzSEvr/
 ---
 
 - [Eternity guide](/community/eternity/)
@@ -79,6 +83,7 @@ sources:
 - [Ms. Stranger guide](/community/ms-stranger/)
 - [The Twins guide](/community/the-twins/)
 - [Hedone guide](/community/hedone/)
+- [Bozzetto guide](/community/bozzetto/)
 
 ## Sources
 
@@ -95,6 +100,7 @@ sources:
 | 春风满马 | [【重返未来1999】仪式连打永动机？！0塑造虚构集评测｜技能解析 配队组合 出牌手法 心相共鸣](https://www.bilibili.com/video/BV1Ab9cYHEC6/) | 2025-02-27 | CN server | Version 2.6 | [Recoleta](/community/recoleta/) |
 | 春风满马 | [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣](https://www.bilibili.com/video/BV1dwdoYPEJ2/) | 2025-04-12 | CN server | Version 2.7 | [Name Day](/community/name-day/) |
 | 春风满马 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | CN server | Version S01 | [Kassandra](/community/kassandra/) |
+| 雪霁霁_ | [【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）](https://www.bilibili.com/video/BV1GHCLzxEPx/) | 2026-12-10 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
 | 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/) ([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
 | 春风满马 | [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1uEKdzgEHx/) ([YouTube](https://www.youtube.com/watch?v=CJhReycKVE0)) | 2025-06-26 | CN server | Version 3.0 | [Sentinel](/community/sentinel/) |
 | 春风满马 | [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1C6Tr6rEvt/) | 2026-07-02 | CN server | Version 3.8 | [Cornerstone](/community/cornerstone/) |
@@ -103,3 +109,4 @@ sources:
 | 春风满马 | [【重返未来1999】蓄“忆”轰拳！无名者0塑造评测丨机制解析 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1yzL46sEcP/) | 2026-05-21 | CN server | Version 3.7 | [Ms. Stranger](/community/ms-stranger/) |
 | 春风满马 | [【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV13xgD69E6p/) ([YouTube](https://www.youtube.com/watch?v=DK6YJma_iKM)) | 2026-07-23 | CN server | Version S02 | [The Twins](/community/the-twins/) |
 | 春风满马 | [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1Tign6vEXN/) ([YouTube](https://www.youtube.com/watch?v=c-VXLiZrp0c)) | 2026-08-13 | CN server | Version 3.9 | [Hedone](/community/hedone/) |
+| 雪霁霁_ | [【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析](https://www.bilibili.com/video/BV1sZCjzSEvr/) | 2026-12-10 | CN server | Version 4.2 | [Bozzetto](/community/bozzetto/) |
