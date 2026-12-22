@@ -1317,6 +1317,58 @@
       "version": "4.2",
       "server": "cn",
       "subject": "rubuska"
+    },
+    {
+      "id": "mianbei-evelyn",
+      "creator": "叫我棉被",
+      "platform": "Bilibili",
+      "title": "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成",
+      "url": "https://www.bilibili.com/video/BV1RxyUzREyk/",
+      "published": "2026-11-26",
+      "read": "2026-12-23",
+      "seconds": 440,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "evelyn"
+    },
+    {
+      "id": "xueji-aisling",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评",
+      "url": "https://www.bilibili.com/video/BV1pyCLz6Eg1/",
+      "published": "2026-12-10",
+      "read": "2026-12-23",
+      "seconds": 443,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "xueji-kaalaa-baunaa-euphoria",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评",
+      "url": "https://www.bilibili.com/video/BV1wyC7zEEXX/",
+      "published": "2026-12-10",
+      "read": "2026-12-23",
+      "seconds": 432,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "kaalaa-baunaa"
+    },
+    {
+      "id": "caozuo-bozzetto",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】波泽蒂角色测评解析",
+      "url": "https://www.bilibili.com/video/BV1wfCWzAEDp/",
+      "published": "2026-12-11",
+      "read": "2026-12-23",
+      "seconds": 315,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "bozzetto"
     }
   ]
 }

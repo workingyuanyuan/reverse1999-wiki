@@ -6,15 +6,22 @@ aliases:
   - "波澤蒂攻略"
   - "ポツェッティ攻略"
   - "波泽蒂攻略"
-appliesTo: "4.2 버전, 중국 서버; 雪霁霁_의 공략 1건(Bilibili, 2026-12-10 게시, 2026-12-22 확인)"
-lastVerified: 2026-12-22
+appliesTo: "4.2 버전, 중국 서버; 问就是操作解决, 雪霁霁_의 공략 2건(Bilibili, 2026-12-10~2026-12-11 게시, 2026-12-22, 2026-12-23 확인)"
+lastVerified: 2026-12-23
 caveat: "모든 수치와 평가는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 낸 것이다."
 sources:
+  - title: "【重返未来1999】波泽蒂角色测评解析 (Bilibili, 问就是操作解决, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1wfCWzAEDp/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
 ---
 
 ## 역할과 평가
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 팁 | 형상 상승폭까지 고려하면 제작자는 형상 0 노티카의 약 90%로 본다. |
+| 팁 | 제작자는 답글에서 조건을 밝힌다. 최대 형상일 때 형상 0 노티카의 약 80~90%로, 꽤 표준적인 5성 딜러다. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
@@ -26,17 +33,31 @@ sources:
 
 ## 의지
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 팁 | 센티널의 귀향의 애도사나 노티카의 마음의 묘비명을 쓴다. |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | 팁 | 의지는 노티카 전용인 마음의 묘비명을 그대로 쓰면 된다. |
 
 ## 공명
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 팁 | 공명 변조는 불시의 의아함을 추천한다. |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
-| 팁 | 공명은 HP 위주로, 튜닝은 恍然惊诧를 쓴다. |
+| 팁 | 공명은 HP 위주로, 튜닝은 불시의 의아함를 쓴다. |
 
 ## 파티
+
+### 신혈 파티
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 멤버 | 보제토 + [제멜바이스](/ko/arcanists/semmelweis/) + 애슐링 + [루부스카](/ko/arcanists/rubuska/) |
 
 ### 신혈 파티
 
@@ -55,6 +76,13 @@ sources:
 | 보제토 | 마음의 묘비명 |
 
 ## 카드 운용
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 팁 | 카드 운용은 간단하다. 최대 3층까지 쌓이는 버프 카드를 되도록 많이 쓴다. |
+| 팁 | 루부스카가 광상이라면 그녀의 공격 카드도 쓸 수 있다. |
+| 팁 | 제멜바이스의 최종 술식이 아직 준비되지 않았다면 손패 새로고침을 고려하고, HP를 깎는 카드를 노린다. |
+| 팁 | 루부스카의 최종 술식은 지속 시간이 늘었으므로 바로 써도 된다. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |

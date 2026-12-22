@@ -6,15 +6,22 @@ aliases:
   - "波澤蒂攻略"
   - "보제토 공략"
   - "波泽蒂攻略"
-appliesTo: "バージョン 4.2、中国サーバー；雪霁霁_の攻略 1 件（Bilibili、2026-12-10 投稿、2026-12-22 確認）"
-lastVerified: 2026-12-22
+appliesTo: "バージョン 4.2、中国サーバー；问就是操作解决、雪霁霁_の攻略 2 件（Bilibili、2026-12-10〜2026-12-11 投稿、2026-12-22、2026-12-23 確認）"
+lastVerified: 2026-12-23
 caveat: "どの数値と評価も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて示したものである。"
 sources:
+  - title: "【重返未来1999】波泽蒂角色测评解析（Bilibili、问就是操作解决、2026-12-11）"
+    url: https://www.bilibili.com/video/BV1wfCWzAEDp/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析（Bilibili、雪霁霁_、2026-12-10）"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
 ---
 
 ## 役割と評価
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| コツ | 塑造による伸びを含めると、作者は塑造0のノーティカの約90%とみる。 |
+| コツ | 作者は返信で条件を示す。最大塑造で塑造0のノーティカの約80〜90%となり、星5の火力役としては標準的だ。 |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
@@ -26,17 +33,31 @@ sources:
 
 ## 心相
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| コツ | センティネルの帰郷の追悼か、ノーティカの心の墓碑銘を使う。 |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | コツ | 意志はノーティカ専用の心の墓碑銘をそのまま使えばよい。 |
 
 ## 共鳴
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| コツ | 共鳴の変調は奇想天外をすすめる。 |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
-| コツ | 共鳴はHP重視で、調律は恍然惊诧。 |
+| コツ | 共鳴はHP重視で、調律は奇想天外。 |
 
 ## 編成
+
+### 血の薪編成
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| メンバー | ポツェッティ + [センメルワイス](/ja/arcanists/semmelweis/) + アシュリン + [ルブシカ](/ja/arcanists/rubuska/) |
 
 ### 血の薪編成
 
@@ -55,6 +76,13 @@ sources:
 | ポツェッティ | 心の墓碑銘 |
 
 ## カードの使い方
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| コツ | カードの使い方は簡単で、最大3層まで重なるバフのカードをできるだけ使う。 |
+| コツ | ルブシカが狂想なら、彼女の攻撃カードも使える。 |
+| コツ | センメルワイスのアルティメットがまだ出ないときは手札の引き直しを考え、HPを削るカードを狙う。 |
+| コツ | ルブシカのアルティメットは効果時間が延びているので、すぐに撃ってよい。 |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |

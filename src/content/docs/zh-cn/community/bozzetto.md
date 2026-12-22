@@ -6,15 +6,22 @@ aliases:
   - "ポツェッティ攻略"
   - "보제토 공략"
   - "波澤蒂攻略"
-appliesTo: "4.2 版，国服；雪霁霁_的 1 份攻略（Bilibili，2026-12-10 发布，2026-12-22 读取）"
-lastVerified: 2026-12-22
+appliesTo: "4.2 版，国服；问就是操作解决、雪霁霁_的 2 份攻略（Bilibili，2026-12-10 至 2026-12-11 发布，2026-12-22、2026-12-23 读取）"
+lastVerified: 2026-12-23
 caveat: "每项数字与评价都是创作者在该列条件下、于其所玩版本与服务器的看法。"
 sources:
+  - title: "【重返未来1999】波泽蒂角色测评解析（Bilibili，问就是操作解决，2026-12-11）"
+    url: https://www.bilibili.com/video/BV1wfCWzAEDp/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎幺样？波泽蒂机制讲解+配队解析（Bilibili，雪霁霁_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
 ---
 
 ## 定位与评价
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 技巧 | 考虑到她整体的塑造增幅，作者认为强度约为 0 塑造诺谛卡的 90%。 |
+| 技巧 | 作者在回复中说明条件：满塑造的她约有 0 塑造诺谛卡 80%～90% 的强度，属于比较标准的五星输出角色。 |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
@@ -26,17 +33,31 @@ sources:
 
 ## 心相
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 技巧 | 可以用玛丽安娜的归乡哀悼词，或诺谛卡的心音墓志铭。 |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | 技巧 | 心相直接选诺谛卡的专属心音墓志铭即可。 |
 
 ## 共鸣
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 技巧 | 共鸣调频推荐恍然惊诧。 |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | 技巧 | 共鸣走生命路线，调律选恍然惊诧。 |
 
 ## 配队
+
+### 薪血队
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 成员 | 波泽蒂 + [塞梅尔维斯](/zh-cn/arcanists/semmelweis/) + 爱丝琳 + [野树莓](/zh-cn/arcanists/rubuska/) |
 
 ### 薪血队
 
@@ -55,6 +76,13 @@ sources:
 | 波泽蒂 | 心音墓志铭 |
 
 ## 出牌
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| 技巧 | 她的出牌很简单：尽量多出增益牌，最多可以叠 3 层。 |
+| 技巧 | 如果野树莓开了狂想，也可以出她的攻击牌。 |
+| 技巧 | 塞梅尔维斯的大招还没升出来时，可以考虑刷新手牌，尽量刷出扣血的牌。 |
+| 技巧 | 野树莓的大招可以直接开，反正它的持续时间延长了。 |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |

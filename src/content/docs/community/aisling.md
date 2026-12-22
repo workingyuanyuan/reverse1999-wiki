@@ -6,8 +6,8 @@ aliases:
   - "アシュリン攻略"
   - "애슐링 공략"
   - "爱丝琳攻略"
-appliesTo: "Version 4.2, CN server; 2 guides by 春风满马, 叫我棉被 (Bilibili and YouTube, published 2026-12-10; read 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 4.2, CN server; 3 guides by 春风满马, 叫我棉被, 雪霁霁_ (Bilibili and YouTube, published 2026-12-10; read 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點 (YouTube, 春风满马, 2026-12-12)"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KXC5zjE9M/
   - title: "【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成 (Bilibili, 叫我棉被, 2026-12-10)"
     url: https://www.bilibili.com/video/BV188C7zZEDL/
+  - title: "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评 (Bilibili, 雪霁霁_, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
 ---
 
 ## Role and rating
@@ -30,6 +32,11 @@ sources:
 | --- | --- |
 | Reason | She is a strong new support of the Bloodtithe team: she raises her own and the whole team's HP, which speeds up Bloodtithe gain, and her Ultimate gives allies Ultimate Might, Incantation Might and Crit Rate. |
 
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Reason | At Portrait 0 her kit is already complete, and her buffs and her weakening of enemies are fully sufficient. |
+| Tip | She is a support made for the Bloodtithe team; outside that team the creator recommends skipping her, since general supports are plentiful now. |
+
 ## Incantations and Insight
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -37,6 +44,12 @@ sources:
 | Reason | Her most important support tool is the buff of her Ultimate, which grows much stronger once she has gathered both kinds of material it consumes. |
 | Reason | Gathering the material from allies' Ultimates is no trouble, since Semmelweis with Euphoria, Rubuska with Euphoria and above all Nautika cast Ultimates readily; the material from enemies depends on how often the enemy casts its Ultimate. |
 | Reason | The Max HP that her second incantation gives herself and her allies matters a great deal to a Bloodtithe team, which runs on HP. |
+
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Reason | With her mark (共食) on an ally, that ally deals more damage, and their Ultimate gives her a stack that lets her own Ultimate add ATK from the whole team's Max HP, which is vital in a Bloodtithe team. |
+| Reason | On an enemy, the mark lowers its DMG Taken Reduction, and the enemy's Ultimate also charges her and gives the stack that doubles what her own Ultimate raises. |
+| Reason | She also has an edge in short fights such as Focused Flashback, because she starts the battle with one stack of each kind. |
 
 ## Portrait
 
@@ -58,6 +71,12 @@ sources:
 | --- | --- |
 | Tip | To strengthen her further, consider Portray 1, then 2, then 5. |
 
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Reason | At Portrait 1 her extra actions last one more round, a small leap in any team, but a Bloodtithe team needs it less, since actions are not so scarce there. |
+| Tip | No Portrait level is a must; for a low Portrait the creator recommends 2. |
+| Reason | At full Portrait two marks can be out at once, for example on Sentinel and Nautika together, a very large gain for her own damage, her cycle and the team's total damage. |
+
 ## Psychubes
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -69,17 +88,25 @@ sources:
 | Reason | From the creator's expected-damage calculation for every damage Psychube, her own Psychube, new in this version's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Crit DMG stacks each time an ally takes damage suit her. |
 | Tip | That Psychube's amplification gains are modest: from no amplification to full it adds only about 5%. |
 
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Tip | Take her own Psychube, with HP as the main aim. |
+
 ## Resonance
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
 | --- | --- |
 | Tip | Her Resonance stacks HP as far as it goes, since everything she does runs on HP. |
-| Tip | For Tuning, the creator recommends 安恬泰然, which raises HP. |
+| Tip | For Tuning, the creator recommends Equanimity, which raises HP. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV188C7zZEDL/) |
 | --- | --- |
 | Reason | Her Resonance takes HP blocks first, then more HP blocks and Crit Rate and Crit DMG blocks, because her damage and her support both depend on her own HP: the higher it is, the more HP her teammates gain and the more Bloodtithe the team gets. |
-| Tip | For Tuning, the creator recommends 安恬泰然, which raises her HP the most, raising both her support and the team's Bloodtithe gain. |
+| Tip | For Tuning, the creator recommends Equanimity, which raises her HP the most, raising both her support and the team's Bloodtithe gain. |
+
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Tip | Take Equanimity as the Resonance Pattern. |
 
 ## Teams
 
@@ -109,6 +136,23 @@ sources:
 | Rubuska | The Wandering Improviser |
 | Fatutu | Cracks in the Shell |
 
+### Bloodtithe team
+
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Members | [Nautika](/arcanists/nautika/) or Bozzetto + Aisling + [Semmelweis](/arcanists/semmelweis/) or [Rhiannon](/arcanists/rhiannon/) or [Sentinel](/arcanists/sentinel/) + [Rubuska](/arcanists/rubuska/) |
+| Note | Semmelweis with Euphoria is the pick at low Portraits; Rhiannon or Sentinel at high ones. |
+| Reason | From the creator's own fights: at low Portraits in version 4.2, what Semmelweis with Euphoria adds to the Bloodtithe team beats both Rhiannon and Sentinel, so there is no need to go out of the way for Sentinel. |
+| Tip | Semmelweis can stand anywhere in this team, but need not take slot 1, as she is its only array arcanist. |
+| Tip | Bozzetto as the main damage dealer is weaker than Nautika, but gives newer players and those still waiting for Nautika an important stopgap. |
+
+| Arcanist | Psychube (雪霁霁_) | Note |
+| --- | --- | --- |
+| Nautika | Embrace the Past | Her own Psychube. |
+| Aisling | — | Her own Psychube. |
+| Semmelweis | The Third Commitment | — |
+| Rubuska | The Wandering Improviser | Her own Psychube. |
+
 ## Card play
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -125,3 +169,10 @@ sources:
 | Tip | In Mane's Bulletin the boss usually casts its Ultimate in round 5 and, past 10 million points, once every three rounds, so she casts her Ultimate on rounds 3, 6 and 9, multiples of 3, keeping her buff up the whole time. |
 | Tip | Play her second incantation once in each of rounds 1 to 4 to fill her Max HP stacks as early as possible. |
 | Tip | Her two materials together make her Ultimate's support considerable, so in real fights it is best to collect both before casting it. |
+
+|  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
+| --- | --- |
+| Tip | The creator sums up her play in one line: stand in the middle of the Bloodtithe team and thread both sides, ally and enemy, since she gains a buff whichever side she marks. |
+| Reason | She takes a fair share of the team's card plays, because her mark on an enemy lasts only 2 rounds and must be renewed; her teammates use few, so the team can afford it. |
+| Reason | With both sides marked, her Ultimate's effect grows and reaches 3 rounds, so it covers the whole cycle. |
+| Tip | Remember both halves: her buff card on your main damage dealer, and her attack card on the enemy. |

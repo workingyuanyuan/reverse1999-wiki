@@ -6,15 +6,22 @@ aliases:
   - "ポツェッティ攻略"
   - "보제토 공략"
   - "波泽蒂攻略"
-appliesTo: "Version 4.2, CN server; 1 guide by 雪霁霁_ (Bilibili, published 2026-12-10; read 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 4.2, CN server; 2 guides by 问就是操作解决, 雪霁霁_ (Bilibili, published 2026-12-10 to 2026-12-11; read 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【重返未来1999】波泽蒂角色测评解析 (Bilibili, 问就是操作解决, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1wfCWzAEDp/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
 ---
 
 ## Role and rating
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| Tip | With her Portrait gains counted in, the creator puts her at about 90% of Nautika at Portrait 0. |
+| Tip | In a reply the creator sets the condition: at full Portrait she reaches about 80% to 90% of Nautika at Portrait 0, a fairly standard 5-star damage dealer. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
@@ -26,17 +33,31 @@ sources:
 
 ## Psychubes
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| Tip | Use Sentinel's Psychube Homecoming Lament or Nautika's Embrace the Past. |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | Tip | For her Psychube, simply take Nautika's own, Embrace the Past. |
 
 ## Resonance
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| Tip | The creator recommends Stupefaction as the Resonance Pattern. |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
-| Tip | Her Resonance goes for HP, with the Tuning 恍然惊诧. |
+| Tip | Her Resonance goes for HP, with the Tuning Stupefaction. |
 
 ## Teams
+
+### Bloodtithe team
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| Members | Bozzetto + [Semmelweis](/arcanists/semmelweis/) + Aisling + [Rubuska](/arcanists/rubuska/) |
 
 ### Bloodtithe team
 
@@ -55,6 +76,13 @@ sources:
 | Bozzetto | Embrace the Past |
 
 ## Card play
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
+| --- | --- |
+| Tip | Her card play is simple: play her buff card as often as you can, as it stacks up to 3 times. |
+| Tip | If Rubuska has Euphoria, play her attack card too. |
+| Tip | When the Ultimate of Semmelweis is not ready, consider a reshuffle, and aim for the cards that burn HP. |
+| Tip | Rubuska's Ultimate can be cast right away, since its effect now lasts longer. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |

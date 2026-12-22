@@ -128,3 +128,18 @@ Aisling and Bozzetto get community pages although neither has an arcanist page y
 Checked by Claude Sonnet 5.5 (a subagent that wrote none of it, given the videos, transcripts, comments and claims): 71 claims checked, 67 confirmed. One was wrong (Rubuska's first incantation is for a short Ultimate cycle, not a short HP burn) and was fixed. Two were uncertain because their creator replies were too short to carry the sentence (Bozzetto's Psychube, Rubuska's Portray 2), so they were dropped. Rubuska's Euphoria number (400 Max HP in the narration against 4,000 on the screen) was taken out of the Resonance claim, and her Portray 1 claim was reworded. Codex was not used. Prose ledger: 250 units read by Claude Sonnet through `PROSE_READER`. 10 guide-page descriptions in the generated pattern were flagged and accepted.
 
 `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the last run, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-23: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four sources, 81 claims, mainland server, all read from the Bilibili copy (a YouTube search for 问就是操作解决 and 雪霁霁_ found no upload of theirs):
+
+- `mianbei-evelyn` (叫我棉被, BV1RxyUzREyk, 440 s, version 4.1): 27 claims. The Portrait gains are the creator's chart at 238 s; teams and Psychubes from the cards at 172 s and 204 s (the card's 昨夜雨声轻 is 昨日雨声轻).
+- `xueji-aisling` (雪霁霁_, BV1pyCLz6Eg1, 443 s, version 4.2): 22 claims.
+- `xueji-kaalaa-baunaa-euphoria` (雪霁霁_, BV1wyC7zEEXX, 432 s, version 4.2): 23 claims.
+- `caozuo-bozzetto` (问就是操作解决, BV1wfCWzAEDp, 315 s, version 4.2): 9 claims, one from the creator's reply that sets the condition of the 90% figure (full Portrait, 80% to 90%). The creator also names a later Psychube (夜以继夜 on screen), left out because it has no name record. New in `watch.json` (mid 30149084).
+
+Each video was read from its burned-in captions (OCR) with speech recognition as second reading, contact sheets of one frame per 8 s opened for the team, build and Portrait parts, and full-size frames of teams, Psychubes, Portrait and Tuning screens. Resonance codes in comments are not recorded. Nine sentences of earlier claims (Aisling, Bozzetto) that left 恍然惊诧 and 安恬泰然 in Chinese in en, ja and ko now use the official names on the Resonance page (Stupefaction, Equanimity).
+
+Checked by Claude Sonnet (a subagent that wrote none of it, given the videos, captions, transcripts, comments and claims): all 80 claims of the first draft, 68 confirmed and 12 flagged. Fixed: a Psychube called Evelyn's own that the creator only calls the event shop's, Euphoria written as Shift, one claim about the line-up written as one about Kaalaa Baunaa, Aisling's Portrait 1, a dropped version condition, and wording. The corrected and added claims were checked again and confirmed; after that, one claim, one team note and one hedge were taken out for the prose review. Prose ledger: read by Claude Sonnet through `PROSE_READER`, 257 units with 3 flagged and fixed, then 51 and 5 units with none flagged; nothing accepted. The last 5 are wording changes after the second check (`check_prose.py` refuses words such as 現在 and "according to" in ja and ko; "the current version" became version 4.2, the version of the video).
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the last runs, because the game-data cache is missing; the zh-cn community pages were copied back.

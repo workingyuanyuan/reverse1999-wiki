@@ -5,12 +5,14 @@ aliases:
   - "伊芙琳攻略"
   - "エヴリン攻略"
   - "에블린 공략"
-appliesTo: "Version 4.1, CN server; 1 guide by 春风满马 (Bilibili, published 2026-11-26; read 2026-12-02)"
-lastVerified: 2026-12-02
+appliesTo: "Version 4.1, CN server; 2 guides by 春风满马, 叫我棉被 (Bilibili, published 2026-11-26; read 2026-12-02, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1bjySzDEXC/
+  - title: "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成 (Bilibili, 叫我棉被, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1RxyUzREyk/
 ---
 
 ## Role and rating
@@ -20,6 +22,11 @@ sources:
 | Reason | She is a mechanic-heavy arcanist who takes a lot of thought to play well. |
 | Tip | With very high stats, she is the main damage dealer of the Shift team. |
 | Reason | She makes the Shift team clearly better to play, though it takes more thought; planned well, her chained first incantations and Ultimate repay the effort with both fun and strength. |
+
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Tip | She is a high-quality burst damage dealer of the Shift team, who keeps moving and swapping places with teammates to collect the resources her burst needs. |
+| Tip | She fills the damage slot the Shift team lacked, and the creator recommends her to players who like that team. |
 
 ## Incantations and Insight
 
@@ -35,6 +42,12 @@ sources:
 | Reason | Her second incantation serves mostly as a movement card and a way to top up 推演. |
 | Reason | Most of her 推演 comes from her Insight, which gives 1 stack each time your side gains a 脉络点 and usually covers about 85% to 100% of her supply. |
 
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Reason | Because her Ultimate itself hands her one more special first incantation, 4 脉络点 are in effect enough to trigger it. |
+| Reason | Her cap is 6 脉络点, and 8 with the passive of Shamane; with a full stock she can play up to 9 rewritten cards in one round. |
+| Reason | Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and past 6 of them it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round. |
+
 ## Portrait
 
 | Item | Gain ([春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/)) | Conditions |
@@ -46,6 +59,18 @@ sources:
 | --- | --- |
 | Tip | Portrait 0 is already her complete form. |
 
+| Item | Gain ([叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/)) | Conditions |
+| --- | --- | --- |
+| Portrait 1 | about 38% | on the creator's chart |
+| Portrait 2 | about 10% | on the creator's chart |
+| Portrait 3 | about 6% | on the creator's chart |
+| Portrait 4 | about 5% | on the creator's chart |
+| Portrait 5 | about 31% | on the creator's chart |
+
+|  | 叫我棉被 |
+| --- | --- |
+| Tip | To strengthen her further, consider Portrait 1, then 2, then 5. |
+
 ## Psychubes
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -54,12 +79,22 @@ sources:
 | Reason | 可食用谜题 gives her high ATK, and 24% DMG Bonus and 24% Critical DMG at almost no cost. |
 | Tip | Without the resources to get and raise 可食用谜题, use Never-Ending Q&A, Spinning Yarns or Across the Acheron as a stand-in. |
 
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, the new 可食用谜题 from this version's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her. |
+| Tip | Amplifying 可食用谜题 pays little: from no amplification to full it adds about 5% damage. |
+
 ## Resonance
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
 | Tip | Her Resonance is simple: stack mainly Critical Rate, Critical DMG and ATK, with one layout for levels 10 to 12 and one for 13 to 15. |
 | Tip | For the Resonance Pattern take Aspirational, which raises Critical DMG, since her Critical DMG is comparatively thin. |
+
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Tip | Stack the three blocks that raise Critical Rate and Critical DMG first, then fill in more crit and ATK blocks. |
+| Reason | For the Resonance Pattern the creator recommends Aspirational, the strongest offensive choice, which strengthens her incantations and her Ultimate alike; its weak side is survival. |
 
 ## Teams
 
@@ -99,6 +134,25 @@ sources:
 | Shamane | The Fluttering Moment | Shift Shamane; The Soft Rain of Yesterday at his Portrait 2 or above |
 | J | Mental Cage | J with Euphoria |
 
+### Shift team
+
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Narcissus](/arcanists/narcissus/) or [Perchta](/arcanists/perchta/) |
+| Note | Centurion, Shamane and J with Euphoria. |
+| Tip | With Euphoria, J gives large shields and some support, while Centurion and Shamane give strong support and extra 脉络点; she, the main damage dealer, bursts every 3 rounds. |
+| Tip | Put her in slot 1, so that the opening buff of Shamane raises her 脉络点 cap by 2 and with it the damage of her burst round. |
+| Tip | In ordinary fights the survival slot can also go to Narcissus or Perchta, who need few card plays and still give decent support. |
+
+| Arcanist | Psychube (叫我棉被) | Note |
+| --- | --- | --- |
+| Evelyn | — | 可食用谜题, from the event shop |
+| Centurion | The Soft Rain of Yesterday or Mental Cage or Parting's Quiet Lament | — |
+| Shamane | The Fluttering Moment or Mental Cage or Parting's Quiet Lament | — |
+| J | Mental Cage or To Choose Against Fate or Family Mentor | — |
+| Narcissus | Tides Held Within | — |
+| Perchta | The Coffin of Purity or Aurora After Winter | — |
+
 ## Card play
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -109,3 +163,8 @@ sources:
 | Reason | Auto play is middling: its movement is poor and gathers 脉络点 far less efficiently than manual play, but it knows her payoffs and still builds up enough to deal damage. |
 | Tip | If you are not yet used to the movement, let 脉络点 pile up and walk over to them slowly: they stay on the ground until picked up, and an arcanist entering a tile takes as many of its own as it can. |
 | Tip | Keep the buffs up and keep storing her first incantations, and you get a strong burst. |
+
+|  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
+| --- | --- |
+| Tip | Hoard normal first incantations as well: play 5 to 9 special ones and 1 or 2 normal ones in the same round, so that more of them get the full bonus of 4,000%. |
+| Tip | Her second incantation once or twice every 3 rounds, together with the 脉络点 her Shift teammates pick up, is enough 推演 for her first incantations. |

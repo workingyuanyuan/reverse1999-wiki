@@ -1,13 +1,13 @@
 ---
 title: "영혼 영감 캐릭터 공략"
-description: "Bilibili, YouTube 공략 영상 9편이 영혼 영감 캐릭터 8명에게 준 조언."
+description: "Bilibili, YouTube 공략 영상 10편이 영혼 영감 캐릭터 8명에게 준 조언."
 aliases:
   - "Spirit arcanist guides"
   - "靈靈感角色攻略"
   - "霊本源キャラクター攻略"
   - "灵灵感角色攻略"
-appliesTo: "1.0~4.2 버전, 중국 서버; 春风满马, 叫我棉被의 공략 9건(Bilibili, YouTube, 2023-06-12~2026-12-10 게시, 2026-12-02, 2026-12-22 확인)"
-lastVerified: 2026-12-22
+appliesTo: "1.0~4.2 버전, 중국 서버; 春风满马, 叫我棉被, 雪霁霁_의 공략 10건(Bilibili, YouTube, 2023-06-12~2026-12-10 게시, 2026-12-02, 2026-12-22, 2026-12-23 확인)"
+lastVerified: 2026-12-23
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)"
@@ -32,6 +32,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KXC5zjE9M/
   - title: "【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成 (Bilibili, 叫我棉被, 2026-12-10)"
     url: https://www.bilibili.com/video/BV188C7zZEDL/
+  - title: "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评 (Bilibili, 雪霁霁_, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
 ---
 
 - [A 나이트 공략](/ko/community/a-knight/)
@@ -56,3 +58,4 @@ sources:
 | 春风满马 | [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV15AgcziEnV/)([YouTube](https://www.youtube.com/watch?v=NhZJ3YVnBA0)) | 2025-07-17 | 중국 서버 | 3.0 버전 | [카론](/ko/community/charon/) |
 | 春风满马 | [【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1KXC5zjE9M/)([YouTube](https://www.youtube.com/watch?v=c6mQ_AmqBNA)) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
+| 雪霁霁_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |

@@ -1,13 +1,13 @@
 ---
 title: "Mineral arcanist guides"
-description: "Player guides: advice on 20 Mineral arcanists from 21 guide videos on Bilibili and YouTube."
+description: "Player guides: advice on 20 Mineral arcanists from 23 guide videos on Bilibili and YouTube."
 aliases:
   - "岩靈感角色攻略"
   - "岩本源キャラクター攻略"
   - "암석 영감 캐릭터 공략"
   - "岩灵感角色攻略"
-appliesTo: "Versions 1.1 to 4.2, CN server; 21 guides by 春风满马, 雪霁霁_ (Bilibili and YouTube, published 2023-07-06 to 2026-12-11; read 2026-12-02, 2026-12-21, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Versions 1.1 to 4.2, CN server; 23 guides by 春风满马, 雪霁霁_, 问就是操作解决 (Bilibili and YouTube, published 2023-07-06 to 2026-12-11; read 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV168411k738/
   - title: "【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学 (Bilibili, 春风满马, 2023-07-06)"
     url: https://www.bilibili.com/video/BV1jF411R7xq/
+  - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评 (Bilibili, 雪霁霁_, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1wyC7zEEXX/
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
@@ -62,6 +64,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Tign6vEXN/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
+  - title: "【重返未来1999】波泽蒂角色测评解析 (Bilibili, 问就是操作解决, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1wfCWzAEDp/
 ---
 
 - [Eternity guide](/community/eternity/)
@@ -92,6 +96,7 @@ sources:
 | 春风满马 | [【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学](https://www.bilibili.com/video/BV1EG411o74j/) | 2023-09-02 | CN server | Version 1.2 | [Eternity](/community/eternity/) |
 | 春风满马 | [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析](https://www.bilibili.com/video/BV168411k738/) | 2023-10-10 | CN server | Version 1.3 | [Ms. NewBabel](/community/ms-newbabel/) |
 | 春风满马 | [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学](https://www.bilibili.com/video/BV1jF411R7xq/) | 2023-07-06 | CN server | Version 1.1 | [Pickles](/community/pickles/) |
+| 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/) ([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | CN server | Version 1.6 | [Jiu Niangzi](/community/jiu-niangzi/) |
 | 春风满马 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | CN server | Version 1.9 | [Semmelweis](/community/semmelweis/) |
@@ -110,3 +115,4 @@ sources:
 | 春风满马 | [【重返未来1999】优雅而致命的术具大C！双生舞伶0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV13xgD69E6p/) ([YouTube](https://www.youtube.com/watch?v=DK6YJma_iKM)) | 2026-07-23 | CN server | Version S02 | [The Twins](/community/the-twins/) |
 | 春风满马 | [【重返未来1999】无愧领袖之名！术具队已然登顶！赫多涅0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1Tign6vEXN/) ([YouTube](https://www.youtube.com/watch?v=c-VXLiZrp0c)) | 2026-08-13 | CN server | Version 3.9 | [Hedone](/community/hedone/) |
 | 雪霁霁_ | [【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析](https://www.bilibili.com/video/BV1sZCjzSEvr/) | 2026-12-10 | CN server | Version 4.2 | [Bozzetto](/community/bozzetto/) |
+| 问就是操作解决 | [【重返未来1999】波泽蒂角色测评解析](https://www.bilibili.com/video/BV1wfCWzAEDp/) | 2026-12-11 | CN server | Version 4.2 | [Bozzetto](/community/bozzetto/) |
