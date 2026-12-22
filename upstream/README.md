@@ -42,11 +42,11 @@ Exit 0: no difference. 1: differences. 2: the comparison could not be made (netw
 2. `python3 -I pipeline/build_records.py` rebuilds `records/arcanists.json` and `cache/source/`.
 3. Correct the English pages named in the report, then the zh-TW, ja and ko pages; write zh-CN with `scripts/to-zh-cn.py`.
 4. Update `appliesTo` and the source links (commit and build) of every page that was read again, and its `lastVerified`.
-5. `pnpm verify`. The change waits for the owner's Merge: this site has no kind of line whose change goes live by itself (`../WATCH.md`).
+5. `pnpm verify`. This site has no kind of line whose change the runner merges by itself; `../WATCH.md` says which pull requests the scheduled review merges and which wait for the owner's Merge.
 
 ## Held lines
 
-`upstream/held.json`, where it exists, maps the first two fields of a line (`"<page>: <detail>"`, the whole of most lines) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference. There is no manifest and no `--write`: the pins in `records/sources.json` are the record. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the workflow closes its issue.
+`upstream/held.json`, where it exists, maps the first two fields of a line (`"<page>: <detail>"`, the whole of most lines) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference. There is no manifest and no `--write`: the pins in `records/sources.json` are the record. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the daily check closes its issue.
 
 ## Unattended runs
 
@@ -54,6 +54,4 @@ Exit 0: no difference. 1: differences. 2: the comparison could not be made (netw
 
 ## Schedule
 
-`.github/workflows/upstream.yml` runs the command every day (owner, 2026-11-25; on Mondays and Thursdays before) and by hand (`gh workflow run upstream.yml`). A difference on the default branch opens one issue with the label `upstream`, assigned to the owner; later runs replace its text, comment when a line other than a note is added, removed or changed, and close it when there is no difference. A run that could not make the check fails the workflow and leaves the issue as it is.
-
-GitHub stops scheduled workflows in a public repository after 60 days without activity in it; `gh workflow enable upstream.yml` starts them again.
+The command runs every day (owner, 2026-11-25; on Mondays and Thursdays before), from `../site-watch.sh`. `.github/workflows/upstream.yml` makes the same check on GitHub, with an issue labelled `upstream`. It is disabled while the daily watch runs this site's upstream stage, which tracks the check in an issue of its own (`../WATCH.md`, The runner); leave it disabled as long as that stage exists.
