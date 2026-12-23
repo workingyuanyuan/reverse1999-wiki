@@ -68,6 +68,40 @@ ZH_CN_AFF_TITLE = '{a}灵感角色攻略'
 TOPICS = ('role', 'skills', 'portray', 'psychube', 'resonance', 'euphoria', 'teams', 'play')
 PARTS = ('role', 'skills', 'portray', 'psychube', 'resonance', 'euphoria', 'teams', 'play')  # h2 order
 VIDEO = ('Bilibili', 'YouTube')
+# The default keys that open every guide page with advice on card play, so that one page is enough to
+# go from an order of cards to the actions. The facts are those of systems/controls.md, which holds
+# their sources; change both together.
+KEY_SOURCES = ('key_binding.json', 'fight_technique.json', 'FightViewHandCard.lua', 'FightOperationDataMgr.lua')
+KEYS = {
+    'en': dict(title='Default keys', head=['Action', 'Mouse or touch', 'Keyboard (PC)'],
+               rows=[['Cast an incantation or the Ultimate', 'Click the card', '1 to 9, counted from the left end of the hand'],
+                     ['Move a card, merge two cards', 'Drag the card', 'None'],
+                     ['Lock an enemy as the target', 'Click the enemy', 'Q: to the left. E: to the right'],
+                     ["Take back all of the round's actions", 'Click the action area', 'R']],
+               notes=['Two cards of the same incantation and rank merge into one of the next rank once they stand next to each other.',
+                      'Casting a card and moving one spend 1 AP each, and the round starts by itself when the last AP is spent ([Controls](/systems/controls/)).']),
+    'zh-tw': dict(title='預設按鍵', head=['動作', '滑鼠或觸控', '鍵盤（PC）'],
+                  rows=[['施放咒語或至終的儀式', '點擊該張牌', '1 至 9，由手牌最左邊數起'],
+                        ['移動一張牌、融合兩張牌', '拖動該張牌', '無'],
+                        ['鎖定敵人作為目標', '點擊該敵人', 'Q：往左。E：往右'],
+                        ['撤銷本回合所有行動', '點擊行動區', 'R']],
+                  notes=['同一種咒語、同一階次的兩張牌相鄰時，會融合成高一階的一張。',
+                         '施放一張牌與移動一張牌各消耗 1 個行動點，最後一個行動點用掉後回合自動開始（[操作方法](/zh-tw/systems/controls/)）。']),
+    'ja': dict(title='初期設定のキー', head=['操作', 'マウスまたはタッチ', 'キーボード（PC）'],
+               rows=[['スペルまたはアルティメットを使う', 'カードをクリック', '1〜9。手札の左端から数える'],
+                     ['カードを移動する、2枚を融合する', 'カードをドラッグ', 'なし'],
+                     ['敵をターゲットとしてロックする', '敵をクリック', 'Q：左へ。E：右へ'],
+                     ['そのターンの行動をすべて取り消す', '行動エリアをクリック', 'R']],
+               notes=['同じスペルで同じランクの2枚が隣り合うと、1つ上のランクの1枚に融合する。',
+                      'カードを使うのも移動するのも行動回数を1回消費し、最後の1回を使うとターンは自動で始まる（[操作方法](/ja/systems/controls/)）。']),
+    'ko': dict(title='기본 조작키', head=['동작', '마우스 또는 터치', '키보드(PC)'],
+               rows=[['주문 또는 최종 술식 시전', '카드를 클릭', '1~9, 패의 왼쪽 끝부터 센다'],
+                     ['카드 이동, 두 장 융합', '카드를 드래그', '없음'],
+                     ['적을 목표로 고정', '적을 클릭', 'Q: 왼쪽. E: 오른쪽'],
+                     ['이번 턴의 모든 행동 취소', '행동 구역을 클릭', 'R']],
+               notes=['같은 주문이고 단계도 같은 두 장이 나란히 놓이면 한 단계 높은 한 장으로 융합된다.',
+                      '카드 시전과 이동은 각각 행동을 1회 쓰며, 마지막 행동을 쓰면 턴이 저절로 시작된다([조작법](/ko/systems/controls/)).']),
+}
 
 T = {
     'en': dict(
@@ -385,6 +419,19 @@ def table(head, rows):
     return '\n'.join(out) + '\n'
 
 
+def key_section(lang):
+    k = KEYS[lang]
+    return [f"## {k['title']}", '', table(k['head'], k['rows']), *[f'- {x}' for x in k['notes']], '']
+
+
+def key_sources(lang):
+    """The source lines of KEY_SOURCES (the global client's files) as the controls page of that language writes them."""
+    text = open(os.path.join(DOCS, PREFIX[lang] + 'systems/controls.md'), encoding='utf-8').read()
+    found = {u.rsplit('/', 1)[1]: [f'  - title: {t}', f'    url: {u}']
+             for t, u in re.findall(r'^  - title: (.+)\n    url: (\S+)$', text, re.M) if 'data-global/' in u}
+    return [x for f in KEY_SOURCES for x in found[f]]
+
+
 def main():
     sources = {s['id']: s for s in json.load(open(os.path.join(REC, 'sources.json'), encoding='utf-8'))['sources']}
     path = os.path.join(REC, 'claims.json')
@@ -464,14 +511,14 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
-        def front(title, desc, appl, caveat, srcs, aliases):
+        def front(title, desc, appl, caveat, srcs, aliases, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
             for s, *_ in videos(srcs):
                 for x in ([s['mirror']] if s.get('mirror') else []) + [s]:
                     fm += [f"  - title: {yaml_str(t['src_title'].format(title=x['title'], platform=x['platform'], creator=who(s), date=x['published']))}", f"    url: {x['url']}"]
-            return fm + ['---', '']
+            return fm + [*more, '---', '']
 
         def write(rel, fm, body):
             out = os.path.join(DOCS, p + 'community', rel)
@@ -544,6 +591,9 @@ def main():
                     got += part(key, [c for c in cs if c['source'] == s['id']], head)
                 if got:
                     body += [f"## {t[key]}", ''] + got
+            plays = any(c.get('topic') == 'play' for c in cs)
+            if plays:
+                body = key_section(lang) + body
             name = names.arcs[subj][lang]
             titles = [T[x]['title'].format(name=names.arcs[subj][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=names.arcs[subj]['zh-cn'])]
             # Who judged the arcanist and in which version (a guide page holds one), not the page's parts:
@@ -551,7 +601,7 @@ def main():
             by = list(dict.fromkeys(who(s) for s in srcs))
             by = ' and '.join(filter(None, [', '.join(by[:-1]), by[-1]])) if lang == 'en' else t['sep'].join(by)
             desc = t['desc'].format(name=name, creators=by, v=srcs[0]['version'])
-            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), key_sources(lang) if plays else ())
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
                 shown_srcs[s['id']] = s

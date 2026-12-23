@@ -17,6 +17,8 @@ and compares, page by page, the facts each page rests on:
   systems/statuses   the text of every status the page describes (records/statuses.json), both clients
   systems/insight    level caps and Sharpodonty cost of each Insight by rarity
   systems/combat     the Field Manual tips, the stat names and the Moxie cost of every Ultimate
+  systems/controls   the default keys of both clients, the battle tutorial's text on cards, AP, Moxie and
+                     merging, and the stages that open Auto Combat, Replay and battle speed
   systems/resonance  levels, grid, main Idea, materials, Resonance Patterns and their costs by rarity,
                      and each arcanist's set (pipeline/write_systems.py resonance_data)
   systems/materials  each material's kind, rarity, recipe, the stages that drop it with their labels and
@@ -148,6 +150,12 @@ def system_facts(pins):
 		'stats': [(r['id'], r['name']) for r in gamedata.cn('character_attribute')],
 		'ultimate cost': sorted(str(c['uniqueSkill_point']) for c in gamedata.cn('character')),
 	}
+	out['controls'] = {f'{key} default keys': sorted((r['hud'], r['id'], r['key'], r['editable']) for r in read('key_binding'))
+		for key, read in (('cn', gamedata.cn), ('gl', gamedata.gl))}
+	out['controls']['fixed keys'] = sorted((r['hud'], tuple(r['blockkey'])) for r in gamedata.gl('key_block'))
+	# HP and status rows of the tutorial are not on the page: 2 Moxie, 5 cards, 6 the action area, 8 merging, 9 Afflatus, 20 losing Moxie.
+	out['controls']['tutorial'] = [(r['id'], gamedata.text(r['content1'], 'en')) for r in gamedata.gl('fight_technique') if r['id'] in (2, 5, 6, 8, 9, 20)]
+	out['controls']['unlocks'] = sorted((r['id'], r['episodeId']) for r in gamedata.gl('open') if r['id'] in (20, 21, 35))
 	import materials
 	for page, read in (('materials', lambda: {str(r['id']): {k: v for k, v in r.items() if k != 'id'} for r in materials.materials_data(codes={})}),
 			('resource-stages', lambda: {**{str(c): rows for c, rows in materials.resource_data().items()}, 'afflatus': materials.afflatus_stages()})):
@@ -296,7 +304,7 @@ def main():
 					lines.append(f'psychubes/{slug}: gone from the mainland client')
 				else:
 					lines.append(f'psychubes/{slug}: changed in {", ".join(diff_parts(old["psychubes"][slug], new["psychubes"][slug]))}')
-			for page in ('statuses', 'insight', 'combat', 'resonance', 'materials', 'resource-stages'):
+			for page in ('statuses', 'insight', 'combat', 'controls', 'resonance', 'materials', 'resource-stages'):
 				for part in diff_parts(old[page], new[page]):
 					lines.append(f'systems/{page}: {part} changed')
 			for page in diff_parts(old['garments'], new['garments']):

@@ -60,6 +60,7 @@ sources:
 
 ## システム
 
+- [操作方法](/ja/systems/controls/)
 - [バトルの基本](/ja/systems/combat/)
 - [状態効果](/ja/systems/statuses/)
 - [洞察とレベル](/ja/systems/insight/)

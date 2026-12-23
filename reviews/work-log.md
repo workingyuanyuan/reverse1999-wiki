@@ -158,3 +158,12 @@ Checked by Claude Opus subagents that wrote none of the claims or corrections, a
 Left as they are: Korean particles after names that end in a digit, and 다/이다, 라면, 이며, 와의 after a name, in claims of earlier runs; older English claims worded as commands. `to-zh-cn.py` was run in full with the game-data cache at the pinned commits; what it changed outside `community/` (seven Garments rows and Night After Night) was put back, because it is not part of this change.
 
 Prose ledger: read by Claude Sonnet through `PROSE_READER`, 408, 35 and 18 units; 51 flagged in the first pass, of which 47 descriptions were fixed by the new sentence and 4 were accepted with their reasons.
+
+## Controls page and the default keys on the guide pages (2026-12-23)
+
+- `systems/controls` in five languages (zh-cn by script): battle keys with mouse and keyboard, a round step by step, AP and Moxie of each action, merging, when the Ultimate can be cast, Auto Combat, Replay and speed, keys outside battle, changing the keys, and the shorthand of the guides. Keys from `key_binding.json`, the same in both clients; what a key does from the Lua that handles it; the rest from the tutorial text (`SOURCES-game-data.md`, Controls). Hand-written, like Combat basics.
+- The guide pages with advice on card play (76 of 86, in each language) open with four of those keys and two rules (`build_community.py`). No claim changed. `checkCommunity` passes a section that links the controls page, as on the NTE wiki.
+- Followed by `pnpm upstream` (`systems/controls`). Four tables added to `fetch_data.py`. The conversion to zh-cn has new wording entries for mouse, window, menu and tab.
+- Checked: the 13 rows of battle keys in each of the five languages compared by script with the key table; each function named in `SOURCES-game-data.md` compared between the clients. The writer read the 376 new units of prose by the rubric; there was no independent reader, and no one pressed the keys in the game.
+- Left out: gamepad keys (the client turns them on only in a gamepad build), Space in story scenes (one screen only), the AP per number of allies, and the names of the modes with X3 speed. That 133 and 1133 are field levels is read from the way the Corvus guide uses them; the creator does not define them.
+- Running `to-zh-cn.py` with the pinned tables also changes seven arcanist pages and one Psychube page in zh-cn (newer client text than the pages hold); those were left as they were.

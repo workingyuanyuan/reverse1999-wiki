@@ -60,6 +60,7 @@ Two arcanists are in the mainland China client 113.0.1422 and not in the global 
 
 ## Systems
 
+- [Controls](/systems/controls/)
 - [Combat basics](/systems/combat/)
 - [Statuses](/systems/statuses/)
 - [Insight and levels](/systems/insight/)
