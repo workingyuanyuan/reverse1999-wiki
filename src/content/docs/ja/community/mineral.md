@@ -1,13 +1,13 @@
 ---
 title: "岩本源キャラクター攻略"
-description: "Bilibili、YouTubeの攻略動画 22 本による岩本源のキャラクター 20 人への助言。"
+description: "Bilibili、YouTubeの攻略動画 23 本による岩本源のキャラクター 20 人への助言。"
 aliases:
   - "Mineral arcanist guides"
   - "岩靈感角色攻略"
   - "암석 영감 캐릭터 공략"
   - "岩灵感角色攻略"
-appliesTo: "バージョン 1.1〜4.2、中国サーバー；春风满马、雪霁霁_、问就是操作解决の攻略 22 件（Bilibili、YouTube、2023-07-06〜2026-12-11 投稿、2026-12-02、2026-12-21、2026-12-22、2026-12-23 確認）"
-lastVerified: 2026-12-23
+appliesTo: "バージョン 1.1〜4.2、中国サーバー；春风满马、雪霁霁_、问就是操作解决の攻略 23 件（Bilibili、YouTube、2023-07-06〜2026-12-11 投稿、2026-12-02、2026-12-21、2026-12-22、2026-12-23、2026-12-24 確認）"
+lastVerified: 2026-12-24
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-09-02）"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1jF411R7xq/
   - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评（Bilibili、雪霁霁_、2026-12-10）"
     url: https://www.bilibili.com/video/BV1wyC7zEEXX/
+  - title: "【重返未来1999】伽菈波那狂想增幅篇（二狂流变）（Bilibili、问就是操作解决、2026-12-10）"
+    url: https://www.bilibili.com/video/BV1NBCLzyEA6/
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴（YouTube、春风满马、2026-12-13）"
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣（Bilibili、春风满马、2026-12-11）"
@@ -93,6 +95,7 @@ sources:
 | 春风满马 | [【重返未来1999】另辟蹊径？新巴别塔低塑造全面解析丨痛点 定位 共鸣 心相 剖析](https://www.bilibili.com/video/BV168411k738/) | 2023-10-10 | 中国サーバー | バージョン 1.3 | [ニューバベル](/ja/community/ms-newbabel/) |
 | 春风满马 | [【重返未来1999】岩系拼图？皮克勒斯0塑造全面评测丨定位 技能 组合搭配 实战环境 操作教学](https://www.bilibili.com/video/BV1jF411R7xq/) | 2023-07-06 | 中国サーバー | バージョン 1.1 | [ピクルス](/ja/community/pickles/) |
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [カーラ・ボナー](/ja/community/kaalaa-baunaa/) |
+| 问就是操作解决 | [【重返未来1999】伽菈波那狂想增幅篇（二狂流变）](https://www.bilibili.com/video/BV1NBCLzyEA6/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [カーラ・ボナー](/ja/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/)（[YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)） | 2026-12-11 | 中国サーバー | バージョン 4.2 | [カーラ・ボナー](/ja/community/kaalaa-baunaa/)、[ルブシカ](/ja/community/rubuska/) |
 | 春风满马 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | 中国サーバー | バージョン 1.6 | [曲娘](/ja/community/jiu-niangzi/) |
 | 春风满马 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | 中国サーバー | バージョン 1.9 | [センメルワイス](/ja/community/semmelweis/) |

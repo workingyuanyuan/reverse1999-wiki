@@ -1,13 +1,13 @@
 ---
 title: "靈靈感角色攻略"
-description: "Bilibili、YouTube 上 10 部攻略影片對 8 名靈靈感角色的建議。"
+description: "Bilibili、YouTube 上 11 部攻略影片對 8 名靈靈感角色的建議。"
 aliases:
   - "Spirit arcanist guides"
   - "霊本源キャラクター攻略"
   - "영혼 영감 캐릭터 공략"
   - "灵灵感角色攻略"
-appliesTo: "1.0 至 4.2 版，國服；春風滿馬、叫我棉被、雪霽霽_的 10 份攻略（Bilibili、YouTube，2023-06-12 至 2026-12-10 發布，2026-12-02、2026-12-22、2026-12-23 讀取）"
-lastVerified: 2026-12-23
+appliesTo: "1.0 至 4.2 版，國服；春風滿馬、叫我棉被、雪霽霽_、問就是操作解決的 11 份攻略（Bilibili、YouTube，2023-06-12 至 2026-12-10 發布，2026-12-02、2026-12-22、2026-12-23、2026-12-24 讀取）"
+lastVerified: 2026-12-24
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili，春風滿馬，2023-06-12）"
@@ -34,6 +34,8 @@ sources:
     url: https://www.bilibili.com/video/BV188C7zZEDL/
   - title: "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评（Bilibili，雪霽霽_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
+  - title: "【重返未来1999】爱丝琳角色测评解析（Bilibili，問就是操作解決，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1wyCLz6EyV/
 ---
 
 - [未鏽鎧攻略](/zh-tw/community/a-knight/)
@@ -59,3 +61,4 @@ sources:
 | 春風滿馬 | [【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1KXC5zjE9M/)（[YouTube](https://www.youtube.com/watch?v=c6mQ_AmqBNA)） | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
 | 雪霽霽_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
+| 問就是操作解決 | [【重返未来1999】爱丝琳角色测评解析](https://www.bilibili.com/video/BV1wyCLz6EyV/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |

@@ -169,3 +169,20 @@ Prose ledger: read by Claude Sonnet through `PROSE_READER`, 408, 35 and 18 units
 - Running `to-zh-cn.py` with the pinned tables also changes seven arcanist pages and one Psychube page in zh-cn (newer client text than the pages hold); those were left as they were.
 - Checked by a second Claude session that wrote none of it, against the key tables, tutorial text and Lua of both clients fetched again at the pinned commits: every key, the AP and Moxie of each action, merging, taking back and the unlock stages hold; no source outside the client gives the keys, and Prydwen's beginner guide agrees that casting and moving cost AP and that casting, moving and merging give Moxie.
 - It added three conditions the page lacked (Tuning only before the round's first action; Enter in the pause menu leaves the battle without asking; the round also starts when no card in the hand can be cast) and removed the row 133 / 1133, which no source defines.
+
+## 2026-12-24: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four sources, 56 claims, mainland server, all read from the Bilibili copy (one YouTube search for each creator found no upload):
+
+- `caozuo-aisling` (问就是操作解决, BV1wyCLz6EyV, 645 s, version 4.2): 18 claims.
+- `caozuo-kaalaa-baunaa-euphoria` (问就是操作解决, BV1NBCLzyEA6, 297 s, version 4.2): 9 claims, six of them from the creator's pinned comment and replies. The video has no burned-in captions, so its three `at` claims rest on speech recognition and the frames. The creator calls the verdict provisional, because it depends on whether the Ultimate really gets two Divinations; the claims say so.
+- `caozuo-evelyn` (问就是操作解决, BV1Nny1zaE8s, 610 s, version 4.1): 16 claims, one from a reply.
+- `xueji-evelyn` (雪霁霁_, BV1m8yyziEoK, 379 s, version 4.1): 13 claims, two from replies in which the creator accepts a viewer's correction (first incantations without the rewrite count toward the Ultimate's bonus) and limits it.
+
+The videos were read from their captions (OCR), with speech recognition as second reading, contact sheets of the frames, and full-size frames of the Psychube, Resonance and team screens. Resonance codes in comments are not recorded, nor the advice to save for a later banner. 14 candidates were declined in `seen.json`; 12 were left unrecorded and are listed again.
+
+Checked by Claude Sonnet (two subagents that wrote none of it, given the videos, captions, transcripts, comments and claims): all 52 claims of the first draft, 44 confirmed, 7 doubtful and 1 wrong (it gave scarce Nexus Points as the reason to prefer long fights). All eight were corrected, one of them split in two, and three claims were added from the checker's list of what was missing. The second subagent read 15 corrected or added claims: 13 confirmed, 2 doubtful for differences between the languages; both were fixed, and one confirmed claim was tightened. Those last three wordings follow the checker's own text and were not checked again.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 209 units with 3 flagged, then 52 with none. Two were reworded; the third, the zh-tw answer line of the Evelyn guide, was accepted with its reason. `pnpm verify` then refused a source phrase in one Japanese claim (`caozuo-evelyn` at 145); its first rewording was flagged and its second passed.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.

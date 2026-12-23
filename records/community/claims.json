@@ -71850,6 +71850,762 @@
     "ja": "{arc:野树莓}のアルティメットは狂想で効果時間が延びているので、すぐに撃ってよい。",
     "ko": "{arc:野树莓}의 최종 술식은 광상으로 지속 시간이 늘었으므로 바로 써도 된다."
    }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 16,
+   "topic": "role",
+   "text": {
+    "en": "She is a support for the Bloodtithe team who restores some Bloodtithe herself, buffs very strongly, and also gains a lot from her Portraits.",
+    "zh-tw": "創作者的評價：薪血體系的輔助，自身能提供部分薪血回轉，增益極強，塑造的提升也很給力。",
+    "ja": "血の薪編成のサポート役。自分でも血の薪をいくらか回復し、強化がとても強く、塑造による伸びも大きい。",
+    "ko": "신혈 파티의 서포터다. 스스로 신혈을 일부 회복시키고 버프가 매우 강하며, 형상으로 얻는 상승폭도 크다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 27,
+   "topic": "role",
+   "text": {
+    "en": "The creator recommends playing her by hand and finds her a poor fit for Auto Combat, because her buffs depend on particular actions by both sides and so on how the fight goes.",
+    "zh-tw": "創作者推薦手動操作，認為她不太適合自動戰鬥：她的增益要靠敵我雙方的特定行動來觸發，很看戰場走向。",
+    "ja": "投稿者は手動での操作をすすめ、オートバトルにはあまり向かないと見る。強化の発動が敵味方双方の特定の行動しだいで、戦況に左右されるからだ。",
+    "ko": "제작자는 수동 조작을 추천하며 자동 전투에는 그다지 맞지 않는다고 본다. 버프가 적과 아군의 특정 행동에 따라 발동해 전투 흐름에 크게 좌우되기 때문이다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 160,
+   "topic": "teams",
+   "text": {
+    "en": "{arc:诺谛卡} is the teammate the creator calls essential for her: {arc:诺谛卡}'s Ultimate comes in two parts, so one cast under the mark (共食) gives {arc:爱丝琳} both stacks of 饱餐致意.",
+    "zh-tw": "創作者認為{arc:诺谛卡}是她必備的隊友：{arc:诺谛卡}的大招有兩段，在共食狀態下開一次大，就能直接給{arc:爱丝琳}兩層飽餐致意。",
+    "ja": "投稿者が彼女に欠かせないとする味方は{arc:诺谛卡}。{arc:诺谛卡}のアルティメットは2段階なので、共食を付けて1回撃てば{arc:爱丝琳}に饱餐致意が2層たまる。",
+    "ko": "제작자가 그녀에게 꼭 필요하다고 보는 동료는 {arc:诺谛卡}다. {arc:诺谛卡}의 최종 술식은 두 단계라서, 共食이 걸린 상태로 한 번 쓰면 {arc:爱丝琳}에게 饱餐致意가 2중첩 쌓인다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 108,
+   "topic": "teams",
+   "text": {
+    "en": "The creator recommends her strongly to players who want to strengthen {arc:诺谛卡}.",
+    "zh-tw": "想補強{arc:诺谛卡}的話，創作者非常推薦她。",
+    "ja": "{arc:诺谛卡}を強化したい人には、投稿者は彼女を強くすすめる。",
+    "ko": "{arc:诺谛卡}를 보강하고 싶은 플레이어에게 제작자는 그녀를 매우 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 513,
+   "topic": "skills",
+   "text": {
+    "en": "小零食 comes from the Ultimate of an enemy carrying the mark, so whether she gets it depends mainly on whether that enemy casts it.",
+    "zh-tw": "小零食要靠掛著共食的敵方開大來施加，所以能不能拿到它，主要取決於敵方有沒有放大招。",
+    "ja": "小零食は共食の付いた敵のアルティメットで付くので、得られるかどうかは主にその敵がアルティメットを撃つかどうかで決まる。",
+    "ko": "小零食은 共食이 걸린 적의 최종 술식으로 얻으므로, 얻을 수 있는지는 주로 그 적이 최종 술식을 쓰느냐에 달려 있다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 180,
+   "topic": "skills",
+   "text": {
+    "en": "The creator's example of how strong her buff is: with 150,000 HP in the whole team, two stacks of 饱餐致意 doubled by 小零食 come to 4% of it, 6,000 more ATK.",
+    "zh-tw": "創作者舉例說明增益有多強：全隊總生命 15 萬時，兩層飽餐致意再經小零食翻倍就是 4%，等於多 6,000 點攻擊。",
+    "ja": "強化の強さを示す投稿者の例。味方全体のHPが合計15万なら、饱餐致意2層が小零食で倍になって4%、攻撃力にして6,000が上乗せされる。",
+    "ko": "버프가 얼마나 강한지 보여 주는 제작자의 예시: 파티 전체 HP가 15만이면 饱餐致意 2중첩이 小零食으로 두 배가 되어 4%, 공격이 6,000 오른다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 604,
+   "topic": "portray",
+   "text": {
+    "en": "The creator recommends Portrait 1 first, for its very large gain, then 2 and 5.",
+    "zh-tw": "塑造首推 1 塑造，增幅非常高；其次是 2 塑造與 5 塑造。",
+    "ja": "まずすすめるのは伸びがとても大きい塑造1で、次が塑造2と塑造5。",
+    "ko": "상승폭이 매우 큰 형상 1을 먼저 추천하고, 그다음이 형상 2와 형상 5다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 613,
+   "topic": "portray",
+   "text": {
+    "en": "Portrait 5 makes her far easier to play: with two marks out at once, there is no more need to watch who carries the mark.",
+    "zh-tw": "5 塑造會大幅降低操作難度：共食能同時存在兩個之後，就不必再管共食掛在誰身上。",
+    "ja": "塑造5で操作はずっと楽になる。共食を同時に2つ置けるので、誰に付いているかを気にしなくてよくなる。",
+    "ko": "형상 5는 조작 난도를 크게 낮춘다. 共食을 동시에 2개 둘 수 있어 누구에게 걸려 있는지 더는 신경 쓰지 않아도 된다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 592,
+   "topic": "psychube",
+   "text": {
+    "en": "Her own Psychube, 食梦者之梦, is the creator's pick; until a player has it, {arc:图图石子}'s {psy:惶然的贝壳} can fill in.",
+    "zh-tw": "心相推薦她的專屬心相食夢者之夢；還沒拿到時，可以先用{arc:图图石子}的{psy:惶然的贝壳}頂著。",
+    "ja": "心相は専用の食梦者之梦がおすすめ。手に入るまでは{arc:图图石子}の{psy:惶然的贝壳}で代用できる。",
+    "ko": "의지는 전용 의지 食梦者之梦를 추천한다. 아직 없다면 {arc:图图石子}의 {psy:惶然的贝壳}로 우선 대신할 수 있다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 628,
+   "topic": "resonance",
+   "text": {
+    "en": "The creator recommends Equanimity as the Resonance Pattern.",
+    "zh-tw": "共鳴調頻推薦安恬泰然。",
+    "ja": "共鳴の変調は泰然自若をすすめる。",
+    "ko": "공명 변조는 편안과 태연을 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "team",
+   "at": 48,
+   "key": "薪血队",
+   "label": {
+    "en": "Bloodtithe team",
+    "zh-tw": "薪血隊",
+    "ja": "血の薪編成",
+    "ko": "신혈 파티"
+   },
+   "members": [
+    [
+     "爱丝琳"
+    ],
+    [
+     "诺谛卡"
+    ],
+    [
+     "塞梅尔维斯",
+     "玛丽安娜"
+    ],
+    [
+     "野树莓"
+    ]
+   ],
+   "note": {
+    "en": "The creator brings in {arc:玛丽安娜} for {arc:塞梅尔维斯} only at high Portraits.",
+    "zh-tw": "{arc:玛丽安娜}要高塑造才用來替換{arc:塞梅尔维斯}。",
+    "ja": "{arc:玛丽安娜}を{arc:塞梅尔维斯}の代わりに入れるのは高塑造のとき。",
+    "ko": "{arc:玛丽安娜}는 높은 형상일 때 {arc:塞梅尔维斯} 대신 넣는다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 61,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Of the other two slots {arc:野树莓} comes before {arc:塞梅尔维斯}, because a Bloodtithe team relies on having a healer.",
+    "zh-tw": "另外兩個位置中，{arc:野树莓}的優先級高於{arc:塞梅尔维斯}，因為薪血隊比較依賴治療位。",
+    "ja": "残る2枠では{arc:野树莓}が{arc:塞梅尔维斯}より優先。血の薪編成は回復役に頼る面が大きいからだ。",
+    "ko": "나머지 두 자리에서는 {arc:野树莓}가 {arc:塞梅尔维斯}보다 우선이다. 신혈 파티는 치유 담당에 많이 의존하기 때문이다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 75,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "What {arc:玛丽安娜} brings is the conversion of excess Critical Rate into Critical DMG, which is hard to come by.",
+    "zh-tw": "換上{arc:玛丽安娜}的理由，是她能提供稀缺的溢出暴擊轉暴傷。",
+    "ja": "{arc:玛丽安娜}を入れる理由は、超過分のクリティカル率をクリティカルダメージに変える、数少ない効果を持つことだ。",
+    "ko": "{arc:玛丽安娜}를 넣는 이유는 초과 치명타율을 치명타 피해로 바꿔 주는 드문 효과 때문이다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "reason",
+   "at": 83,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "The creator sees {arc:小瑞安侬}'s kit as clashing with hers, so the two together are better from {arc:爱丝琳}'s Portrait 2 on; the point of the pair is what {arc:小瑞安侬}'s extra round brings in certain fights.",
+    "zh-tw": "創作者認為{arc:小瑞安侬}與她的機制有衝突，要一起帶的話，{arc:爱丝琳}最好有 2 塑造以上；這麼搭主要是看中特定場合下{arc:小瑞安侬}額外回合的收益。",
+    "ja": "{arc:小瑞安侬}とは仕組みがぶつかると投稿者は見ており、一緒に使うなら{arc:爱丝琳}は塑造2以上が望ましい。組ませる狙いは、特定の場面で{arc:小瑞安侬}の追加ターンがもたらす利益だ。",
+    "ko": "제작자는 {arc:小瑞安侬}과 그녀의 메커니즘이 충돌한다고 보아, 함께 쓴다면 {arc:爱丝琳}이 형상 2 이상인 편이 낫다고 한다. 이 조합의 목적은 특정 상황에서 {arc:小瑞安侬}의 추가 턴이 주는 이득이다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 212,
+   "topic": "play",
+   "text": {
+    "en": "Below full Portrait only one mark can be out, so the creator moves it: onto an ally about to cast an Ultimate, then, with her attack card, onto the enemy before the enemy casts its own.",
+    "zh-tw": "未滿塑造時共食只能存在一個，所以要輪流掛：我方要開大前掛給我方，敵方要開大前再用攻擊牌掛給敵方。",
+    "ja": "最大塑造でなければ共食は1つしか置けないので、付け替えて使う。味方がアルティメットを撃つ前は味方に、敵が撃つ前は攻撃カードで敵に付ける。",
+    "ko": "최대 형상이 아니면 共食은 하나만 둘 수 있으므로 옮겨 가며 건다. 아군이 최종 술식을 쓰기 전에는 아군에게, 적이 쓰기 전에는 공격 카드로 적에게 건다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 294,
+   "topic": "play",
+   "text": {
+    "en": "Her buff card is worth playing as often as possible, since its effect stacks up to 4 times.",
+    "zh-tw": "她的增益牌最多可疊 4 層，最好頻繁打出。",
+    "ja": "バフカードの効果は最大4層まで重なるので、できるだけ頻繁に使うのがよい。",
+    "ko": "버프 카드는 최대 4중첩까지 쌓이므로 되도록 자주 쓰는 것이 좋다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 394,
+   "topic": "play",
+   "text": {
+    "en": "The creator's preferred opening: the mark on {arc:塞梅尔维斯} first, for her Ultimate in round 2, with one more marking card saved to put it on {arc:诺谛卡} in round 3.",
+    "zh-tw": "創作者推薦的開局：先給{arc:塞梅尔维斯}掛共食，第 2 回合讓她開大，並留一張共食牌，第 3 回合掛給{arc:诺谛卡}。",
+    "ja": "投稿者がすすめる立ち上がりは、まず{arc:塞梅尔维斯}に共食を付けて2ターン目にアルティメットを撃たせ、共食のカードを1枚残して3ターン目に{arc:诺谛卡}へ付ける形。",
+    "ko": "제작자가 추천하는 초반 운용은 먼저 {arc:塞梅尔维斯}에게 共食을 걸어 2턴에 최종 술식을 쓰게 하고, 共食 카드를 한 장 남겨 3턴에 {arc:诺谛卡}에게 거는 것이다."
+   }
+  },
+  {
+   "source": "caozuo-aisling",
+   "kind": "tip",
+   "at": 257,
+   "topic": "play",
+   "text": {
+    "en": "If {arc:野树莓} has Euphoria, her attack card can be played to drain the team's HP; {arc:诺谛卡}'s own cards are fine too.",
+    "zh-tw": "{arc:野树莓}開了狂想的話，可以打她的攻擊牌來扣全隊的血；正常出{arc:诺谛卡}的牌也行。",
+    "ja": "{arc:野树莓}が狂想済みなら、攻撃カードで味方全体のHPを削ってもよく、普通に{arc:诺谛卡}のカードを使ってもよい。",
+    "ko": "{arc:野树莓}가 광상을 열었다면 공격 카드로 아군 전체의 HP를 깎아도 되고, 평소대로 {arc:诺谛卡}의 카드를 써도 된다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 19,
+   "topic": "euphoria",
+   "text": {
+    "en": "The creator's provisional verdict on her second Euphoria, for single-target fights at Portrait 0, has two cases: above {arc:珐琅眼} if her Ultimate really gets both Saturn Divination and Mars Divination, which her kit text says cannot coexist; level with {arc:双生舞伶} if that is only a display error.",
+    "zh-tw": "創作者對第二個狂想的暫定結論（0 塑造、對單）分兩種情況：若她的大招真的能同時吃到技能說明寫明無法共存的土星占卜與火星占卜，會超過{arc:珐琅眼}；若只是顯示錯誤，則與{arc:双生舞伶}持平。",
+    "ja": "2つ目の狂想への投稿者の暫定的な評価（塑造0、単体戦）は2通りに分かれる。スキル説明では共存できない土星占いと火星占いをアルティメットが本当に両方受けているなら{arc:珐琅眼}を上回り、表示の誤りにすぎないなら{arc:双生舞伶}と同程度。",
+    "ko": "두 번째 광상에 대한 제작자의 잠정 평가(형상 0, 단일 대상)는 두 경우로 나뉜다. 스킬 설명상 공존할 수 없는 토성 점술과 화성 점술을 최종 술식이 정말 모두 받는다면 {arc:珐琅眼}를 넘고, 표시 오류일 뿐이라면 {arc:双生舞伶}와 비슷하다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322738983041,
+   "topic": "euphoria",
+   "text": {
+    "en": "In a reply the creator adds: against a single target at Portrait 0, she is far stronger than {arc:双生舞伶} as long as both Divinations count.",
+    "zh-tw": "創作者在回覆中補充：0 塑造對單時，只要兩種占卜都吃得到，強度會比{arc:双生舞伶}高很多。",
+    "ja": "投稿者は返信で、塑造0の単体戦では、両方の占いが効くなら{arc:双生舞伶}よりずっと強いと補足している。",
+    "ko": "제작자는 답글에서 형상 0의 단일 대상 전투라면, 두 점술이 모두 적용되는 한 {arc:双生舞伶}보다 훨씬 강하다고 덧붙인다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322755909473,
+   "topic": "role",
+   "text": {
+    "en": "Asked in the comments, the creator says a player with {arc:双生舞伶} at Portrait 1 does not need to raise her for single-target fights.",
+    "zh-tw": "創作者回覆觀眾：已有 1 塑造{arc:双生舞伶}的玩家，不需要為了對單再練她。",
+    "ja": "視聴者への返信で、塑造1の{arc:双生舞伶}がいるなら単体戦のために彼女を育てる必要はないと答えている。",
+    "ko": "제작자는 댓글 질문에, 형상 1 {arc:双生舞伶}가 있다면 단일 대상용으로 그녀를 키울 필요는 없다고 답했다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322739943009,
+   "topic": "psychube",
+   "text": {
+    "en": "The creator recommends {arc:珐琅眼}'s Psychube for her, {psy:圣歌应缄默}.",
+    "zh-tw": "心相推薦{arc:珐琅眼}的{psy:圣歌应缄默}。",
+    "ja": "心相は{arc:珐琅眼}の{psy:圣歌应缄默}をすすめる。",
+    "ko": "의지는 {arc:珐琅眼}의 {psy:圣歌应缄默}를 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322761718993,
+   "topic": "psychube",
+   "text": {
+    "en": "In a reply the creator names {psy:碑文已逝} as another Psychube to consider.",
+    "zh-tw": "創作者在回覆中說，也可以考慮{psy:碑文已逝}。",
+    "ja": "投稿者は返信で、{psy:碑文已逝}も候補に挙げている。",
+    "ko": "제작자는 답글에서 {psy:碑文已逝}도 고려할 만하다고 했다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322739943009,
+   "topic": "resonance",
+   "text": {
+    "en": "Genuinity and Elucidation both work as her Resonance Pattern.",
+    "zh-tw": "共鳴調頻用赤誠或洞徹都可以。",
+    "ja": "共鳴の変調は誠実でも通暁でもよい。",
+    "ko": "공명 변조는 정성과 이해 어느 쪽이든 괜찮다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "team",
+   "at": 41,
+   "key": "术具队",
+   "label": {
+    "en": "Conduit team",
+    "zh-tw": "術具隊",
+    "ja": "術具編成",
+    "ko": "마도구 파티"
+   },
+   "members": [
+    [
+     "伽菈波那"
+    ],
+    [
+     "回声谣"
+    ],
+    [
+     "珐琅眼"
+    ],
+    [
+     "赫多涅"
+    ]
+   ]
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 46,
+   "topic": "team:术具队",
+   "text": {
+    "en": "In this team the creator calls {arc:回声谣} {arc:伽菈波那}'s most important teammate.",
+    "zh-tw": "創作者認為這隊裡{arc:回声谣}是{arc:伽菈波那}最關鍵的隊友。",
+    "ja": "この編成で投稿者が{arc:伽菈波那}の最も重要な味方とするのは{arc:回声谣}。",
+    "ko": "이 파티에서 제작자가 {arc:伽菈波那}의 가장 중요한 동료로 꼽는 것은 {arc:回声谣}다."
+   }
+  },
+  {
+   "source": "caozuo-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322769871105,
+   "topic": "team:术具队",
+   "text": {
+    "en": "Asked whether she is the only main damage dealer, the creator answers that she and {arc:珐琅眼} fill the role together.",
+    "zh-tw": "被問到是否由她單獨擔任主 C 時，創作者回覆她與{arc:珐琅眼}一起。",
+    "ja": "メインアタッカーは彼女だけかと問われ、投稿者は{arc:珐琅眼}と2人で務めると答えている。",
+    "ko": "그녀 혼자 메인 딜러냐는 질문에 제작자는 {arc:珐琅眼}와 함께 맡는다고 답했다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 16,
+   "topic": "role",
+   "text": {
+    "en": "Her strength rests on having two teammates of her team, {arc:鬃毛沙砾} and {arc:百夫长}, both with Euphoria; with them the creator puts her at the upper end of T1, and without them both her damage and how often her kit triggers drop sharply.",
+    "zh-tw": "她的強度取決於有沒有兩位體系隊友：狂想{arc:鬃毛沙砾}與狂想{arc:百夫长}。湊齊時創作者給到 T1 上游，缺了他們，輸出與機制觸發效率都會大幅下降。",
+    "ja": "強さは、狂想の{arc:鬃毛沙砾}と狂想の{arc:百夫长}という2人の味方がいるかで決まる。そろえば投稿者の評価はT1の上位、いなければ火力も仕組みの発動効率も大きく落ちる。",
+    "ko": "그녀의 위력은 광상 {arc:鬃毛沙砾}와 광상 {arc:百夫长}라는 두 동료가 있느냐에 달려 있다. 갖추면 제작자의 평가는 T1 상위권이고, 없으면 딜과 메커니즘 발동 효율이 모두 크게 떨어진다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 43,
+   "topic": "role",
+   "text": {
+    "en": "On Auto Combat the team reaches only about 50% to 60% of manual play, by the creator's rough figure, as auto results vary a lot; the creator recommends her to players who enjoy working out manual turns for higher scores.",
+    "zh-tw": "這個體系自動戰鬥大約只有手動的 50%～60%，因為自動的浮動很大，創作者只當作粗略數字；推薦給喜歡鑽研手動凹分的玩家。",
+    "ja": "オートバトルでは手動の約50〜60%しか出ない。オートは結果の振れ幅が大きいため、投稿者も大まかな数字とする。手動操作を突き詰めて高得点を狙うのが好きな人にすすめる。",
+    "ko": "자동 전투로는 수동의 약 50~60%밖에 나오지 않는다. 자동은 편차가 커서 제작자도 대략적인 수치로 본다. 수동 조작을 파고들어 고득점을 노리기 좋아하는 플레이어에게 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "reason",
+   "at": 61,
+   "topic": "portray",
+   "text": {
+    "en": "At Portrait 0 the team already has a very high ceiling, provided both of those teammates are there.",
+    "zh-tw": "0 塑造就有非常高的上限，前提是兩位體系隊友都在。",
+    "ja": "塑造0でも、2人の味方がそろっていれば上限は非常に高い。",
+    "ko": "두 동료가 모두 있다면 형상 0에서도 상한이 매우 높다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 558,
+   "topic": "portray",
+   "text": {
+    "en": "The creator recommends Portraits 1, 2 and 5; Portrait 1 helps her get started faster.",
+    "zh-tw": "塑造推薦 1、2、5 塑造，其中 1 塑造能提高啟動速度。",
+    "ja": "おすすめは塑造1、2、5で、塑造1は立ち上がりを助ける。",
+    "ko": "형상 1, 2, 5를 추천하며, 형상 1은 초반 가동을 도와준다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 544,
+   "topic": "psychube",
+   "text": {
+    "en": "Her own Psychube, 可食用谜题, is enough; without it, {psy:行至阿刻戎} or {psy:双焦点问答} can fill in for the time being.",
+    "zh-tw": "心相用她的專屬可食用謎題就可以；沒有的話，可以暫時先用{psy:行至阿刻戎}或{psy:双焦点问答}。",
+    "ja": "心相は専用の可食用谜题で十分。なければ{psy:行至阿刻戎}か{psy:双焦点问答}で当面は代用できる。",
+    "ko": "의지는 전용 의지 可食用谜题면 충분하다. 없다면 {psy:行至阿刻戎}이나 {psy:双焦点问答}로 당분간 대신할 수 있다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 570,
+   "topic": "resonance",
+   "text": {
+    "en": "The creator recommends Aspirational as the Resonance Pattern.",
+    "zh-tw": "共鳴調頻推薦希冀。",
+    "ja": "共鳴の変調は希望をすすめる。",
+    "ko": "공명 변조는 희망을 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "team",
+   "at": 73,
+   "key": "位移队",
+   "label": {
+    "en": "Shift team",
+    "zh-tw": "位移隊",
+    "ja": "位置移動編成",
+    "ko": "변위 파티"
+   },
+   "members": [
+    [
+     "伊芙琳"
+    ],
+    [
+     "百夫长"
+    ],
+    [
+     "鬃毛沙砾"
+    ],
+    [
+     "J"
+    ]
+   ],
+   "note": {
+    "en": "For survival the creator recommends an arcanist who takes no card plays, and uses {arc:J}.",
+    "zh-tw": "生存位推薦不佔牌權的角色，創作者用的是{arc:J}。",
+    "ja": "生存枠には手番を使わないキャラクターをすすめ、投稿者は{arc:J}を使う。",
+    "ko": "생존 자리에는 카드 운용을 차지하지 않는 캐릭터를 추천하며, 제작자는 {arc:J}를 쓴다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "build",
+   "at": 544,
+   "team": "位移队",
+   "arcanist": "伊芙琳",
+   "psychubes": [],
+   "note": {
+    "en": "可食用谜题, her own Psychube",
+    "zh-tw": "可食用謎題（她的專屬心相）",
+    "ja": "専用心相の可食用谜题",
+    "ko": "전용 의지 可食用谜题"
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "build",
+   "at": 579,
+   "team": "位移队",
+   "arcanist": "鬃毛沙砾",
+   "psychubes": [
+    "行至阿刻戎",
+    "昨日雨声轻"
+   ],
+   "note": {
+    "en": "{psy:行至阿刻戎} for his own damage, {psy:昨日雨声轻} otherwise.",
+    "zh-tw": "要他打輸出用{psy:行至阿刻戎}，不打輸出用{psy:昨日雨声轻}。",
+    "ja": "自身の火力を出すなら{psy:行至阿刻戎}、そうでなければ{psy:昨日雨声轻}。",
+    "ko": "직접 딜을 하려면 {psy:行至阿刻戎}, 아니라면 {psy:昨日雨声轻}."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "build",
+   "at": 588,
+   "team": "位移队",
+   "arcanist": "百夫长",
+   "psychubes": [
+    "世多别离",
+    "行至阿刻戎",
+    "双焦点问答"
+   ],
+   "note": {
+    "en": "{psy:世多别离} as a support; {psy:行至阿刻戎} or {psy:双焦点问答} for her own damage.",
+    "zh-tw": "當輔助用{psy:世多别离}；打輸出用{psy:行至阿刻戎}或{psy:双焦点问答}。",
+    "ja": "サポートなら{psy:世多别离}、自身の火力を出すなら{psy:行至阿刻戎}か{psy:双焦点问答}。",
+    "ko": "서포터로는 {psy:世多别离}, 직접 딜을 하려면 {psy:行至阿刻戎}이나 {psy:双焦点问答}."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "reply": 321324836465,
+   "topic": "team:位移队",
+   "text": {
+    "en": "On {arc:百夫长}'s Ultimate, the creator replies: at 6 Nexus Points for the opening one, and earlier later on, when the points come back fast enough to overflow.",
+    "zh-tw": "關於{arc:百夫长}的大招，創作者回覆：開局滿 6 點再開就行，後續脈絡點回得快，可以提前開以免溢出。",
+    "ja": "{arc:百夫长}のアルティメットについて投稿者は、開幕は6点で撃てばよく、その後は脈絡ポイントの戻りが速いので、溢れないよう早めに撃ってよいと返信している。",
+    "ko": "{arc:百夫长}의 최종 술식에 대해 제작자는 처음에는 6점에 쓰면 되고, 이후에는 맥 포인트가 빨리 차므로 넘치지 않게 일찍 써도 된다고 답했다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 170,
+   "topic": "play",
+   "text": {
+    "en": "Early on the creator holds her rewritten first incantations and moves the team with the other cards, each toward its own Nexus Points.",
+    "zh-tw": "前期先留著改寫的第一個咒語，用其他牌位移，讓各角色去撿自己的脈絡點。",
+    "ja": "序盤は効果変更された1つ目のスペルを温存し、ほかのカードで動いて各自の脈絡ポイントを拾わせる。",
+    "ko": "초반에는 덮어쓰인 첫 번째 주문을 아껴 두고, 다른 카드로 이동해 각자의 맥 포인트를 줍게 한다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 108,
+   "topic": "play",
+   "text": {
+    "en": "Nexus Points appear in random places, so there is no fixed order of cards; the creator adapts to where they are.",
+    "zh-tw": "脈絡點的位置是隨機的，所以沒有固定的出牌順序，要隨機應變。",
+    "ja": "脈絡ポイントの出る位置はランダムなので決まった手順はなく、そのつど位置に合わせて動く。",
+    "ko": "맥 포인트가 생기는 위치는 무작위라 정해진 카드 순서가 없으며, 그때그때 위치에 맞춰 움직인다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 256,
+   "topic": "play",
+   "text": {
+    "en": "Cards the creator plays often: her second incantation, for 推演, and the attack card of {arc:鬃毛沙砾}, so that he collects Nexus Points and casts his Ultimate more often.",
+    "zh-tw": "盡量多出的牌：她的第二個咒語，用來疊推演；{arc:鬃毛沙砾}的攻擊牌，讓他多拿脈絡點、更常放大招。",
+    "ja": "多めに使うカードは、推演をためる彼女の2つ目のスペルと、{arc:鬃毛沙砾}の攻撃カード。後者は彼が脈絡ポイントを得てアルティメットを撃つ頻度を上げる。",
+    "ko": "자주 쓰는 카드는 推演을 쌓는 그녀의 두 번째 주문과 {arc:鬃毛沙砾}의 공격 카드다. 후자는 그가 맥 포인트를 얻어 최종 술식을 더 자주 쓰게 한다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 300,
+   "topic": "play",
+   "text": {
+    "en": "For the most damage all rewritten cards can go in one round; the creator plays just the 5 her Ultimate needs and keeps the rest for the next cycle.",
+    "zh-tw": "想讓傷害最大化，可以把改寫牌一次全打出去；創作者則只出觸發大招所需的 5 張，其餘留給後續循環。",
+    "ja": "ダメージを最大にするなら効果変更カードを一度に全部使ってよい。投稿者はアルティメットに必要な5枚だけを使い、残りを次の循環に回す。",
+    "ko": "피해를 최대로 내려면 덮어쓰기 카드를 한 번에 다 써도 된다. 제작자는 최종 술식에 필요한 5장만 쓰고 나머지는 다음 순환에 남긴다."
+   }
+  },
+  {
+   "source": "caozuo-evelyn",
+   "kind": "tip",
+   "at": 234,
+   "topic": "play",
+   "text": {
+    "en": "For Tuning the creator rates highest the option that generates a Precast Incantation.",
+    "zh-tw": "律的調校以能生成預備牌的技能最好。",
+    "ja": "調律は、予備スペルを生成できるものが最もよいとする。",
+    "ko": "튜닝은 예비 주문을 생성하는 스킬이 가장 좋다고 본다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "reason",
+   "at": 311,
+   "topic": "role",
+   "text": {
+    "en": "The creator finds the team great fun: attention shifts from Moxie and incantation cycles to where each arcanist's Nexus Points are.",
+    "zh-tw": "創作者覺得這個陣容玩起來很有意思：關注的重點從激情與術法循環，變成各角色的脈絡點在哪裡。",
+    "ja": "投稿者はこの編成をとても面白いと評する。モキシーとスペルの循環ではなく、各キャラクターの脈絡ポイントの位置に目を向けるようになるからだ。",
+    "ko": "제작자는 이 파티가 아주 재미있다고 평한다. 열정과 주문 순환이 아니라 각 캐릭터의 맥 포인트가 어디 있는지에 집중하게 되기 때문이다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "reason",
+   "at": 334,
+   "topic": "role",
+   "text": {
+    "en": "The team depends somewhat on luck: Nexus Points that appear close by are collected sooner and charge the arcanists faster.",
+    "zh-tw": "這隊有點看運氣：脈絡點離得近，撿得快，充能也快。",
+    "ja": "やや運に左右される。脈絡ポイントが近くに出れば早く拾え、チャージも速い。",
+    "ko": "운에 조금 좌우된다. 맥 포인트가 가까이 생기면 빨리 줍고 충전도 빠르다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "at": 346,
+   "topic": "role",
+   "text": {
+    "en": "In version 4.1 the team is still missing many teammates, so the creator recommends her only to players who like her or who especially want to strengthen their Beast arcanists.",
+    "zh-tw": "以 4.1 版來說，位移隊還缺不少隊友，所以創作者只推薦給喜歡她，或特別想補強獸系的玩家。",
+    "ja": "バージョン 4.1 では編成に足りない味方が多いため、投稿者がすすめるのは彼女が好きな人か、獣のキャラクターを特に強化したい人に限られる。",
+    "ko": "4.1 버전 기준으로 부족한 동료가 많아, 제작자는 그녀를 좋아하거나 야수 계열을 특히 보강하고 싶은 플레이어에게만 추천한다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "reason",
+   "at": 145,
+   "topic": "skills",
+   "text": {
+    "en": "To the creator she handles somewhat like {arc:双生舞伶}, while her mechanics resemble {arc:虚构集}.",
+    "zh-tw": "創作者的結論：操作上有點像{arc:双生舞伶}，機制上有點像{arc:虚构集}。",
+    "ja": "投稿者は、操作は{arc:双生舞伶}に、仕組みは{arc:虚构集}に少し似ていると見ている。",
+    "ko": "제작자의 결론으로는 조작은 {arc:双生舞伶}와, 메커니즘은 {arc:虚构集}과 조금 닮았다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "at": 236,
+   "topic": "portray",
+   "text": {
+    "en": "Portrait 1 smooths her cycle and Portrait 2 adds damage; Portrait 1 makes the larger difference in version 4.1, while her team still lacks teammates.",
+    "zh-tw": "1 塑造提升循環，2 塑造加強傷害；4.1 版位移隊的隊友還不充足，1 塑造帶來的改變相對較大。",
+    "ja": "塑造1は循環を、塑造2はダメージを伸ばす。味方がまだ足りないバージョン 4.1 では、塑造1の変化のほうが大きい。",
+    "ko": "형상 1은 순환을, 형상 2는 피해를 높인다. 동료가 아직 부족한 4.1 버전에서는 형상 1의 변화가 상대적으로 크다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "at": 212,
+   "topic": "psychube",
+   "text": {
+    "en": "The creator gives her her own Psychube, 可食用谜题, from the shop, for its Critical DMG and DMG Bonus, and finds it worth amplifying for players of the Shift team.",
+    "zh-tw": "心相選她的專屬可食用謎題（商店可兌換），提供暴擊創傷與創傷加成；玩位移隊的話值得增幅。",
+    "ja": "心相はクリティカルダメージとダメージボーナスを得られる専用の可食用谜题（ショップで交換）。位置移動編成を使うなら増幅する価値があるとする。",
+    "ko": "의지는 치명타 피해와 피해 보너스를 주는 전용 의지 可食用谜题(상점에서 교환)를 고른다. 변위 파티를 쓴다면 증폭할 가치가 있다고 본다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "reason",
+   "at": 224,
+   "topic": "resonance",
+   "text": {
+    "en": "The creator recommends Resonance level 10 or higher with the Pattern Aspirational, because {arc:鬃毛沙砾}, a fixture of the team, gives everyone 沃土 at the fourth level of his Euphoria, which turns excess Critical Rate into Critical DMG.",
+    "zh-tw": "共鳴推薦 10 級以上、調頻選希冀：隊裡一定會帶的{arc:鬃毛沙砾}，狂想 4 級會給全隊沃土，把溢出的暴擊率轉為暴擊創傷。",
+    "ja": "共鳴は10以上、変調は希望をすすめる。編成に必ず入る{arc:鬃毛沙砾}が、狂想の4段階目で味方全体に沃土を与え、超過分のクリティカル率をクリティカルダメージに変えるからだ。",
+    "ko": "공명은 10레벨 이상, 변조는 희망을 추천한다. 파티에 반드시 들어가는 {arc:鬃毛沙砾}가 광상 4단계에서 아군 전체에 沃土를 주어 초과 치명타율을 치명타 피해로 바꾸기 때문이다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "team",
+   "at": 290,
+   "key": "位移队",
+   "label": {
+    "en": "Shift team",
+    "zh-tw": "位移隊",
+    "ja": "位置移動編成",
+    "ko": "변위 파티"
+   },
+   "members": [
+    [
+     "伊芙琳"
+    ],
+    [
+     "鬃毛沙砾"
+    ],
+    [
+     "百夫长",
+     "小瑞安侬"
+    ],
+    [
+     "J",
+     "玛尔纱"
+    ]
+   ]
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "reason",
+   "at": 251,
+   "topic": "team:位移队",
+   "text": {
+    "en": "The creator counts only {arc:鬃毛沙砾} as a dedicated support of the team; {arc:百夫长} is a damage dealer given some Shift support, whose buffs and Nexus Points are needed but whom the creator expects to be a stopgap.",
+    "zh-tw": "創作者認為隊裡只有{arc:鬃毛沙砾}稱得上專屬輔助；{arc:百夫长}是在主 C 模板上加了位移輔助特性，增益與脈絡點補充雖然剛需，但創作者預期她只是過渡。",
+    "ja": "投稿者が編成の専属サポートと呼べるとするのは{arc:鬃毛沙砾}だけ。{arc:百夫长}はアタッカーに位置移動の補助を足した形で、強化と脈絡ポイントの補充は欠かせないが、つなぎになると見ている。",
+    "ko": "제작자가 이 파티의 전용 서포터로 꼽는 것은 {arc:鬃毛沙砾}뿐이다. {arc:百夫长}는 딜러 틀에 변위 보조 특성을 더한 캐릭터로, 버프와 맥 포인트 보충은 꼭 필요하지만 과도기용이 될 것으로 본다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "at": 155,
+   "topic": "play",
+   "text": {
+    "en": "For full damage the creator aims for 8 first incantations before each Ultimate; with Nexus Points not plentiful, that is the goal in long fights, and at least 6 in short ones.",
+    "zh-tw": "想吃滿傷害，每次大招前要打滿 8 次第一個咒語；但脈絡點供給不算充足，所以長線戰鬥盡量做到 8 次，短線也盡量保持 6 次以上。",
+    "ja": "ダメージを最大にするには、アルティメットの前に1つ目のスペルを8回使うのが目標。ただし脈絡ポイントの供給は十分ではないので、長期戦では8回を目指し、短期戦でも6回以上は保ちたい。",
+    "ko": "피해를 최대로 받으려면 최종 술식마다 그 전에 첫 번째 주문을 8번 쓰는 것이 목표다. 다만 맥 포인트 공급이 넉넉하지 않으므로 장기전에서는 되도록 8번을 채우고, 단기전에서도 6번 이상은 유지하려 한다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "reply": 325172836640,
+   "topic": "play",
+   "text": {
+    "en": "Accepting a viewer's correction, the creator adds that first incantations without the rewrite, played in the same round, count toward the full bonus of her Ultimate too; only casting it takes 5 rewritten ones.",
+    "zh-tw": "創作者認同觀眾的指正：同一回合內打出的第一個咒語，沒改寫的也計入大招吃滿加成的次數，只有觸發大招才限定 5 張改寫牌。",
+    "ja": "投稿者は視聴者の指摘を受け入れ、同じターンに使えば、効果変更のない1つ目のスペルもアルティメットの強化を満たす回数に数えられるとした。効果変更カード5枚が必要なのは発動の条件だけだ。",
+    "ko": "제작자는 시청자의 지적을 받아들여, 같은 턴에 쓴 것이라면 덮어쓰이지 않은 첫 번째 주문도 최종 술식의 보너스를 채우는 횟수에 포함된다고 했다. 덮어쓰기 카드 5장은 발동 조건일 뿐이다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "reply": 325172937904,
+   "topic": "play",
+   "text": {
+    "en": "In practice the creator thinks at most one such card would probably be added in a round, as the team has to keep reshuffling for rewritten ones.",
+    "zh-tw": "不過創作者認為實戰中這隊得不斷刷牌找改寫牌，同一回合大概最多只能多刷出一張沒改寫的。",
+    "ja": "ただし実戦では効果変更カードを求めて引き直しを続けるため、1ターンに加わるのはおそらく多くて1枚だと投稿者は考える。",
+    "ko": "다만 실전에서는 덮어쓰기 카드를 찾아 계속 카드를 섞어야 하므로, 한 턴에 더해지는 것은 아마 많아야 한 장일 것이라고 제작자는 본다."
+   }
+  },
+  {
+   "source": "xueji-evelyn",
+   "kind": "tip",
+   "at": 188,
+   "topic": "play",
+   "text": {
+    "en": "In the rearrangement after her Ultimate (思绪重整), the creator moves everyone to where most of their own Nexus Points lie; it also gives her a rank 3 rewritten card, which helps the next cycle.",
+    "zh-tw": "大招後的思緒重整，盡量讓每名角色站到自己顏色的脈絡點最多的地方；它還會額外給一張三階的改寫牌，方便下一輪循環。",
+    "ja": "アルティメット後の思绪重整では、各キャラクターを自分の色の脈絡ポイントが最も多い場所へ動かす。3段階目の効果変更カードも1枚得られ、次の循環が楽になる。",
+    "ko": "최종 술식 뒤의 思绪重整에서는 각 캐릭터를 자기 색 맥 포인트가 가장 많은 곳으로 옮긴다. 3단계 덮어쓰기 카드도 한 장 얻어 다음 순환이 수월해진다."
+   }
   }
  ]
 }

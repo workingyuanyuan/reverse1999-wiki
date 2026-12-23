@@ -1369,6 +1369,58 @@
       "version": "4.2",
       "server": "cn",
       "subject": "bozzetto"
+    },
+    {
+      "id": "caozuo-aisling",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】爱丝琳角色测评解析",
+      "url": "https://www.bilibili.com/video/BV1wyCLz6EyV/",
+      "published": "2026-12-10",
+      "read": "2026-12-24",
+      "seconds": 645,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "caozuo-kaalaa-baunaa-euphoria",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】伽菈波那狂想增幅篇（二狂流变）",
+      "url": "https://www.bilibili.com/video/BV1NBCLzyEA6/",
+      "published": "2026-12-10",
+      "read": "2026-12-24",
+      "seconds": 297,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "kaalaa-baunaa"
+    },
+    {
+      "id": "caozuo-evelyn",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】伊芙琳角色测评",
+      "url": "https://www.bilibili.com/video/BV1Nny1zaE8s/",
+      "published": "2026-11-26",
+      "read": "2026-12-24",
+      "seconds": 610,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "evelyn"
+    },
+    {
+      "id": "xueji-evelyn",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队",
+      "url": "https://www.bilibili.com/video/BV1m8yyziEoK/",
+      "published": "2026-11-26",
+      "read": "2026-12-24",
+      "seconds": 379,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "evelyn"
     }
   ]
 }

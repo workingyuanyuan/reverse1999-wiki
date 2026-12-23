@@ -1,13 +1,13 @@
 ---
 title: "獸靈感角色攻略"
-description: "Bilibili、YouTube 上 19 部攻略影片對 18 名獸靈感角色的建議。"
+description: "Bilibili、YouTube 上 21 部攻略影片對 18 名獸靈感角色的建議。"
 aliases:
   - "Beast arcanist guides"
   - "獣本源キャラクター攻略"
   - "야수 영감 캐릭터 공략"
   - "兽灵感角色攻略"
-appliesTo: "1.1 至 4.1 版，國服；春風滿馬、叫我棉被的 19 份攻略（Bilibili、YouTube，2023-06-20 至 2026-11-26 發布，2026-12-02、2026-12-23 讀取）"
-lastVerified: 2026-12-23
+appliesTo: "1.1 至 4.1 版，國服；春風滿馬、叫我棉被、問就是操作解決、雪霽霽_的 21 份攻略（Bilibili、YouTube，2023-06-20 至 2026-11-26 發布，2026-12-02、2026-12-23、2026-12-24 讀取）"
+lastVerified: 2026-12-24
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春風滿馬，2023-09-18）"
@@ -60,6 +60,10 @@ sources:
     url: https://www.bilibili.com/video/BV1bjySzDEXC/
   - title: "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成（Bilibili，叫我棉被，2026-11-26）"
     url: https://www.bilibili.com/video/BV1RxyUzREyk/
+  - title: "【重返未来1999】伊芙琳角色测评（Bilibili，問就是操作解決，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Nny1zaE8s/
+  - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队（Bilibili，雪霽霽_，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1m8yyziEoK/
 ---
 
 - [百夫長攻略](/zh-tw/community/centurion/)
@@ -104,3 +108,5 @@ sources:
 | 春風滿馬 | [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV117JC6EEAr/)（[YouTube](https://www.youtube.com/watch?v=4c8Nqm6mE4g)） | 2026-10-15 | 國服 | 4.0 版 | [德雷克](/zh-tw/community/drake/) |
 | 春風滿馬 | [【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1bjySzDEXC/) | 2026-11-26 | 國服 | 4.1 版 | [伊芙琳](/zh-tw/community/evelyn/) |
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | 國服 | 4.1 版 | [伊芙琳](/zh-tw/community/evelyn/) |
+| 問就是操作解決 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 國服 | 4.1 版 | [伊芙琳](/zh-tw/community/evelyn/) |
+| 雪霽霽_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 國服 | 4.1 版 | [伊芙琳](/zh-tw/community/evelyn/) |

@@ -1,13 +1,13 @@
 ---
 title: "Aisling guide"
-description: "The strength and play of Aisling were evaluated by 春风满马, 叫我棉被 and 雪霁霁_ in version 4.2."
+description: "The strength and play of Aisling were evaluated by 春风满马, 叫我棉被, 雪霁霁_ and 问就是操作解决 in version 4.2."
 aliases:
   - "愛絲琳攻略"
   - "アシュリン攻略"
   - "애슐링 공략"
   - "爱丝琳攻略"
-appliesTo: "Version 4.2, CN server; 3 guides by 春风满马, 叫我棉被, 雪霁霁_ (Bilibili and YouTube, published 2026-12-10; read 2026-12-22, 2026-12-23)"
-lastVerified: 2026-12-23
+appliesTo: "Version 4.2, CN server; 4 guides by 春风满马, 叫我棉被, 雪霁霁_, 问就是操作解决 (Bilibili and YouTube, published 2026-12-10; read 2026-12-22, 2026-12-23, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點 (YouTube, 春风满马, 2026-12-12)"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV188C7zZEDL/
   - title: "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
+  - title: "【重返未来1999】爱丝琳角色测评解析 (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1wyCLz6EyV/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -57,6 +59,11 @@ sources:
 | Reason | At Portrait 0 her kit is already complete, and her buffs and her weakening of enemies are fully sufficient. |
 | Tip | She is a support made for the Bloodtithe team; outside that team the creator recommends skipping her, since general supports are plentiful in version 4.2. |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | She is a support for the Bloodtithe team who restores some Bloodtithe herself, buffs very strongly, and also gains a lot from her Portraits. |
+| Reason | The creator recommends playing her by hand and finds her a poor fit for Auto Combat, because her buffs depend on particular actions by both sides and so on how the fight goes. |
+
 ## Incantations and Insight
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -70,6 +77,11 @@ sources:
 | Reason | With her mark (共食) on an ally, that ally deals more damage, and their Ultimate gives her a stack that lets her own Ultimate add ATK from the whole team's Max HP, which is vital in a Bloodtithe team. |
 | Reason | On an enemy, the mark lowers its DMG Taken Reduction, and the enemy's Ultimate also charges her and gives the stack that doubles what her own Ultimate raises. |
 | Reason | She also has an edge in short fights such as Focused Flashback, because she starts the battle with one stack of each kind. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Reason | The creator's example of how strong her buff is: with 150,000 HP in the whole team, two stacks of 饱餐致意 doubled by 小零食 come to 4% of it, 6,000 more ATK. |
+| Reason | 小零食 comes from the Ultimate of an enemy carrying the mark, so whether she gets it depends mainly on whether that enemy casts it. |
 
 ## Portrait
 
@@ -97,6 +109,11 @@ sources:
 | Tip | No Portrait level is a must; for a low Portrait the creator recommends 2. |
 | Reason | At full Portrait two marks can be out at once. The creator expects Sentinel to receive Euphoria, and foresees marking her and Nautika together: in the long run a very large gain for Aisling's own damage, her cycle and the team's total damage. |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | The creator recommends Portrait 1 first, for its very large gain, then 2 and 5. |
+| Reason | Portrait 5 makes her far easier to play: with two marks out at once, there is no more need to watch who carries the mark. |
+
 ## Psychubes
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -111,6 +128,10 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
 | --- | --- |
 | Tip | The creator gives her her own Psychube, with HP as the main aim. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | Her own Psychube, 食梦者之梦, is the creator's pick; until a player has it, Fatutu's Cracks in the Shell can fill in. |
 
 ## Resonance
 
@@ -127,6 +148,10 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
 | --- | --- |
 | Tip | The creator's Resonance Pattern for her is Equanimity. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | The creator recommends Equanimity as the Resonance Pattern. |
 
 ## Teams
 
@@ -173,6 +198,21 @@ sources:
 | Semmelweis | The Third Commitment | — |
 | Rubuska | The Wandering Improviser | Her own Psychube. |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | The creator recommends her strongly to players who want to strengthen Nautika. |
+| Reason | Nautika is the teammate the creator calls essential for her: Nautika's Ultimate comes in two parts, so one cast under the mark (共食) gives Aisling both stacks of 饱餐致意. |
+
+### Bloodtithe team
+
+|  | 问就是操作解决 |
+| --- | --- |
+| Members | Aisling + [Nautika](/arcanists/nautika/) + [Semmelweis](/arcanists/semmelweis/) or [Sentinel](/arcanists/sentinel/) + [Rubuska](/arcanists/rubuska/) |
+| Note | The creator brings in Sentinel for Semmelweis only at high Portraits. |
+| Reason | Of the other two slots Rubuska comes before Semmelweis, because a Bloodtithe team relies on having a healer. |
+| Reason | What Sentinel brings is the conversion of excess Critical Rate into Critical DMG, which is hard to come by. |
+| Reason | The creator sees Rhiannon's kit as clashing with hers, so the two together are better from Aisling's Portrait 2 on; the point of the pair is what Rhiannon's extra round brings in certain fights. |
+
 ## Card play
 
 |  | [春风满马](https://www.youtube.com/watch?v=c6mQ_AmqBNA) |
@@ -196,3 +236,10 @@ sources:
 | Reason | In a Bloodtithe team she takes a fair share of the card plays, because the mark has to be put on the enemy again every 2 rounds; her teammates use very few. |
 | Reason | With each side marked in turn and both kinds of stack collected, her Ultimate's effect grows and reaches 3 rounds, so it covers the whole cycle. |
 | Tip | The creator uses both halves: her buff card on the team's main damage dealer, and her attack card on the enemy. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
+| --- | --- |
+| Tip | Below full Portrait only one mark can be out, so the creator moves it: onto an ally about to cast an Ultimate, then, with her attack card, onto the enemy before the enemy casts its own. |
+| Tip | If Rubuska has Euphoria, her attack card can be played to drain the team's HP; Nautika's own cards are fine too. |
+| Tip | Her buff card is worth playing as often as possible, since its effect stacks up to 4 times. |
+| Tip | The creator's preferred opening: the mark on Semmelweis first, for her Ultimate in round 2, with one more marking card saved to put it on Nautika in round 3. |

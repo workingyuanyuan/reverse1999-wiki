@@ -1,13 +1,13 @@
 ---
 title: "야수 영감 캐릭터 공략"
-description: "Bilibili, YouTube 공략 영상 19편이 야수 영감 캐릭터 18명에게 준 조언."
+description: "Bilibili, YouTube 공략 영상 21편이 야수 영감 캐릭터 18명에게 준 조언."
 aliases:
   - "Beast arcanist guides"
   - "獸靈感角色攻略"
   - "獣本源キャラクター攻略"
   - "兽灵感角色攻略"
-appliesTo: "1.1~4.1 버전, 중국 서버; 春风满马, 叫我棉被의 공략 19건(Bilibili, YouTube, 2023-06-20~2026-11-26 게시, 2026-12-02, 2026-12-23 확인)"
-lastVerified: 2026-12-23
+appliesTo: "1.1~4.1 버전, 중국 서버; 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_의 공략 21건(Bilibili, YouTube, 2023-06-20~2026-11-26 게시, 2026-12-02, 2026-12-23, 2026-12-24 확인)"
+lastVerified: 2026-12-24
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-18)"
@@ -60,6 +60,10 @@ sources:
     url: https://www.bilibili.com/video/BV1bjySzDEXC/
   - title: "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成 (Bilibili, 叫我棉被, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1RxyUzREyk/
+  - title: "【重返未来1999】伊芙琳角色测评 (Bilibili, 问就是操作解决, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1Nny1zaE8s/
+  - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队 (Bilibili, 雪霁霁_, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1m8yyziEoK/
 ---
 
 - [센츄리온 공략](/ko/community/centurion/)
@@ -104,3 +108,5 @@ sources:
 | 春风满马 | [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV117JC6EEAr/)([YouTube](https://www.youtube.com/watch?v=4c8Nqm6mE4g)) | 2026-10-15 | 중국 서버 | 4.0 버전 | [드레이크](/ko/community/drake/) |
 | 春风满马 | [【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1bjySzDEXC/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
+| 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
+| 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |

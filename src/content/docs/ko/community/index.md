@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "리버스: 1999 플레이어 공략: Bilibili, YouTube 공략 영상 92편이 캐릭터 86명에게 준 조언."
+description: "리버스: 1999 플레이어 공략: Bilibili, YouTube 공략 영상 96편이 캐릭터 86명에게 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,8 +9,8 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "1.0~4.2 버전, 중국 서버; 绝不是dd, 春风满马, 雪霁霁_, 叫我棉被, 问就是操作解决의 공략 92건(Bilibili, YouTube, 2023-05-31~2026-12-11 게시, 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23 확인)"
-lastVerified: 2026-12-23
+appliesTo: "1.0~4.2 버전, 중국 서버; 绝不是dd, 春风满马, 雪霁霁_, 问就是操作解决, 叫我棉被의 공략 96건(Bilibili, YouTube, 2023-05-31~2026-12-11 게시, 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24 확인)"
+lastVerified: 2026-12-24
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！ (Bilibili, 绝不是dd, 2026-12-10)"
@@ -49,6 +49,8 @@ sources:
     url: https://www.bilibili.com/video/BV168411r7a4/
   - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1wyC7zEEXX/
+  - title: "【重返未来1999】伽菈波那狂想增幅篇（二狂流变） (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1NBCLzyEA6/
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
@@ -225,6 +227,10 @@ sources:
     url: https://www.bilibili.com/video/BV1bjySzDEXC/
   - title: "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成 (Bilibili, 叫我棉被, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1RxyUzREyk/
+  - title: "【重返未来1999】伊芙琳角色测评 (Bilibili, 问就是操作解决, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1Nny1zaE8s/
+  - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队 (Bilibili, 雪霁霁_, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1m8yyziEoK/
   - title: "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點 (YouTube, 春风满马, 2026-12-12)"
     url: https://www.youtube.com/watch?v=c6mQ_AmqBNA
   - title: "【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-12-10)"
@@ -233,6 +239,8 @@ sources:
     url: https://www.bilibili.com/video/BV188C7zZEDL/
   - title: "【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
+  - title: "【重返未来1999】爱丝琳角色测评解析 (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1wyCLz6EyV/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
   - title: "【重返未来1999】波泽蒂角色测评解析 (Bilibili, 问就是操作解决, 2026-12-11)"
@@ -271,6 +279,7 @@ sources:
 | 春风满马 | [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1nF4m1F7pd/) | 2024-03-21 | 중국 서버 | 1.7 버전 | [마커스](/ko/community/marcus/) |
 | 春风满马 | [【重返未来1999】塔姐救星？37 0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV168411r7a4/) | 2023-10-19 | 중국 서버 | 1.4 버전 | [37](/ko/community/37/) |
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/) |
+| 问就是操作解决 | [【重返未来1999】伽菈波那狂想增幅篇（二狂流变）](https://www.bilibili.com/video/BV1NBCLzyEA6/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/)([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/), [루부스카](/ko/community/rubuska/) |
 | 春风满马 | [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV1Wh4y1P7vH/) | 2023-09-07 | 중국 서버 | 1.3 버전 | [갈기 모래](/ko/community/shamane/) |
 | 春风满马 | [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1pb4y1M7Mp/) | 2023-11-30 | 중국 서버 | 1.5 버전 | [스파토데아](/ko/community/spathodea/) |
@@ -340,8 +349,11 @@ sources:
 | 春风满马 | [【重返未来1999】超越盾辅的一击线！佩施塔0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1DL446cEmx/)([YouTube](https://www.youtube.com/watch?v=L15OTUB-ytw)) | 2026-11-05 | 중국 서버 | 4.1 버전 | [페르히타](/ko/community/perchta/) |
 | 春风满马 | [【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1bjySzDEXC/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
+| 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
+| 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 중국 서버 | 4.1 버전 | [에블린](/ko/community/evelyn/) |
 | 春风满马 | [【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1KXC5zjE9M/)([YouTube](https://www.youtube.com/watch?v=c6mQ_AmqBNA)) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 雪霁霁_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
+| 问就是操作解决 | [【重返未来1999】爱丝琳角色测评解析](https://www.bilibili.com/video/BV1wyCLz6EyV/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 雪霁霁_ | [【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析](https://www.bilibili.com/video/BV1sZCjzSEvr/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [보제토](/ko/community/bozzetto/) |
 | 问就是操作解决 | [【重返未来1999】波泽蒂角色测评解析](https://www.bilibili.com/video/BV1wfCWzAEDp/) | 2026-12-11 | 중국 서버 | 4.2 버전 | [보제토](/ko/community/bozzetto/) |

@@ -1,13 +1,13 @@
 ---
 title: "獣本源キャラクター攻略"
-description: "Bilibili、YouTubeの攻略動画 19 本による獣本源のキャラクター 18 人への助言。"
+description: "Bilibili、YouTubeの攻略動画 21 本による獣本源のキャラクター 18 人への助言。"
 aliases:
   - "Beast arcanist guides"
   - "獸靈感角色攻略"
   - "야수 영감 캐릭터 공략"
   - "兽灵感角色攻略"
-appliesTo: "バージョン 1.1〜4.1、中国サーバー；春风满马、叫我棉被の攻略 19 件（Bilibili、YouTube、2023-06-20〜2026-11-26 投稿、2026-12-02、2026-12-23 確認）"
-lastVerified: 2026-12-23
+appliesTo: "バージョン 1.1〜4.1、中国サーバー；春风满马、叫我棉被、问就是操作解决、雪霁霁_の攻略 21 件（Bilibili、YouTube、2023-06-20〜2026-11-26 投稿、2026-12-02、2026-12-23、2026-12-24 確認）"
+lastVerified: 2026-12-24
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-09-18）"
@@ -60,6 +60,10 @@ sources:
     url: https://www.bilibili.com/video/BV1bjySzDEXC/
   - title: "【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成（Bilibili、叫我棉被、2026-11-26）"
     url: https://www.bilibili.com/video/BV1RxyUzREyk/
+  - title: "【重返未来1999】伊芙琳角色测评（Bilibili、问就是操作解决、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Nny1zaE8s/
+  - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队（Bilibili、雪霁霁_、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1m8yyziEoK/
 ---
 
 - [ケントゥリオン攻略](/ja/community/centurion/)
@@ -104,3 +108,5 @@ sources:
 | 春风满马 | [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV117JC6EEAr/)（[YouTube](https://www.youtube.com/watch?v=4c8Nqm6mE4g)） | 2026-10-15 | 中国サーバー | バージョン 4.0 | [ドレイク](/ja/community/drake/) |
 | 春风满马 | [【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 ／ 技能讲解 配队实战 心相共鸣 玩法要点](https://www.bilibili.com/video/BV1bjySzDEXC/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
+| 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
+| 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
