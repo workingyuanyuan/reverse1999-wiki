@@ -13,7 +13,27 @@ sources:
     url: https://www.youtube.com/watch?v=4c8Nqm6mE4g
   - title: "【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-10-15)"
     url: https://www.bilibili.com/video/BV117JC6EEAr/
+  - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
+  - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/fight_technique.json
+  - title: "re1999-data-global, global client 112.0.1112: FightViewHandCard.lua (hand, keys and round start)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewHandCard.lua
+  - title: "re1999-data-global, global client 112.0.1112: FightOperationDataMgr.lua (end of the actions, enemy lock)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/model/data/FightOperationDataMgr.lua
 ---
+
+## Default keys
+
+| Action | Mouse or touch | Keyboard (PC) |
+| --- | --- | --- |
+| Cast an incantation or the Ultimate | Click the card | 1 to 9, counted from the left end of the hand |
+| Move a card, merge two cards | Drag the card | None |
+| Lock an enemy as the target | Click the enemy | Q: to the left. E: to the right |
+| Take back all of the round's actions | Click the action area | R |
+
+- Two cards of the same incantation and rank merge into one of the next rank once they stand next to each other.
+- Casting a card and moving one spend 1 AP each, and the round starts by itself when the last AP is spent ([Controls](/systems/controls/)).
 
 ## Role and rating
 

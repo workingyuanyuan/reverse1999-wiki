@@ -65,7 +65,7 @@ export default defineConfig({
 				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: ['summoning', 'combat', 'statuses', 'insight', 'resonance', 'materials', 'resource-stages', 'releases', 'birthdays'].map((p) => ({ slug: `systems/${p}` })),
+					items: ['summoning', 'controls', 'combat', 'statuses', 'insight', 'resonance', 'materials', 'resource-stages', 'releases', 'birthdays'].map((p) => ({ slug: `systems/${p}` })),
 				},
 				{
 					// Boss indexes and the enemy line-ups of each chapter (pipeline/enemies.py: sidebar()).

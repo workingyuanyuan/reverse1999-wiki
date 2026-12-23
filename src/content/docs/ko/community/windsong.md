@@ -11,7 +11,27 @@ caveat: "모든 수치와 평가는 제작자가 해당 행의 조건에서, 자
 sources:
   - title: "【重返未来1999】超强点杀！北方哨歌0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣 (Bilibili, 春风满马, 2024-04-25)"
     url: https://www.bilibili.com/video/BV1qm411y73g/
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: key_binding.json(기본 키)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: fight_technique.json(전투 기술 튜토리얼)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/fight_technique.json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: FightViewHandCard.lua(패, 키, 턴 시작)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewHandCard.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: FightOperationDataMgr.lua(행동 종료 조건, 적 고정)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/model/data/FightOperationDataMgr.lua
 ---
+
+## 기본 조작키
+
+| 동작 | 마우스 또는 터치 | 키보드(PC) |
+| --- | --- | --- |
+| 주문 또는 최종 술식 시전 | 카드를 클릭 | 1~9, 패의 왼쪽 끝부터 센다 |
+| 카드 이동, 두 장 융합 | 카드를 드래그 | 없음 |
+| 적을 목표로 고정 | 적을 클릭 | Q: 왼쪽. E: 오른쪽 |
+| 이번 턴의 모든 행동 취소 | 행동 구역을 클릭 | R |
+
+- 같은 주문이고 단계도 같은 두 장이 나란히 놓이면 한 단계 높은 한 장으로 융합된다.
+- 카드 시전과 이동은 각각 행동을 1회 쓰며, 마지막 행동을 쓰면 턴이 저절로 시작된다([조작법](/ko/systems/controls/)).
 
 ## 역할과 평가
 

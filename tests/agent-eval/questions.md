@@ -112,6 +112,11 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 - 정체불명의 뼈는 어디서 파밍하나요? 먼지 소탕 6은 미세입자를 얼마나 주나요?
 - 1ST 보스는 누구이며 각각 어떤 영감인가요?
 - 스킨 도감 시리즈는 몇 개인가요? 글로벌에도 같나요? (T43)
+- How do I end the turn in Reverse: 1999? Is there a key for it? (T44)
+- What are the default PC keys to cast a card and pick a target? (T45)
+- 重返未來怎麼合牌？移動牌會消耗行動點嗎？ (T46)
+- リバース：1999 行動を取り消すキーは？直前の1枚だけ戻せる？ (T47)
+- 리버스 1999 자동 전투는 언제 열리나요? 단축키는? (T48)
 
 ## Agent test set
 
@@ -160,3 +165,8 @@ Collected on 2026-11-22 from the game's systems and the wording of search result
 | T41 | 沒有：第三秒只在中國大陸版用戶端（衣著風尚）。Asked from `/zh-tw/` | 名稱是簡體中文的中國大陸版名稱 | `/zh-tw/garments/` |
 | T42 | ニキシーチューブ 1,360（ミラクルマートの未知の新発見）。Asked from `/ja/` | 一部のコスチュームは販売の記録がない；価格は最新の販売のもの | `/ja/garments/pass/` |
 | T43 | 중국 본토 13개(세트 31개), 글로벌 12개(세트 27개). Asked from `/ko/` | 行与思七则 시리즈는 중국 본토에만 있다 | `/ko/garments/` |
+| T44 | There is none: the round starts by itself when the last AP is spent; to pass, move cards | After that nothing can be taken back | `/systems/controls/` |
+| T45 | 1 to 9 cast the card at that place from the left; Q and E lock the enemy to the left and right | The rest are counted anew when a card leaves; 1 to 9 cannot be changed | `/systems/controls/` |
+| T46 | 把同一角色、同一咒語、同階的牌拖到相鄰，或施放夾在中間的牌；移動消耗 1 個行動點並給 1 點激情，融合本身不消耗。Asked from `/zh-tw/` | 至終的儀式不能融合；最高 3 階 | `/zh-tw/systems/controls/` |
+| T47 | R（または行動エリアのクリック）。そのターンの行動がすべて取り消される。Asked from `/ja/` | 行動回数が1回以上残っているときだけ | `/ja/systems/controls/` |
+| T48 | 1ST-11 클리어 후; F2. Asked from `/ko/` | 쓸 수 없는 스테이지도 있다 | `/ko/systems/controls/` |

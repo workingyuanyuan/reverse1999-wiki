@@ -60,6 +60,7 @@ sources:
 
 ## 系统
 
+- [操作方法](/zh-cn/systems/controls/)
 - [战斗基础](/zh-cn/systems/combat/)
 - [状态效果](/zh-cn/systems/statuses/)
 - [洞悉与等级](/zh-cn/systems/insight/)

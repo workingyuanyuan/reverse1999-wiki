@@ -12,7 +12,27 @@ caveat: "每项数字与评价都是创作者在该列条件下、于其所玩�
 sources:
   - title: "【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2024-03-21）"
     url: https://www.bilibili.com/video/BV1nF4m1F7pd/
+  - title: "re1999-data-global，国际版客户端 112.0.1112：key_binding.json（默认按键）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：fight_technique.json（战斗技巧教学）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/fight_technique.json
+  - title: "re1999-data-global，国际版客户端 112.0.1112：FightViewHandCard.lua（手牌、按键与回合开始）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewHandCard.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1112：FightOperationDataMgr.lua（行动结束的条件、敌人锁定）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/model/data/FightOperationDataMgr.lua
 ---
+
+## 默认按键
+
+| 动作 | 鼠标或触控 | 键盘（PC） |
+| --- | --- | --- |
+| 施放咒语或至终的仪式 | 点击该张牌 | 1 至 9，由手牌最左边数起 |
+| 移动一张牌、融合两张牌 | 拖动该张牌 | 无 |
+| 锁定敌人作为目标 | 点击该敌人 | Q：往左。E：往右 |
+| 撤销本回合所有行动 | 点击行动区 | R |
+
+- 同一种咒语、同一阶次的两张牌相邻时，会融合成高一阶的一张。
+- 施放一张牌与移动一张牌各消耗 1 个行动点，最后一个行动点用掉后回合自动开始（[操作方法](/zh-cn/systems/controls/)）。
 
 ## 定位与评价
 

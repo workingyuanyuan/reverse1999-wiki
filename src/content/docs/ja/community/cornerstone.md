@@ -11,7 +11,27 @@ caveat: "どの数値と評価も、投稿者がその行の条件で、プレ�
 sources:
   - title: "【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 | 技能讲解 心相共鸣 配队推荐 实战手法（Bilibili、春风满马、2026-07-02）"
     url: https://www.bilibili.com/video/BV1C6Tr6rEvt/
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：key_binding.json（初期設定のキー）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：fight_technique.json（バトルテクニックのチュートリアル）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/fight_technique.json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightViewHandCard.lua（手札、キー、ターンの開始）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewHandCard.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightOperationDataMgr.lua（行動の終了条件、敵のロック）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/model/data/FightOperationDataMgr.lua
 ---
+
+## 初期設定のキー
+
+| 操作 | マウスまたはタッチ | キーボード（PC） |
+| --- | --- | --- |
+| スペルまたはアルティメットを使う | カードをクリック | 1〜9。手札の左端から数える |
+| カードを移動する、2枚を融合する | カードをドラッグ | なし |
+| 敵をターゲットとしてロックする | 敵をクリック | Q：左へ。E：右へ |
+| そのターンの行動をすべて取り消す | 行動エリアをクリック | R |
+
+- 同じスペルで同じランクの2枚が隣り合うと、1つ上のランクの1枚に融合する。
+- カードを使うのも移動するのも行動回数を1回消費し、最後の1回を使うとターンは自動で始まる（[操作方法](/ja/systems/controls/)）。
 
 ## 役割と評価
 

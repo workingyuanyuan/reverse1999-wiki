@@ -12,7 +12,27 @@ caveat: "每項數字與評價都是創作者在該列條件下、於其所玩�
 sources:
   - title: "【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-08-08）"
     url: https://www.bilibili.com/video/BV1BE421w7Z4/
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：key_binding.json（預設按鍵）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：fight_technique.json（戰鬥技巧教學）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/fight_technique.json
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：FightViewHandCard.lua（手牌、按鍵與回合開始）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewHandCard.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：FightOperationDataMgr.lua（行動結束的條件、敵人鎖定）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/model/data/FightOperationDataMgr.lua
 ---
+
+## 預設按鍵
+
+| 動作 | 滑鼠或觸控 | 鍵盤（PC） |
+| --- | --- | --- |
+| 施放咒語或至終的儀式 | 點擊該張牌 | 1 至 9，由手牌最左邊數起 |
+| 移動一張牌、融合兩張牌 | 拖動該張牌 | 無 |
+| 鎖定敵人作為目標 | 點擊該敵人 | Q：往左。E：往右 |
+| 撤銷本回合所有行動 | 點擊行動區 | R |
+
+- 同一種咒語、同一階次的兩張牌相鄰時，會融合成高一階的一張。
+- 施放一張牌與移動一張牌各消耗 1 個行動點，最後一個行動點用掉後回合自動開始（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 定位與評價
 
