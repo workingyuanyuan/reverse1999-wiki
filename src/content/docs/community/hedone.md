@@ -1,6 +1,6 @@
 ---
 title: "Hedone guide"
-description: "Bilibili and YouTube guide creators' advice on Hedone."
+description: "The strength and play of Hedone were evaluated by 春风满马 in version 3.9."
 aliases:
   - "赫多涅攻略"
   - "ヘドネ攻略"

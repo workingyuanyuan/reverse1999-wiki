@@ -1,6 +1,6 @@
 ---
 title: "라모나 공략"
-description: "Bilibili, YouTube 공략 제작자의 라모나 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "라모나의 성능과 운용은 3.5 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Ramona guide"
   - "拉莫納攻略"

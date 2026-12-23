@@ -1,6 +1,6 @@
 ---
 title: "Evelyn guide"
-description: "Bilibili guide creators' advice on Evelyn."
+description: "The strength and play of Evelyn were evaluated by 春风满马 and 叫我棉被 in version 4.1."
 aliases:
   - "伊芙琳攻略"
   - "エヴリン攻略"
@@ -32,21 +32,21 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
-| Reason | Unlike those of Shift Centurion and Shift Shamane, her 脉络点 are not simply a variant of Moxie for casting her Ultimate: each one gives her a 怪味糖球 incantation. |
+| Reason | Unlike those of Shift Centurion and Shift Shamane, her Nexus Points are not simply a variant of Moxie for casting her Ultimate: each one gives her a 怪味糖球 incantation. |
 | Tip | 怪味糖球 incantations take no AP and do not count toward the hand limit, so she can hoard them and then play them all in one turn. |
 | Reason | Played in bulk, her first incantation deals huge damage: every card gains 500% for each cast that turn, itself included (up to 8), so the first is already at 700%; eight in one turn total 19,600%, and each attack can spend 2 推演 for 80% more Incantation Might. |
 | Tip | The per-cast bonus is not tied to the 怪味糖球 rewrite, and those cards take no AP, so add a normal first incantation at the end: at 4,200% it lifts the total to 23,800%. |
 | Tip | Dumping first incantations also casts her Ultimate: play at least 5 怪味糖球 incantations in one turn and it fires by itself at the end of that turn. |
 | Reason | Her Ultimate has a far lower multiplier than the pile of first incantations, but its self-buffs are better and broader, so it still makes up about 40% of her damage and cannot be left out. |
-| Reason | In the Shift team an arcanist one tile from a 脉络点 with no movement card wastes a turn; the free team rearrangement (思绪重整) after her Ultimate fixes exactly that, so it comes at just the right time. |
+| Reason | In the Shift team an arcanist one tile from a Nexus Point with no movement card wastes a turn; the free team rearrangement (思绪重整) after her Ultimate fixes exactly that, so it comes at just the right time. |
 | Reason | Her second incantation serves mostly as a movement card and a way to top up 推演. |
-| Reason | Most of her 推演 comes from her Insight, which gives 1 stack each time your side gains a 脉络点 and usually covers about 85% to 100% of her supply. |
+| Reason | Most of her 推演 comes from her Insight, which gives 1 stack each time your side gains a Nexus Point and usually covers about 85% to 100% of her supply. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Reason | Because her Ultimate itself hands her one more special first incantation, 4 脉络点 are in effect enough to trigger it. |
-| Reason | Her cap is 6 脉络点, and 8 with the passive of Shamane; with a full stock she can play up to 9 rewritten cards in one round. |
-| Reason | Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and past 6 of them it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round. |
+| Reason | Because her Ultimate itself hands her one more special first incantation, 4 Nexus Points are in effect enough to trigger it. |
+| Reason | Her cap is 6 Nexus Points, and 8 with the passive of Shift Shamane when she stands in slot 1; with a full stock she can play up to 9 rewritten cards in one round. |
+| Reason | Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and from 6 of them on it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round. |
 
 ## Portrait
 
@@ -69,7 +69,7 @@ sources:
 
 |  | 叫我棉被 |
 | --- | --- |
-| Tip | To strengthen her further, consider Portrait 1, then 2, then 5. |
+| Tip | To strengthen her further, the creator considers Portrait 1, then 2, then 5. |
 
 ## Psychubes
 
@@ -81,7 +81,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, the new 可食用谜题 from this version's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her. |
+| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, 可食用谜题 from version 4.1's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her. |
 | Tip | Amplifying 可食用谜题 pays little: from no amplification to full it adds about 5% damage. |
 
 ## Resonance
@@ -93,29 +93,29 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Tip | Stack the three blocks that raise Critical Rate and Critical DMG first, then fill in more crit and ATK blocks. |
+| Tip | The creator first stacks the three blocks that raise Critical Rate and Critical DMG, then fills in more crit and ATK blocks. |
 | Reason | For the Resonance Pattern the creator recommends Aspirational, the strongest offensive choice, which strengthens her incantations and her Ultimate alike; its weak side is survival. |
 
 ## Teams
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
-| Reason | At Portrait 0 she does not really work outside the Shift team: her 怪味糖球 incantations come far fewer and slower there, because without Shift teammates she reaches 脉络点 much less well and the base 脉络点 output is weak. |
+| Reason | At Portrait 0 she does not really work outside the Shift team: her 怪味糖球 incantations come far fewer and slower there, because without Shift teammates she reaches Nexus Points much less well and the base Nexus Point output is weak. |
 
 ### Shift team
 
 |  | 春风满马 |
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Perchta](/arcanists/perchta/) or [Kiperina](/arcanists/kiperina/) |
-| Note | At Portrait 0 this is her best team: Shift Centurion and Shift Shamane supply 脉络点 and movement, and J with Euphoria or another survival arcanist that needs few card plays keeps it alive. |
-| Reason | Shift Centurion gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as 脉络点 for the Shift arcanists, making her the strongest 脉络点 producer in the team. |
-| Reason | Shift Shamane adds strong DMG buffs, raises her 脉络点 cap so she can hold more cards, and his Ultimate gives the vital step back that sweeps up 脉络点 on the ground. |
+| Note | At Portrait 0 this is her best team: Shift Centurion and Shift Shamane supply Nexus Points and movement, and J with Euphoria or another survival arcanist that needs few card plays keeps it alive. |
+| Reason | Shift Centurion gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as Nexus Points for the Shift arcanists, making her the strongest Nexus Point producer in the team. |
+| Reason | Shift Shamane adds strong DMG buffs, raises her Nexus Point cap so she can hold more cards, and his Ultimate gives the vital step back that sweeps up Nexus Points on the ground. |
 | Reason | Without Shift Centurion and Shift Shamane, the Shift team falls apart. |
 | Tip | For the survival slot, take a general-purpose survival arcanist that uses few card plays, such as J with Euphoria, Perchta or Kiperina. |
 | Tip | Bring the reshuffle option of the Tuning: one arcanist's step forward is another's step back, so teammates' cards matter, and the reshuffle keeps them coming steadily. |
-| Tip | The full Shift team runs about a 2-turn cycle; when Shift Shamane is about to cast his Ultimate, get Evelyn to slot 1 where possible so she can step back over the 脉络点 on the ground. |
-| Tip | Next, let Shift Centurion pick up her 脉络点: her 6-point Ultimate yields many 脉络点, and the payoff is not bad either. |
-| Reason | The cycle is only roughly 2 turns, since movement is limited and not every 脉络点 can be picked up within 2 turns. |
+| Tip | The full Shift team runs about a 2-turn cycle; when Shift Shamane is about to cast his Ultimate, get Evelyn to slot 1 where possible so she can step back over the Nexus Points on the ground. |
+| Tip | Next, let Shift Centurion pick up her Nexus Points: her 6-point Ultimate yields many Nexus Points, and the payoff is not bad either. |
+| Reason | The cycle is only roughly 2 turns, since movement is limited and not every Nexus Point can be picked up within 2 turns. |
 | Tip | The order of the same cards decides who ends up where: her second incantation before or after the first incantation of Shift Shamane moves a different one of them 2 slots. |
 | Reason | With the reshuffle Tuning each arcanist steadily gets one forward and one backward card, so being pushed by a teammate is a very common way to move. |
 | Tip | To move her forward, if the arcanist in front of her is a Shift teammate, have that teammate play a backward card to push her up; if it is one that does not move, such as J with Euphoria, she uses her own forward card. |
@@ -140,31 +140,31 @@ sources:
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Narcissus](/arcanists/narcissus/) or [Perchta](/arcanists/perchta/) |
 | Note | Centurion, Shamane and J with Euphoria. |
-| Tip | With Euphoria, J gives large shields and some support, while Centurion and Shamane give strong support and extra 脉络点; she, the main damage dealer, bursts every 3 rounds. |
-| Tip | Put her in slot 1, so that the opening buff of Shamane raises her 脉络点 cap by 2 and with it the damage of her burst round. |
+| Tip | With Euphoria, J gives large shields and some support, while Centurion and Shamane give strong support and extra Nexus Points; she, the main damage dealer, deals a very high burst every 3 rounds. |
+| Tip | The creator puts her in slot 1, so that the opening buff of Shamane raises her Nexus Point cap by 2 and with it the damage of her burst round. |
 | Tip | In ordinary fights the survival slot can also go to Narcissus or Perchta, who need few card plays and still give decent support. |
 
 | Arcanist | Psychube (叫我棉被) | Note |
 | --- | --- | --- |
 | Evelyn | — | 可食用谜题, from the event shop |
-| Centurion | The Soft Rain of Yesterday or Mental Cage or Parting's Quiet Lament | — |
-| Shamane | The Fluttering Moment or Mental Cage or Parting's Quiet Lament | — |
-| J | Mental Cage or To Choose Against Fate or Family Mentor | — |
+| Centurion | The Soft Rain of Yesterday or Mental Cage or Parting's Quiet Lament | First choice: The Soft Rain of Yesterday. |
+| Shamane | The Fluttering Moment or Mental Cage or Parting's Quiet Lament | First choice: The Fluttering Moment. |
+| J | Mental Cage or To Choose Against Fate or Family Mentor | First choice: Mental Cage. |
 | Narcissus | Tides Held Within | — |
-| Perchta | The Coffin of Purity or Aurora After Winter | — |
+| Perchta | The Coffin of Purity or Aurora After Winter | First choice: The Coffin of Purity. |
 
 ## Card play
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
 | Tip | Use the rearrangement both to put arcanists where you need them now and to set up positions for the next one or two turns. |
-| Tip | The rearrangement lifts everyone up and sets them down in new places, so 脉络点 on the tiles they pass during it are not picked up. |
-| Tip | Collect first incantations while the team moves around for 脉络点, keep them in hand through the rewrite, and once you have 8 or more, play them all for a burst when the situation suits. |
-| Reason | Auto play is middling: its movement is poor and gathers 脉络点 far less efficiently than manual play, but it knows her payoffs and still builds up enough to deal damage. |
-| Tip | If you are not yet used to the movement, let 脉络点 pile up and walk over to them slowly: they stay on the ground until picked up, and an arcanist entering a tile takes as many of its own as it can. |
+| Tip | The rearrangement lifts everyone up and sets them down in new places, so Nexus Points on the tiles they pass during it are not picked up. |
+| Tip | Collect first incantations while the team moves around for Nexus Points, keep them in hand through the rewrite, and once you have 8 or more, play them all for a burst when the situation suits. |
+| Reason | Auto play is middling: its movement is poor and gathers Nexus Points far less efficiently than manual play, but it knows her payoffs and still builds up enough to deal damage. |
+| Tip | If you are not yet used to the movement, let Nexus Points pile up and walk over to them slowly: they stay on the ground until picked up, and an arcanist entering a tile takes as many of its own as it can. |
 | Tip | Keep the buffs up and keep storing her first incantations, and you get a strong burst. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Tip | Hoard normal first incantations as well: play 5 to 9 special ones and 1 or 2 normal ones in the same round, so that more of them get the full bonus of 4,000%. |
-| Tip | Her second incantation once or twice every 3 rounds, together with the 脉络点 her Shift teammates pick up, is enough 推演 for her first incantations. |
+| Tip | The creator hoards normal first incantations as well and plays 5 to 9 special ones with 1 or 2 normal ones in the same round, so that more of them get the full bonus of 4,000% (at Portrait 0). |
+| Tip | Her second incantation once or twice every 3 rounds, together with the Nexus Points her Shift teammates pick up, is enough 推演 for her first incantations. |

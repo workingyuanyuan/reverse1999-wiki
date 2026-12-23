@@ -1,6 +1,6 @@
 ---
 title: "狩勋女巫红弩箭攻略"
-description: "Bilibili、YouTube 攻略创作者对狩勋女巫红弩箭的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "狩勋女巫红弩箭的强度与玩法，由春风满马在 4.0 版评测。"
 aliases:
   - "Huntsworn Lilya guide"
   - "狩勲の魔女リーリャ攻略"

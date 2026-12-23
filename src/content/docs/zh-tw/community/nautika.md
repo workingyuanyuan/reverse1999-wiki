@@ -1,6 +1,6 @@
 ---
 title: "諾諦卡攻略"
-description: "Bilibili 攻略創作者對諾諦卡的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "諾諦卡的強度與玩法，由春風滿馬在 2.8 版評測。"
 aliases:
   - "Nautika guide"
   - "ノーティカ攻略"

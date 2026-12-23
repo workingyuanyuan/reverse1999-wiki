@@ -1,6 +1,6 @@
 ---
 title: "Eternity guide"
-description: "Bilibili guide creators' advice on Eternity."
+description: "The strength and play of Eternity were evaluated by 春风满马 in version 1.2."
 aliases:
   - "溫妮弗雷德攻略"
   - "エターニティ攻略"

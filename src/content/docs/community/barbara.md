@@ -1,6 +1,6 @@
 ---
 title: "Barbara guide"
-description: "Bilibili guide creators' advice on Barbara."
+description: "The strength and play of Barbara were evaluated by 春风满马 in version 2.1."
 aliases:
   - "數羊羔攻略"
   - "メェプル攻略"

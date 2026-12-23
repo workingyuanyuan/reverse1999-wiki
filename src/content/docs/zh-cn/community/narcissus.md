@@ -1,6 +1,6 @@
 ---
 title: "纳西索斯攻略"
-description: "Bilibili、YouTube 攻略创作者对纳西索斯的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "纳西索斯的强度与玩法，由春风满马在 3.9 版评测。"
 aliases:
   - "Narcissus guide"
   - "ナルキッソス攻略"

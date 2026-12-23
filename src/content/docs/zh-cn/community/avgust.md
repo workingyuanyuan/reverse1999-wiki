@@ -1,6 +1,6 @@
 ---
 title: "阿夫西维攻略"
-description: "Bilibili 攻略创作者对阿夫西维的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队。"
+description: "阿夫西维的强度与玩法，由春风满马在 1.8 版评测。"
 aliases:
   - "Avgust guide"
   - "アヴグスト攻略"

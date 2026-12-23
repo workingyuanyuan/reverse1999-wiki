@@ -1,6 +1,6 @@
 ---
 title: "イゴール攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるイゴールへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "イゴールの強さと使い方は、バージョン 3.3 で春风满马が評価した。"
 aliases:
   - "Igor guide"
   - "伊戈爾攻略"

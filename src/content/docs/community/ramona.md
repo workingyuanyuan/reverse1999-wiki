@@ -1,6 +1,6 @@
 ---
 title: "Ramona guide"
-description: "Bilibili and YouTube guide creators' advice on Ramona."
+description: "The strength and play of Ramona were evaluated by 春风满马 in version 3.5."
 aliases:
   - "拉莫納攻略"
   - "ラモナ攻略"

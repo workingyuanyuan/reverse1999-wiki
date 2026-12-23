@@ -1,6 +1,6 @@
 ---
 title: "Flutterpage guide"
-description: "Bilibili guide creators' advice on Flutterpage."
+description: "The strength and play of Flutterpage were evaluated by 春风满马 in version 2.3."
 aliases:
   - "紙信圈兒攻略"
   - "パタパタペーパー攻略"

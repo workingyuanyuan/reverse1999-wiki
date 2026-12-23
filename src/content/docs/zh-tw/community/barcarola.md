@@ -1,6 +1,6 @@
 ---
 title: "芭卡洛兒攻略"
-description: "Bilibili 攻略創作者對芭卡洛兒的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "芭卡洛兒的強度與玩法，由春風滿馬在 2.4 版評測。"
 aliases:
   - "Barcarola guide"
   - "バルカローラ攻略"

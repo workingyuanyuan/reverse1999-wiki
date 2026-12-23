@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Reverse: 1999 player guides: advice on 86 arcanists from 93 guide videos on Bilibili and YouTube."
+description: "Reverse: 1999 player guides: advice on 86 arcanists from 92 guide videos on Bilibili and YouTube."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -9,7 +9,7 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "Versions 1.0 to 4.2, CN server; 93 guides by 绝不是dd, 春风满马, 雪霁霁_, 叫我棉被, 问就是操作解决 (Bilibili and YouTube, published 2023-05-31 to 2026-12-11; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23)"
+appliesTo: "Versions 1.0 to 4.2, CN server; 92 guides by 绝不是dd, 春风满马, 雪霁霁_, 叫我棉被, 问就是操作解决 (Bilibili and YouTube, published 2023-05-31 to 2026-12-11; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23)"
 lastVerified: 2026-12-23
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
@@ -147,10 +147,6 @@ sources:
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
   - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版） (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
-  - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
-    url: https://www.youtube.com/watch?v=afrg5-vvA-U
-  - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
-    url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【重返未來1999】薪血+子彈！體系專拐更有輸出實力！瑪麗安娜0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放 (YouTube, 春风满马, 2025-06-27)"
     url: https://www.youtube.com/watch?v=CJhReycKVE0
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
@@ -275,7 +271,7 @@ sources:
 | 春风满马 | [【重返未来1999】无6不抽？马库斯0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1nF4m1F7pd/) | 2024-03-21 | CN server | Version 1.7 | [Marcus](/community/marcus/) |
 | 春风满马 | [【重返未来1999】塔姐救星？37 0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV168411r7a4/) | 2023-10-19 | CN server | Version 1.4 | [37](/community/37/) |
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
-| 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/) ([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
+| 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/) ([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/), [Rubuska](/community/rubuska/) |
 | 春风满马 | [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV1Wh4y1P7vH/) | 2023-09-07 | CN server | Version 1.3 | [Shamane](/community/shamane/) |
 | 春风满马 | [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1pb4y1M7Mp/) | 2023-11-30 | CN server | Version 1.5 | [Spathodea](/community/spathodea/) |
 | 春风满马 | [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1qb4y1V7Uh/) | 2023-12-22 | CN server | Version 1.5 | [Ezra](/community/ezra/) |
@@ -320,7 +316,6 @@ sources:
 | 春风满马 | [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1qrtvzJEp8/) ([YouTube](https://www.youtube.com/watch?v=1v-3pzitBYY)) | 2025-08-07 | CN server | Version S01 | [Ezio Auditore](/community/ezio-auditore/) |
 | 春风满马 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | CN server | Version S01 | [Kassandra](/community/kassandra/) |
 | 雪霁霁_ | [【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）](https://www.bilibili.com/video/BV1GHCLzxEPx/) | 2026-12-10 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
-| 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.bilibili.com/video/BV1EuC4zPEkp/) ([YouTube](https://www.youtube.com/watch?v=afrg5-vvA-U)) | 2026-12-11 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
 | 春风满马 | [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1uEKdzgEHx/) ([YouTube](https://www.youtube.com/watch?v=CJhReycKVE0)) | 2025-06-26 | CN server | Version 3.0 | [Sentinel](/community/sentinel/) |
 | 春风满马 | [【重返未来1999】护盾、免控永不断档？余辉队最强生存降临！玛尔纱0塑造评测丨机制解析 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1MWmMBdE6p/) ([YouTube](https://www.youtube.com/watch?v=0dJBO313sr0)) | 2025-12-11 | CN server | Version 3.3 | [Marsha](/community/marsha/) |
 | 春风满马 | [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV15AgcziEnV/) ([YouTube](https://www.youtube.com/watch?v=NhZJ3YVnBA0)) | 2025-07-17 | CN server | Version 3.0 | [Charon](/community/charon/) |

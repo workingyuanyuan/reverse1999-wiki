@@ -1,6 +1,6 @@
 ---
 title: "瑪麗安娜攻略"
-description: "Bilibili、YouTube 攻略創作者對瑪麗安娜的建議：定位、咒語與洞悉、心相、共鳴、配隊。"
+description: "瑪麗安娜的強度與玩法，由春風滿馬在 3.0 版評測。"
 aliases:
   - "Sentinel guide"
   - "センティネル攻略"

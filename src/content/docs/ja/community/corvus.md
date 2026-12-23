@@ -1,6 +1,6 @@
 ---
 title: "コルヴス攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるコルヴスへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "コルヴスの強さと使い方は、バージョン 3.1 で春风满马が評価した。"
 aliases:
   - "Corvus guide"
   - "告死鳥攻略"

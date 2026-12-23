@@ -1,6 +1,6 @@
 ---
 title: "Avgust guide"
-description: "Bilibili guide creators' advice on Avgust."
+description: "The strength and play of Avgust were evaluated by 春风满马 in version 1.8."
 aliases:
   - "阿夫西維攻略"
   - "アヴグスト攻略"

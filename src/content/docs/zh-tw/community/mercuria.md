@@ -1,6 +1,6 @@
 ---
 title: "環狀水星攻略"
-description: "Bilibili 攻略創作者對環狀水星的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "環狀水星的強度與玩法，由春風滿馬在 2.0 版評測。"
 aliases:
   - "Mercuria guide"
   - "マーキュリア攻略"

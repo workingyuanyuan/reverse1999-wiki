@@ -1,6 +1,6 @@
 ---
 title: "双子攻略"
-description: "Bilibili、YouTubeの攻略投稿者による双子への助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "双子の強さと使い方は、バージョン S02 で春风满马が評価した。"
 aliases:
   - "The Twins guide"
   - "雙生舞伶攻略"

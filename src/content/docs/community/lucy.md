@@ -1,6 +1,6 @@
 ---
 title: "Lucy guide"
-description: "Bilibili guide creators' advice on Lucy."
+description: "The strength and play of Lucy were evaluated by 春风满马 in version 1.9."
 aliases:
   - "露西攻略"
   - "ルーシー攻略"

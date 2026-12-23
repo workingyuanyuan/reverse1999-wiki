@@ -1,6 +1,6 @@
 ---
 title: "Lorentz Butterfly guide"
-description: "Bilibili and YouTube guide creators' advice on Lorentz Butterfly."
+description: "The strength and play of Lorentz Butterfly were evaluated by 春风满马 in version 3.5."
 aliases:
   - "洛倫茲蝴蝶攻略"
   - "ローレンツバタフライ攻略"

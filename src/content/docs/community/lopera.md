@@ -1,6 +1,6 @@
 ---
 title: "Lopera guide"
-description: "Bilibili guide creators' advice on Lopera."
+description: "The strength and play of Lopera were evaluated by 春风满马 in version 2.2."
 aliases:
   - "洛佩拉攻略"
   - "ロペラ攻略"

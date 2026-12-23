@@ -1,6 +1,6 @@
 ---
 title: "埃齊歐·奧迪托雷攻略"
-description: "Bilibili、YouTube 攻略創作者對埃齊歐·奧迪托雷的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "埃齊歐·奧迪托雷的強度與玩法，由春風滿馬在 S01 版評測。"
 aliases:
   - "Ezio Auditore guide"
   - "エツィオ攻略"

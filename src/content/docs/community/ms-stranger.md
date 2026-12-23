@@ -1,6 +1,6 @@
 ---
 title: "Ms. Stranger guide"
-description: "Bilibili guide creators' advice on Ms. Stranger."
+description: "The strength and play of Ms. Stranger were evaluated by 春风满马 in version 3.7."
 aliases:
   - "無名者攻略"
   - "ストレンジャー攻略"

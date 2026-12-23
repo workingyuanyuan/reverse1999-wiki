@@ -1,6 +1,6 @@
 ---
 title: "Ulrich guide"
-description: "Bilibili guide creators' advice on Ulrich."
+description: "The strength and play of Ulrich were evaluated by 春风满马 in version 2.8."
 aliases:
   - "烏爾里希攻略"
   - "ウルリッヒ攻略"

@@ -1,6 +1,6 @@
 ---
 title: "馬庫斯攻略"
-description: "Bilibili 攻略創作者對馬庫斯的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "馬庫斯的強度與玩法，由春風滿馬在 1.7 版評測。"
 aliases:
   - "Marcus guide"
   - "マーカス攻略"

@@ -1,6 +1,6 @@
 ---
 title: "로페라 공략"
-description: "Bilibili 공략 제작자의 로페라 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "로페라의 성능과 운용은 2.2 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Lopera guide"
   - "洛佩拉攻略"

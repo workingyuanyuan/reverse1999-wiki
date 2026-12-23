@@ -1,6 +1,6 @@
 ---
 title: "J guide"
-description: "Bilibili guide creators' advice on J: role, incantations and Insight, Psychubes, Resonance, teams."
+description: "The strength and play of J were evaluated by 春风满马 in version 2.0."
 aliases:
   - "J攻略"
   - "J 공략"

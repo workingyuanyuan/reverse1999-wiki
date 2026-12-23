@@ -1,6 +1,6 @@
 ---
 title: "赫多涅攻略"
-description: "Bilibili、YouTube 攻略创作者对赫多涅的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "赫多涅的强度与玩法，由春风满马在 3.9 版评测。"
 aliases:
   - "Hedone guide"
   - "ヘドネ攻略"

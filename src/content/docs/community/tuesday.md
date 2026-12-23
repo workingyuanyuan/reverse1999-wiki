@@ -1,6 +1,6 @@
 ---
 title: "Tuesday guide"
-description: "Bilibili guide creators' advice on Tuesday."
+description: "The strength and play of Tuesday were evaluated by 春风满马 in version 2.1."
 aliases:
   - "藍手帕攻略"
   - "チューズデー攻略"

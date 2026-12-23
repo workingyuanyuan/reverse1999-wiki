@@ -1,6 +1,6 @@
 ---
 title: "Vila guide"
-description: "Bilibili guide creators' advice on Vila."
+description: "The strength and play of Vila were evaluated by 春风满马 in version 1.8."
 aliases:
   - "維拉攻略"
   - "ヴィラ攻略"

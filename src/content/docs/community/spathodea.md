@@ -1,6 +1,6 @@
 ---
 title: "Spathodea guide"
-description: "Bilibili guide creators' advice on Spathodea."
+description: "The strength and play of Spathodea were evaluated by 春风满马 in version 1.5."
 aliases:
   - "可燃點攻略"
   - "カエンボク攻略"

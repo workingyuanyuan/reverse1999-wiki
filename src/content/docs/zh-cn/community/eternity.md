@@ -1,6 +1,6 @@
 ---
 title: "温妮弗雷德攻略"
-description: "Bilibili 攻略创作者对温妮弗雷德的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "温妮弗雷德的强度与玩法，由春风满马在 1.2 版评测。"
 aliases:
   - "Eternity guide"
   - "エターニティ攻略"

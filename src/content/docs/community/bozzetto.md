@@ -1,6 +1,6 @@
 ---
 title: "Bozzetto guide"
-description: "Bilibili guide creators' advice on Bozzetto: role, Psychubes, Resonance, teams, card play."
+description: "The strength and play of Bozzetto were evaluated by 问就是操作解决 and 雪霁霁_ in version 4.2."
 aliases:
   - "波澤蒂攻略"
   - "ポツェッティ攻略"
@@ -35,11 +35,11 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
 | --- | --- |
-| Tip | Use Sentinel's Psychube Homecoming Lament or Nautika's Embrace the Past. |
+| Tip | Her Psychube can be Sentinel's Homecoming Lament or Nautika's Embrace the Past. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
-| Tip | For her Psychube, simply take Nautika's own, Embrace the Past. |
+| Tip | As her Psychube, the creator simply takes Nautika's own, Embrace the Past. |
 
 ## Resonance
 
@@ -49,7 +49,7 @@ sources:
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
-| Tip | Her Resonance goes for HP, with the Tuning Stupefaction. |
+| Tip | Her Resonance goes for HP, with Stupefaction as the Resonance Pattern. |
 
 ## Teams
 
@@ -67,8 +67,8 @@ sources:
 | Note | Without Nautika; Rubuska with Euphoria. |
 | Reason | Her kit gives a lot of crit, so in mechanics she favours Sentinel; but a team that lacks both Nautika and Semmelweis builds Bloodtithe very slowly, since it has little team-wide HP burning. |
 | Tip | Sentinel suits short fights: with only two Ultimates in the fight, each should hit as hard as possible. |
-| Tip | In long fights, take Semmelweis for team-wide HP burning and damage reduction, so that Bozzetto casts her Ultimate steadily every 3 rounds; one aims for the ceiling, the other for stability. |
-| Tip | Place Sentinel to the right of Bozzetto, so that she puts her bullet on Bozzetto. |
+| Tip | In long fights, the creator takes Semmelweis for team-wide HP burning and damage reduction, so that Bozzetto casts her Ultimate steadily every 3 rounds; one aims for the ceiling, the other for stability. |
+| Tip | The creator always places Sentinel to the right of Bozzetto, so that she puts her bullet on Bozzetto. |
 | Tip | Casting her Ultimate every 3 rounds, the team is fairly steady in short fights, but depends somewhat on enemy attacks; in long fights it is less steady than with Semmelweis. |
 
 | Arcanist | Psychube (雪霁霁_) |
@@ -79,15 +79,15 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wfCWzAEDp/) |
 | --- | --- |
-| Tip | Her card play is simple: play her buff card as often as you can, as it stacks up to 3 times. |
-| Tip | If Rubuska has Euphoria, play her attack card too. |
-| Tip | When the Ultimate of Semmelweis is not ready, consider a reshuffle, and aim for the cards that burn HP. |
-| Tip | Rubuska's Ultimate can be cast right away, since its effect now lasts longer. |
+| Tip | Her card play is simple: her buff card as often as possible, as it stacks up to 3 times. |
+| Tip | If Rubuska has Euphoria, her attack card is worth playing too. |
+| Tip | When the Ultimate of Semmelweis is not ready, the creator considers a reshuffle, aiming for the cards that burn HP. |
+| Tip | Rubuska's Ultimate can be cast right away, since her Euphoria makes its effect last longer. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1sZCjzSEvr/) |
 | --- | --- |
 | Tip | With Sentinel, card play is tighter than in the usual Bloodtithe team: the team must burn its own HP through the cards it plays, while with Semmelweis, whose Ultimate burns the whole team's HP, this matters less. |
 | Tip | Because this team lacks team-wide HP burning, Rubuska's first incantation carries great weight: burning the whole team's HP is much better than burning only your own. |
-| Tip | Play as many of Aisling's buff cards as you can in the first rounds to reach her cap. |
-| Tip | Her own buff card stacks up to 3 times, each stack lasting 3 rounds, and gives a large gain plus counterattacks, so play it nearly every round you have it. |
-| Tip | With the remaining cards, play those that burn HP: once the bullet is on, Rubuska's attack card carries great weight, as burning the whole team's HP is the key in this team. |
+| Tip | In the first rounds, the creator plays as many of Aisling's buff cards as possible to reach her cap. |
+| Tip | Her own buff card stacks up to 3 times and lasts 3 rounds, renewed by each new stack; it gives a large gain plus an extra attack, so the creator plays it nearly every round it is in hand. |
+| Tip | The remaining cards go to those that burn HP: once the bullet is on, Rubuska's attack card carries great weight, as burning the whole team's HP is the key in this team. |

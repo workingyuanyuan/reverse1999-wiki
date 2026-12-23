@@ -1,6 +1,6 @@
 ---
 title: "정화광 공략"
-description: "Bilibili 공략 제작자의 정화광 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "정화광의 성능과 운용은 3.4 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Cheng Heguang guide"
   - "程和光攻略"

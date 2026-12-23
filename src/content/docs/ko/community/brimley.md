@@ -1,6 +1,6 @@
 ---
 title: "슬라우치 햇 공략"
-description: "Bilibili 공략 제작자의 슬라우치 햇 조언: 역할, 주문과 통찰, 형상, 의지, 공명, 파티, 카드 운용."
+description: "슬라우치 햇의 성능과 운용은 2.3 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Brimley guide"
   - "寬簷帽攻略"

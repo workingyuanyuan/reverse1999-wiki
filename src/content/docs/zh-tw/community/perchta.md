@@ -1,6 +1,6 @@
 ---
 title: "佩施塔攻略"
-description: "Bilibili、YouTube 攻略創作者對佩施塔的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "佩施塔的強度與玩法，由春風滿馬在 4.1 版評測。"
 aliases:
   - "Perchta guide"
   - "ペルヒタ攻略"

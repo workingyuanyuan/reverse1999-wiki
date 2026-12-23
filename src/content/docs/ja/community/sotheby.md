@@ -1,6 +1,6 @@
 ---
 title: "サザビー攻略"
-description: "Bilibiliの攻略投稿者によるサザビーへの助言：役割、スペルと洞察、編成、カードの使い方。"
+description: "サザビーの強さと使い方は、バージョン 1.0 で春风满马が評価した。"
 aliases:
   - "Sotheby guide"
   - "蘇芙比攻略"

@@ -1,6 +1,6 @@
 ---
 title: "センティネル攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるセンティネルへの助言：役割、スペルと洞察、心相、共鳴、編成。"
+description: "センティネルの強さと使い方は、バージョン 3.0 で春风满马が評価した。"
 aliases:
   - "Sentinel guide"
   - "瑪麗安娜攻略"

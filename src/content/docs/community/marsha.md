@@ -1,6 +1,6 @@
 ---
 title: "Marsha guide"
-description: "Bilibili and YouTube guide creators' advice on Marsha."
+description: "The strength and play of Marsha were evaluated by 春风满马 in version 3.3."
 aliases:
   - "瑪爾紗攻略"
   - "マルシャ攻略"

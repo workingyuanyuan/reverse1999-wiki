@@ -1,6 +1,6 @@
 ---
 title: "圖圖石子攻略"
-description: "Bilibili 攻略創作者對圖圖石子的建議：定位、咒語與洞悉、心相、共鳴、配隊。"
+description: "圖圖石子的強度與玩法，由春風滿馬在 2.4 版評測。"
 aliases:
   - "Fatutu guide"
   - "トゥトゥイ攻略"

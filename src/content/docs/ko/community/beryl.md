@@ -1,6 +1,6 @@
 ---
 title: "베릴 공략"
-description: "Bilibili, YouTube 공략 제작자의 베릴 조언: 역할, 주문과 통찰, 의지, 공명, 파티."
+description: "베릴의 성능과 운용은 3.2 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Beryl guide"
   - "貝麗爾攻略"

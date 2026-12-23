@@ -1,6 +1,6 @@
 ---
 title: "アレクシオス攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるアレクシオスへの助言：役割、スペルと洞察、心相、共鳴、編成。"
+description: "アレクシオスの強さと使い方は、バージョン S01 で春风满马が評価した。"
 aliases:
   - "Alexios guide"
   - "亞歷克西歐斯攻略"

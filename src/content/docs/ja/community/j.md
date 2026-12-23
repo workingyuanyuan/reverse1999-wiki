@@ -1,6 +1,6 @@
 ---
 title: "J攻略"
-description: "Bilibiliの攻略投稿者によるJへの助言：役割、スペルと洞察、心相、共鳴、編成。"
+description: "Jの強さと使い方は、バージョン 2.0 で春风满马が評価した。"
 aliases:
   - "J guide"
   - "J 공략"

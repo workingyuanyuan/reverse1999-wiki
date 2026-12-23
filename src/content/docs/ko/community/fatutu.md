@@ -1,6 +1,6 @@
 ---
 title: "파투투 공략"
-description: "Bilibili 공략 제작자의 파투투 조언: 역할, 주문과 통찰, 의지, 공명, 파티."
+description: "파투투의 성능과 운용은 2.4 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Fatutu guide"
   - "圖圖石子攻略"

@@ -66880,10 +66880,10 @@
    "at": 61,
    "topic": "skills",
    "text": {
-    "en": "Unlike those of Shift {arc:百夫长} and Shift {arc:鬃毛沙砾}, her 脉络点 are not simply a variant of Moxie for casting her Ultimate: each one gives her a 怪味糖球 incantation.",
+    "en": "Unlike those of Shift {arc:百夫长} and Shift {arc:鬃毛沙砾}, her Nexus Points are not simply a variant of Moxie for casting her Ultimate: each one gives her a 怪味糖球 incantation.",
     "zh-tw": "她的脈絡點和位移·{arc:百夫长}、位移·{arc:鬃毛沙砾}的不同，並非只當作另一種激情來開大招，而是每點換一張怪味糖球咒語。",
-    "ja": "位置移動・{arc:百夫长}や位置移動・{arc:鬃毛沙砾}と違い、彼女の脉络点は単にモキシーの変種としてアルティメットに使うものではなく、1点ごとに怪味糖球のスペルになる。",
-    "ko": "변위 {arc:百夫长}, 변위 {arc:鬃毛沙砾}와 달리 그녀의 脉络点은 단순히 열정의 변형으로 최종 술식에 쓰는 것이 아니라, 1점마다 怪味糖球 주문이 된다."
+    "ja": "位置移動・{arc:百夫长}や位置移動・{arc:鬃毛沙砾}と違い、彼女の脈絡ポイントは単にモキシーの変種としてアルティメットに使うものではなく、1点ごとに怪味糖球のスペルになる。",
+    "ko": "변위 {arc:百夫长}, 변위 {arc:鬃毛沙砾}와 달리 그녀의 맥 포인트는 단순히 열정의 변형으로 최종 술식에 쓰는 것이 아니라, 1점마다 怪味糖球 주문이 된다."
    }
   },
   {
@@ -66952,10 +66952,10 @@
    "at": 267,
    "topic": "skills",
    "text": {
-    "en": "In the Shift team an arcanist one tile from a 脉络点 with no movement card wastes a turn; the free team rearrangement (思绪重整) after her Ultimate fixes exactly that, so it comes at just the right time.",
+    "en": "In the Shift team an arcanist one tile from a Nexus Point with no movement card wastes a turn; the free team rearrangement (思绪重整) after her Ultimate fixes exactly that, so it comes at just the right time.",
     "zh-tw": "位移隊裡，角色離脈絡點只剩一格、手上卻沒牌可移動時，只能原地空等一回合；大招後的思緒重整可讓全隊任意換位，正好化解這種局面，來得十分及時。",
-    "ja": "位置移動編成では、脉络点まで1マスなのに移動カードがなく1ターン無駄になることがある。アルティメット後の思绪重整は味方全員を自由に並べ替えられるので、まさにそれを解消してくれる。",
-    "ko": "변위 파티에서는 脉络点까지 한 칸인데 이동 카드가 없어 한 턴을 날리는 일이 생긴다. 최종 술식 뒤의 思绪重整은 파티 전원을 자유롭게 재배치하므로 바로 그 문제를 해결해 준다."
+    "ja": "位置移動編成では、脈絡ポイントまで1マスなのに移動カードがなく1ターン無駄になることがある。アルティメット後の思绪重整は味方全員を自由に並べ替えられるので、まさにそれを解消してくれる。",
+    "ko": "변위 파티에서는 맥 포인트까지 한 칸인데 이동 카드가 없어 한 턴을 날리는 일이 생긴다. 최종 술식 뒤의 思绪重整은 파티 전원을 자유롭게 재배치하므로 바로 그 문제를 해결해 준다."
    }
   },
   {
@@ -66976,10 +66976,10 @@
    "at": 297,
    "topic": "play",
    "text": {
-    "en": "The rearrangement lifts everyone up and sets them down in new places, so 脉络点 on the tiles they pass during it are not picked up.",
+    "en": "The rearrangement lifts everyone up and sets them down in new places, so Nexus Points on the tiles they pass during it are not picked up.",
     "zh-tw": "要留意重整其實是把全員抬起、換好位置再放下，途中經過的脈絡點並不會被撿到。",
-    "ja": "組み替えは全員を持ち上げて位置を変えてから降ろす仕組みなので、その途中にある脉络点は拾われない点に注意する。",
-    "ko": "재배치는 전원을 들어 올려 자리를 바꾼 뒤 내려놓는 방식이라, 그 과정에서 지나는 脉络点은 줍지 않는다는 점에 주의한다."
+    "ja": "組み替えは全員を持ち上げて位置を変えてから降ろす仕組みなので、その途中にある脈絡ポイントは拾われない点に注意する。",
+    "ko": "재배치는 전원을 들어 올려 자리를 바꾼 뒤 내려놓는 방식이라, 그 과정에서 지나는 맥 포인트는 줍지 않는다는 점에 주의한다."
    }
   },
   {
@@ -67000,10 +67000,10 @@
    "at": 332,
    "topic": "skills",
    "text": {
-    "en": "Most of her 推演 comes from her Insight, which gives 1 stack each time your side gains a 脉络点 and usually covers about 85% to 100% of her supply.",
+    "en": "Most of her 推演 comes from her Insight, which gives 1 stack each time your side gains a Nexus Point and usually covers about 85% to 100% of her supply.",
     "zh-tw": "推演大多靠洞悉供應：我方每拿到 1 點脈絡點，她就得 1 層，一般佔她推演來源的約 85% 到 100%。",
-    "ja": "推演の大部分は洞察から来る。味方が脉络点を1点得るたびに1層得られ、普段は推演の85%〜100%ほどを賄う。",
-    "ko": "推演의 대부분은 통찰에서 나온다. 아군이 脉络点을 1점 얻을 때마다 1중첩을 얻으며, 보통 推演 공급의 약 85%~100%를 맡는다."
+    "ja": "推演の大部分は洞察から来る。味方が脈絡ポイントを1点得るたびに1層得られ、普段は推演の85%〜100%ほどを賄う。",
+    "ko": "推演의 대부분은 통찰에서 나온다. 아군이 맥 포인트를 1점 얻을 때마다 1중첩을 얻으며, 보통 推演 공급의 약 85%~100%를 맡는다."
    }
   },
   {
@@ -67012,10 +67012,10 @@
    "at": 343,
    "topic": "play",
    "text": {
-    "en": "Collect first incantations while the team moves around for 脉络点, keep them in hand through the rewrite, and once you have 8 or more, play them all for a burst when the situation suits.",
+    "en": "Collect first incantations while the team moves around for Nexus Points, keep them in hand through the rewrite, and once you have 8 or more, play them all for a burst when the situation suits.",
     "zh-tw": "趁隊伍走位撿脈絡點時累積第一個咒語，靠改寫留在手上；攢到 8 張以上，再看情況全數打出爆發。",
-    "ja": "編成が移動して脉络点を拾う間に1つ目のスペルを集め、効果変更で手札に残し、8枚以上たまったら状況を見て全部使って爆発させる。",
-    "ko": "파티가 이동하며 脉络点을 줍는 동안 첫 번째 주문을 모아 덮어쓰기로 손에 쥐고, 8장 이상 쌓이면 상황을 보아 전부 써서 폭발 딜을 낸다."
+    "ja": "編成が移動して脈絡ポイントを拾う間に1つ目のスペルを集め、効果変更で手札に残し、8枚以上たまったら状況を見て全部使って爆発させる。",
+    "ko": "파티가 이동하며 맥 포인트를 줍는 동안 첫 번째 주문을 모아 덮어쓰기로 손에 쥐고, 8장 이상 쌓이면 상황을 보아 전부 써서 폭발 딜을 낸다."
    }
   },
   {
@@ -67046,10 +67046,10 @@
     ]
    ],
    "note": {
-    "en": "At Portrait 0 this is her best team: Shift {arc:百夫长} and Shift {arc:鬃毛沙砾} supply 脉络点 and movement, and {arc:J} with Euphoria or another survival arcanist that needs few card plays keeps it alive.",
+    "en": "At Portrait 0 this is her best team: Shift {arc:百夫长} and Shift {arc:鬃毛沙砾} supply Nexus Points and movement, and {arc:J} with Euphoria or another survival arcanist that needs few card plays keeps it alive.",
     "zh-tw": "0 塑造的她最適合這隊：位移·{arc:百夫长}與位移·{arc:鬃毛沙砾}負責供應脈絡點和走位，狂想{arc:J}或其他不太佔牌權的生存位負責保命。",
-    "ja": "塑造0の彼女に最適な編成で、位置移動・{arc:百夫长}と位置移動・{arc:鬃毛沙砾}が脉络点と移動を供給し、狂想の{arc:J}か手番をあまり使わない生存役が編成を支える。",
-    "ko": "형상 0의 그녀에게 가장 맞는 파티로, 변위 {arc:百夫长}와 변위 {arc:鬃毛沙砾}가 脉络点과 이동을 공급하고, 광상 {arc:J}나 카드 운용을 적게 쓰는 생존 캐릭터가 파티를 지킨다."
+    "ja": "塑造0の彼女に最適な編成で、位置移動・{arc:百夫长}と位置移動・{arc:鬃毛沙砾}が脈絡ポイントと移動を供給し、狂想の{arc:J}か手番をあまり使わない生存役が編成を支える。",
+    "ko": "형상 0의 그녀에게 가장 맞는 파티로, 변위 {arc:百夫长}와 변위 {arc:鬃毛沙砾}가 맥 포인트와 이동을 공급하고, 광상 {arc:J}나 카드 운용을 적게 쓰는 생존 캐릭터가 파티를 지킨다."
    }
   },
   {
@@ -67058,10 +67058,10 @@
    "at": 373,
    "topic": "team:位移队",
    "text": {
-    "en": "Shift {arc:百夫长} gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as 脉络点 for the Shift arcanists, making her the strongest 脉络点 producer in the team.",
+    "en": "Shift {arc:百夫长} gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as Nexus Points for the Shift arcanists, making her the strongest Nexus Point producer in the team.",
     "zh-tw": "位移·{arc:百夫长}的 6 點大招每放一次就給 3 層鴻運，最後都會變成各位移角色的脈絡點，是隊上最強的脈絡點來源。",
-    "ja": "位置移動・{arc:百夫长}は6点のアルティメットのたびに鸿运を3層付与し、それが最終的に各位置移動キャラクターの脉络点になるため、編成で最強の脉络点供給役だ。",
-    "ko": "변위 {arc:百夫长}는 6점 최종 술식마다 鸿运을 3중첩 주고, 이것이 결국 각 변위 캐릭터의 脉络点이 되므로 파티 최고의 脉络点 공급원이다."
+    "ja": "位置移動・{arc:百夫长}は6点のアルティメットのたびに鸿运を3層付与し、それが最終的に各位置移動キャラクターの脈絡ポイントになるため、編成で最強の脈絡ポイント供給役だ。",
+    "ko": "변위 {arc:百夫长}는 6점 최종 술식마다 鸿运을 3중첩 주고, 이것이 결국 각 변위 캐릭터의 맥 포인트가 되므로 파티 최고의 맥 포인트 공급원이다."
    }
   },
   {
@@ -67070,10 +67070,10 @@
    "at": 385,
    "topic": "team:位移队",
    "text": {
-    "en": "Shift {arc:鬃毛沙砾} adds strong DMG buffs, raises her 脉络点 cap so she can hold more cards, and his Ultimate gives the vital step back that sweeps up 脉络点 on the ground.",
+    "en": "Shift {arc:鬃毛沙砾} adds strong DMG buffs, raises her Nexus Point cap so she can hold more cards, and his Ultimate gives the vital step back that sweeps up Nexus Points on the ground.",
     "zh-tw": "位移·{arc:鬃毛沙砾}除了優質的增傷，還能拉高她的脈絡點上限、讓她多存牌，他大招帶來的後退更是掃起地上脈絡點的關鍵。",
-    "ja": "位置移動・{arc:鬃毛沙砾}は質の高い与ダメージバフに加え、彼女の脉络点上限を上げて手札を多く溜めさせ、アルティメットによる後退で地面の脉络点を拾い集めるという要の役目も担う。",
-    "ko": "변위 {arc:鬃毛沙砾}는 좋은 피해 증가 버프에 더해 그녀의 脉络点 상한을 올려 카드를 더 쌓게 해 주고, 최종 술식에 따른 후퇴로 바닥의 脉络点을 쓸어 담는 핵심 역할도 한다."
+    "ja": "位置移動・{arc:鬃毛沙砾}は質の高い与ダメージバフに加え、彼女の脈絡ポイント上限を上げて手札を多く溜めさせ、アルティメットによる後退で地面の脈絡ポイントを拾い集めるという要の役目も担う。",
+    "ko": "변위 {arc:鬃毛沙砾}는 좋은 피해 증가 버프에 더해 그녀의 맥 포인트 상한을 올려 카드를 더 쌓게 해 주고, 최종 술식에 따른 후퇴로 바닥의 맥 포인트를 쓸어 담는 핵심 역할도 한다."
    }
   },
   {
@@ -67106,10 +67106,10 @@
    "at": 417,
    "topic": "teams",
    "text": {
-    "en": "At Portrait 0 she does not really work outside the Shift team: her 怪味糖球 incantations come far fewer and slower there, because without Shift teammates she reaches 脉络点 much less well and the base 脉络点 output is weak.",
+    "en": "At Portrait 0 she does not really work outside the Shift team: her 怪味糖球 incantations come far fewer and slower there, because without Shift teammates she reaches Nexus Points much less well and the base Nexus Point output is weak.",
     "zh-tw": "0 塑造的她不太能離開位移隊：在隊外，怪味糖球咒語會變得又少又慢，一來少了位移隊友幫她移動收點，二來脈絡點本身產得不多。",
-    "ja": "塑造0では位置移動編成の外ではあまり機能しない。編成外では怪味糖球のスペルが大きく減り、たまるのも遅くなる。位置移動の味方なしでは脉络点に届きにくく、脉络点の基礎生産も弱いからだ。",
-    "ko": "형상 0에서는 변위 파티 밖에서 그다지 통하지 않는다. 파티 밖에서는 怪味糖球 주문이 훨씬 적고 느리게 모이는데, 변위 동료 없이는 脉络点에 닿기 어렵고 기본 脉络点 생산도 약하기 때문이다."
+    "ja": "塑造0では位置移動編成の外ではあまり機能しない。編成外では怪味糖球のスペルが大きく減り、たまるのも遅くなる。位置移動の味方なしでは脈絡ポイントに届きにくく、脈絡ポイントの基礎生産も弱いからだ。",
+    "ko": "형상 0에서는 변위 파티 밖에서 그다지 통하지 않는다. 파티 밖에서는 怪味糖球 주문이 훨씬 적고 느리게 모이는데, 변위 동료 없이는 맥 포인트에 닿기 어렵고 기본 맥 포인트 생산도 약하기 때문이다."
    }
   },
   {
@@ -67118,10 +67118,10 @@
    "at": 440,
    "topic": "play",
    "text": {
-    "en": "Auto play is middling: its movement is poor and gathers 脉络点 far less efficiently than manual play, but it knows her payoffs and still builds up enough to deal damage.",
+    "en": "Auto play is middling: its movement is poor and gathers Nexus Points far less efficiently than manual play, but it knows her payoffs and still builds up enough to deal damage.",
     "zh-tw": "自動戰鬥表現普通：走位很糟，撿點效率遠不如手動，但它懂她的收益點，亂跑之中仍能攢夠資源打出傷害。",
-    "ja": "オートの出来は今ひとつで、移動がひどく手動より脉络点の回収効率がずっと低いが、彼女の強みは理解しているので、走り回るうちに資源を溜めてダメージを出せる。",
-    "ko": "자동 전투는 그저 그렇다. 이동이 형편없어 수동보다 脉络点 회수 효율이 훨씬 낮지만, 그녀의 강점은 알고 있어 이리저리 움직이는 사이 자원을 모아 피해를 낸다."
+    "ja": "オートの出来は今ひとつで、移動がひどく手動より脈絡ポイントの回収効率がずっと低いが、彼女の強みは理解しているので、走り回るうちに資源を溜めてダメージを出せる。",
+    "ko": "자동 전투는 그저 그렇다. 이동이 형편없어 수동보다 맥 포인트 회수 효율이 훨씬 낮지만, 그녀의 강점은 알고 있어 이리저리 움직이는 사이 자원을 모아 피해를 낸다."
    }
   },
   {
@@ -67142,10 +67142,10 @@
    "at": 480,
    "topic": "team:位移队",
    "text": {
-    "en": "The full Shift team runs about a 2-turn cycle; when Shift {arc:鬃毛沙砾} is about to cast his Ultimate, get {arc:伊芙琳} to slot 1 where possible so she can step back over the 脉络点 on the ground.",
+    "en": "The full Shift team runs about a 2-turn cycle; when Shift {arc:鬃毛沙砾} is about to cast his Ultimate, get {arc:伊芙琳} to slot 1 where possible so she can step back over the Nexus Points on the ground.",
     "zh-tw": "完整的位移隊約 2 回合轉一輪；位移·{arc:鬃毛沙砾}快放大招時，盡量讓{arc:伊芙琳}站到 1 號位，再一格格往後收地上的脈絡點。",
-    "ja": "完成形の位置移動編成はおよそ2ターンで1周する。位置移動・{arc:鬃毛沙砾}のアルティメット直前には、できるだけ{arc:伊芙琳}を1番目に置き、後退しながら地面の脉络点を拾わせる。",
-    "ko": "완성형 변위 파티는 대략 2턴에 한 바퀴를 돈다. 변위 {arc:鬃毛沙砾}가 최종 술식을 쓰기 직전에는 되도록 {arc:伊芙琳}을 1번 자리에 두어, 뒤로 물러나며 바닥의 脉络点을 줍게 한다."
+    "ja": "完成形の位置移動編成はおよそ2ターンで1周する。位置移動・{arc:鬃毛沙砾}のアルティメット直前には、できるだけ{arc:伊芙琳}を1番目に置き、後退しながら地面の脈絡ポイントを拾わせる。",
+    "ko": "완성형 변위 파티는 대략 2턴에 한 바퀴를 돈다. 변위 {arc:鬃毛沙砾}가 최종 술식을 쓰기 직전에는 되도록 {arc:伊芙琳}을 1번 자리에 두어, 뒤로 물러나며 바닥의 맥 포인트를 줍게 한다."
    }
   },
   {
@@ -67154,10 +67154,10 @@
    "at": 489,
    "topic": "team:位移队",
    "text": {
-    "en": "Next, let Shift {arc:百夫长} pick up her 脉络点: her 6-point Ultimate yields many 脉络点, and the payoff is not bad either.",
+    "en": "Next, let Shift {arc:百夫长} pick up her Nexus Points: her 6-point Ultimate yields many Nexus Points, and the payoff is not bad either.",
     "zh-tw": "其次讓位移·{arc:百夫长}撿點：她 6 點的大招能產出大量脈絡點，收益也不算差。",
-    "ja": "次に位置移動・{arc:百夫长}に脉络点を拾わせる。6点のアルティメットで脉络点を大量に生み、効果も悪くない。",
-    "ko": "그다음은 변위 {arc:百夫长}가 脉络点을 줍게 한다. 6점 최종 술식으로 脉络点을 대량으로 만들어 내며 효과도 나쁘지 않다."
+    "ja": "次に位置移動・{arc:百夫长}に脈絡ポイントを拾わせる。6点のアルティメットで脈絡ポイントを大量に生み、効果も悪くない。",
+    "ko": "그다음은 변위 {arc:百夫长}가 맥 포인트를 줍게 한다. 6점 최종 술식으로 맥 포인트를 대량으로 만들어 내며 효과도 나쁘지 않다."
    }
   },
   {
@@ -67166,10 +67166,10 @@
    "at": 495,
    "topic": "team:位移队",
    "text": {
-    "en": "The cycle is only roughly 2 turns, since movement is limited and not every 脉络点 can be picked up within 2 turns.",
+    "en": "The cycle is only roughly 2 turns, since movement is limited and not every Nexus Point can be picked up within 2 turns.",
     "zh-tw": "循環只是大約 2 回合，因為走位資源有限，未必能在 2 回合內把點全部收齊。",
-    "ja": "サイクルがおよそ2ターンにとどまるのは、移動手段に限りがあり、2ターン以内にすべての脉络点を拾えるとは限らないからだ。",
-    "ko": "순환이 대략 2턴에 그치는 것은 이동 수단이 한정되어 2턴 안에 모든 脉络点을 줍는다는 보장이 없기 때문이다."
+    "ja": "サイクルがおよそ2ターンにとどまるのは、移動手段に限りがあり、2ターン以内にすべての脈絡ポイントを拾えるとは限らないからだ。",
+    "ko": "순환이 대략 2턴에 그치는 것은 이동 수단이 한정되어 2턴 안에 모든 맥 포인트를 줍는다는 보장이 없기 때문이다."
    }
   },
   {
@@ -67178,10 +67178,10 @@
    "at": 506,
    "topic": "play",
    "text": {
-    "en": "If you are not yet used to the movement, let 脉络点 pile up and walk over to them slowly: they stay on the ground until picked up, and an arcanist entering a tile takes as many of its own as it can.",
+    "en": "If you are not yet used to the movement, let Nexus Points pile up and walk over to them slowly: they stay on the ground until picked up, and an arcanist entering a tile takes as many of its own as it can.",
     "zh-tw": "還不熟走位的話，可以先讓脈絡點堆著再慢慢走過去收：點數會留在原地直到被撿走，角色走進格子時也會盡量收走屬於自己的點。",
-    "ja": "移動に慣れないうちは、脉络点を溜めておき、ゆっくり歩いて拾いに行けばよい。拾うまで地面に残り続け、キャラクターはマスに入ると自分の分をできるだけ拾う。",
-    "ko": "이동이 아직 익숙하지 않다면 脉络点을 쌓아 두고 천천히 걸어가 주우면 된다. 줍기 전까지 바닥에 계속 남고, 캐릭터가 칸에 들어가면 자기 몫을 최대한 줍는다."
+    "ja": "移動に慣れないうちは、脈絡ポイントを溜めておき、ゆっくり歩いて拾いに行けばよい。拾うまで地面に残り続け、キャラクターはマスに入ると自分の分をできるだけ拾う。",
+    "ko": "이동이 아직 익숙하지 않다면 맥 포인트를 쌓아 두고 천천히 걸어가 주우면 된다. 줍기 전까지 바닥에 계속 남고, 캐릭터가 칸에 들어가면 자기 몫을 최대한 줍는다."
    }
   },
   {
@@ -69344,8 +69344,8 @@
    "at": 59,
    "topic": "skills",
    "text": {
-    "en": "With her Euphoria, her Epiphany 3 makes the team immune to Control 4 times each round, with no condition beyond her being on the field.",
-    "zh-tw": "狂想後，她的閃念 3 讓隊伍每回合免疫 4 次控制，只要她在場就有，沒有其他前提。",
+    "en": "With her Euphoria, her Epiphany 3 makes the team immune to Control up to 4 times each round, with no condition beyond her being on the field.",
+    "zh-tw": "狂想後，她的閃念 3 讓隊伍每回合最多免疫 4 次控制，只要她在場就有，沒有其他前提。",
     "ja": "狂想後は瞬想3により、彼女が場にいるだけで、味方は毎ターン4回まで行動阻害を無効にする。ほかに条件はない。",
     "ko": "광상 후 발상 3으로, 그녀가 필드에 있기만 하면 아군이 매 턴 4회까지 제어에 면역된다. 다른 조건은 없다."
    }
@@ -69356,10 +69356,10 @@
    "at": 70,
    "topic": "skills",
    "text": {
-    "en": "Her second incantation now also removes Control, so a Bloodtithe team no longer has to bring {arc:图图石子} from outside when a stage calls for it.",
-    "zh-tw": "她的二技能也多了解控，薪血隊碰到需要解控的環境時，不必再被迫請{arc:图图石子}當外援。",
-    "ja": "2つ目のスペルにも行動阻害の解除が付き、解除が必要な環境でも血の薪編成が外から{arc:图图石子}を借りる必要はなくなった。",
-    "ko": "두 번째 주문에도 제어 해제가 붙어, 해제가 필요한 환경에서도 신혈 파티가 외부에서 {arc:图图石子}를 데려올 필요가 없어졌다."
+    "en": "With her Euphoria, her second incantation also removes Control, so a Bloodtithe team no longer has to bring {arc:图图石子} from outside when a stage calls for it.",
+    "zh-tw": "狂想後，她的二技能也多了解控，薪血隊碰到需要解控的環境時，不必再被迫請{arc:图图石子}當外援。",
+    "ja": "狂想後は2つ目のスペルにも行動阻害の解除が付き、解除が必要な環境でも血の薪編成が外から{arc:图图石子}を借りる必要はなくなった。",
+    "ko": "광상 후에는 두 번째 주문에도 제어 해제가 붙어, 해제가 필요한 환경에서도 신혈 파티가 외부에서 {arc:图图石子}를 데려올 필요가 없어졌다."
    }
   },
   {
@@ -69368,10 +69368,10 @@
    "at": 83,
    "topic": "skills",
    "text": {
-    "en": "The passive that stored 3 overflow Moxie for herself alone now stores 3 Moxie for every ally.",
-    "zh-tw": "原本只能替自己存 3 點溢出激情的被動，現在變成替所有隊友各存 3 點激情。",
-    "ja": "自分にだけあふれたモキシーを3点保存していたパッシブが、味方全員に3点ずつ保存するようになった。",
-    "ko": "자신에게만 넘친 열정을 3점 저장하던 패시브가, 이제 아군 모두에게 3점씩 저장한다."
+    "en": "With her Euphoria, the passive that stored 3 overflow Moxie for herself alone stores 3 Moxie for every ally.",
+    "zh-tw": "原本只能替自己存 3 點溢出激情的被動，狂想後變成替所有隊友各存 3 點激情。",
+    "ja": "自分にだけあふれたモキシーを3点保存していたパッシブが、狂想後は味方全員に3点ずつ保存するようになった。",
+    "ko": "자신에게만 넘친 열정을 3점 저장하던 패시브가, 광상 후에는 아군 모두에게 3점씩 저장한다."
    }
   },
   {
@@ -69392,10 +69392,10 @@
    "at": 119,
    "topic": "skills",
    "text": {
-    "en": "Her first incantation now burns HP across the whole team instead of herself alone, so the once awkward card yields 4 Bloodtithe and ranks among the more efficient cards of a Bloodtithe team.",
-    "zh-tw": "她的一技能從燒自己的血改為燒全隊的血，原本牌效尷尬的小牌變成一張能收 4 點薪血的正常手牌，在薪血隊裡牌效甚至排得上前列。",
-    "ja": "1つ目のスペルは自分だけでなく味方全体のHPを削るようになり、扱いにくかったカードが1枚で血の薪を4点生む普通の札になった。血の薪編成の中でも効率は上位に入る。",
-    "ko": "첫 번째 주문이 자신만이 아니라 아군 전체의 HP를 깎게 되어, 애매하던 카드가 한 장으로 신혈 4점을 만드는 평범한 카드가 됐다. 신혈 파티 안에서도 효율이 상위권이다."
+    "en": "With her Euphoria, her first incantation burns HP across the whole team instead of herself alone, so the once awkward card yields 4 Bloodtithe and ranks among the more efficient cards of a Bloodtithe team.",
+    "zh-tw": "狂想後，她的一技能從燒自己的血改為燒全隊的血，原本牌效尷尬的小牌變成一張能收 4 點薪血的正常手牌，在薪血隊裡牌效甚至排得上前列。",
+    "ja": "狂想後、1つ目のスペルは自分だけでなく味方全体のHPを削るようになり、扱いにくかったカードが1枚で血の薪を4点生む普通の札になった。血の薪編成の中でも効率は上位に入る。",
+    "ko": "광상 후 첫 번째 주문이 자신만이 아니라 아군 전체의 HP를 깎게 되어, 애매하던 카드가 한 장으로 신혈 4점을 만드는 평범한 카드가 됐다. 신혈 파티 안에서도 효율이 상위권이다."
    }
   },
   {
@@ -69404,10 +69404,10 @@
    "at": 141,
    "topic": "skills",
    "text": {
-    "en": "Her 影子行头 now gives Ultimate Might for every 200 points instead of 300 and adds as much Incantation Might, lifting her Ultimate Might from about 15% to about 25% with the same Incantation Might on top.",
-    "zh-tw": "她的影子行頭改為每 200 點提供儀式威力（原本 300 點），還多給等量的術法威力，儀式威力從約 15% 提高到約 25%，另有等量術法威力。",
-    "ja": "影子行头のアルティメット威力は300点ごとから200点ごとになり、同じ量のスペル威力も加わる。アルティメット威力は約15%から約25%に上がり、同量のスペル威力も付く。",
-    "ko": "影子行头의 최종 술식 위력이 300점당에서 200점당으로 바뀌고 같은 양의 마법 위력도 붙는다. 최종 술식 위력은 약 15%에서 약 25%로 오르고 같은 양의 마법 위력이 더해진다."
+    "en": "With her Euphoria, her Shadow Cloak gives Ultimate Might for every 200 points instead of 300 and adds as much Incantation Might, lifting her Ultimate Might at Portrait 0 from about 15% to about 25% with the same Incantation Might on top.",
+    "zh-tw": "狂想後，她的影子行頭改為每 200 點提供儀式威力（原本 300 點），還多給等量的術法威力，0 塑造時儀式威力從約 15% 提高到約 25%，另有等量術法威力。",
+    "ja": "狂想後は、影の装束のアルティメット威力が300点ごとから200点ごとになり、同じ量のスペル威力も加わる。塑造0でアルティメット威力は約15%から約25%に上がり、同量のスペル威力も付く。",
+    "ko": "광상 후에는 그림자 옷의 최종 술식 위력이 300점당에서 200점당으로 바뀌고 같은 양의 마법 위력도 붙는다. 형상 0에서 최종 술식 위력은 약 15%에서 약 25%로 오르고 같은 양의 마법 위력이 더해진다."
    }
   },
   {
@@ -69416,10 +69416,10 @@
    "at": 172,
    "topic": "skills",
    "text": {
-    "en": "When her Ultimate grants 影子盛宴, it adds 12% DMG Bonus for every 4,000 Max HP she has, up to 60%, so 20,000 Max HP reaches the full bonus, easy even without Bloodtithe allies raising her HP.",
-    "zh-tw": "她開大給予影子盛宴時，每 4,000 生命上限追加 12% 創傷加成，最多 60%；只要 20,000 生命上限就能給滿，即使沒有薪血隊友加血量上限也很容易達成。",
-    "ja": "アルティメットで影子盛宴を与えるとき、最大HP4,000ごとにダメージボーナス12%を追加し、最大60%になる。最大HP20,000で満額に届き、血の薪の味方による最大HP増加がなくても容易だ。",
-    "ko": "최종 술식으로 影子盛宴을 줄 때 최대 HP 4,000마다 피해 보너스 12%를 더해 최대 60%가 된다. 최대 HP 20,000이면 최대치에 닿고, 신혈 아군이 최대 HP를 올려 주지 않아도 쉽게 달성한다."
+    "en": "With her Euphoria, when her Ultimate grants Shadow Feast, it adds 12% DMG Bonus for every 4,000 Max HP she has, up to 60%, so 20,000 Max HP reaches the full bonus, easy even without Bloodtithe allies raising her HP.",
+    "zh-tw": "狂想後，她開大給予影子盛宴時，每 4,000 生命上限追加 12% 創傷加成，最多 60%；只要 20,000 生命上限就能給滿，即使沒有薪血隊友加血量上限也很容易達成。",
+    "ja": "狂想後は、アルティメットで影の盛宴を与えるとき、最大HP4,000ごとにダメージボーナス12%を追加し、最大60%になる。最大HP20,000で満額に届き、血の薪の味方による最大HP増加がなくても容易だ。",
+    "ko": "광상 후에는 최종 술식으로 그림자 연회를 줄 때 최대 HP 4,000마다 피해 보너스 12%를 더해 최대 60%가 된다. 최대 HP 20,000이면 최대치에 닿고, 신혈 아군이 최대 HP를 올려 주지 않아도 쉽게 달성한다."
    }
   },
   {
@@ -69428,10 +69428,10 @@
    "at": 193,
    "topic": "play",
    "text": {
-    "en": "Her Ultimate buff now lasts 2 rounds instead of 1; at Portray 1 it lasts 3, and the AP saved can go into more Bloodtithe.",
-    "zh-tw": "她的大招增益從 1 回合延長為 2 回合；1 塑造時可達 3 回合，省下的行動點可以換成更多薪血點數。",
-    "ja": "アルティメットのバフは1ターンから2ターンに延び、形象1なら3ターン続く。浮いた行動回数は血の薪を増やすのに使える。",
-    "ko": "최종 술식 버프가 1턴에서 2턴으로 늘었고, 형상 1이면 3턴 지속된다. 아낀 행동 횟수는 신혈을 더 모으는 데 쓸 수 있다."
+    "en": "Her Euphoria lengthens her Ultimate buff from 1 round to 2; at Portrait 1 it lasts 3, and the AP saved can go into more Bloodtithe.",
+    "zh-tw": "狂想後，她的大招增益從 1 回合延長為 2 回合；1 塑造時可達 3 回合，省下的行動點可以換成更多薪血點數。",
+    "ja": "狂想後、アルティメットのバフは1ターンから2ターンに延び、塑造1なら3ターン続く。浮いた行動回数は血の薪を増やすのに使える。",
+    "ko": "광상 후 최종 술식 버프가 1턴에서 2턴으로 늘고, 형상 1이면 3턴 지속된다. 아낀 행동 횟수는 신혈을 더 모으는 데 쓸 수 있다."
    }
   },
   {
@@ -69440,10 +69440,10 @@
    "at": 222,
    "topic": "role",
    "text": {
-    "en": "For a single target her buffs come to 60% DMG Bonus, about 5,100 HP, about 27% Incantation and Ultimate Might, and about 27% Critical DMG.",
-    "zh-tw": "她對單體的增益合計：60% 創傷加成、約 5,100 生命值、約 27% 術法／儀式威力、約 27% 暴擊創傷。",
-    "ja": "単体への支援は、ダメージボーナス60%、HP約5,100、スペル威力とアルティメット威力が約27%、クリティカルダメージ約27%になる。",
-    "ko": "단일 대상 지원은 피해 보너스 60%, HP 약 5,100, 마법 위력과 최종 술식 위력 약 27%, 치명타 피해 약 27%다."
+    "en": "With her Euphoria, for a single target her buffs come to 60% DMG Bonus, about 5,100 HP, about 27% Incantation and Ultimate Might, and about 27% Critical DMG.",
+    "zh-tw": "狂想後，她對單體的增益合計：60% 創傷加成、約 5,100 生命值、約 27% 術法／儀式威力、約 27% 暴擊創傷。",
+    "ja": "狂想後の単体への支援は、ダメージボーナス60%、HP約5,100、スペル威力とアルティメット威力が約27%、クリティカルダメージ約27%になる。",
+    "ko": "광상 후 단일 대상 지원은 피해 보너스 60%, HP 약 5,100, 마법 위력과 최종 술식 위력 약 27%, 치명타 피해 약 27%다."
    }
   },
   {
@@ -69452,10 +69452,10 @@
    "at": 230,
    "topic": "role",
    "text": {
-    "en": "She is now the best survival pick for a Bloodtithe team and dependable outside it, since her protection, Moxie and buffs hardly rely on Bloodtithe allies and her Moxie storage, like that of {arc:佩施塔}, has no condition.",
-    "zh-tw": "她現在是薪血隊的最優生存位，在薪血隊外也相當可靠：保人、激情回轉與屬性增益幾乎不依賴薪血隊友，激情存儲也和{arc:佩施塔}一樣沒有條件。",
-    "ja": "今の彼女は血の薪編成で最良の生存役で、編成の外でも頼れる。守り、モキシー、ステータス支援は血の薪の味方にほとんど頼らず、モキシー保存も{arc:佩施塔}と同じく条件がない。",
-    "ko": "이제 그녀는 신혈 파티의 최고 생존 캐릭터이며 파티 밖에서도 믿을 만하다. 보호, 열정 회전, 스탯 지원이 신혈 아군에 거의 기대지 않고, 열정 저장도 {arc:佩施塔}처럼 조건이 없다."
+    "en": "In version 4.2, with her Euphoria, she is the best survival pick for a Bloodtithe team and dependable outside it, since her protection, Moxie and buffs hardly rely on Bloodtithe allies and her Moxie storage, like that of {arc:佩施塔}, has no condition.",
+    "zh-tw": "以 4.2 版來說，狂想後的她是薪血隊的最優生存位，在薪血隊外也相當可靠：保人、激情回轉與屬性增益幾乎不依賴薪血隊友，激情存儲也和{arc:佩施塔}一樣沒有條件。",
+    "ja": "バージョン 4.2 の血の薪編成では、狂想後の彼女が最良の生存役で、編成の外でも頼れる。守り、モキシー、ステータス支援は血の薪の味方にほとんど頼らず、モキシー保存も{arc:佩施塔}と同じく条件がない。",
+    "ko": "4.2 버전 기준으로 광상 후의 그녀는 신혈 파티의 최고 생존 캐릭터이며 파티 밖에서도 믿을 만하다. 보호, 열정 회전, 스탯 지원이 신혈 아군에 거의 기대지 않고, 열정 저장도 {arc:佩施塔}처럼 조건이 없다."
    }
   },
   {
@@ -69464,10 +69464,10 @@
    "at": 24,
    "topic": "role",
    "text": {
-    "en": "Her second Euphoria makes her a Mineral main damage dealer for Conduit teams.",
-    "zh-tw": "她的第二個狂想讓她成為岩系的術具主 C。",
-    "ja": "2つ目の狂想で岩の術具メインアタッカーになる。",
-    "ko": "두 번째 광상으로 암석 계열 마도구 메인 딜러가 된다."
+    "en": "Her second Euphoria makes her a single-target Mineral main damage dealer for Conduit teams.",
+    "zh-tw": "她的第二個狂想讓她成為岩系的單體術具主 C。",
+    "ja": "2つ目の狂想で岩の単体向け術具メインアタッカーになる。",
+    "ko": "두 번째 광상으로 암석 계열 단일 대상 마도구 메인 딜러가 된다."
    }
   },
   {
@@ -69476,10 +69476,10 @@
    "at": 270,
    "topic": "skills",
    "text": {
-    "en": "Like {arc:双生舞伶}, she folds several follow-up attacks into one attack, and she no longer needs much care over the colour of her orbs, since a Conduit arcanist usually casts one kind of incantation a round.",
-    "zh-tw": "她和{arc:双生舞伶}一樣能把多次追擊融入一次攻擊，也不必太在意身旁小球的顏色，因為術具角色通常一回合只放一種小技能。",
-    "ja": "{arc:双生舞伶}と同じく複数の追撃を1回の攻撃にまとめられ、術具キャラは普通1ターンに1種類のスペルしか使わないので、周りの球の色をあまり気にしなくてよい。",
-    "ko": "{arc:双生舞伶}처럼 여러 번의 추격을 한 번의 공격에 담을 수 있고, 마도구 캐릭터는 보통 한 턴에 한 종류의 주문만 쓰므로 주변 구슬 색을 크게 신경 쓸 필요가 없다."
+    "en": "With her second Euphoria, much as {arc:双生舞伶} gather 12 energy into one Ultimate, she folds several follow-up attacks into one attack, and she no longer needs much care over the colour of her orbs, since a Conduit arcanist usually casts one kind of incantation a round.",
+    "zh-tw": "開啟第二個狂想後，類似{arc:双生舞伶}把 12 點能量匯聚到一發大招，她能把多次追擊融入一次攻擊，也不必太在意身旁小球的顏色，因為術具角色通常一回合只放一種小技能。",
+    "ja": "2つ目の狂想の後は、{arc:双生舞伶}が12点のエネルギーを1回のアルティメットに集めるように、彼女は複数の追撃を1回の攻撃にまとめられ、術具キャラは普通1ターンに1種類のスペルしか使わないので、周りの球の色をあまり気にしなくてよい。",
+    "ko": "두 번째 광상 후에는 {arc:双生舞伶}가 에너지 12점을 최종 술식 한 번에 모으듯, 그녀는 여러 번의 추격을 한 번의 공격에 담을 수 있고, 마도구 캐릭터는 보통 한 턴에 한 종류의 주문만 쓰므로 주변 구슬 색을 크게 신경 쓸 필요가 없다."
    }
   },
   {
@@ -69488,10 +69488,10 @@
    "at": 298,
    "topic": "skills",
    "text": {
-    "en": "Once her incantations have spent the Conduit energy and she has enough 同调值, she casts her Ultimate last, which uses that round's energy level in full, since her Ultimate's multiplier and Ultimate Might rise with it.",
+    "en": "Once her incantations have spent the Conduit energy and she has enough Harmonization, she casts her Ultimate last, which uses that round's energy level in full, since her Ultimate's multiplier and Ultimate Might rise with it.",
     "zh-tw": "小技能把能量打乾淨、同調值又夠時，她會把大招放在最後，好吃滿本回合的耗能等級，因為她的大招倍率和儀式威力都隨耗能等級提升。",
-    "ja": "スペルで術具のエネルギーを使い切り同调值が足りると、アルティメットを最後に撃つ。アルティメットの倍率とアルティメット威力はそのターンの消費段階で上がるので、それを最大限に生かせる。",
-    "ko": "주문으로 마도구 에너지를 다 쓰고 同调值가 충분하면 최종 술식을 마지막에 쓴다. 최종 술식의 배율과 최종 술식 위력이 그 턴의 소모 단계에 따라 오르므로 이를 최대로 활용한다."
+    "ja": "スペルで術具のエネルギーを使い切り同調値が足りると、アルティメットを最後に撃つ。アルティメットの倍率とアルティメット威力はそのターンの消費段階で上がるので、それを最大限に生かせる。",
+    "ko": "주문으로 마도구 에너지를 다 쓰고 조율 수치가 충분하면 최종 술식을 마지막에 쓴다. 최종 술식의 배율과 최종 술식 위력이 그 턴의 소모 단계에 따라 오르므로 이를 최대로 활용한다."
    }
   },
   {
@@ -69500,10 +69500,10 @@
    "at": 326,
    "topic": "skills",
    "text": {
-    "en": "She casts her Ultimate every round: both incantations turn each energy into about 10 同调值 on average, and her Ultimate supplies energy of its own.",
+    "en": "She casts her Ultimate every round: both incantations turn each energy into about 10 Harmonization on average, and her Ultimate supplies energy of its own.",
     "zh-tw": "她每回合都能開大：兩個小技能平均每點岩能量都換到約 10 點同調值，大招本身也額外提供能量。",
-    "ja": "毎ターンアルティメットを撃てる。2つのスペルはどちらもエネルギー1点あたり平均約10の同调值を生み、アルティメット自体もエネルギーを補給する。",
-    "ko": "매 턴 최종 술식을 쓸 수 있다. 두 주문 모두 에너지 1점당 평균 약 10의 同调值를 만들고, 최종 술식 자체도 에너지를 보충한다."
+    "ja": "毎ターンアルティメットを撃てる。2つのスペルはどちらもエネルギー1点あたり平均約10の同調値を生み、アルティメット自体もエネルギーを補給する。",
+    "ko": "매 턴 최종 술식을 쓸 수 있다. 두 주문 모두 에너지 1점당 평균 약 10의 조율 수치를 만들고, 최종 술식 자체도 에너지를 보충한다."
    }
   },
   {
@@ -69512,10 +69512,10 @@
    "at": 365,
    "topic": "skills",
    "text": {
-    "en": "Her Ultimate crushes her orbs and leaves two white ones; crushing three of one colour, the usual case, gives an AP-free card next round worth 2 energy plus 8% ATK and 10% Critical Rate that round.",
-    "zh-tw": "她的大招會捏碎身旁所有星球並生成兩顆白球；通常一次能捏碎三顆同色球，下回合得到一張不佔行動點的預備能量牌，提供 2 點能量，並在本回合加 8% 攻擊、10% 暴擊率。",
-    "ja": "アルティメットで周りの球をすべて砕き、白い球を2つ残す。普通は同色を3つ砕けるので、翌ターンに行動回数を使わない予備のエネルギーカードを得て、エネルギー2点とそのターンの攻撃力8%・クリティカル率10%を得る。",
-    "ko": "최종 술식이 주변 구슬을 모두 깨고 흰 구슬 2개를 남긴다. 보통 같은 색 3개를 깨므로 다음 턴에 행동 횟수를 쓰지 않는 예비 에너지 카드를 얻어, 에너지 2점과 그 턴의 공격 8%·치명타율 10%를 받는다."
+    "en": "With her second Euphoria (at Portrait 0), her Ultimate crushes her orbs and leaves two white ones; crushing three of one colour, the usual case, gives an AP-free card next round worth 2 energy plus 8% ATK and 10% Critical Rate that round.",
+    "zh-tw": "開啟第二個狂想後（0 塑造），她的大招會捏碎身旁所有星球並生成兩顆白球；通常一次能捏碎三顆同色球，下回合得到一張不佔行動點的預備能量牌，提供 2 點能量，並在本回合加 8% 攻擊、10% 暴擊率。",
+    "ja": "2つ目の狂想の後（塑造0）、アルティメットで周りの球をすべて砕き、白い球を2つ残す。普通は同色を3つ砕けるので、翌ターンに行動回数を使わない予備のエネルギーカードを得て、エネルギー2点とそのターンの攻撃力8%・クリティカル率10%を得る。",
+    "ko": "두 번째 광상 후(형상 0) 최종 술식이 주변 구슬을 모두 깨고 흰 구슬 2개를 남긴다. 보통 같은 색 3개를 깨므로 다음 턴에 행동 횟수를 쓰지 않는 예비 에너지 카드를 얻어, 에너지 2점과 그 턴의 공격 8%·치명타율 10%를 받는다."
    }
   },
   {
@@ -69524,10 +69524,10 @@
    "at": 385,
    "topic": "skills",
    "text": {
-    "en": "A white orb pushed out becomes a 3-round stack of 24% Incantation Might, up to 3 stacks, so once the loop runs she needs only 6 more energy a round to cast her Ultimate every round with up to 72% Incantation Might.",
-    "zh-tw": "白球被頂掉時會變成持續 3 回合、每層 24% 術法威力的增益，最多 3 層；循環一旦建立，每回合只要再出 6 點能量，她就能每回合開大並拿到最高 72% 術法威力。",
-    "ja": "押し出された白い球は1層あたりスペル威力24%・3ターン持続の強化になり、最大3層。循環ができれば、毎ターンあと6点のエネルギーを出すだけで毎ターンアルティメットを撃ち、最大72%のスペル威力を得る。",
-    "ko": "밀려난 흰 구슬은 중첩당 마법 위력 24%, 3턴 지속 강화가 되며 최대 3중첩이다. 순환이 갖춰지면 매 턴 에너지 6점만 더 내면 매 턴 최종 술식을 쓰고 최대 72% 마법 위력을 얻는다."
+    "en": "With her second Euphoria (at Portrait 0), a white orb pushed out becomes a 3-round stack of 24% Incantation Might, up to 3 stacks, so once the loop runs she needs only 6 more energy a round to cast her Ultimate every round with up to 72% Incantation Might.",
+    "zh-tw": "開啟第二個狂想後（0 塑造），白球被頂掉時會變成持續 3 回合、每層 24% 術法威力的增益，最多 3 層；循環一旦建立，每回合只要再出 6 點能量，她就能每回合開大並拿到最高 72% 術法威力。",
+    "ja": "2つ目の狂想の後（塑造0）、押し出された白い球は1層あたりスペル威力24%・3ターン持続の強化になり、最大3層。循環ができれば、毎ターンあと6点のエネルギーを出すだけで毎ターンアルティメットを撃ち、最大72%のスペル威力を得る。",
+    "ko": "두 번째 광상 후(형상 0) 밀려난 흰 구슬은 중첩당 마법 위력 24%, 3턴 지속 강화가 되며 최대 3중첩이다. 순환이 갖춰지면 매 턴 에너지 6점만 더 내면 매 턴 최종 술식을 쓰고 최대 72% 마법 위력을 얻는다."
    }
   },
   {
@@ -69536,10 +69536,10 @@
    "at": 416,
    "topic": "play",
    "text": {
-    "en": "She enters battle with 40 同调值, so spending 6 energy on her at the start is enough to set the loop going.",
+    "en": "She enters battle with 40 Harmonization, so spending 6 energy on her at the start is enough to set the loop going.",
     "zh-tw": "她進場就帶 40 點同調值，只要開局讓她消耗 6 點能量就能進入循環。",
-    "ja": "戦闘開始時に同调值を40持っているので、序盤に彼女で6点のエネルギーを使えば循環に入れる。",
-    "ko": "전투 시작 시 同调值 40을 갖고 있으므로, 초반에 그녀로 에너지 6점을 쓰면 순환에 들어간다."
+    "ja": "戦闘開始時に同調値を40持っているので、序盤に彼女で6点のエネルギーを使えば循環に入れる。",
+    "ko": "전투 시작 시 조율 수치 40을 갖고 있으므로, 초반에 그녀로 에너지 6점을 쓰면 순환에 들어간다."
    }
   },
   {
@@ -69548,10 +69548,10 @@
    "at": 437,
    "topic": "skills",
    "text": {
-    "en": "Her first incantation spends 2 energy on a 900% single-target hit for 20 同调值, and can spend up to 4 more energy, each 2 adding another 900% and 20 同调值 and creating a yellow orb before the hit lands.",
-    "zh-tw": "她的一技能消耗 2 點能量打出 900% 單體攻擊並得 20 點同調值，還可再多耗最多 4 點能量，每 2 點再加 900% 倍率與 20 點同調值，並在傷害結算前生成一顆黃球。",
-    "ja": "1つ目のスペルはエネルギー2点で900%の単体攻撃と同调值20を得て、さらに最大4点を追加で使える。2点ごとに倍率900%と同调值20が加わり、ダメージ計算の前に黄色の球が1つできる。",
-    "ko": "첫 번째 주문은 에너지 2점으로 900% 단일 공격과 同调值 20을 얻고, 최대 4점을 더 쓸 수 있다. 2점마다 배율 900%와 同调值 20이 더해지고, 피해 계산 전에 노란 구슬이 하나 생긴다."
+    "en": "With her second Euphoria, her first incantation spends 2 energy on a 900% (at Portrait 0) single-target hit for 20 Harmonization, and can spend up to 4 more energy, each 2 adding another 900% and 20 Harmonization. Every 2 energy spent, the first 2 included, creates a yellow orb before the hit lands, so 6 energy makes 3.",
+    "zh-tw": "開啟第二個狂想後，她的一技能消耗 2 點能量打出 900%（0 塑造）單體攻擊並得 20 點同調值，還可再多耗最多 4 點能量，每 2 點再加 900% 倍率與 20 點同調值。包含最初的 2 點在內，每消耗 2 點就在傷害結算前生成一顆黃球，耗 6 點共 3 顆。",
+    "ja": "2つ目の狂想の後、1つ目のスペルはエネルギー2点で900%（塑造0）の単体攻撃と同調値20を得て、さらに最大4点を追加で使え、2点ごとに倍率900%と同調値20が加わる。最初の2点も含め、2点使うごとにダメージ計算の前に黄色の球が1つでき、6点なら3つになる。",
+    "ko": "두 번째 광상 후 첫 번째 주문은 에너지 2점으로 900%(형상 0) 단일 공격과 조율 수치 20을 얻고, 최대 4점을 더 쓸 수 있으며 2점마다 배율 900%와 조율 수치 20이 더해진다. 처음 2점을 포함해 2점을 쓸 때마다 피해 계산 전에 노란 구슬이 하나 생겨, 6점이면 3개가 된다."
    }
   },
   {
@@ -69560,10 +69560,10 @@
    "at": 478,
    "topic": "skills",
    "text": {
-    "en": "Her second incantation works the same way with a 675% hit on two targets and red orbs instead.",
-    "zh-tw": "她的二技能架構與一技能相同，只是換成 675% 倍率的二目標攻擊，生成的球換成紅球。",
-    "ja": "2つ目のスペルも仕組みは同じで、倍率675%の2体攻撃になり、できる球が赤になる。",
-    "ko": "두 번째 주문도 구조는 같고, 배율 675%의 2인 공격이 되며 생기는 구슬이 빨간색이 된다."
+    "en": "With her second Euphoria, her second incantation works the same way with a 675% (at Portrait 0) hit on two targets and red orbs instead.",
+    "zh-tw": "開啟第二個狂想後，她的二技能架構與一技能相同，只是換成 675%（0 塑造）倍率的二目標攻擊，生成的球換成紅球。",
+    "ja": "2つ目の狂想の後、2つ目のスペルも仕組みは同じで、倍率675%（塑造0）の2体攻撃になり、できる球が赤になる。",
+    "ko": "두 번째 광상 후 두 번째 주문도 구조는 같고, 배율 675%(형상 0)의 2인 공격이 되며 생기는 구슬이 빨간색이 된다."
    }
   },
   {
@@ -69604,9 +69604,9 @@
    "at": 507,
    "topic": "team:纯岩术具队",
    "text": {
-    "en": "At Portray 0, {arc:小瑞安侬} cannot replace {arc:赫多涅}, whose Energy refill and high buffs stand apart; and with {arc:小瑞安侬} in place of {arc:珐琅眼}, her Critical Rate falls below 50% and her expected damage drops sharply.",
+    "en": "At Portrait 0, {arc:小瑞安侬} cannot replace {arc:赫多涅}, whose Energy refill and high buffs stand apart; and with {arc:小瑞安侬} in place of {arc:珐琅眼}, her Critical Rate falls below 50% and her expected damage drops sharply.",
     "zh-tw": "同為 0 塑造時，{arc:小瑞安侬}撼動不了{arc:赫多涅}出色的補能量機制與高額加成；用{arc:小瑞安侬}換掉{arc:珐琅眼}的話，她的暴擊率會跌破 50%，期望傷害大打折扣。",
-    "ja": "同じ形象0なら、{arc:赫多涅}の優れたエネルギー補給と高い強化は{arc:小瑞安侬}では代えられない。{arc:珐琅眼}を{arc:小瑞安侬}に替えると、彼女のクリティカル率は50%を割り、期待ダメージが大きく落ちる。",
+    "ja": "同じ塑造0なら、{arc:赫多涅}の優れたエネルギー補給と高い強化は{arc:小瑞安侬}では代えられない。{arc:珐琅眼}を{arc:小瑞安侬}に替えると、彼女のクリティカル率は50%を割り、期待ダメージが大きく落ちる。",
     "ko": "같은 형상 0이라면 {arc:赫多涅}의 뛰어난 에너지 보충과 높은 강화는 {arc:小瑞安侬}이 대신할 수 없다. {arc:珐琅眼}를 {arc:小瑞安侬}으로 바꾸면 그녀의 치명타율이 50% 아래로 떨어져 기대 피해가 크게 준다."
    }
   },
@@ -69680,10 +69680,10 @@
    "at": 543,
    "topic": "psychube",
    "text": {
-    "en": "Though {psy:圣歌应缄默} is a Conduit support Psychube, its self buff and its team buff, which the wearer also receives, add up; with 380 ATK, 24% Critical DMG and 16% DMG Bonus, no other Psychube rivals it, and Conduit teams have few good general damage Psychubes.",
-    "zh-tw": "{psy:圣歌应缄默}雖是術具輔助心相，但它給攜帶者的自增傷、攜帶者也吃得到的團隊增益都不能忽視；380 攻擊、24% 暴擊創傷與 16% 創傷加成，其他心相裡找不到能抗衡的，術具體系也沒有太多好用的通用輸出心相。",
-    "ja": "{psy:圣歌应缄默}は術具の支援用心相だが、装備者自身への強化と、装備者も受ける味方全体への強化は無視できない。攻撃力380、クリティカルダメージ24%、ダメージボーナス16%に、ほかの心相はどれも及ばず、術具編成には使いやすい汎用の火力心相も少ない。",
-    "ko": "{psy:圣歌应缄默}는 마도구 지원 의지지만, 장착자 자신의 강화와 장착자도 받는 아군 전체 강화를 무시할 수 없다. 공격 380, 치명타 피해 24%, 피해 보너스 16%에 맞설 다른 의지가 없고, 마도구 파티에는 쓸 만한 범용 딜 의지도 적다."
+    "en": "Though {psy:圣歌应缄默} is a Conduit support Psychube, its self buff and its team buff, which the wearer also receives, add up; with 380 ATK, 24% Critical DMG and, at Amplification 5, 16% DMG Bonus on a Mineral wearer and up to 16% Conduit Might, no other Psychube rivals it. The main reason is that Conduit teams have few good general damage Psychubes.",
+    "zh-tw": "{psy:圣歌应缄默}雖是術具輔助心相，但它給攜帶者的自增傷、攜帶者也吃得到的團隊增益都不能忽視；380 攻擊、24% 暴擊創傷，加上增幅 5 時岩靈感攜帶者的 16% 創傷加成與最多 16% 術具威力，其他心相裡找不到能抗衡的；最主要的原因是術具體系沒有太多好用的通用輸出心相。",
+    "ja": "{psy:圣歌应缄默}は術具の支援用心相だが、装備者自身への強化と、装備者も受ける味方全体への強化は無視できない。攻撃力380、クリティカルダメージ24%に、増幅5では岩本源の装備者のダメージボーナス16%と最大16%の術具威力が加わり、ほかの心相はどれも及ばない。最大の理由は、術具編成に使いやすい汎用の火力心相が少ないことだ。",
+    "ko": "{psy:圣歌应缄默}는 마도구 지원 의지지만, 장착자 자신의 강화와 장착자도 받는 아군 전체 강화를 무시할 수 없다. 공격 380, 치명타 피해 24%에, 증폭 5에서 암석 영감 장착자의 피해 보너스 16%와 최대 16%의 마도구 위력까지 더하면 맞설 다른 의지가 없다. 가장 큰 이유는 마도구 파티에 쓸 만한 범용 딜 의지가 적다는 점이다."
    }
   },
   {
@@ -69692,7 +69692,7 @@
    "at": 570,
    "topic": "resonance",
    "text": {
-    "en": "For her Resonance, keep Critical Rate at its cap and stack as much ATK as possible.",
+    "en": "The creator keeps her Critical Rate at its cap in Resonance and stacks as much ATK as possible.",
     "zh-tw": "共鳴在保證滿暴擊的前提下盡量堆高攻擊。",
     "ja": "共鳴はクリティカル率を上限に保ったうえで攻撃力をできるだけ積む。",
     "ko": "공명은 치명타율을 최대로 유지하면서 공격을 최대한 쌓는다."
@@ -69716,10 +69716,10 @@
    "at": 596,
    "topic": "play",
    "text": {
-    "en": "Follow a fixed three-round cycle: the energy needed is 8, 14 and 18 in rounds 1 to 3, then 12, 12 and 18 in rounds 4 to 6, which repeat, counting energy that skills add, such as the 2 from {arc:赫多涅}'s first incantation.",
-    "zh-tw": "公式化走三回合循環：第 1 至 3 回合的能量需求是 8、14、18，之後第 4 至 6 回合是 12、12、18 並重複，已算進技能提供的額外能量，例如{arc:赫多涅}一技能的 2 點。",
-    "ja": "3ターンの循環を型どおりに回す。必要なエネルギーは1〜3ターン目が8・14・18、以後4〜6ターン目が12・12・18で、これを繰り返す。{arc:赫多涅}の1つ目のスペルの2点など、スキルで加わる分は計算済みだ。",
-    "ko": "3턴 순환을 정해진 대로 돌린다. 필요한 에너지는 1~3턴 8·14·18, 이후 4~6턴 12·12·18이며 이를 반복한다. {arc:赫多涅} 첫 번째 주문의 2점처럼 스킬이 더해 주는 에너지는 계산에 넣었다."
+    "en": "春风满马 plays her in a fixed three-round cycle: it needs 8, 14 and 18 energy in rounds 1 to 3, then 12, 12 and 18 in rounds 4 to 6, which repeat, counting energy that skills add, such as the 2 from {arc:赫多涅}'s first incantation.",
+    "zh-tw": "春風滿馬的打法是公式化的三回合循環：第 1 至 3 回合的能量需求是 8、14、18，之後第 4 至 6 回合是 12、12、18 並重複，已算進技能提供的額外能量，例如{arc:赫多涅}一技能的 2 點。",
+    "ja": "春风满马は彼女を決まった3ターンの循環で使う。必要なエネルギーは1〜3ターン目が8・14・18、以後4〜6ターン目が12・12・18で、これを繰り返す。{arc:赫多涅}の1つ目のスペルの2点など、スキルで加わる分は計算済みだ。",
+    "ko": "春风满马는 그녀를 정해진 3턴 순환으로 쓴다. 필요한 에너지는 1~3턴 8·14·18, 이후 4~6턴 12·12·18이며 이를 반복한다. {arc:赫多涅} 첫 번째 주문의 2점처럼 스킬이 더해 주는 에너지는 계산에 넣었다."
    }
   },
   {
@@ -69728,10 +69728,10 @@
    "at": 620,
    "topic": "play",
    "text": {
-    "en": "She makes one AP-free 2-energy card each round; keep the one already in her deck for a burst round, where playing two such cards gives 16% ATK and 20% Critical Rate.",
-    "zh-tw": "她每回合都會生成一張不佔行動點的 2 能量特殊預備牌，卡組裡自帶的那張可以留到爆發回合，打兩張可得 16% 攻擊與 20% 暴擊率。",
-    "ja": "毎ターン行動回数を使わない2エネルギーの予備カードを1枚作る。デッキに最初からある1枚は爆発ターンまで取っておき、2枚使えば攻撃力16%とクリティカル率20%になる。",
-    "ko": "매 턴 행동 횟수를 쓰지 않는 2에너지 예비 카드를 1장 만든다. 덱에 원래 있는 1장은 폭딜 턴까지 아껴 두고, 2장을 쓰면 공격 16%와 치명타율 20%를 얻는다."
+    "en": "With her second Euphoria (at Portrait 0), she makes one AP-free 2-energy card each round, so the one already in her deck can wait for a burst round, where playing two such cards gives 16% ATK and 20% Critical Rate.",
+    "zh-tw": "開啟第二個狂想後（0 塑造），她每回合都會生成一張不佔行動點的 2 能量特殊預備牌，卡組裡自帶的那張可以留到爆發回合，打兩張可得 16% 攻擊與 20% 暴擊率。",
+    "ja": "2つ目の狂想の後（塑造0）、毎ターン行動回数を使わない2エネルギーの予備カードを1枚作る。デッキに最初からある1枚は爆発ターンまで取っておき、2枚使えば攻撃力16%とクリティカル率20%になる。",
+    "ko": "두 번째 광상 후(형상 0) 매 턴 행동 횟수를 쓰지 않는 2에너지 예비 카드를 1장 만든다. 덱에 원래 있는 1장은 폭딜 턴까지 아껴 두고, 2장을 쓰면 공격 16%와 치명타율 20%를 얻는다."
    }
   },
   {
@@ -69752,10 +69752,10 @@
    "at": 663,
    "topic": "portray",
    "text": {
-    "en": "With her Euphoria, Portray 2 raises the two 1-energy cards of her deck to 2 energy, adds self buffs to three kinds of her orbs and gives one more white orb, which brings one more energy at the start of each round and a chance at one more attack.",
-    "zh-tw": "狂想後，2 塑造把卡組中 2 張 1 點能量牌提升為 2 點，徹底消滅岩 1 能量，替三種占卜提供自增傷數值，大招給的白球也多一顆，每回合開始多得一點能量，有機會多打一發攻擊。",
-    "ja": "狂想後の形象2は、デッキにある1点のエネルギーカード2枚を2点に上げ、3種類の球に自己強化を付け、白い球も1つ増やす。毎ターン開始時にエネルギーが1点増え、攻撃を1回多く撃てることがある。",
-    "ko": "광상 후 형상 2는 덱에 있는 1점 에너지 카드 2장을 2점으로 올리고, 세 종류의 구슬에 자체 강화를 붙이며, 흰 구슬도 하나 늘린다. 매 턴 시작 시 에너지가 1점 늘어 공격을 한 번 더 할 기회가 생긴다."
+    "en": "With her Euphoria, Portrait 2 leaves both 1-energy cards of her deck at 2 energy, raises the self buffs of her three Divinations, the effects her orbs leave when removed, and gives one more white orb, which brings one more energy at the start of each round and a chance at one more attack.",
+    "zh-tw": "狂想後，2 塑造讓卡組中原本的 2 張 1 點能量牌都成為 2 點，徹底消滅岩 1 能量，並提升三種占卜的自增傷數值，大招給的白球也多一顆，每回合開始多得一點能量，有機會多打一發攻擊。",
+    "ja": "狂想後の塑造2は、デッキにあった1点のエネルギーカード2枚がどちらも2点になり、3種類の占い（球が取り除かれたときに得る効果）の自己強化の数値も上がり、白い球も1つ増やす。毎ターン開始時にエネルギーが1点増え、攻撃を1回多く撃てることがある。",
+    "ko": "광상 후 형상 2는 덱에 있던 1점 에너지 카드 2장이 모두 2점이 되게 하고, 세 종류 점술(구슬이 제거될 때 얻는 효과)의 자체 강화 수치를 올리며, 흰 구슬도 하나 늘린다. 매 턴 시작 시 에너지가 1점 늘어 공격을 한 번 더 할 기회가 생긴다."
    }
   },
   {
@@ -69764,9 +69764,9 @@
    "at": 697,
    "topic": "portray",
    "text": {
-    "en": "Under her Euphoria, Portray 1, 2 and 5 give somewhat larger gains than 3 and 4, but the curve is smooth overall.",
+    "en": "Under her Euphoria, Portrait 1, 2 and 5 give somewhat larger gains than 3 and 4, but the curve is smooth overall.",
     "zh-tw": "狂想下的塑造提升，1、2、5 塑造稍微大一些，但整體來看還算平滑。",
-    "ja": "狂想での形象の伸びは、形象1・2・5がやや大きいが、全体としてはなだらかだ。",
+    "ja": "狂想での塑造の伸びは、塑造1・2・5がやや大きいが、全体としてはなだらかだ。",
     "ko": "광상에서의 형상 상승폭은 형상 1·2·5가 조금 더 크지만, 전체적으로는 완만하다."
    }
   },
@@ -69778,7 +69778,7 @@
    "text": {
     "en": "Her Euphoria gives her ample multipliers and self buffs, smoother play and a strong Portray curve, making her the pick for Conduit main damage dealer for players who missed {arc:双生舞伶}.",
     "zh-tw": "狂想讓她有充裕的倍率與自增傷、更順手的玩法和可觀的塑造強度，是錯過{arc:双生舞伶}還想玩術具隊的玩家的優選術具主 C。",
-    "ja": "狂想で倍率と自己強化が十分になり、扱いやすさも形象の伸びも良い。{arc:双生舞伶}を逃したが術具編成を使いたい人にとって、術具のメインアタッカーとして第一の選択肢だ。",
+    "ja": "狂想で倍率と自己強化が十分になり、扱いやすさも塑造の伸びも良い。{arc:双生舞伶}を逃したが術具編成を使いたい人にとって、術具のメインアタッカーとして第一の選択肢だ。",
     "ko": "광상으로 배율과 자체 강화가 넉넉해지고, 운용이 매끄러우며 형상 성장도 좋다. {arc:双生舞伶}를 놓쳤지만 마도구 파티를 쓰고 싶다면 마도구 메인 딜러로 가장 먼저 고를 캐릭터다."
    }
   },
@@ -69848,10 +69848,10 @@
    "at": 448,
    "topic": "role",
    "text": {
-    "en": "Her place is in {arc:诺谛卡}'s team, whose Ultimate damage her extra ATK alone raises to 1.4 or even 1.5 times; with her other gains she is the support of the Bloodtithe team in this version.",
-    "zh-tw": "她的去處就是{arc:诺谛卡}的隊伍，單是額外攻擊力就讓{arc:诺谛卡}的大招傷害變為原本的 1.4 甚至 1.5 倍；加上其他收益，她是現版本的薪血核心輔助。",
-    "ja": "居場所は{arc:诺谛卡}の編成で、追加攻撃力だけで{arc:诺谛卡}のアルティメットのダメージは1.4倍、さらには1.5倍になる。ほかの利点も合わせ、現バージョンの血の薪編成のサポートだ。",
-    "ko": "그녀의 자리는 {arc:诺谛卡}의 파티로, 추가 공격력만으로 {arc:诺谛卡}의 최종 술식 피해가 1.4배, 나아가 1.5배가 된다. 다른 이득까지 더하면 현 버전 신혈 파티의 서포터다."
+    "en": "Her place is in {arc:诺谛卡}'s team, whose Ultimate damage her extra ATK alone raises to 1.4 or even 1.5 times; with her other gains she is the core support of the Bloodtithe team in version 4.2.",
+    "zh-tw": "她的去處就是{arc:诺谛卡}的隊伍，單是額外攻擊力就讓{arc:诺谛卡}的大招傷害變為原本的 1.4 甚至 1.5 倍；加上其他收益，她是 4.2 版薪血隊的核心輔助。",
+    "ja": "居場所は{arc:诺谛卡}の編成で、追加攻撃力だけで{arc:诺谛卡}のアルティメットのダメージは1.4倍、さらには1.5倍になる。ほかの利点も合わせ、バージョン 4.2 の血の薪編成の中核サポートだ。",
+    "ko": "그녀의 자리는 {arc:诺谛卡}의 파티로, 추가 공격력만으로 {arc:诺谛卡}의 최종 술식 피해가 1.4배, 나아가 1.5배가 된다. 다른 이득까지 더하면 4.2 버전 신혈 파티의 핵심 서포터다."
    }
   },
   {
@@ -69894,9 +69894,9 @@
    "at": 490,
    "topic": "team:薪血队",
    "text": {
-    "en": "With every member at Portray 0, {arc:塞梅尔维斯} with Euphoria has the edge: steady almost everywhere, and best in low- to mid-pressure fights with no Afflatus advantage.",
+    "en": "With every member at Portrait 0, {arc:塞梅尔维斯} with Euphoria has the edge: steady almost everywhere, and best in low- to mid-pressure fights with no Afflatus advantage.",
     "zh-tw": "全員 0 塑造時，狂想{arc:塞梅尔维斯}勝算較大，幾乎在所有環境都穩定，更適合中低壓、無剋制的環境。",
-    "ja": "全員が形象0なら狂想の{arc:塞梅尔维斯}が有利で、ほぼどの環境でも安定し、中低圧で有利属性のない環境に特に向く。",
+    "ja": "全員が塑造0なら狂想の{arc:塞梅尔维斯}が有利で、ほぼどの環境でも安定し、中低圧で相性有利のない環境に特に向く。",
     "ko": "전원이 형상 0일 때는 광상 {arc:塞梅尔维斯}가 유리하다. 거의 모든 환경에서 안정적이고, 중저압에 상성 우위가 없는 환경에 더 어울린다."
    }
   },
@@ -69908,7 +69908,7 @@
    "text": {
     "en": "{arc:小瑞安侬} suits high-pressure fights, where enemy attacks build Bloodtithe, and fights where {arc:诺谛卡} has the Afflatus advantage.",
     "zh-tw": "{arc:小瑞安侬}更適合能借敵方攻擊疊薪血的高壓環境，以及{arc:诺谛卡}能剋制敵方的關卡。",
-    "ja": "{arc:小瑞安侬}は、敵の攻撃で血の薪を溜められる高圧の環境と、{arc:诺谛卡}が敵に有利属性を取れる戦闘に向く。",
+    "ja": "{arc:小瑞安侬}は、敵の攻撃で血の薪を溜められる高圧の環境と、{arc:诺谛卡}が敵に相性有利を取れる戦闘に向く。",
     "ko": "{arc:小瑞安侬}은 적의 공격으로 신혈을 쌓을 수 있는 고압 환경과 {arc:诺谛卡}가 상성 우위를 갖는 전투에 더 어울린다."
    }
   },
@@ -69918,8 +69918,8 @@
    "at": 541,
    "topic": "play",
    "text": {
-    "en": "Early in a fight, have her play her second incantation every round to stack the Max HP bonus quickly: one on {arc:塞梅尔维斯} for a stack of material from her Ultimate, the rest on {arc:诺谛卡}.",
-    "zh-tw": "開局盡量讓她每回合出一張二技能，盡早疊滿生命加成：其中一張給{arc:塞梅尔维斯}，借她的大招刷一層素材，其餘大多給{arc:诺谛卡}。",
+    "en": "Early in a fight, the creator has her play her second incantation every round where possible to stack the Max HP bonus quickly: one on {arc:塞梅尔维斯} for a stack of material from her Ultimate, most of the rest on {arc:诺谛卡}.",
+    "zh-tw": "創作者開局盡量讓她每回合出一張二技能，盡早疊滿生命加成：其中一張給{arc:塞梅尔维斯}，借她的大招刷一層素材，其餘大多給{arc:诺谛卡}。",
     "ja": "序盤はできるだけ毎ターン2つ目のスペルを使い、最大HPの上昇を早く重ねる。1枚は{arc:塞梅尔维斯}に渡して彼女のアルティメットで素材を1層得て、残りはほとんど{arc:诺谛卡}に渡す。",
     "ko": "초반에는 가능한 한 매 턴 두 번째 주문을 써서 최대 HP 보너스를 빨리 쌓는다. 한 장은 {arc:塞梅尔维斯}에게 줘서 그녀의 최종 술식으로 재료를 1층 얻고, 나머지는 대부분 {arc:诺谛卡}에게 준다."
    }
@@ -69931,8 +69931,8 @@
    "topic": "play",
    "text": {
     "en": "Where enemies cast Ultimates rarely, the creator's rotation has {arc:诺谛卡} save Bloodtithe in advance and cast her Ultimate in each of 3 rounds inside one Ultimate buff of {arc:爱丝琳}, with the Ultimate buff of {arc:野树莓} with Euphoria also covering that window.",
-    "zh-tw": "敵方開大頻率偏低時，作者整理的出牌軸是讓{arc:诺谛卡}提前攢足薪血，在{arc:爱丝琳}一輪大招增益內每回合都開一次大，連開 3 回合，同時讓狂想{arc:野树莓}的大招增益也覆蓋這段輸出窗口。",
-    "ja": "敵のアルティメット頻度が低い場合、作者の手順では{arc:诺谛卡}が先に血の薪を溜め、{arc:爱丝琳}のアルティメットのバフ1回分の間に毎ターン、3ターン続けてアルティメットを撃ち、狂想の{arc:野树莓}のアルティメットのバフもその時間に重ねる。",
+    "zh-tw": "敵方開大頻率偏低時，創作者整理的出牌軸是讓{arc:诺谛卡}提前攢足薪血，在{arc:爱丝琳}一輪大招增益內每回合都開一次大，連開 3 回合，同時讓狂想{arc:野树莓}的大招增益也覆蓋這段輸出窗口。",
+    "ja": "敵のアルティメット頻度が低い場合、投稿者の手順では{arc:诺谛卡}が先に血の薪を溜め、{arc:爱丝琳}のアルティメットのバフ1回分の間に毎ターン、3ターン続けてアルティメットを撃ち、狂想の{arc:野树莓}のアルティメットのバフもその時間に重ねる。",
     "ko": "적의 최종 술식 빈도가 낮을 때, 제작자의 운용 순서는 {arc:诺谛卡}가 미리 신혈을 모아 두었다가 {arc:爱丝琳}의 최종 술식 버프 한 번 동안 매 턴, 3턴 연속으로 최종 술식을 쓰고, 광상 {arc:野树莓}의 최종 술식 버프도 그 구간에 겹치는 것이다."
    }
   },
@@ -69954,10 +69954,10 @@
    "at": 590,
    "topic": "psychube",
    "text": {
-    "en": "Her own Psychube is the strong first choice, for its HP and a Crit DMG bonus that costs almost nothing in a Bloodtithe team; the only next best seems to be {psy:新旧歌谣}, but her own one is already strong at Amplification 0, so it is better used un-amplified than replaced.",
-    "zh-tw": "強烈推薦她的專屬心相，除了提供充足生命值，還有在薪血隊裡幾乎無代價的爆傷加成；下位替代似乎只有{psy:新旧歌谣}，但專屬心相 0 增幅就有很強的收益，與其找替代，不如直接用 0 增幅的專屬。",
-    "ja": "彼女専用の意志が強くおすすめで、十分なHPに加え、血の薪編成ではほぼ代償なしの会心ダメージ上昇が付く。代わりは{psy:新旧歌谣}くらいのようだが、専用意志は増幅0でも効果が大きいので、代わりを探すより増幅0のまま使う方がよい。",
-    "ko": "그녀의 전용 의지를 강력 추천한다. 넉넉한 HP에 더해 신혈 파티에서는 거의 대가 없는 치명 피해 보너스가 붙는다. 대안은 {psy:新旧歌谣} 정도로 보이지만, 전용 의지는 증폭 0에서도 효과가 커서 대안을 찾기보다 증폭 0으로 쓰는 편이 낫다."
+    "en": "Her own Psychube is the strong first choice, for its HP and a Critical DMG bonus that costs almost nothing in a Bloodtithe team; the only next best seems to be {psy:新旧歌谣}, but her own one is already strong at Amplification 0, so using it un-amplified beats looking for a replacement.",
+    "zh-tw": "強烈推薦她的專屬心相，除了提供充足生命值，還有在薪血隊裡幾乎無代價的暴擊創傷加成；下位替代似乎只有{psy:新旧歌谣}，但專屬心相 0 增幅就有很強的收益，與其找替代，不如直接用 0 增幅的專屬。",
+    "ja": "彼女専用の心相が強くおすすめで、十分なHPに加え、血の薪編成ではほぼ代償なしのクリティカルダメージ上昇が付く。代わりは{psy:新旧歌谣}くらいのようだが、専用心相は増幅0でも効果が大きいので、代わりを探すより増幅0のまま使う方がよい。",
+    "ko": "그녀의 전용 의지를 강력 추천한다. 넉넉한 HP에 더해 신혈 파티에서는 거의 대가 없는 치명타 피해 보너스가 붙는다. 대안은 {psy:新旧歌谣} 정도로 보이지만, 전용 의지는 증폭 0에서도 효과가 커서 대안을 찾기보다 증폭 0으로 쓰는 편이 낫다."
    }
   },
   {
@@ -69978,10 +69978,10 @@
    "reply": 326589050112,
    "topic": "resonance",
    "text": {
-    "en": "For Tuning, the creator recommends Equanimity, which raises HP.",
-    "zh-tw": "調律推薦能增加生命值的安恬泰然。",
-    "ja": "調律は、HPを上げる泰然自若がおすすめ。",
-    "ko": "튜닝은 HP를 올리는 편안과 태연을 추천한다."
+    "en": "As the Resonance Pattern, the creator recommends Equanimity, which raises HP.",
+    "zh-tw": "共鳴調頻推薦能增加生命值的安恬泰然。",
+    "ja": "共鳴の変調は、HPを上げる泰然自若がおすすめ。",
+    "ko": "공명 변조는 HP를 올리는 편안과 태연을 추천한다."
    }
   },
   {
@@ -69992,9 +69992,9 @@
     "portray": 1
    },
    "value": {
-    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "en": "Portrait 0 is enough; one of the levels to add with resources to spare",
     "zh-tw": "0 塑即可；有餘力可追的塑造之一",
-    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ja": "塑造0で十分。余裕があれば追加する段階のひとつ",
     "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
    }
   },
@@ -70006,9 +70006,9 @@
     "portray": 2
    },
    "value": {
-    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "en": "Portrait 0 is enough; one of the levels to add with resources to spare",
     "zh-tw": "0 塑即可；有餘力可追的塑造之一",
-    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ja": "塑造0で十分。余裕があれば追加する段階のひとつ",
     "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
    }
   },
@@ -70020,9 +70020,9 @@
     "portray": 5
    },
    "value": {
-    "en": "Portray 0 is enough; one of the levels to add with resources to spare",
+    "en": "Portrait 0 is enough; one of the levels to add with resources to spare",
     "zh-tw": "0 塑即可；有餘力可追的塑造之一",
-    "ja": "形象0で十分。余裕があれば追加する段階のひとつ",
+    "ja": "塑造0で十分。余裕があれば追加する段階のひとつ",
     "ko": "형상 0으로 충분하며, 여유가 있으면 추가할 단계 중 하나"
    }
   },
@@ -70032,10 +70032,10 @@
    "at": 3,
    "topic": "role",
    "text": {
-    "en": "She is a strong new support of the Bloodtithe team: she raises her own and the whole team's HP, which speeds up Bloodtithe gain, and her Ultimate gives allies Ultimate Might, Incantation Might and Crit Rate.",
-    "zh-tw": "她是薪血體系新晉的強力輔助，提升自身與全隊生命值以加快薪血獲取，大招則為隊友提供儀式威力、術法威力與暴擊率。",
-    "ja": "血の薪編成の強力な新サポートで、自分と味方全体のHPを上げて血の薪の獲得を早め、アルティメットで味方にアルティメット威力、スペル威力、クリティカル率を与える。",
-    "ko": "신혈 파티의 강력한 신규 서포터로, 자신과 아군 전체의 HP를 올려 신혈 획득을 빠르게 하고, 최종 술식으로 아군에게 최종 술식 위력, 마법 위력, 치명타율을 준다."
+    "en": "She is a strong support of the Bloodtithe team, added in version 4.2: she raises her own and the whole team's HP, which speeds up Bloodtithe gain, and her Ultimate gives allies Ultimate Might, Incantation Might and Critical Rate.",
+    "zh-tw": "她是 4.2 版新增的薪血體系強力輔助，提升自身與全隊生命值以加快薪血獲取，大招則為隊友提供儀式威力、術法威力與暴擊率。",
+    "ja": "バージョン 4.2 で加わった血の薪編成の強力なサポートで、自分と味方全体のHPを上げて血の薪の獲得を早め、アルティメットで味方にアルティメット威力、スペル威力、クリティカル率を与える。",
+    "ko": "4.2 버전에 추가된 신혈 파티의 강력한 서포터로, 자신과 아군 전체의 HP를 올려 신혈 획득을 빠르게 하고, 최종 술식으로 아군에게 최종 술식 위력, 마법 위력, 치명타율을 준다."
    }
   },
   {
@@ -70044,7 +70044,7 @@
    "at": 85,
    "topic": "play",
    "text": {
-    "en": "In the first four rounds, play her second incantation first: on another teammate in rounds 1 and 3, and on {arc:诺谛卡} in rounds 2 and 4, so that {arc:诺谛卡} has the damage bonus when she casts her Ultimate in round 4.",
+    "en": "In the first four rounds, her second incantation usually comes first: on another teammate in rounds 1 and 3, and on {arc:诺谛卡} in rounds 2 and 4, so that {arc:诺谛卡} has the damage bonus when she casts her Ultimate in round 4.",
     "zh-tw": "前四回合一般優先放二技能：第 1、3 回合給其他隊友，第 2、4 回合給{arc:诺谛卡}，確保{arc:诺谛卡}在第 4 回合開大時吃到增傷。",
     "ja": "最初の4ターンは2つ目のスペルを優先し、1・3ターン目はほかの味方に、2・4ターン目は{arc:诺谛卡}に使う。{arc:诺谛卡}が4ターン目にアルティメットを撃つときにダメージ上昇が乗るようにするためだ。",
     "ko": "처음 4턴은 두 번째 주문을 우선하며, 1·3턴에는 다른 아군에게, 2·4턴에는 {arc:诺谛卡}에게 쓴다. {arc:诺谛卡}가 4턴에 최종 술식을 쓸 때 피해 증가를 받게 하기 위해서다."
@@ -70056,7 +70056,7 @@
    "at": 97,
    "topic": "play",
    "text": {
-    "en": "In most Mane's Bulletin and ordinary stages the boss casts its Ultimate in round 5, so play her first incantation on the enemy in round 5 to gain both kinds of Ultimate material, then cast her Ultimate in round 6.",
+    "en": "In most Mane's Bulletin and ordinary stages the boss casts its Ultimate in round 5, so the creator plays her first incantation on the enemy in round 5 to gain both kinds of material, then casts her Ultimate in round 6.",
     "zh-tw": "絕大多數鬃毛郵報與常規副本的首領會在第 5 回合放大招，所以第 5 回合對敵人放一技能，讓她同時拿到兩種特殊增益，第 6 回合再開大。",
     "ja": "たてがみ手配書や通常ステージの大半ではボスが5ターン目にアルティメットを撃つので、5ターン目に1つ目のスペルを敵に使って2種類の素材を両方得て、6ターン目に彼女のアルティメットを撃つ。",
     "ko": "갈기의 게시판과 일반 스테이지 대부분에서 보스는 5턴에 최종 술식을 쓰므로, 5턴에 첫 번째 주문을 적에게 써서 두 종류의 재료를 모두 얻고 6턴에 그녀의 최종 술식을 쓴다."
@@ -70068,10 +70068,10 @@
    "at": 179,
    "topic": "play",
    "text": {
-    "en": "Since she starts with one stack of each material, giving the mark to {arc:野树莓} with her second incantation in round 3 and letting {arc:野树莓} cast her Ultimate brings two stacks, and her Ultimate then gives the full buff for three rounds.",
-    "zh-tw": "由於她開局自帶一層飽餐之意與小零食，只要第 3 回合用二技能給{arc:野树莓}上印記，再讓{arc:野树莓}開大就能疊到兩層，此時她開大即可打出三回合完全體的儀式輔助。",
-    "ja": "彼女は各素材を1層ずつ持って始まるので、3ターン目に2つ目のスペルで{arc:野树莓}に印を付けて{arc:野树莓}にアルティメットを撃たせれば2層になり、そこで彼女のアルティメットを撃つと完全なバフが3ターン続く。",
-    "ko": "그녀는 각 재료를 1층씩 가지고 시작하므로, 3턴에 두 번째 주문으로 {arc:野树莓}에게 표식을 주고 {arc:野树莓}가 최종 술식을 쓰게 하면 2층이 되고, 이때 그녀가 최종 술식을 쓰면 완전한 버프가 3턴 동안 유지된다."
+    "en": "Since she starts with one stack of each material, giving the mark to {arc:野树莓} with her second incantation in round 3 and letting {arc:野树莓} cast her Ultimate brings the ally-side material to two stacks, and her Ultimate then gives the full buff for three rounds.",
+    "zh-tw": "由於她開局自帶一層飽餐致意與小零食，只要第 3 回合用二技能給{arc:野树莓}上印記，再讓{arc:野树莓}開大，飽餐致意就能疊到兩層，此時她開大即可打出三回合完全體的儀式輔助。",
+    "ja": "彼女は各素材を1層ずつ持って始まるので、3ターン目に2つ目のスペルで{arc:野树莓}に印を付けて{arc:野树莓}にアルティメットを撃たせれば味方側の素材が2層になり、そこで彼女のアルティメットを撃つと完全なバフが3ターン続く。",
+    "ko": "그녀는 각 재료를 1층씩 가지고 시작하므로, 3턴에 두 번째 주문으로 {arc:野树莓}에게 표식을 주고 {arc:野树莓}가 최종 술식을 쓰게 하면 아군 쪽 재료가 2층이 되고, 이때 그녀가 최종 술식을 쓰면 완전한 버프가 3턴 동안 유지된다."
    }
   },
   {
@@ -70092,7 +70092,7 @@
    "at": 216,
    "topic": "play",
    "text": {
-    "en": "Play her second incantation once in each of rounds 1 to 4 to fill her Max HP stacks as early as possible.",
+    "en": "The creator plays her second incantation once in each of rounds 1 to 4 where possible, which fills her Max HP stacks early.",
     "zh-tw": "盡量在第 1 到 4 回合每回合放一次二技能，盡早疊滿她的生命值。",
     "ja": "1〜4ターン目は毎ターン2つ目のスペルを1回使い、できるだけ早く最大HPを重ねきる。",
     "ko": "1~4턴에는 매 턴 두 번째 주문을 한 번씩 써서 최대 HP 중첩을 최대한 빨리 채운다."
@@ -70105,7 +70105,7 @@
    "topic": "play",
    "text": {
     "en": "Her two materials together make her Ultimate's support considerable, so in real fights it is best to collect both before casting it.",
-    "zh-tw": "小零食與飽餐之意帶來的儀式輔助能力相當可觀，實戰中最好盡量收集到這兩種增益後再開大。",
+    "zh-tw": "小零食與飽餐致意帶來的儀式輔助能力相當可觀，實戰中最好盡量收集到這兩種增益後再開大。",
     "ja": "2種類の素材がそろうとアルティメットのサポート力がかなり大きくなるので、実戦では両方を集めてからアルティメットを撃つのがよい。",
     "ko": "두 재료가 갖춰지면 최종 술식의 서포트 능력이 상당히 커지므로, 실전에서는 둘 다 모은 뒤 최종 술식을 쓰는 것이 좋다."
    }
@@ -70116,10 +70116,10 @@
    "at": 280,
    "topic": "resonance",
    "text": {
-    "en": "Her Resonance takes HP blocks first, then more HP blocks and Crit Rate and Crit DMG blocks, because her damage and her support both depend on her own HP: the higher it is, the more HP her teammates gain and the more Bloodtithe the team gets.",
-    "zh-tw": "共鳴優先堆提升生命的共鳴塊，再補部分生命塊與雙爆塊，因為她的輸出與輔助都和自身生命值相關：生命越高，隊友拿到的生命加成越高，全隊的薪血也越多。",
-    "ja": "共鳴はHPを上げるブロックを優先し、続いてHPのブロックと会心系のブロックを足す。彼女の火力もサポートも自分のHPに比例し、HPが高いほど味方のHP上昇も全体の血の薪も増えるからだ。",
-    "ko": "공명은 HP를 올리는 블록을 우선하고, 이어 HP 블록과 치명 계열 블록을 보충한다. 그녀의 딜과 서포트가 모두 자신의 HP에 달려 있어, HP가 높을수록 아군의 HP 보너스와 팀 전체의 신혈도 늘기 때문이다."
+    "en": "The creator fills her Resonance with the two kinds of HP blocks first, then adds some more HP blocks and blocks with both Critical Rate and Critical DMG, because her damage and her support both depend on her own HP: the higher it is, the more HP her teammates gain and the more Bloodtithe the team gets.",
+    "zh-tw": "共鳴優先堆 2 種提升生命的共鳴塊，再補部分生命塊與雙暴塊，因為她的輸出與輔助都和自身生命值相關：生命越高，隊友拿到的生命加成越高，全隊的薪血也越多。",
+    "ja": "共鳴はHPを上げる2種類のブロックを優先し、続いてHPのブロックの一部とクリティカル率・クリティカルダメージのブロックを足す。彼女の火力もサポートも自分のHPに比例し、HPが高いほど味方のHP上昇も全体の血の薪も増えるからだ。",
+    "ko": "공명은 HP를 올리는 두 종류의 블록을 우선하고, 이어 HP 블록 일부와 치명타율·치명타 피해 블록을 보충한다. 그녀의 딜과 서포트가 모두 자신의 HP에 달려 있어, HP가 높을수록 아군의 HP 보너스와 팀 전체의 신혈도 늘기 때문이다."
    }
   },
   {
@@ -70128,10 +70128,10 @@
    "at": 299,
    "topic": "resonance",
    "text": {
-    "en": "For Tuning, the creator recommends Equanimity, which raises her HP the most, raising both her support and the team's Bloodtithe gain.",
-    "zh-tw": "調律推薦安恬泰然，能最大程度提高她的生命值，有效提升輔助力與薪血獲取量。",
-    "ja": "調律は泰然自若がおすすめで、HPを最も大きく上げ、サポート力と血の薪の獲得量を伸ばす。",
-    "ko": "튜닝은 편안과 태연을 추천한다. HP를 가장 크게 올려 서포트 능력과 신혈 획득량을 높인다."
+    "en": "As the Resonance Pattern, the creator recommends Equanimity, which raises her HP the most, raising both her support and the team's Bloodtithe gain.",
+    "zh-tw": "共鳴調頻推薦安恬泰然，能最大程度提高她的生命值，有效提升輔助力與薪血獲取量。",
+    "ja": "共鳴の変調は泰然自若がおすすめで、HPを最も大きく上げ、サポート力と血の薪の獲得量を伸ばす。",
+    "ko": "공명 변조는 편안과 태연을 추천한다. HP를 가장 크게 올려 서포트 능력과 신혈 획득량을 높인다."
    }
   },
   {
@@ -70140,10 +70140,10 @@
    "at": 309,
    "topic": "psychube",
    "text": {
-    "en": "From the creator's expected-damage calculation for every damage Psychube, her own Psychube, new in this version's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Crit DMG stacks each time an ally takes damage suit her.",
-    "zh-tw": "作者計算了所有輸出心相的期望傷害，綜合來看，當期版本活動商店可兌換的新心相、她的專屬心相理論上最優秀：針對靈屬性角色的生命上限提升，與我方每次受傷就疊加暴傷的效果都很適配她。",
-    "ja": "作者が火力系の意志すべての期待ダメージを計算した結果、このバージョンのイベントショップで交換できる新しい専用意志が理論上の最善で、霊属性への最大HP上昇も、味方が被弾するたびに会心ダメージが重なる効果も彼女に合う。",
-    "ko": "제작자가 모든 딜 의지의 기대 피해를 계산한 결과, 이번 버전 이벤트 상점에서 교환할 수 있는 새 전용 의지가 이론상 최선이다. 영 속성 대상 최대 HP 증가와 아군이 피해를 받을 때마다 치명 피해가 쌓이는 효과가 모두 그녀에게 맞는다."
+    "en": "From the creator's expected-damage calculation for every 6-star damage Psychube, 食梦者之梦, new in version 4.2's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Critical DMG stacks each time an ally takes damage suit her.",
+    "zh-tw": "創作者計算了所有六星輸出心相的期望傷害，綜合來看，4.2 版活動商店可兌換的新心相食夢者之夢理論上最優秀：針對靈屬性角色的生命上限提升，與我方每次受傷就疊加暴擊創傷的效果都很適配她。",
+    "ja": "投稿者が星6の火力系心相すべての期待ダメージを計算した結果、バージョン 4.2 のイベントショップで交換できる新しい心相「食梦者之梦」が理論上の最善で、霊本源のキャラクターへの最大HP上昇も、味方が被弾するたびにクリティカルダメージが重なる効果も彼女に合う。",
+    "ko": "제작자가 모든 6성 딜 의지의 기대 피해를 계산한 결과, 4.2 버전 이벤트 상점에서 교환할 수 있는 새 의지 食梦者之梦가 이론상 최선이다. 영혼 영감 캐릭터의 최대 HP 증가와 아군이 피해를 받을 때마다 치명타 피해가 쌓이는 효과가 모두 그녀에게 맞는다."
    }
   },
   {
@@ -70152,10 +70152,10 @@
    "at": 334,
    "topic": "psychube",
    "text": {
-    "en": "That Psychube's amplification gains are modest: from no amplification to full it adds only about 5%.",
-    "zh-tw": "這件心相的增幅收益比較一般，從 0 增幅到滿增幅只有約 5% 的提升。",
-    "ja": "この意志の増幅による伸びはそれほどでもなく、増幅0から最大まで約5%しか伸びない。",
-    "ko": "이 의지의 증폭 이득은 평범해서, 증폭 0에서 최대까지 약 5%만 오른다."
+    "en": "The amplification gains of 食梦者之梦 are modest: from no amplification to full it adds only about 5%.",
+    "zh-tw": "食夢者之夢的增幅收益比較一般，從 0 增幅到滿增幅只有約 5% 的提升。",
+    "ja": "食梦者之梦の増幅による伸びはそれほどでもなく、増幅0から最大まで約5%しか伸びない。",
+    "ko": "食梦者之梦의 증폭 이득은 평범해서, 증폭 0에서 최대까지 약 5%만 오른다."
    }
   },
   {
@@ -70214,7 +70214,13 @@
     "第三次信任",
     "来自最深处",
     "形影相随"
-   ]
+   ],
+   "note": {
+    "en": "First choice: {psy:第三次信任}.",
+    "zh-tw": "優先{psy:第三次信任}。",
+    "ja": "優先は{psy:第三次信任}。",
+    "ko": "우선: {psy:第三次信任}."
+   }
   },
   {
    "source": "mianbei-aisling",
@@ -70285,8 +70291,8 @@
    },
    "cond": {
     "en": "single target, on the creator's chart",
-    "zh-tw": "對單，作者圖表",
-    "ja": "単体、作者の図表",
+    "zh-tw": "對單，創作者圖表",
+    "ja": "単体、投稿者の図表",
     "ko": "단일 대상, 제작자 도표"
    }
   },
@@ -70305,8 +70311,8 @@
    },
    "cond": {
     "en": "single target, on the creator's chart",
-    "zh-tw": "對單，作者圖表",
-    "ja": "単体、作者の図表",
+    "zh-tw": "對單，創作者圖表",
+    "ja": "単体、投稿者の図表",
     "ko": "단일 대상, 제작자 도표"
    }
   },
@@ -70318,15 +70324,15 @@
     "portray": 3
    },
    "value": {
-    "en": "a gain in fights with breakable weak points",
+    "en": "a gain in fights where Afflatus Guard can be broken",
     "zh-tw": "擊破環境有提升",
     "ja": "撃破のある環境で伸びる",
     "ko": "격파 환경에서 상승"
    },
    "cond": {
     "en": "single target, on the creator's chart",
-    "zh-tw": "對單，作者圖表",
-    "ja": "単体、作者の図表",
+    "zh-tw": "對單，創作者圖表",
+    "ja": "単体、投稿者の図表",
     "ko": "단일 대상, 제작자 도표"
    }
   },
@@ -70345,8 +70351,8 @@
    },
    "cond": {
     "en": "single target, on the creator's chart",
-    "zh-tw": "對單，作者圖表",
-    "ja": "単体、作者の図表",
+    "zh-tw": "對單，創作者圖表",
+    "ja": "単体、投稿者の図表",
     "ko": "단일 대상, 제작자 도표"
    }
   },
@@ -70365,8 +70371,8 @@
    },
    "cond": {
     "en": "single target, on the creator's chart",
-    "zh-tw": "對單，作者圖表",
-    "ja": "単体、作者の図表",
+    "zh-tw": "對單，創作者圖表",
+    "ja": "単体、投稿者の図表",
     "ko": "단일 대상, 제작자 도표"
    }
   },
@@ -70376,9 +70382,9 @@
    "at": 421,
    "topic": "portray",
    "text": {
-    "en": "To strengthen her further, consider Portray 1, then 2, then 5.",
+    "en": "To strengthen her further, the creator considers Portrait 1, then 2, then 5.",
     "zh-tw": "想進一步提升她的強度，可以依序考慮塑造 1、塑造 2 和塑造 5。",
-    "ja": "さらに強くするなら、形象1、形象2、形象5の順に検討する。",
+    "ja": "さらに強くするなら、塑造1、塑造2、塑造5の順に検討する。",
     "ko": "더 강하게 하려면 형상 1, 형상 2, 형상 5 순으로 고려한다."
    }
   },
@@ -70400,9 +70406,9 @@
    "at": 13,
    "topic": "psychube",
    "text": {
-    "en": "For her Psychube, simply take {arc:诺谛卡}'s own, {psy:心音墓志铭}.",
+    "en": "As her Psychube, the creator simply takes {arc:诺谛卡}'s own, {psy:心音墓志铭}.",
     "zh-tw": "心相直接選{arc:诺谛卡}的專屬{psy:心音墓志铭}即可。",
-    "ja": "意志は{arc:诺谛卡}専用の{psy:心音墓志铭}をそのまま使えばよい。",
+    "ja": "心相は{arc:诺谛卡}専用の{psy:心音墓志铭}をそのまま使えばよい。",
     "ko": "의지는 {arc:诺谛卡} 전용인 {psy:心音墓志铭}을 그대로 쓰면 된다."
    }
   },
@@ -70412,10 +70418,10 @@
    "at": 16,
    "topic": "resonance",
    "text": {
-    "en": "Her Resonance goes for HP, with the Tuning Stupefaction.",
-    "zh-tw": "共鳴走生命路線，調律選恍然驚詫。",
-    "ja": "共鳴はHP重視で、調律は奇想天外。",
-    "ko": "공명은 HP 위주로, 튜닝은 불시의 의아함를 쓴다."
+    "en": "Her Resonance goes for HP, with Stupefaction as the Resonance Pattern.",
+    "zh-tw": "共鳴走生命路線，調頻選恍然驚詫。",
+    "ja": "共鳴はHP重視で、共鳴の変調は奇想天外。",
+    "ko": "공명은 HP 위주로, 공명 변조는 불시의 의아함을 쓴다."
    }
   },
   {
@@ -70425,8 +70431,8 @@
    "topic": "role",
    "text": {
     "en": "The creator does not recommend building a Bloodtithe team for her, but recommends raising her if you already have one.",
-    "zh-tw": "作者不推薦為了她補薪血隊，但推薦在已有薪血隊的前提下培養她。",
-    "ja": "作者は彼女のために血の薪編成をそろえることはすすめないが、すでに編成があるなら育成をすすめる。",
+    "zh-tw": "創作者不推薦為了她補薪血隊，但推薦在已有薪血隊的前提下培養她。",
+    "ja": "投稿者は彼女のために血の薪編成をそろえることはすすめないが、すでに編成があるなら育成をすすめる。",
     "ko": "제작자는 그녀를 위해 신혈 파티를 갖추는 것은 권하지 않지만, 이미 파티가 있다면 육성을 권한다."
    }
   },
@@ -70438,8 +70444,8 @@
    "text": {
     "en": "As a Mineral arcanist, she does very well against groups in the Focused Flashback stages where Mineral has the Afflatus advantage, so a free arcanist like her is worth raising once her teammates are there.",
     "zh-tw": "她是岩屬性，在焦點閃回的岩屬性剋制關內打群體表現很不錯，所以免費角色在隊友齊的情況下一定建議培養。",
-    "ja": "岩属性なので、焦点回想で岩属性が有利な戦闘では対集団の戦いぶりがとても良い。無料のキャラなので、味方がそろっているなら育成をすすめる。",
-    "ko": "암 속성이라 포커스 플래시백에서 암 속성이 상성 우위인 전투의 광역 성능이 매우 좋다. 무료 캐릭터이니 아군이 갖춰졌다면 육성을 권한다."
+    "ja": "岩本源なので、焦点回想で岩本源が相性有利になる戦闘では対集団の戦いぶりがとても良い。無料のキャラなので、味方がそろっているなら育成をすすめる。",
+    "ko": "암석 영감이라 포커스 플래시백에서 암석 영감이 상성 우위인 전투의 광역 성능이 매우 좋다. 무료 캐릭터이니 아군이 갖춰졌다면 육성을 권한다."
    }
   },
   {
@@ -70515,7 +70521,7 @@
    "at": 199,
    "topic": "team:薪血队",
    "text": {
-    "en": "In long fights, take {arc:塞梅尔维斯} for team-wide HP burning and damage reduction, so that {arc:波泽蒂} casts her Ultimate steadily every 3 rounds; one aims for the ceiling, the other for stability.",
+    "en": "In long fights, the creator takes {arc:塞梅尔维斯} for team-wide HP burning and damage reduction, so that {arc:波泽蒂} casts her Ultimate steadily every 3 rounds; one aims for the ceiling, the other for stability.",
     "zh-tw": "長線戰鬥上{arc:塞梅尔维斯}，保證群體燒血與群體受創減免，讓{arc:波泽蒂}每輪穩定 3 回合開一次儀式；一個求上限，一個追穩定。",
     "ja": "長期戦では{arc:塞梅尔维斯}を入れて全体のHP消費と被ダメージ軽減を確保し、{arc:波泽蒂}が3ターンごとに安定してアルティメットを撃てるようにする。一方は上限、もう一方は安定を狙う。",
     "ko": "긴 전투에는 {arc:塞梅尔维斯}를 넣어 전체 HP 소모와 받는 피해 감소를 확보하고, {arc:波泽蒂}가 3턴마다 안정적으로 최종 술식을 쓰게 한다. 하나는 상한을, 하나는 안정을 노린다."
@@ -70527,7 +70533,7 @@
    "at": 230,
    "topic": "team:薪血队",
    "text": {
-    "en": "Place {arc:玛丽安娜} to the right of {arc:波泽蒂}, so that she puts her bullet on {arc:波泽蒂}.",
+    "en": "The creator always places {arc:玛丽安娜} to the right of {arc:波泽蒂}, so that she puts her bullet on {arc:波泽蒂}.",
     "zh-tw": "{arc:玛丽安娜}一定要放在{arc:波泽蒂}的右側，給她掛上子彈。",
     "ja": "{arc:玛丽安娜}は必ず{arc:波泽蒂}の右側に置き、弾を付けられるようにする。",
     "ko": "{arc:玛丽安娜}는 반드시 {arc:波泽蒂}의 오른쪽에 두어 그녀에게 탄환을 걸게 한다."
@@ -70563,7 +70569,7 @@
    "at": 313,
    "topic": "play",
    "text": {
-    "en": "Play as many of {arc:爱丝琳}'s buff cards as you can in the first rounds to reach her cap.",
+    "en": "In the first rounds, the creator plays as many of {arc:爱丝琳}'s buff cards as possible to reach her cap.",
     "zh-tw": "{arc:爱丝琳}前幾回合盡量多開增益牌，以達到她的上限。",
     "ja": "{arc:爱丝琳}は序盤にできるだけバフのカードを使い、上限まで重ねる。",
     "ko": "{arc:爱丝琳}은 초반 몇 턴 동안 버프 카드를 최대한 써서 상한까지 쌓는다."
@@ -70575,10 +70581,10 @@
    "at": 323,
    "topic": "play",
    "text": {
-    "en": "Her own buff card stacks up to 3 times, each stack lasting 3 rounds, and gives a large gain plus counterattacks, so play it nearly every round you have it.",
-    "zh-tw": "她自己的增益牌最多疊 3 層、每層持續 3 回合，提升很多還給反擊，所以基本上每回合有增益牌就放。",
-    "ja": "彼女自身のバフのカードは最大3層、各層3ターン続き、伸びが大きく反撃も付くので、手にあればほぼ毎ターン使う。",
-    "ko": "그녀 자신의 버프 카드는 최대 3층, 층마다 3턴 지속되고 상승폭이 크며 반격도 주므로, 있으면 거의 매 턴 쓴다."
+    "en": "Her own buff card stacks up to 3 times and lasts 3 rounds, renewed by each new stack; it gives a large gain plus an extra attack, so the creator plays it nearly every round it is in hand.",
+    "zh-tw": "她自己的增益牌最多疊 3 層、持續 3 回合，每次獲得都會刷新時間，提升很多還帶一次額外攻擊，所以基本上每回合有增益牌就放。",
+    "ja": "彼女自身のバフのカードは最大3層、3ターン続き、重ねるたびに時間が更新される。伸びが大きく追加の攻撃も付くので、手にあればほぼ毎ターン使う。",
+    "ko": "그녀 자신의 버프 카드는 최대 3층, 3턴 지속되며 새로 얻을 때마다 지속 시간이 갱신된다. 상승폭이 크고 추가 공격도 주므로, 있으면 거의 매 턴 쓴다."
    }
   },
   {
@@ -70587,7 +70593,7 @@
    "at": 357,
    "topic": "play",
    "text": {
-    "en": "With the remaining cards, play those that burn HP: once the bullet is on, {arc:野树莓}'s attack card carries great weight, as burning the whole team's HP is the key in this team.",
+    "en": "The remaining cards go to those that burn HP: once the bullet is on, {arc:野树莓}'s attack card carries great weight, as burning the whole team's HP is the key in this team.",
     "zh-tw": "剩下的牌盡量出能燒血的卡，比如掛好子彈後，{arc:野树莓}的攻擊卡權重就非常高；這個陣容裡全隊燒血才是最大的關鍵。",
     "ja": "残りの手札はHPを削るカードを優先する。弾を付けた後は{arc:野树莓}の攻撃カードの比重がとても高く、この編成では全体のHP消費が最大の鍵だ。",
     "ko": "남은 카드는 HP를 깎는 카드를 우선한다. 탄환을 건 뒤에는 {arc:野树莓}의 공격 카드 비중이 매우 높으며, 이 파티에서는 전체 HP 소모가 가장 중요하다."
@@ -70636,9 +70642,9 @@
    "topic": "role",
    "text": {
     "en": "Her Euphoria raises her a great deal, but only to the level a new Bloodtithe healer should have, because she was so weak before, lacking both mechanics and numbers.",
-    "zh-tw": "狂想的增幅程度非常高，但其實只是把她提升到現在一位新薪血奶媽應有的強度，因為之前的她太弱，要機制沒機制、要數值沒數值。",
-    "ja": "狂想による伸びはとても大きいが、実際には今の血の薪のヒーラーとして当然の強さになっただけだ。以前の彼女は仕組みも数値も足りず弱すぎたからだ。",
-    "ko": "광상의 상승폭은 매우 크지만, 실은 지금의 신혈 힐러라면 갖춰야 할 강도가 되었을 뿐이다. 이전의 그녀는 메커니즘도 수치도 부족해 너무 약했기 때문이다."
+    "zh-tw": "狂想的增幅程度非常高，但其實只是把她提升到一位新薪血奶媽應有的強度，因為之前的她太弱，要機制沒機制、要數值沒數值。",
+    "ja": "狂想による伸びはとても大きいが、実際には新しい血の薪のヒーラーとして当然の強さになっただけだ。以前の彼女は仕組みも数値も足りず弱すぎたからだ。",
+    "ko": "광상의 상승폭은 매우 크지만, 실은 새로 나온 신혈 힐러라면 갖춰야 할 강도가 되었을 뿐이다. 이전의 그녀는 메커니즘도 수치도 부족해 너무 약했기 때문이다."
    }
   },
   {
@@ -70647,10 +70653,10 @@
    "at": 71,
    "topic": "role",
    "text": {
-    "en": "By the creator's estimate, her Euphoria raises the damage of the Bloodtithe team by about 40% to 50% in total, a sizeable gain over before.",
-    "zh-tw": "作者的結論是：狂想後她對薪血隊內的傷害提升總量大約在 40% 到 50% 之間，比之前可謂相當不小。",
-    "ja": "作者の見積もりでは、狂想で血の薪編成のダメージは合計で約40〜50%上がり、以前と比べてかなり大きい。",
-    "ko": "제작자의 추산으로는 광상으로 신혈 파티의 피해가 합계 약 40~50% 오르며, 이전보다 상당히 크다."
+    "en": "By the creator's estimate, the damage increase she brings to a Bloodtithe team once she has her Euphoria totals about 40% to 50%, considerably more than before.",
+    "zh-tw": "創作者的結論是：狂想後她對薪血隊內的傷害提升總量大約在 40% 到 50% 之間，比之前可謂相當不小。",
+    "ja": "投稿者の見積もりでは、狂想後の彼女が血の薪編成にもたらすダメージ上昇は合計で約40〜50%で、以前よりかなり大きい。",
+    "ko": "제작자의 추산으로는 광상 후 그녀가 신혈 파티에 더해 주는 피해 상승은 합계 약 40~50%로, 이전보다 상당히 크다."
    }
   },
   {
@@ -70659,9 +70665,9 @@
    "at": 84,
    "topic": "portray",
    "text": {
-    "en": "Her Euphoria grants part of what Portray 1 gives, and Portray 1 still raises damage normally; with both, the effect lasts 3 rounds.",
+    "en": "Her Euphoria grants part of what Portrait 1 gives, and Portrait 1 still raises damage normally; with both, the effect lasts 3 rounds.",
     "zh-tw": "狂想直接送了一塑的部分效果，但一塑除了前兩行字，後面仍能正常提升傷害；兩者疊加後持續三回合。",
-    "ja": "狂想で形象1の効果の一部が付くが、形象1はそれ以外の部分で普通にダメージを伸ばす。両方そろうと効果は3ターン続く。",
+    "ja": "狂想で塑造1の効果の一部が付くが、塑造1はそれ以外の部分で普通にダメージを伸ばす。両方そろうと効果は3ターン続く。",
     "ko": "광상이 형상 1 효과의 일부를 주지만, 형상 1은 나머지 부분으로 여전히 피해를 올린다. 둘 다 있으면 효과가 3턴 지속된다."
    }
   },
@@ -70683,10 +70689,10 @@
    "at": 154,
    "topic": "skills",
    "text": {
-    "en": "Moxie storage now works for the whole team, which makes her more versatile and lets fast-cycling teammates such as {arc:玛丽安娜} and {arc:塞梅尔维斯} cast their Ultimates freely.",
-    "zh-tw": "激情存儲改為我方全體生效，一方面提升泛用性，另一方面讓循環過快的角色（例如{arc:玛丽安娜}、{arc:塞梅尔维斯}）的儀式可以隨便開。",
-    "ja": "モキシーの貯蔵が味方全体に効くようになり、汎用性が上がるうえ、{arc:玛丽安娜}や{arc:塞梅尔维斯}のように回転の速い味方もアルティメットを気兼ねなく撃てる。",
-    "ko": "열정 저장이 아군 전체에 적용되어 범용성이 오르고, {arc:玛丽安娜}나 {arc:塞梅尔维斯}처럼 순환이 빠른 아군도 최종 술식을 마음껏 쓸 수 있다."
+    "en": "With her Euphoria, Moxie storage works for the whole team, which makes her more versatile and lets fast-cycling teammates such as {arc:玛丽安娜} and {arc:塞梅尔维斯} cast their Ultimates freely.",
+    "zh-tw": "狂想後，激情存儲改為我方全體生效，一方面提升泛用性，另一方面讓循環過快的角色（例如{arc:玛丽安娜}、{arc:塞梅尔维斯}）的儀式可以隨便開。",
+    "ja": "狂想後はモキシーの保存が味方全体に効くようになり、汎用性が上がるうえ、{arc:玛丽安娜}や{arc:塞梅尔维斯}のように回転の速い味方もアルティメットを気兼ねなく撃てる。",
+    "ko": "광상 후에는 열정 저장이 아군 전체에 적용되어 범용성이 오르고, {arc:玛丽安娜}나 {arc:塞梅尔维斯}처럼 순환이 빠른 아군도 최종 술식을 마음껏 쓸 수 있다."
    }
   },
   {
@@ -70695,10 +70701,10 @@
    "at": 186,
    "topic": "play",
    "text": {
-    "en": "Her first incantation now makes the whole team lose 10% of current HP, as {arc:诺谛卡}'s does; when the team is short on its Ultimate cycle, playing it gives the most.",
-    "zh-tw": "一技能現在和{arc:诺谛卡}同款，讓全體失去 10% 當前生命，帶來燒血的特點；缺循環時直接放一技能，收益最大。",
-    "ja": "1つ目のスペルは{arc:诺谛卡}と同じく味方全体の現在HPを10%削るようになった。アルティメットの循環が足りないときに使うと最も効果が大きい。",
-    "ko": "첫 번째 주문은 이제 {arc:诺谛卡}와 같이 아군 전체의 현재 HP를 10% 깎는다. 최종 술식 순환이 부족할 때 쓰면 이득이 가장 크다."
+    "en": "With her Euphoria, her first incantation burns the whole team's HP, as {arc:诺谛卡}'s does; hers takes 10% of current HP. When the team is short on its Ultimate cycle, playing it gives the most.",
+    "zh-tw": "狂想後，一技能和{arc:诺谛卡}一樣能燒全隊的血，她的是讓己方全體失去 10% 當前生命；缺循環時直接放一技能，收益最大。",
+    "ja": "狂想後の1つ目のスペルは、{arc:诺谛卡}と同じく味方全体のHPを削る。彼女の場合は現在HPの10%だ。アルティメットの循環が足りないときに使うと最も効果が大きい。",
+    "ko": "광상 후 첫 번째 주문은 {arc:诺谛卡}처럼 아군 전체의 HP를 깎으며, 그녀의 경우 현재 HP의 10%다. 최종 술식 순환이 부족할 때 쓰면 이득이 가장 크다."
    }
   },
   {
@@ -70707,10 +70713,10 @@
    "at": 230,
    "topic": "resonance",
    "text": {
-    "en": "Raise her Resonance and Tuning toward HP: all her mechanics depend on Max HP, her Euphoria adds a damage bonus that grows with her Max HP, and she can only raise her own HP.",
-    "zh-tw": "非常建議提升她的共鳴並以調律加生命：她所有機制都與生命值掛鉤，狂想更依最大生命提升創傷加成，而她管不著別人，只能提升自己。",
-    "ja": "共鳴と調律はHPを上げる方向にするのがよい。仕組みはすべて最大HPに連動し、狂想では最大HPに応じてダメージボーナスが付くうえ、他人ではなく自分のHPしか上げられないからだ。",
-    "ko": "공명과 튜닝은 HP를 올리는 쪽으로 하는 것이 좋다. 모든 메커니즘이 최대 HP에 연동되고, 광상은 최대 HP에 따라 피해 보너스를 주며, 그녀는 남이 아닌 자신의 HP만 올릴 수 있기 때문이다."
+    "en": "The creator strongly advises raising her Resonance and setting its Pattern to Overindulgence: all her mechanics depend on Max HP, her Euphoria adds a damage bonus that grows with her Max HP, and Resonance can only raise her own HP.",
+    "zh-tw": "非常建議提升她的共鳴並調頻饜足：她所有機制都與生命值掛鉤，狂想更依最大生命提升創傷加成，而共鳴管不著別人，只能提升她自己的生命。",
+    "ja": "共鳴を上げ、変調を満足にすることを強くすすめる。仕組みはすべて最大HPに連動し、狂想では最大HPに応じてダメージボーナスが付くうえ、共鳴で上げられるのは他人ではなく自分のHPだけだからだ。",
+    "ko": "공명을 올리고 변조를 포식으로 맞추는 것을 적극 권한다. 모든 메커니즘이 최대 HP에 연동되고, 광상은 최대 HP에 따라 피해 보너스를 주며, 공명으로 올릴 수 있는 것은 남이 아닌 자신의 HP뿐이기 때문이다."
    }
   },
   {
@@ -70720,7 +70726,7 @@
    "topic": "role",
    "text": {
     "en": "She is a high-quality burst damage dealer of the Shift team, who keeps moving and swapping places with teammates to collect the resources her burst needs.",
-    "zh-tw": "她是位移體系的高質量爆發輸出，靠頻繁移動、與隊友調換位置來取得打爆發所需的資源。",
+    "zh-tw": "她是位移體系的高品質爆發輸出，靠頻繁移動、與隊友調換位置來取得打爆發所需的資源。",
     "ja": "位置移動編成の質の高いバースト火力で、頻繁に動き、味方と位置を入れ替えて爆発に必要なリソースを集める。",
     "ko": "변위 파티의 수준 높은 폭딜 딜러로, 자주 움직이고 아군과 자리를 바꾸며 폭딜에 필요한 자원을 모은다."
    }
@@ -70732,8 +70738,8 @@
    "topic": "role",
    "text": {
     "en": "She fills the damage slot the Shift team lacked, and the creator recommends her to players who like that team.",
-    "zh-tw": "她補全了位移隊的輸出能力，作者推薦給喜歡位移體系的玩家。",
-    "ja": "位置移動編成に足りなかった火力を補う存在で、作者はこの編成が好きなプレイヤーにすすめる。",
+    "zh-tw": "她補全了位移隊的輸出能力，創作者推薦給喜歡位移體系的玩家。",
+    "ja": "位置移動編成に足りなかった火力を補う存在で、投稿者はこの編成が好きなプレイヤーにすすめる。",
     "ko": "변위 파티에 부족했던 화력을 채워 주며, 제작자는 이 파티를 좋아하는 플레이어에게 추천한다."
    }
   },
@@ -70743,10 +70749,10 @@
    "at": 290,
    "topic": "skills",
    "text": {
-    "en": "Because her Ultimate itself hands her one more special first incantation, 4 脉络点 are in effect enough to trigger it.",
+    "en": "Because her Ultimate itself hands her one more special first incantation, 4 Nexus Points are in effect enough to trigger it.",
     "zh-tw": "由於大招釋放後還會白送一張特殊一技能，她實際上只需要 4 點脈絡點就能觸發大招。",
-    "ja": "アルティメット自体が特殊な1つ目のスペルをもう1枚くれるので、実質4点の脉络点で発動できる。",
-    "ko": "최종 술식 자체가 특수 첫 번째 주문을 1장 더 주므로, 사실상 脉络点 4점이면 발동할 수 있다."
+    "ja": "アルティメット自体が特殊な1つ目のスペルをもう1枚くれるので、実質4点の脈絡ポイントで発動できる。",
+    "ko": "최종 술식 자체가 특수 첫 번째 주문을 1장 더 주므로, 사실상 맥 포인트 4점이면 발동할 수 있다."
    }
   },
   {
@@ -70755,10 +70761,10 @@
    "at": 300,
    "topic": "skills",
    "text": {
-    "en": "Her cap is 6 脉络点, and 8 with the passive of {arc:鬃毛沙砾}; with a full stock she can play up to 9 rewritten cards in one round.",
-    "zh-tw": "她的脈絡點上限是 6 點，疊加{arc:鬃毛沙砾}的被動後達到 8 點；攢滿時一回合最多能打出 9 張改寫卡。",
-    "ja": "脉络点の上限は6点で、{arc:鬃毛沙砾}のパッシブが加わると8点になる。満タンなら1ターンに効果変更カードを最大9枚使える。",
-    "ko": "脉络点 상한은 6점이고, {arc:鬃毛沙砾}의 패시브가 더해지면 8점이 된다. 가득 모으면 한 턴에 덮어쓰기 카드를 최대 9장 쓸 수 있다."
+    "en": "Her cap is 6 Nexus Points, and 8 with the passive of Shift {arc:鬃毛沙砾} when she stands in slot 1; with a full stock she can play up to 9 rewritten cards in one round.",
+    "zh-tw": "她的脈絡點上限是 6 點，站 1 號位時疊加位移·{arc:鬃毛沙砾}的被動可達 8 點；攢滿時一回合最多能打出 9 張改寫卡。",
+    "ja": "脈絡ポイントの上限は6点で、1番の位置にいれば位置移動・{arc:鬃毛沙砾}のパッシブが加わって8点になる。満タンなら1ターンに効果変更カードを最大9枚使える。",
+    "ko": "맥 포인트 상한은 6점이고, 1번 자리에 있으면 변위 {arc:鬃毛沙砾}의 패시브가 더해져 8점이 된다. 가득 모으면 한 턴에 덮어쓰기 카드를 최대 9장 쓸 수 있다."
    }
   },
   {
@@ -70767,10 +70773,10 @@
    "at": 386,
    "topic": "skills",
    "text": {
-    "en": "Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and past 6 of them it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round.",
-    "zh-tw": "她的大招是群體爆發，倍率同樣隨本回合打出的一技能次數提升，超過 6 次還會加增傷與暴傷，所以整套技能都鼓勵攢大量一技能、在同一回合出手。",
-    "ja": "アルティメットは全体への爆発で、倍率はそのターンに使った1つ目のスペルの数でも伸び、6回を超えるとダメージボーナスとクリティカルダメージも上がる。1つ目のスペルを溜めて1ターンに使い切るほど得をする。",
-    "ko": "최종 술식은 광역 폭딜로, 배율이 그 턴에 쓴 첫 번째 주문 수에 따라서도 오르고, 6번을 넘기면 피해 보너스와 치명타 피해도 오른다. 첫 번째 주문을 모아 한 턴에 몰아 쓸수록 이득이다."
+    "en": "Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and from 6 of them on it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round.",
+    "zh-tw": "她的大招是群體爆發，倍率同樣隨本回合打出的一技能次數提升，達到 6 次還會加增傷與暴擊創傷，所以整套技能都鼓勵攢大量一技能、在同一回合出手。",
+    "ja": "アルティメットは全体への爆発で、倍率はそのターンに使った1つ目のスペルの数でも伸び、6回以上でダメージボーナスとクリティカルダメージも上がる。1つ目のスペルを溜めて1ターンに使い切るほど得をする。",
+    "ko": "최종 술식은 광역 폭딜로, 배율이 그 턴에 쓴 첫 번째 주문 수에 따라서도 오르고, 6번 이상이면 피해 보너스와 치명타 피해도 오른다. 첫 번째 주문을 모아 한 턴에 몰아 쓸수록 이득이다."
    }
   },
   {
@@ -70788,8 +70794,8 @@
    },
    "cond": {
     "en": "on the creator's chart",
-    "zh-tw": "作者圖表",
-    "ja": "作者の図表",
+    "zh-tw": "創作者圖表",
+    "ja": "投稿者の図表",
     "ko": "제작자 도표"
    }
   },
@@ -70808,8 +70814,8 @@
    },
    "cond": {
     "en": "on the creator's chart",
-    "zh-tw": "作者圖表",
-    "ja": "作者の図表",
+    "zh-tw": "創作者圖表",
+    "ja": "投稿者の図表",
     "ko": "제작자 도표"
    }
   },
@@ -70828,8 +70834,8 @@
    },
    "cond": {
     "en": "on the creator's chart",
-    "zh-tw": "作者圖表",
-    "ja": "作者の図表",
+    "zh-tw": "創作者圖表",
+    "ja": "投稿者の図表",
     "ko": "제작자 도표"
    }
   },
@@ -70848,8 +70854,8 @@
    },
    "cond": {
     "en": "on the creator's chart",
-    "zh-tw": "作者圖表",
-    "ja": "作者の図表",
+    "zh-tw": "創作者圖表",
+    "ja": "投稿者の図表",
     "ko": "제작자 도표"
    }
   },
@@ -70868,8 +70874,8 @@
    },
    "cond": {
     "en": "on the creator's chart",
-    "zh-tw": "作者圖表",
-    "ja": "作者の図表",
+    "zh-tw": "創作者圖表",
+    "ja": "投稿者の図表",
     "ko": "제작자 도표"
    }
   },
@@ -70879,7 +70885,7 @@
    "at": 237,
    "topic": "portray",
    "text": {
-    "en": "To strengthen her further, consider Portrait 1, then 2, then 5.",
+    "en": "To strengthen her further, the creator considers Portrait 1, then 2, then 5.",
     "zh-tw": "想進一步提升她的強度，可以依次考慮塑造 1、塑造 2 和塑造 5。",
     "ja": "さらに強くするなら、塑造1、塑造2、塑造5の順に検討する。",
     "ko": "더 강하게 하려면 형상 1, 형상 2, 형상 5 순으로 고려한다."
@@ -70891,10 +70897,10 @@
    "at": 126,
    "topic": "psychube",
    "text": {
-    "en": "From the creator's expected-damage calculation for every 6-star damage Psychube, the new 可食用谜题 from this version's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her.",
-    "zh-tw": "作者計算了所有輸出向六星心相的期望傷害，新版本活動商店可兌換的可食用謎題理論上最優：對獸系角色的暴傷增益與受位移後的增傷都很適配她。",
-    "ja": "作者が火力向けの星6心相すべての期待ダメージを計算した結果、このバージョンのイベントショップで交換できる可食用谜题が理論上の最適。獣のキャラクターへのクリティカルダメージも、位置移動後のダメージボーナスも彼女に合う。",
-    "ko": "제작자가 모든 6성 딜 의지의 기대 피해를 계산한 결과, 이번 버전 이벤트 상점에서 교환하는 可食用谜题가 이론상 최선이다. 야수 캐릭터의 치명타 피해 증가도, 변위 후의 피해 보너스도 그녀에게 맞는다."
+    "en": "From the creator's expected-damage calculation for every 6-star damage Psychube, 可食用谜题 from version 4.1's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her.",
+    "zh-tw": "創作者計算了所有輸出向六星心相的期望傷害，4.1 版活動商店可兌換的可食用謎題理論上最優：對獸系角色的暴傷增益與受位移後的增傷都很適配她。",
+    "ja": "投稿者が火力向けの星6心相すべての期待ダメージを計算した結果、バージョン 4.1 のイベントショップで交換できる可食用谜题が理論上の最適。獣のキャラクターへのクリティカルダメージも、位置移動後のダメージボーナスも彼女に合う。",
+    "ko": "제작자가 모든 6성 딜 의지의 기대 피해를 계산한 결과, 4.1 버전 이벤트 상점에서 교환하는 可食用谜题가 이론상 최선이다. 야수 캐릭터의 치명타 피해 증가도, 변위 후의 피해 보너스도 그녀에게 맞는다."
    }
   },
   {
@@ -70915,10 +70921,10 @@
    "at": 106,
    "topic": "resonance",
    "text": {
-    "en": "Stack the three blocks that raise Critical Rate and Critical DMG first, then fill in more crit and ATK blocks.",
+    "en": "The creator first stacks the three blocks that raise Critical Rate and Critical DMG, then fills in more crit and ATK blocks.",
     "zh-tw": "共鳴優先堆提升暴擊與暴擊傷害的 3 種共鳴塊，再補部分雙暴與攻擊共鳴塊。",
     "ja": "共鳴はクリティカル率とクリティカルダメージを上げる3種のブロックを優先し、続いてクリティカル系と攻撃力のブロックを足す。",
-    "ko": "공명은 치명타율과 치명타 피해를 올리는 블록 3종을 우선하고, 이어 치명 계열과 공격 블록을 보충한다."
+    "ko": "공명은 치명타율과 치명타 피해를 올리는 블록 3종을 우선하고, 이어 치명타 계열과 공격 블록을 보충한다."
    }
   },
   {
@@ -70991,7 +70997,13 @@
     "昨日雨声轻",
     "脑室即囚室",
     "世多别离"
-   ]
+   ],
+   "note": {
+    "en": "First choice: {psy:昨日雨声轻}.",
+    "zh-tw": "優先{psy:昨日雨声轻}。",
+    "ja": "優先は{psy:昨日雨声轻}。",
+    "ko": "우선: {psy:昨日雨声轻}."
+   }
   },
   {
    "source": "mianbei-evelyn",
@@ -71003,7 +71015,13 @@
     "振翅一瞬间",
     "脑室即囚室",
     "世多别离"
-   ]
+   ],
+   "note": {
+    "en": "First choice: {psy:振翅一瞬间}.",
+    "zh-tw": "優先{psy:振翅一瞬间}。",
+    "ja": "優先は{psy:振翅一瞬间}。",
+    "ko": "우선: {psy:振翅一瞬间}."
+   }
   },
   {
    "source": "mianbei-evelyn",
@@ -71015,7 +71033,13 @@
     "脑室即囚室",
     "宿命之向背",
     "家庭指导员"
-   ]
+   ],
+   "note": {
+    "en": "First choice: {psy:脑室即囚室}.",
+    "zh-tw": "優先{psy:脑室即囚室}。",
+    "ja": "優先は{psy:脑室即囚室}。",
+    "ko": "우선: {psy:脑室即囚室}."
+   }
   },
   {
    "source": "mianbei-evelyn",
@@ -71036,7 +71060,13 @@
    "psychubes": [
     "纯洁的棺床",
     "春日轻步至"
-   ]
+   ],
+   "note": {
+    "en": "First choice: {psy:纯洁的棺床}.",
+    "zh-tw": "優先{psy:纯洁的棺床}。",
+    "ja": "優先は{psy:纯洁的棺床}。",
+    "ko": "우선: {psy:纯洁的棺床}."
+   }
   },
   {
    "source": "mianbei-evelyn",
@@ -71044,10 +71074,10 @@
    "at": 174,
    "topic": "team:位移队",
    "text": {
-    "en": "With Euphoria, {arc:J} gives large shields and some support, while {arc:百夫长} and {arc:鬃毛沙砾} give strong support and extra 脉络点; she, the main damage dealer, bursts every 3 rounds.",
+    "en": "With Euphoria, {arc:J} gives large shields and some support, while {arc:百夫长} and {arc:鬃毛沙砾} give strong support and extra Nexus Points; she, the main damage dealer, deals a very high burst every 3 rounds.",
     "zh-tw": "狂想{arc:J}提供高額護盾與一定輔助，狂想{arc:百夫长}與狂想{arc:鬃毛沙砾}提供高額輔助與額外的脈絡點，她作為主力輸出每 3 回合打一次極高的爆發。",
-    "ja": "狂想の{arc:J}は大きなシールドと多少のサポート、狂想の{arc:百夫长}と{arc:鬃毛沙砾}は強力なサポートと追加の脉络点を与え、主力の彼女が3ターンごとに非常に高い爆発を出す。",
-    "ko": "광상 {arc:J}는 큰 보호막과 약간의 서포트를, 광상 {arc:百夫长}와 광상 {arc:鬃毛沙砾}는 강한 서포트와 추가 脉络点을 주고, 주력 딜러인 그녀가 3턴마다 매우 높은 폭딜을 낸다."
+    "ja": "狂想の{arc:J}は大きなシールドと多少のサポート、狂想の{arc:百夫长}と{arc:鬃毛沙砾}は強力なサポートと追加の脈絡ポイントを与え、主力の彼女が3ターンごとに非常に高い爆発を出す。",
+    "ko": "광상 {arc:J}는 큰 보호막과 약간의 서포트를, 광상 {arc:百夫长}와 광상 {arc:鬃毛沙砾}는 강한 서포트와 추가 맥 포인트를 주고, 주력 딜러인 그녀가 3턴마다 매우 높은 폭딜을 낸다."
    }
   },
   {
@@ -71056,10 +71086,10 @@
    "at": 190,
    "topic": "team:位移队",
    "text": {
-    "en": "Put her in slot 1, so that the opening buff of {arc:鬃毛沙砾} raises her 脉络点 cap by 2 and with it the damage of her burst round.",
+    "en": "The creator puts her in slot 1, so that the opening buff of {arc:鬃毛沙砾} raises her Nexus Point cap by 2 and with it the damage of her burst round.",
     "zh-tw": "實戰中要把她放在 1 號位，才能吃到{arc:鬃毛沙砾}的開局增益，把脈絡點上限提高 2 點，提升爆發回合的輸出。",
-    "ja": "実戦では彼女を1番の位置に置く。{arc:鬃毛沙砾}の開始時の強化を受けて脉络点の上限が2点上がり、爆発ターンの火力が伸びる。",
-    "ko": "실전에서는 그녀를 1번 자리에 둔다. {arc:鬃毛沙砾}의 개막 버프로 脉络点 상한이 2점 올라 폭딜 턴의 화력이 커진다."
+    "ja": "実戦では彼女を1番の位置に置く。{arc:鬃毛沙砾}の開始時の強化を受けて脈絡ポイントの上限が2点上がり、爆発ターンの火力が伸びる。",
+    "ko": "실전에서는 그녀를 1번 자리에 둔다. {arc:鬃毛沙砾}의 개막 버프로 맥 포인트 상한이 2점 올라 폭딜 턴의 화력이 커진다."
    }
   },
   {
@@ -71080,10 +71110,10 @@
    "at": 341,
    "topic": "play",
    "text": {
-    "en": "Hoard normal first incantations as well: play 5 to 9 special ones and 1 or 2 normal ones in the same round, so that more of them get the full bonus of 4,000%.",
-    "zh-tw": "手牌裡的常規一技能也要攢起來：同一回合打出 5～9 張特殊一技能加 1～2 張常規一技能，讓更多一技能吃到 4000% 的額外倍率。",
-    "ja": "通常の1つ目のスペルも溜めておき、同じターンに特殊なもの5〜9枚と通常のもの1〜2枚をまとめて使う。4,000%の追加倍率を受けるスペルが増える。",
-    "ko": "일반 첫 번째 주문도 모아 두었다가, 같은 턴에 특수 주문 5~9장과 일반 주문 1~2장을 함께 쓴다. 4,000% 추가 배율을 받는 주문이 늘어난다."
+    "en": "The creator hoards normal first incantations as well and plays 5 to 9 special ones with 1 or 2 normal ones in the same round, so that more of them get the full bonus of 4,000% (at Portrait 0).",
+    "zh-tw": "手牌裡的常規一技能也要攢起來：同一回合打出 5～9 張特殊一技能加 1～2 張常規一技能，讓更多一技能吃到 4000%（0 塑造）的額外倍率。",
+    "ja": "通常の1つ目のスペルも溜めておき、同じターンに特殊なもの5〜9枚と通常のもの1〜2枚をまとめて使う。4,000%（塑造0）の追加倍率を受けるスペルが増える。",
+    "ko": "일반 첫 번째 주문도 모아 두었다가, 같은 턴에 특수 주문 5~9장과 일반 주문 1~2장을 함께 쓴다. 4,000%(형상 0) 추가 배율을 받는 주문이 늘어난다."
    }
   },
   {
@@ -71092,10 +71122,10 @@
    "at": 365,
    "topic": "play",
    "text": {
-    "en": "Her second incantation once or twice every 3 rounds, together with the 脉络点 her Shift teammates pick up, is enough 推演 for her first incantations.",
+    "en": "Her second incantation once or twice every 3 rounds, together with the Nexus Points her Shift teammates pick up, is enough 推演 for her first incantations.",
     "zh-tw": "每 3 回合出 1～2 次二技能，再加上位移隊友撿到的脈絡點，就一定能湊夠一技能要消耗的推演。",
-    "ja": "3ターンに1〜2回2つ目のスペルを使い、位置移動の味方が脉络点を拾えば、1つ目のスペルが消費する推演は必ず足りる。",
-    "ko": "3턴마다 두 번째 주문을 1~2번 쓰고 변위 아군이 脉络点을 주우면, 첫 번째 주문이 소모하는 推演은 반드시 충분하다."
+    "ja": "3ターンに1〜2回2つ目のスペルを使い、位置移動の味方が脈絡ポイントを拾えば、1つ目のスペルが消費する推演は必ず足りる。",
+    "ko": "3턴마다 두 번째 주문을 1~2번 쓰고 변위 아군이 맥 포인트를 주우면, 첫 번째 주문이 소모하는 推演은 반드시 충분하다."
    }
   },
   {
@@ -71104,10 +71134,10 @@
    "at": 309,
    "topic": "role",
    "text": {
-    "en": "She is a support made for the Bloodtithe team; outside that team the creator recommends skipping her, since general supports are plentiful now.",
-    "zh-tw": "原則上她是薪血專拐；現在泛用拐太多，薪血隊以外作者都推薦可以跳過。",
-    "ja": "基本的に血の薪専用のサポートで、汎用サポートは今や多いため、血の薪編成以外では見送ってよいと作者は言う。",
-    "ko": "원칙적으로 신혈 전용 서포터다. 지금은 범용 서포터가 많아, 제작자는 신혈 파티가 아니라면 건너뛰어도 된다고 한다."
+    "en": "She is a support made for the Bloodtithe team; outside that team the creator recommends skipping her, since general supports are plentiful in version 4.2.",
+    "zh-tw": "原則上她是薪血專拐；以 4.2 版來說泛用拐太多，薪血隊以外創作者都推薦可以跳過。",
+    "ja": "基本的に血の薪専用のサポートで、バージョン 4.2 では汎用サポートが多いため、血の薪編成以外では見送ってよいと投稿者は言う。",
+    "ko": "원칙적으로 신혈 전용 서포터다. 4.2 버전에는 범용 서포터가 많아, 제작자는 신혈 파티가 아니라면 건너뛰어도 된다고 한다."
    }
   },
   {
@@ -71188,10 +71218,10 @@
    "at": 133,
    "topic": "portray",
    "text": {
-    "en": "At full Portrait two marks can be out at once, for example on {arc:玛丽安娜} and {arc:诺谛卡} together, a very large gain for her own damage, her cycle and the team's total damage.",
-    "zh-tw": "滿塑造時全隊能同時存在兩個共食，例如同時掛給{arc:玛丽安娜}與{arc:诺谛卡}，對她自身出傷、循環與全隊傷害總量都是非常大的提升。",
-    "ja": "最大塑造では共食を同時に2つ置ける。例えば{arc:玛丽安娜}と{arc:诺谛卡}に同時に付けられ、自身のダメージ、循環、編成の総ダメージのどれも大きく伸びる。",
-    "ko": "최대 형상에서는 共食을 동시에 2개 둘 수 있다. 예를 들어 {arc:玛丽安娜}와 {arc:诺谛卡}에게 함께 걸 수 있어, 자신의 피해와 순환, 파티 총피해가 모두 크게 오른다."
+    "en": "At full Portrait two marks can be out at once. The creator expects {arc:玛丽安娜} to receive Euphoria, and foresees marking her and {arc:诺谛卡} together: in the long run a very large gain for {arc:爱丝琳}'s own damage, her cycle and the team's total damage.",
+    "zh-tw": "滿塑造時全隊能同時存在兩個共食。創作者預期{arc:玛丽安娜}日後會有狂想，屆時可同時掛給{arc:玛丽安娜}與{arc:诺谛卡}，長遠來看對{arc:爱丝琳}自身出傷、循環與全隊傷害總量都是非常大的提升。",
+    "ja": "最大塑造では共食を同時に2つ置ける。投稿者は{arc:玛丽安娜}にいずれ狂想が来ると見ており、そのとき{arc:诺谛卡}と同時に付けられるので、先々は{arc:爱丝琳}自身のダメージ、循環、編成の総ダメージのどれも大きく伸びるとする。",
+    "ko": "최대 형상에서는 共食을 동시에 2개 둘 수 있다. 제작자는 {arc:玛丽安娜}에게 언젠가 광상이 나올 것으로 보며, 그때 {arc:诺谛卡}와 함께 걸 수 있어 장기적으로 {arc:爱丝琳} 자신의 피해와 순환, 파티 총피해가 모두 크게 오른다고 본다."
    }
   },
   {
@@ -71200,7 +71230,7 @@
    "at": 82,
    "topic": "psychube",
    "text": {
-    "en": "Take her own Psychube, with HP as the main aim.",
+    "en": "The creator gives her her own Psychube, with HP as the main aim.",
     "zh-tw": "心相選擇她的專屬心相，以生命值為主。",
     "ja": "心相は彼女の専用心相を選び、HPを重視する。",
     "ko": "의지는 그녀의 전용 의지를 고르고, HP를 중시한다."
@@ -71212,7 +71242,7 @@
    "at": 85,
    "topic": "resonance",
    "text": {
-    "en": "Take Equanimity as the Resonance Pattern.",
+    "en": "The creator's Resonance Pattern for her is Equanimity.",
     "zh-tw": "共鳴調頻選安恬泰然。",
     "ja": "共鳴の変調は泰然自若を選ぶ。",
     "ko": "공명 변조는 편안과 태연을 고른다."
@@ -71316,8 +71346,8 @@
    "topic": "team:薪血队",
    "text": {
     "en": "From the creator's own fights: at low Portraits in version 4.2, what {arc:塞梅尔维斯} with Euphoria adds to the Bloodtithe team beats both {arc:小瑞安侬} and {arc:玛丽安娜}, so there is no need to go out of the way for {arc:玛丽安娜}.",
-    "zh-tw": "作者經實戰驗證：4.2 版的低塑造環境下，狂想{arc:塞梅尔维斯}在薪血隊內提供的增幅勝過{arc:小瑞安侬}與{arc:玛丽安娜}，沒有{arc:玛丽安娜}也不必硬抽。",
-    "ja": "作者の実戦での検証では、バージョン 4.2 の低塑造の環境で狂想の{arc:塞梅尔维斯}が血の薪編成にもたらす伸びは{arc:小瑞安侬}と{arc:玛丽安娜}を上回る。{arc:玛丽安娜}がいなくても無理に引く必要はない。",
+    "zh-tw": "創作者經實戰驗證：4.2 版的低塑造環境下，狂想{arc:塞梅尔维斯}在薪血隊內提供的增幅勝過{arc:小瑞安侬}與{arc:玛丽安娜}，沒有{arc:玛丽安娜}也不必硬抽。",
+    "ja": "投稿者の実戦での検証では、バージョン 4.2 の低塑造の環境で狂想の{arc:塞梅尔维斯}が血の薪編成にもたらす伸びは{arc:小瑞安侬}と{arc:玛丽安娜}を上回る。{arc:玛丽安娜}がいなくても無理に引く必要はない。",
     "ko": "제작자가 실전에서 검증한 결과, 4.2 버전의 낮은 형상 환경에서 광상 {arc:塞梅尔维斯}가 신혈 파티에 주는 상승폭은 {arc:小瑞安侬}과 {arc:玛丽安娜}보다 크다. {arc:玛丽安娜}가 없어도 무리해서 뽑을 필요는 없다."
    }
   },
@@ -71327,9 +71357,9 @@
    "at": 168,
    "topic": "team:薪血队",
    "text": {
-    "en": "{arc:塞梅尔维斯} can stand anywhere in this team, but need not take slot 1, as she is its only array arcanist.",
+    "en": "{arc:塞梅尔维斯} can stand anywhere in this team, but need not take slot 1, as she is its only Array arcanist.",
     "zh-tw": "{arc:塞梅尔维斯}在這隊裡站哪都一樣，但沒必要非站 1 號位，因為隊內只有她一名術陣角色。",
-    "ja": "この編成で{arc:塞梅尔维斯}はどこに置いてもよいが、術陣のキャラは彼女だけなので、あえて1番の位置に置く必要はない。",
+    "ja": "この編成で{arc:塞梅尔维斯}はどこに置いてもよいが、陣法のキャラは彼女だけなので、あえて1番の位置に置く必要はない。",
     "ko": "이 파티에서 {arc:塞梅尔维斯}는 어디에 서도 되지만, 술진 캐릭터가 그녀뿐이므로 굳이 1번 자리에 둘 필요는 없다."
    }
   },
@@ -71352,8 +71382,8 @@
    "topic": "play",
    "text": {
     "en": "The creator sums up her play in one line: stand in the middle of the Bloodtithe team and thread both sides, ally and enemy, since she gains a buff whichever side she marks.",
-    "zh-tw": "作者把她的玩法濃縮成一句話：站薪血隊的中間，串我方和敵人的兩邊；共食掛哪一邊，她都能吃到增益。",
-    "ja": "作者は彼女の使い方を一言でまとめる。血の薪編成の真ん中に立ち、味方と敵の両側をつなぐ。共食をどちらに付けても彼女は強化を得る。",
+    "zh-tw": "創作者把她的玩法濃縮成一句話：站薪血隊的中間，串我方和敵人的兩邊；共食掛哪一邊，她都能吃到增益。",
+    "ja": "投稿者は彼女の使い方を一言でまとめる。血の薪編成の真ん中に立ち、味方と敵の両側をつなぐ。共食をどちらに付けても彼女は強化を得る。",
     "ko": "제작자는 그녀의 운용을 한마디로 정리한다. 신혈 파티의 가운데에 서서 아군과 적 양쪽을 잇는 것으로, 共食을 어느 쪽에 걸어도 그녀는 버프를 얻는다."
    }
   },
@@ -71363,10 +71393,10 @@
    "at": 104,
    "topic": "play",
    "text": {
-    "en": "She takes a fair share of the team's card plays, because her mark on an enemy lasts only 2 rounds and must be renewed; her teammates use few, so the team can afford it.",
-    "zh-tw": "她在薪血隊內吃的牌權不算少，因為掛給敵人的共食只持續 2 回合，每兩回合就要補上；好在其他隊友吃得很少。",
-    "ja": "敵に付ける共食は2ターンしか続かず、2ターンごとに付け直すので、彼女は手番をかなり使う。ただし味方はほとんど使わないので問題ない。",
-    "ko": "적에게 거는 共食은 2턴만 지속되어 2턴마다 다시 걸어야 하므로 카드 운용을 꽤 쓴다. 다만 다른 아군이 거의 쓰지 않는다."
+    "en": "In a Bloodtithe team she takes a fair share of the card plays, because the mark has to be put on the enemy again every 2 rounds; her teammates use very few.",
+    "zh-tw": "她在薪血隊內吃的牌權不算少，因為每兩回合就要給敵人補掛一次共食；其他隊友則吃得很少。",
+    "ja": "2ターンごとに敵へ共食を付け直すので、血の薪編成の中で彼女は手番をかなり使う。ほかの味方はほとんど使わない。",
+    "ko": "2턴마다 적에게 共食을 다시 걸어야 하므로 신혈 파티에서 그녀는 카드 운용을 꽤 쓴다. 다른 아군은 거의 쓰지 않는다."
    }
   },
   {
@@ -71375,10 +71405,10 @@
    "at": 289,
    "topic": "play",
    "text": {
-    "en": "Remember both halves: her buff card on your main damage dealer, and her attack card on the enemy.",
-    "zh-tw": "兩邊都別忘：給我方主 C 掛增益，也要用攻擊牌給敵方角色掛上減益。",
-    "ja": "両方を忘れないこと。味方のメインアタッカーにはバフを付け、敵には攻撃カードでデバフを付ける。",
-    "ko": "양쪽 모두 잊지 않는다. 아군 메인 딜러에게는 버프를 걸고, 적에게는 공격 카드로 디버프를 건다."
+    "en": "The creator uses both halves: her buff card on the team's main damage dealer, and her attack card on the enemy.",
+    "zh-tw": "創作者兩邊都掛：給我方主 C 掛增益，也用攻擊牌給敵方角色掛上減益。",
+    "ja": "投稿者は両方に付ける。味方のメインアタッカーにはバフを、敵には攻撃カードでデバフを付ける。",
+    "ko": "제작자는 양쪽에 모두 건다. 아군 메인 딜러에게는 버프를, 적에게는 공격 카드로 디버프를 건다."
    }
   },
   {
@@ -71387,10 +71417,10 @@
    "at": 267,
    "topic": "play",
    "text": {
-    "en": "With both sides marked, her Ultimate's effect grows and reaches 3 rounds, so it covers the whole cycle.",
-    "zh-tw": "兩邊都串上後，她大招的效果提升並達到 3 回合，循環覆蓋就理所當然。",
-    "ja": "両側に付けておけばアルティメットの効果が高まり3ターンに達するので、循環を切れ目なく覆える。",
-    "ko": "양쪽에 모두 걸어 두면 최종 술식 효과가 커지고 3턴에 이르러 순환 전체를 덮는다."
+    "en": "With each side marked in turn and both kinds of stack collected, her Ultimate's effect grows and reaches 3 rounds, so it covers the whole cycle.",
+    "zh-tw": "輪流串起兩邊、兩種增益都拿到後，她大招的效果提升並達到 3 回合，循環覆蓋就理所當然。",
+    "ja": "両側に順に付けて2種類の層をそろえれば、アルティメットの効果が高まり3ターンに達するので、循環を切れ目なく覆える。",
+    "ko": "양쪽에 번갈아 걸어 두 종류의 층을 모두 모으면 최종 술식 효과가 커지고 3턴에 이르러 순환 전체를 덮는다."
    }
   },
   {
@@ -71400,8 +71430,8 @@
    "topic": "role",
    "text": {
     "en": "The creator's verdict on her Euphoria: a lesser substitute for {arc:双生舞伶}, but close to a must for a Conduit team without {arc:双生舞伶}.",
-    "zh-tw": "作者對她狂想的評價：是{arc:双生舞伶}的下位替代；但沒有{arc:双生舞伶}又想玩術具隊時，她似乎也是必選的角色。",
-    "ja": "狂想への作者の評価は、{arc:双生舞伶}の下位の代わり。ただし{arc:双生舞伶}なしで術具編成を使いたいなら、ほぼ必須のキャラだ。",
+    "zh-tw": "創作者對她狂想的評價：是{arc:双生舞伶}的下位替代；但沒有{arc:双生舞伶}又想玩術具隊時，她似乎也是必選的角色。",
+    "ja": "狂想への投稿者の評価は、{arc:双生舞伶}の下位の代わり。ただし{arc:双生舞伶}なしで術具編成を使いたいなら、ほぼ必須のキャラだ。",
     "ko": "광상에 대한 제작자의 평가는 {arc:双生舞伶}의 하위 대안이다. 다만 {arc:双生舞伶} 없이 마도구 파티를 쓰고 싶다면 거의 필수인 캐릭터다."
    }
   },
@@ -71411,10 +71441,10 @@
    "at": 386,
    "topic": "role",
    "text": {
-    "en": "At high Portraits she can just about rival {arc:双生舞伶} against a single target; the creator notes that a bug was affecting the result when the video was made.",
-    "zh-tw": "高塑造的她在對單環境下，勉強能媲美{arc:双生舞伶}；作者註明錄製影片時還有 bug，所以只敢說勉強。",
-    "ja": "高塑造なら、単体相手でかろうじて{arc:双生舞伶}に並べる。動画の制作時には不具合があったと作者は注記している。",
-    "ko": "높은 형상이라면 단일 대상에서 가까스로 {arc:双生舞伶}에 견줄 수 있다. 제작자는 영상 제작 당시 버그가 있었다고 덧붙인다."
+    "en": "At high Portraits she can just about rival {arc:双生舞伶} against a single target; the creator notes that a bug was raising her damage when the video was made, so even this is uncertain.",
+    "zh-tw": "高塑造的她在對單環境下，勉強能媲美{arc:双生舞伶}；創作者註明製作影片時有 bug 增傷，所以也不一定。",
+    "ja": "高塑造なら、単体相手でかろうじて{arc:双生舞伶}に並べる。投稿者は、動画の制作時には不具合でダメージが増えていたため確実ではないと注記している。",
+    "ko": "높은 형상이라면 단일 대상에서 가까스로 {arc:双生舞伶}에 견줄 수 있다. 제작자는 영상 제작 당시 버그로 피해가 늘어 있었으므로 확실하지는 않다고 덧붙인다."
    }
   },
   {
@@ -71447,10 +71477,10 @@
    "at": 184,
    "topic": "skills",
    "text": {
-    "en": "Her Ultimate fires by itself as her 同调值 rises, which works so well with {arc:珐琅眼} that in this respect she even surpasses {arc:双生舞伶}.",
+    "en": "Her Ultimate fires by itself as her Harmonization rises, which works so well with {arc:珐琅眼} that in this respect she even surpasses {arc:双生舞伶}.",
     "zh-tw": "她的大招隨同調值提升自動釋放，與{arc:珐琅眼}配合得非常好，這一點甚至超過{arc:双生舞伶}。",
-    "ja": "アルティメットは同调值がたまると自動で発動し、{arc:珐琅眼}との相性が非常に良い。この点では{arc:双生舞伶}をも上回る。",
-    "ko": "최종 술식은 同调值가 오르면 자동으로 발동하며 {arc:珐琅眼}와 매우 잘 맞는다. 이 점에서는 {arc:双生舞伶}마저 앞선다."
+    "ja": "アルティメットは同調値がたまると自動で発動し、{arc:珐琅眼}との相性が非常に良い。この点では{arc:双生舞伶}をも上回る。",
+    "ko": "최종 술식은 조율 수치가 오르면 자동으로 발동하며 {arc:珐琅眼}와 매우 잘 맞는다. 이 점에서는 {arc:双生舞伶}마저 앞선다."
    }
   },
   {
@@ -71460,8 +71490,8 @@
    "topic": "portray",
    "text": {
     "en": "The creator does not recommend playing her at Portrait 0 and suggests at least Portrait 2, where both her cards of 1 Mineral energy become 2, so her hand no longer gets stuck.",
-    "zh-tw": "作者不建議玩 0 塑造，綜合建議至少 2 塑造起：兩張岩交感能量卡都到 2 點，玩起來才不卡手。",
-    "ja": "作者は塑造0での運用をすすめず、少なくとも塑造2からとする。岩エネルギーのカードが2枚とも2点になり、手札が詰まらなくなるからだ。",
+    "zh-tw": "創作者不建議玩 0 塑造，綜合建議至少 2 塑造起：兩張岩交感能量卡都到 2 點，玩起來才不卡手。",
+    "ja": "投稿者は塑造0での運用をすすめず、少なくとも塑造2からとする。岩エネルギーのカードが2枚とも2点になり、手札が詰まらなくなるからだ。",
     "ko": "제작자는 형상 0 운용을 권하지 않고 최소 형상 2부터를 제안한다. 암석 에너지 카드 2장이 모두 2점이 되어 손패가 막히지 않기 때문이다."
    }
   },
@@ -71484,8 +71514,8 @@
    "topic": "portray",
    "text": {
     "en": "The creator does not recommend adding Portrait levels for her.",
-    "zh-tw": "作者不推薦為她補塑造。",
-    "ja": "作者は彼女の塑造を上げることをすすめない。",
+    "zh-tw": "創作者不推薦為她補塑造。",
+    "ja": "投稿者は彼女の塑造を上げることをすすめない。",
     "ko": "제작자는 그녀의 형상을 올리는 것을 권하지 않는다."
    }
   },
@@ -71495,7 +71525,7 @@
    "at": 32,
    "topic": "psychube",
    "text": {
-    "en": "Take {arc:珐琅眼}'s own Psychube, {psy:圣歌应缄默}.",
+    "en": "The creator gives her {arc:珐琅眼}'s own Psychube, {psy:圣歌应缄默}.",
     "zh-tw": "心相選{arc:珐琅眼}的專屬{psy:圣歌应缄默}。",
     "ja": "心相は{arc:珐琅眼}の専用心相{psy:圣歌应缄默}を選ぶ。",
     "ko": "의지는 {arc:珐琅眼}의 전용 의지 {psy:圣歌应缄默}를 고른다."
@@ -71507,7 +71537,7 @@
    "at": 28,
    "topic": "resonance",
    "text": {
-    "en": "Take Genuinity as the Resonance Pattern; the rest of her Resonance needs no change for the Euphoria.",
+    "en": "The creator's Resonance Pattern for her is Genuinity; the rest of her Resonance needs no change for the Euphoria.",
     "zh-tw": "調頻選赤誠，共鳴不用因狂想改變。",
     "ja": "共鳴の変調は誠実。狂想になっても共鳴は変えなくてよい。",
     "ko": "공명 변조는 정성을 고르며, 광상 때문에 공명을 바꿀 필요는 없다."
@@ -71609,10 +71639,10 @@
    "at": 204,
    "topic": "team:术具队",
    "text": {
-    "en": "{arc:珐琅眼} and she burst together: {arc:珐琅眼}'s Ultimate raises the Conduit energy level first, which strengthens both, and {arc:伽菈波那}'s Ultimate closes the round.",
+    "en": "{arc:珐琅眼} and she burst together: {arc:珐琅眼}'s Ultimate raises the Energy Accumulation level first, which strengthens both, and {arc:伽菈波那}'s Ultimate closes the round.",
     "zh-tw": "{arc:珐琅眼}與她同時爆發：{arc:珐琅眼}開大先提高術具耗能等級，兩人都享受到增傷，最後由{arc:伽菈波那}的大招收尾。",
-    "ja": "{arc:珐琅眼}と彼女は同時に爆発する。まず{arc:珐琅眼}のアルティメットが術具のエネルギー消費段階を上げて両者のダメージを伸ばし、最後に{arc:伽菈波那}のアルティメットで締める。",
-    "ko": "{arc:珐琅眼}와 그녀는 동시에 폭딜한다. 먼저 {arc:珐琅眼}의 최종 술식이 마도구 에너지 소모 단계를 올려 둘의 피해를 모두 키우고, 마지막에 {arc:伽菈波那}의 최종 술식이 마무리한다."
+    "ja": "{arc:珐琅眼}と彼女は同時に爆発する。まず{arc:珐琅眼}のアルティメットが「エネルギー消費」のレベルを上げて両者のダメージを伸ばし、最後に{arc:伽菈波那}のアルティメットで締める。",
+    "ko": "{arc:珐琅眼}와 그녀는 동시에 폭딜한다. 먼저 {arc:珐琅眼}의 최종 술식이 「마도구 소모 에너지」 레벨을 올려 둘의 피해를 모두 키우고, 마지막에 {arc:伽菈波那}의 최종 술식이 마무리한다."
    }
   },
   {
@@ -71621,10 +71651,10 @@
    "at": 346,
    "topic": "team:术具队",
    "text": {
-    "en": "She can cast an Ultimate every round here, because {arc:回声谣} supplies 同调值 and her own cards build it up quickly.",
+    "en": "She can cast an Ultimate every round here, because {arc:回声谣} stores excess Harmonization and her own cards build it up quickly.",
     "zh-tw": "她在這隊每回合都能放一個大招，因為有{arc:回声谣}儲存同調值，她自己出牌取得同調值的頻率又很高。",
-    "ja": "この編成では毎ターンアルティメットを撃てる。{arc:回声谣}が同调值を蓄え、彼女自身もカードで素早くためるからだ。",
-    "ko": "이 파티에서는 매 턴 최종 술식을 쓸 수 있다. {arc:回声谣}가 同调值를 저장해 주고, 그녀 자신도 카드로 빠르게 모으기 때문이다."
+    "ja": "この編成では毎ターンアルティメットを撃てる。{arc:回声谣}が同調値を蓄え、彼女自身もカードで素早くためるからだ。",
+    "ko": "이 파티에서는 매 턴 최종 술식을 쓸 수 있다. {arc:回声谣}가 조율 수치를 저장해 주고, 그녀 자신도 카드로 빠르게 모으기 때문이다."
    }
   },
   {
@@ -71681,10 +71711,10 @@
    "at": 226,
    "topic": "play",
    "text": {
-    "en": "Her Ultimate is a by-product now: the more incantations she plays, the higher both her damage and the Ultimate that settles at the end.",
-    "zh-tw": "現在大招只是附贈品：術法輸出的頻率越高，傷害越高，最後儀式結算的傷害也越高。",
-    "ja": "今やアルティメットはおまけで、スペルを多く使うほどダメージも、最後に決まるアルティメットも高くなる。",
-    "ko": "이제 최종 술식은 덤이다. 주문을 자주 쓸수록 피해도, 마지막에 정산되는 최종 술식 피해도 커진다."
+    "en": "With her Euphoria, her Ultimate is a by-product: the more incantations she plays, the higher both her damage and the Ultimate that settles at the end.",
+    "zh-tw": "狂想後，大招只是附贈品：術法輸出的頻率越高，傷害越高，最後儀式結算的傷害也越高。",
+    "ja": "狂想後のアルティメットはおまけで、スペルを多く使うほどダメージも、最後に決まるアルティメットも高くなる。",
+    "ko": "광상 후 최종 술식은 덤이다. 주문을 자주 쓸수록 피해도, 마지막에 정산되는 최종 술식 피해도 커진다."
    }
   },
   {
@@ -71693,10 +71723,10 @@
    "at": 241,
    "topic": "play",
    "text": {
-    "en": "In the burst round, release both reserve cards and {arc:赫多涅}'s, then both special cards, and then the highest-rank incantations in hand.",
-    "zh-tw": "爆發回合先把兩張預備卡與{arc:赫多涅}的牌全部放掉，再放兩張特殊卡，之後從高階卡開始出。",
-    "ja": "爆発ターンは予備カード2枚と{arc:赫多涅}のカードをまず使い、次に特殊カード2枚、その後は手札のランクが高いスペルから使う。",
-    "ko": "폭딜 턴에는 예비 카드 2장과 {arc:赫多涅}의 카드를 먼저 쓰고, 이어 특수 카드 2장, 그다음 손패에서 등급이 높은 주문부터 쓴다."
+    "en": "In the burst round, the creator releases both Precast cards and {arc:赫多涅}'s first, then both special cards, and then the highest-value Energy cards in hand (3 before 2).",
+    "zh-tw": "爆發回合先把兩張預備卡與{arc:赫多涅}的牌全部放掉，再放兩張特殊卡，之後從高階能量卡開始出（有 3 點先放 3 點，再放 2 點）。",
+    "ja": "爆発ターンは予備カード2枚と{arc:赫多涅}のカードをまず使い、次に特殊カード2枚、その後は手札のエネルギーカードを値の高い順（3、次に2）に使う。",
+    "ko": "폭딜 턴에는 예비 카드 2장과 {arc:赫多涅}의 카드를 먼저 쓰고, 이어 특수 카드 2장, 그다음 손패의 에너지 카드를 수치가 높은 것부터(3, 그다음 2) 쓴다."
    }
   },
   {
@@ -71706,8 +71736,8 @@
    "topic": "role",
    "text": {
     "en": "With her Portrait gains counted in, the creator puts her at about 90% of {arc:诺谛卡} at Portrait 0.",
-    "zh-tw": "考慮到她整體的塑造增幅，作者認為強度約為 0 塑造{arc:诺谛卡}的 90%。",
-    "ja": "塑造による伸びを含めると、作者は塑造0の{arc:诺谛卡}の約90%とみる。",
+    "zh-tw": "考慮到她整體的塑造增幅，創作者認為強度約為 0 塑造{arc:诺谛卡}的 90%。",
+    "ja": "塑造による伸びを含めると、投稿者は塑造0の{arc:诺谛卡}の約90%とみる。",
     "ko": "형상 상승폭까지 고려하면 제작자는 형상 0 {arc:诺谛卡}의 약 90%로 본다."
    }
   },
@@ -71718,8 +71748,8 @@
    "topic": "role",
    "text": {
     "en": "In a reply the creator sets the condition: at full Portrait she reaches about 80% to 90% of {arc:诺谛卡} at Portrait 0, a fairly standard 5-star damage dealer.",
-    "zh-tw": "作者在回覆中說明條件：滿塑造的她約有 0 塑造{arc:诺谛卡} 80%～90% 的強度，屬於比較標準的五星輸出角色。",
-    "ja": "作者は返信で条件を示す。最大塑造で塑造0の{arc:诺谛卡}の約80〜90%となり、星5の火力役としては標準的だ。",
+    "zh-tw": "創作者在回覆中說明條件：滿塑造的她約有 0 塑造{arc:诺谛卡} 80%～90% 的強度，屬於比較標準的五星輸出角色。",
+    "ja": "投稿者は返信で条件を示す。最大塑造で塑造0の{arc:诺谛卡}の約80〜90%となり、星5の火力役としては標準的だ。",
     "ko": "제작자는 답글에서 조건을 밝힌다. 최대 형상일 때 형상 0 {arc:诺谛卡}의 약 80~90%로, 꽤 표준적인 5성 딜러다."
    }
   },
@@ -71729,7 +71759,7 @@
    "at": 291,
    "topic": "psychube",
    "text": {
-    "en": "Use {arc:玛丽安娜}'s Psychube {psy:归乡哀悼词} or {arc:诺谛卡}'s {psy:心音墓志铭}.",
+    "en": "Her Psychube can be {arc:玛丽安娜}'s {psy:归乡哀悼词} or {arc:诺谛卡}'s {psy:心音墓志铭}.",
     "zh-tw": "可以用{arc:玛丽安娜}的{psy:归乡哀悼词}，或{arc:诺谛卡}的{psy:心音墓志铭}。",
     "ja": "{arc:玛丽安娜}の{psy:归乡哀悼词}か、{arc:诺谛卡}の{psy:心音墓志铭}を使う。",
     "ko": "{arc:玛丽安娜}의 {psy:归乡哀悼词}나 {arc:诺谛卡}의 {psy:心音墓志铭}를 쓴다."
@@ -71779,7 +71809,7 @@
    "at": 78,
    "topic": "play",
    "text": {
-    "en": "Her card play is simple: play her buff card as often as you can, as it stacks up to 3 times.",
+    "en": "Her card play is simple: her buff card as often as possible, as it stacks up to 3 times.",
     "zh-tw": "她的出牌很簡單：盡量多出增益牌，最多可以疊 3 層。",
     "ja": "カードの使い方は簡単で、最大3層まで重なるバフのカードをできるだけ使う。",
     "ko": "카드 운용은 간단하다. 최대 3층까지 쌓이는 버프 카드를 되도록 많이 쓴다."
@@ -71791,7 +71821,7 @@
    "at": 94,
    "topic": "play",
    "text": {
-    "en": "If {arc:野树莓} has Euphoria, play her attack card too.",
+    "en": "If {arc:野树莓} has Euphoria, her attack card is worth playing too.",
     "zh-tw": "如果{arc:野树莓}開了狂想，也可以出她的攻擊牌。",
     "ja": "{arc:野树莓}が狂想なら、彼女の攻撃カードも使える。",
     "ko": "{arc:野树莓}가 광상이라면 그녀의 공격 카드도 쓸 수 있다."
@@ -71803,7 +71833,7 @@
    "at": 124,
    "topic": "play",
    "text": {
-    "en": "When the Ultimate of {arc:塞梅尔维斯} is not ready, consider a reshuffle, and aim for the cards that burn HP.",
+    "en": "When the Ultimate of {arc:塞梅尔维斯} is not ready, the creator considers a reshuffle, aiming for the cards that burn HP.",
     "zh-tw": "{arc:塞梅尔维斯}的大招還沒升出來時，可以考慮刷新手牌，盡量刷出扣血的牌。",
     "ja": "{arc:塞梅尔维斯}のアルティメットがまだ出ないときは手札の引き直しを考え、HPを削るカードを狙う。",
     "ko": "{arc:塞梅尔维斯}의 최종 술식이 아직 준비되지 않았다면 손패 새로고침을 고려하고, HP를 깎는 카드를 노린다."
@@ -71815,10 +71845,10 @@
    "at": 186,
    "topic": "play",
    "text": {
-    "en": "{arc:野树莓}'s Ultimate can be cast right away, since its effect now lasts longer.",
-    "zh-tw": "{arc:野树莓}的大招可以直接開，反正它的持續時間延長了。",
-    "ja": "{arc:野树莓}のアルティメットは効果時間が延びているので、すぐに撃ってよい。",
-    "ko": "{arc:野树莓}의 최종 술식은 지속 시간이 늘었으므로 바로 써도 된다."
+    "en": "{arc:野树莓}'s Ultimate can be cast right away, since her Euphoria makes its effect last longer.",
+    "zh-tw": "{arc:野树莓}的大招可以直接開，反正狂想後它的持續時間延長了。",
+    "ja": "{arc:野树莓}のアルティメットは狂想で効果時間が延びているので、すぐに撃ってよい。",
+    "ko": "{arc:野树莓}의 최종 술식은 광상으로 지속 시간이 늘었으므로 바로 써도 된다."
    }
   }
  ]

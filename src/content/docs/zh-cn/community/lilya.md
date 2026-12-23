@@ -1,6 +1,6 @@
 ---
 title: "红弩箭攻略"
-description: "Bilibili 攻略创作者对红弩箭的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "红弩箭的强度与玩法，由春风满马在 1.1 版评测。"
 aliases:
   - "Lilya guide"
   - "リーリャ攻略"

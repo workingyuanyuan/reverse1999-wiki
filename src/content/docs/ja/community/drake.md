@@ -1,6 +1,6 @@
 ---
 title: "ドレイク攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるドレイクへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "ドレイクの強さと使い方は、バージョン 4.0 で春风满马が評価した。"
 aliases:
   - "Drake guide"
   - "德雷克攻略"

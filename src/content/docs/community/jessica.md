@@ -1,6 +1,6 @@
 ---
 title: "Jessica guide"
-description: "Bilibili guide creators' advice on Jessica."
+description: "The strength and play of Jessica were evaluated by 春风满马 in version 1.2."
 aliases:
   - "潔西卡攻略"
   - "ジェシカ攻略"

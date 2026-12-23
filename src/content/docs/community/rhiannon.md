@@ -1,6 +1,6 @@
 ---
 title: "Rhiannon guide"
-description: "Bilibili guide creators' advice on Rhiannon."
+description: "The strength and play of Rhiannon were evaluated by 春风满马 in version 3.7."
 aliases:
   - "小瑞安儂攻略"
   - "リアンノン攻略"

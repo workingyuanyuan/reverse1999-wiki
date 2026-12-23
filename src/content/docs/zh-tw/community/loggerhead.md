@@ -1,6 +1,6 @@
 ---
 title: "空腦袋攻略"
-description: "Bilibili 攻略創作者對空腦袋的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "空腦袋的強度與玩法，由春風滿馬在 2.5 版評測。"
 aliases:
   - "Loggerhead guide"
   - "ロガーヘッド攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Paper Heron guide"
-description: "Bilibili and YouTube guide creators' advice on Paper Heron."
+description: "The strength and play of Paper Heron were evaluated by 春风满马 in version 3.4."
 aliases:
   - "鷺鷥剪攻略"
   - "鷺切攻略"

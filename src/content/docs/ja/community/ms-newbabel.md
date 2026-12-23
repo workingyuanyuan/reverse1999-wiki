@@ -1,6 +1,6 @@
 ---
 title: "ニューバベル攻略"
-description: "Bilibiliの攻略投稿者によるニューバベルへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "ニューバベルの強さと使い方は、バージョン 1.3 で春风满马が評価した。"
 aliases:
   - "Ms. NewBabel guide"
   - "新巴別塔攻略"

@@ -1,6 +1,6 @@
 ---
 title: "数羊羔攻略"
-description: "Bilibili 攻略创作者对数羊羔的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "数羊羔的强度与玩法，由春风满马在 2.1 版评测。"
 aliases:
   - "Barbara guide"
   - "メェプル攻略"

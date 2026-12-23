@@ -1,6 +1,6 @@
 ---
 title: "百夫長攻略"
-description: "Bilibili 攻略創作者對百夫長的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "百夫長的強度與玩法，由春風滿馬在 1.3 版評測。"
 aliases:
   - "Centurion guide"
   - "ケントゥリオン攻略"

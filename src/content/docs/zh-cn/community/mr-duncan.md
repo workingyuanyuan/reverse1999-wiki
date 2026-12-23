@@ -1,6 +1,6 @@
 ---
 title: "邓肯先生攻略"
-description: "Bilibili 攻略创作者对邓肯先生的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队。"
+description: "邓肯先生的强度与玩法，由春风满马在 2.2 版评测。"
 aliases:
   - "Mr. Duncan guide"
   - "ダンカン攻略"

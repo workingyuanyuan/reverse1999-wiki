@@ -1,6 +1,6 @@
 ---
 title: "阿萊夫攻略"
-description: "Bilibili 攻略創作者對阿萊夫的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "阿萊夫的強度與玩法，由春風滿馬在 2.6 版評測。"
 aliases:
   - "Aleph guide"
   - "エル・アレフ攻略"

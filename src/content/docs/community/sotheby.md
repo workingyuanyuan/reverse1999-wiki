@@ -1,6 +1,6 @@
 ---
 title: "Sotheby guide"
-description: "Bilibili guide creators' advice on Sotheby: role, incantations and Insight, teams, card play."
+description: "The strength and play of Sotheby were evaluated by 春风满马 in version 1.0."
 aliases:
   - "蘇芙比攻略"
   - "サザビー攻略"

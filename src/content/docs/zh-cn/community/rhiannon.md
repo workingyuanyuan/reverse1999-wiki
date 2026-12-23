@@ -1,6 +1,6 @@
 ---
 title: "小瑞安侬攻略"
-description: "Bilibili 攻略创作者对小瑞安侬的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "小瑞安侬的强度与玩法，由春风满马在 3.7 版评测。"
 aliases:
   - "Rhiannon guide"
   - "リアンノン攻略"

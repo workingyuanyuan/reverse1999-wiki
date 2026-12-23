@@ -1,6 +1,6 @@
 ---
 title: "이고르 공략"
-description: "Bilibili, YouTube 공략 제작자의 이고르 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "이고르의 성능과 운용은 3.3 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Igor guide"
   - "伊戈爾攻略"

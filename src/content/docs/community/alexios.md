@@ -1,6 +1,6 @@
 ---
 title: "Alexios guide"
-description: "Bilibili and YouTube guide creators' advice on Alexios."
+description: "The strength and play of Alexios were evaluated by 春风满马 in version S01."
 aliases:
   - "亞歷克西歐斯攻略"
   - "アレクシオス攻略"

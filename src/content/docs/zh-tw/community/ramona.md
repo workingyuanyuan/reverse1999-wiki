@@ -1,6 +1,6 @@
 ---
 title: "拉莫納攻略"
-description: "Bilibili、YouTube 攻略創作者對拉莫納的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "拉莫納的強度與玩法，由春風滿馬在 3.5 版評測。"
 aliases:
   - "Ramona guide"
   - "ラモナ攻略"

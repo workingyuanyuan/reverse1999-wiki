@@ -1,6 +1,6 @@
 ---
 title: "Liang Yue guide"
-description: "Bilibili guide creators' advice on Liang Yue."
+description: "The strength and play of Liang Yue were evaluated by 春风满马 in version 2.5."
 aliases:
   - "梁月攻略"
   - "양월 공략"

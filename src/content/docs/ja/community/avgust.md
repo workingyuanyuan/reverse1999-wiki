@@ -1,6 +1,6 @@
 ---
 title: "アヴグスト攻略"
-description: "Bilibiliの攻略投稿者によるアヴグストへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成。"
+description: "アヴグストの強さと使い方は、バージョン 1.8 で春风满马が評価した。"
 aliases:
   - "Avgust guide"
   - "阿夫西維攻略"

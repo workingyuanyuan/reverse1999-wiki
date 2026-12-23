@@ -1,6 +1,6 @@
 ---
 title: "Ms. NewBabel guide"
-description: "Bilibili guide creators' advice on Ms. NewBabel."
+description: "The strength and play of Ms. NewBabel were evaluated by 春风满马 in version 1.3."
 aliases:
   - "新巴別塔攻略"
   - "ニューバベル攻略"

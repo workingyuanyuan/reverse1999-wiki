@@ -1,6 +1,6 @@
 ---
 title: "ヘドネ攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるヘドネへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "ヘドネの強さと使い方は、バージョン 3.9 で春风满马が評価した。"
 aliases:
   - "Hedone guide"
   - "赫多涅攻略"

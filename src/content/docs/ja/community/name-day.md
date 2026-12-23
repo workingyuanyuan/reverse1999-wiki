@@ -1,6 +1,6 @@
 ---
 title: "ネイムデー攻略"
-description: "Bilibiliの攻略投稿者によるネイムデーへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成。"
+description: "ネイムデーの強さと使い方は、バージョン 2.7 で春风满马が評価した。"
 aliases:
   - "Name Day guide"
   - "命名日攻略"

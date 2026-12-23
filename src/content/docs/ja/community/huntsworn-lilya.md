@@ -1,6 +1,6 @@
 ---
 title: "狩勲の魔女リーリャ攻略"
-description: "Bilibili、YouTubeの攻略投稿者による狩勲の魔女リーリャへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "狩勲の魔女リーリャの強さと使い方は、バージョン 4.0 で春风满马が評価した。"
 aliases:
   - "Huntsworn Lilya guide"
   - "狩勳女巫紅弩箭攻略"

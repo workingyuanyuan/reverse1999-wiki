@@ -1,6 +1,6 @@
 ---
 title: "Kakania guide"
-description: "Bilibili guide creators' advice on Kakania."
+description: "The strength and play of Kakania were evaluated by 春风满马 in version 1.9."
 aliases:
   - "卡卡尼亞攻略"
   - "カカニア攻略"

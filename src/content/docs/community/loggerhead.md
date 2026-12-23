@@ -1,6 +1,6 @@
 ---
 title: "Loggerhead guide"
-description: "Bilibili guide creators' advice on Loggerhead."
+description: "The strength and play of Loggerhead were evaluated by 春风满马 in version 2.5."
 aliases:
   - "空腦袋攻略"
   - "ロガーヘッド攻略"

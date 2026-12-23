@@ -1,6 +1,6 @@
 ---
 title: "A Knight guide"
-description: "Bilibili guide creators' advice on A Knight."
+description: "The strength and play of A Knight were evaluated by 春风满马 in version 1.0."
 aliases:
   - "未鏽鎧攻略"
   - "ナイト攻略"

@@ -1,6 +1,6 @@
 ---
 title: "命名日攻略"
-description: "Bilibili 攻略创作者对命名日的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队。"
+description: "命名日的强度与玩法，由春风满马在 2.7 版评测。"
 aliases:
   - "Name Day guide"
   - "ネイムデー攻略"

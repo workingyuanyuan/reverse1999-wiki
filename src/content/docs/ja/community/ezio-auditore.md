@@ -1,6 +1,6 @@
 ---
 title: "エツィオ攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるエツィオへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "エツィオの強さと使い方は、バージョン S01 で春风满马が評価した。"
 aliases:
   - "Ezio Auditore guide"
   - "埃齊歐·奧迪托雷攻略"

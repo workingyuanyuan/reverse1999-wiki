@@ -1,6 +1,6 @@
 ---
 title: "에지오 아디토레 공략"
-description: "Bilibili, YouTube 공략 제작자의 에지오 아디토레 조언: 역할, 주문과 통찰, 형상, 의지, 공명, 파티, 카드 운용."
+description: "에지오 아디토레의 성능과 운용은 S01 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Ezio Auditore guide"
   - "埃齊歐·奧迪托雷攻略"

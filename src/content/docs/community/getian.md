@@ -1,6 +1,6 @@
 ---
 title: "Getian guide"
-description: "Bilibili guide creators' advice on Getian."
+description: "The strength and play of Getian were evaluated by 春风满马 in version 1.6."
 aliases:
   - "葛天攻略"
   - "갈천 공략"

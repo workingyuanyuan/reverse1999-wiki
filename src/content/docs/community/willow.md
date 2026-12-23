@@ -1,6 +1,6 @@
 ---
 title: "Willow guide"
-description: "Bilibili guide creators' advice on Willow."
+description: "The strength and play of Willow were evaluated by 春风满马 in version 2.3."
 aliases:
   - "篤篤骨攻略"
   - "ヴィロー攻略"

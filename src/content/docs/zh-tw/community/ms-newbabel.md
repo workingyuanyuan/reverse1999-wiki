@@ -1,6 +1,6 @@
 ---
 title: "新巴別塔攻略"
-description: "Bilibili 攻略創作者對新巴別塔的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "新巴別塔的強度與玩法，由春風滿馬在 1.3 版評測。"
 aliases:
   - "Ms. NewBabel guide"
   - "ニューバベル攻略"

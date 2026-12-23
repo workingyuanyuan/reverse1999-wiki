@@ -1,6 +1,6 @@
 ---
 title: "ボイジャー攻略"
-description: "Bilibiliの攻略投稿者によるボイジャーへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "ボイジャーの強さと使い方は、バージョン 1.1 で春风满马が評価した。"
 aliases:
   - "Voyager guide"
   - "遠旅攻略"

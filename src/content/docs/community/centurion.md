@@ -1,6 +1,6 @@
 ---
 title: "Centurion guide"
-description: "Bilibili guide creators' advice on Centurion."
+description: "The strength and play of Centurion were evaluated by 春风满马 in version 1.3."
 aliases:
   - "百夫長攻略"
   - "ケントゥリオン攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Barcarola guide"
-description: "Bilibili guide creators' advice on Barcarola."
+description: "The strength and play of Barcarola were evaluated by 春风满马 in version 2.4."
 aliases:
   - "芭卡洛兒攻略"
   - "バルカローラ攻略"

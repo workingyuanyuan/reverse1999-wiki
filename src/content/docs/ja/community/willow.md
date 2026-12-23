@@ -1,6 +1,6 @@
 ---
 title: "ヴィロー攻略"
-description: "Bilibiliの攻略投稿者によるヴィローへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "ヴィローの強さと使い方は、バージョン 2.3 で春风满马が評価した。"
 aliases:
   - "Willow guide"
   - "篤篤骨攻略"

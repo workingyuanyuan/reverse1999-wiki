@@ -1,6 +1,6 @@
 ---
 title: "안안 리 공략"
-description: "Bilibili 공략 제작자의 안안 리 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "안안 리의 성능과 운용은 1.2 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "An-an Lee guide"
   - "泥鯭的士攻略"

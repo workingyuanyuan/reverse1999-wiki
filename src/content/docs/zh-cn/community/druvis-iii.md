@@ -1,6 +1,6 @@
 ---
 title: "槲寄生攻略"
-description: "Bilibili 攻略创作者对槲寄生的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "槲寄生的强度与玩法，由春风满马在 1.1 版评测。"
 aliases:
   - "Druvis III guide"
   - "ドルーヴィスⅢ攻略"

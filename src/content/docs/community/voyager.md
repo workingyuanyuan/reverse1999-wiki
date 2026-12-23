@@ -1,6 +1,6 @@
 ---
 title: "Voyager guide"
-description: "Bilibili guide creators' advice on Voyager."
+description: "The strength and play of Voyager were evaluated by 春风满马 in version 1.1."
 aliases:
   - "遠旅攻略"
   - "ボイジャー攻略"

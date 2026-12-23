@@ -1,6 +1,6 @@
 ---
 title: "珐琅眼攻略"
-description: "Bilibili 攻略创作者对珐琅眼的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "珐琅眼的强度与玩法，由春风满马在 3.7 版评测。"
 aliases:
   - "Coppélia guide"
   - "コッペリア攻略"

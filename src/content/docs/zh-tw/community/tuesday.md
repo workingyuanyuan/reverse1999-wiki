@@ -1,6 +1,6 @@
 ---
 title: "藍手帕攻略"
-description: "Bilibili 攻略創作者對藍手帕的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "藍手帕的強度與玩法，由春風滿馬在 2.1 版評測。"
 aliases:
   - "Tuesday guide"
   - "チューズデー攻略"

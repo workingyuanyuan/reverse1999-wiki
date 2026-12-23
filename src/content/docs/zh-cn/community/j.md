@@ -1,6 +1,6 @@
 ---
 title: "J攻略"
-description: "Bilibili 攻略创作者对J的建议：定位、咒语与洞悉、心相、共鸣、配队。"
+description: "J的强度与玩法，由春风满马在 2.0 版评测。"
 aliases:
   - "J guide"
   - "J 공략"

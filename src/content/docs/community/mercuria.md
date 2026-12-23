@@ -1,6 +1,6 @@
 ---
 title: "Mercuria guide"
-description: "Bilibili guide creators' advice on Mercuria."
+description: "The strength and play of Mercuria were evaluated by 春风满马 in version 2.0."
 aliases:
   - "環狀水星攻略"
   - "マーキュリア攻略"

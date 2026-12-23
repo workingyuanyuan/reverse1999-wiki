@@ -1,6 +1,6 @@
 ---
 title: "奠基石攻略"
-description: "Bilibili 攻略创作者对奠基石的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "奠基石的强度与玩法，由春风满马在 3.8 版评测。"
 aliases:
   - "Cornerstone guide"
   - "コーナーストーン攻略"

@@ -1,6 +1,6 @@
 ---
 title: "泥鯭的士攻略"
-description: "Bilibili 攻略创作者对泥鯭的士的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "泥鯭的士的强度与玩法，由春风满马在 1.2 版评测。"
 aliases:
   - "An-an Lee guide"
   - "リー・アンアン攻略"

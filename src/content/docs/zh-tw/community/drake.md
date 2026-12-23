@@ -1,6 +1,6 @@
 ---
 title: "德雷克攻略"
-description: "Bilibili、YouTube 攻略創作者對德雷克的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "德雷克的強度與玩法，由春風滿馬在 4.0 版評測。"
 aliases:
   - "Drake guide"
   - "ドレイク攻略"

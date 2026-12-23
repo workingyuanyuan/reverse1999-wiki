@@ -1,6 +1,6 @@
 ---
 title: "回声谣攻略"
-description: "Bilibili 攻略创作者对回声谣的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "回声谣的强度与玩法，由春风满马在 3.8 版评测。"
 aliases:
   - "Everecho guide"
   - "エバーエコー攻略"

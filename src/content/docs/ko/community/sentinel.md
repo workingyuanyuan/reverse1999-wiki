@@ -1,6 +1,6 @@
 ---
 title: "센티널 공략"
-description: "Bilibili, YouTube 공략 제작자의 센티널 조언: 역할, 주문과 통찰, 의지, 공명, 파티."
+description: "센티널의 성능과 운용은 3.0 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Sentinel guide"
   - "瑪麗安娜攻略"

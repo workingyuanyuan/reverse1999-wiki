@@ -1,6 +1,6 @@
 ---
 title: "北方哨歌攻略"
-description: "Bilibili 攻略創作者對北方哨歌的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "北方哨歌的強度與玩法，由春風滿馬在 1.8 版評測。"
 aliases:
   - "Windsong guide"
   - "スヴィスティ攻略"

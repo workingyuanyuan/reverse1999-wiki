@@ -1,6 +1,6 @@
 ---
 title: "葛天攻略"
-description: "Bilibili 攻略創作者對葛天的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "葛天的強度與玩法，由春風滿馬在 1.6 版評測。"
 aliases:
   - "Getian guide"
   - "갈천 공략"

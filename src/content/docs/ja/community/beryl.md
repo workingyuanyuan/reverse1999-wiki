@@ -1,6 +1,6 @@
 ---
 title: "ベリル攻略"
-description: "Bilibili、YouTubeの攻略投稿者によるベリルへの助言：役割、スペルと洞察、心相、共鳴、編成。"
+description: "ベリルの強さと使い方は、バージョン 3.2 で春风满马が評価した。"
 aliases:
   - "Beryl guide"
   - "貝麗爾攻略"

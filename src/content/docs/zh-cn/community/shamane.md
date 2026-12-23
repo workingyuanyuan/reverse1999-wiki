@@ -1,6 +1,6 @@
 ---
 title: "鬃毛沙砾攻略"
-description: "Bilibili 攻略创作者对鬃毛沙砾的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "鬃毛沙砾的强度与玩法，由春风满马在 1.3 版评测。"
 aliases:
   - "Shamane guide"
   - "シャーマィン攻略"

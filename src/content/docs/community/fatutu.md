@@ -1,6 +1,6 @@
 ---
 title: "Fatutu guide"
-description: "Bilibili guide creators' advice on Fatutu: role, incantations and Insight, Psychubes, Resonance, teams."
+description: "The strength and play of Fatutu were evaluated by 春风满马 in version 2.4."
 aliases:
   - "圖圖石子攻略"
   - "トゥトゥイ攻略"

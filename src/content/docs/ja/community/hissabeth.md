@@ -1,6 +1,6 @@
 ---
 title: "サーベス攻略"
-description: "Bilibiliの攻略投稿者によるサーベスへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "サーベスの強さと使い方は、バージョン 2.7 で春风满马が評価した。"
 aliases:
   - "Hissabeth guide"
   - "冷週六攻略"

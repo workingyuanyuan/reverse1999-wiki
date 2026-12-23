@@ -1,6 +1,6 @@
 ---
 title: "Drake guide"
-description: "Bilibili and YouTube guide creators' advice on Drake."
+description: "The strength and play of Drake were evaluated by 春风满马 in version 4.0."
 aliases:
   - "德雷克攻略"
   - "ドレイク攻略"

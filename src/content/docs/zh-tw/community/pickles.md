@@ -1,6 +1,6 @@
 ---
 title: "皮克勒斯攻略"
-description: "Bilibili 攻略創作者對皮克勒斯的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "皮克勒斯的強度與玩法，由春風滿馬在 1.1 版評測。"
 aliases:
   - "Pickles guide"
   - "ピクルス攻略"
