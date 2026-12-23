@@ -55,7 +55,7 @@ The header comment of `src/styles/reverse.css` describes the look and holds its 
 
 ## Look: values and checks
 
-The decisions on the look are in `../AGENTS.md`; the header comment of `src/styles/reverse.css` describes it.
+The decisions on the look are in the section above; the header comment of `src/styles/reverse.css` describes it.
 
 - Dark theme: black painted ground, warm light leaking in from the window's edges so the text column stays darkest, a static grain over everything, square corners, no shadows, weights 400 and 600 only, tables ruled only across. Links and current items stay parchment with a copper line: copper small text falls short of contrast on black. Light theme: parchment paper with brown ink.
 - Character art: the full-length figure, without frame or shadow, floats right of the profile table on a wide window (at most 26rem high) and stands above it on a phone (at most 20rem).
