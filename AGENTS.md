@@ -45,7 +45,7 @@ uv run --with opencc-python-reimplemented python3 -I scripts/to-zh-cn.py     # z
 
 ## Content rules
 
-- Never edit `src/content/docs/zh-cn/`, the story pages, the profile pages or `community/` by hand.
+- Never edit `src/content/docs/zh-cn/`, the story pages, the profile pages, `community/`, `enemies/`, `garments/`, `afflatus/` or the `systems/` pages that `write_systems.py` writes (its header lists them) by hand.
 - Arcanist pages: profile table (rarity, Afflatus, damage type, tags, Resonance set and patterns, recommended Psychubes, mainland and global release), the base stats at each row of `character_level.json`, then the kit in the game's own text (Incantations by rank, Ultimate, Inheritance by Insight with the materials table, Portrait, Euphoria, the statuses the kit names), a five-language names table, and the edition differences. Only labels and headings are ours. zh-cn pages take the mainland client's text, cut to the entries the global client has.
 - Psychube pages and the statuses page are written by `psychube.py` and `write_systems.py`; what each holds is in `pipeline/README.md`. On the statuses page the column of arcanists does not claim they apply the status.
 - A fact that neither the tables nor a second source states is left off the page; `SOURCES-game-data.md` says how level costs, Idea values, Reasoning and Spirit against Intellect were settled from the tables and the Lua that reads them (owner, 2026-12-12).
