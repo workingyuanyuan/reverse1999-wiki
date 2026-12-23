@@ -1,6 +1,6 @@
 ---
 title: "ロガーヘッド攻略"
-description: "Bilibiliの攻略投稿者によるロガーヘッドへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "ロガーヘッドの強さと使い方は、バージョン 2.5 で春风满马が評価した。"
 aliases:
   - "Loggerhead guide"
   - "空腦袋攻略"

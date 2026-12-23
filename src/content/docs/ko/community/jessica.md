@@ -1,6 +1,6 @@
 ---
 title: "제시카 공략"
-description: "Bilibili 공략 제작자의 제시카 조언: 역할, 주문과 통찰, 형상, 의지, 공명, 파티, 카드 운용."
+description: "제시카의 성능과 운용은 1.2 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Jessica guide"
   - "潔西卡攻略"

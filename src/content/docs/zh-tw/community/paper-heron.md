@@ -1,6 +1,6 @@
 ---
 title: "鷺鷥剪攻略"
-description: "Bilibili、YouTube 攻略創作者對鷺鷥剪的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "鷺鷥剪的強度與玩法，由春風滿馬在 3.4 版評測。"
 aliases:
   - "Paper Heron guide"
   - "鷺切攻略"

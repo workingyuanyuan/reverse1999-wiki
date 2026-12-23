@@ -1,6 +1,6 @@
 ---
 title: "Beryl guide"
-description: "Bilibili and YouTube guide creators' advice on Beryl."
+description: "The strength and play of Beryl were evaluated by 春风满马 in version 3.2."
 aliases:
   - "貝麗爾攻略"
   - "ベリル攻略"

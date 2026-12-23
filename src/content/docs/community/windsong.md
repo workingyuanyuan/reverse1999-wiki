@@ -1,6 +1,6 @@
 ---
 title: "Windsong guide"
-description: "Bilibili guide creators' advice on Windsong."
+description: "The strength and play of Windsong were evaluated by 春风满马 in version 1.8."
 aliases:
   - "北方哨歌攻略"
   - "スヴィスティ攻略"

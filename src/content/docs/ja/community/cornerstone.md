@@ -1,6 +1,6 @@
 ---
 title: "コーナーストーン攻略"
-description: "Bilibiliの攻略投稿者によるコーナーストーンへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "コーナーストーンの強さと使い方は、バージョン 3.8 で春风满马が評価した。"
 aliases:
   - "Cornerstone guide"
   - "奠基石攻略"

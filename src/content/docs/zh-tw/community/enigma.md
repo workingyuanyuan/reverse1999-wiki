@@ -1,6 +1,6 @@
 ---
 title: "啞謎攻略"
-description: "Bilibili 攻略創作者對啞謎的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "啞謎的強度與玩法，由春風滿馬在 3.6 版評測。"
 aliases:
   - "Enigma guide"
   - "エニグマ攻略"

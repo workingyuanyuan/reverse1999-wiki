@@ -1,6 +1,6 @@
 ---
 title: "苏芙比攻略"
-description: "Bilibili 攻略创作者对苏芙比的建议：定位、咒语与洞悉、配队、出牌。"
+description: "苏芙比的强度与玩法，由春风满马在 1.0 版评测。"
 aliases:
   - "Sotheby guide"
   - "サザビー攻略"

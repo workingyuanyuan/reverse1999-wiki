@@ -1,6 +1,6 @@
 ---
 title: "Charon guide"
-description: "Bilibili and YouTube guide creators' advice on Charon."
+description: "The strength and play of Charon were evaluated by 春风满马 in version 3.0."
 aliases:
   - "卡戎攻略"
   - "カローン攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Igor guide"
-description: "Bilibili and YouTube guide creators' advice on Igor."
+description: "The strength and play of Igor were evaluated by 春风满马 in version 3.3."
 aliases:
   - "伊戈爾攻略"
   - "イゴール攻略"

@@ -1,6 +1,6 @@
 ---
 title: "貝麗爾攻略"
-description: "Bilibili、YouTube 攻略創作者對貝麗爾的建議：定位、咒語與洞悉、心相、共鳴、配隊。"
+description: "貝麗爾的強度與玩法，由春風滿馬在 3.2 版評測。"
 aliases:
   - "Beryl guide"
   - "ベリル攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Sentinel guide"
-description: "Bilibili and YouTube guide creators' advice on Sentinel."
+description: "The strength and play of Sentinel were evaluated by 春风满马 in version 3.0."
 aliases:
   - "瑪麗安娜攻略"
   - "センティネル攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Argus guide"
-description: "Bilibili guide creators' advice on Argus."
+description: "The strength and play of Argus were evaluated by 春风满马 in version 2.1."
 aliases:
   - "阿爾古斯攻略"
   - "アルゴス攻略"

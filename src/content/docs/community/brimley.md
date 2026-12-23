@@ -1,6 +1,6 @@
 ---
 title: "Brimley guide"
-description: "Bilibili guide creators' advice on Brimley."
+description: "The strength and play of Brimley were evaluated by 春风满马 in version 2.3."
 aliases:
   - "寬簷帽攻略"
   - "つば広ハット攻略"

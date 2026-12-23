@@ -1,6 +1,6 @@
 ---
 title: "Perchta guide"
-description: "Bilibili and YouTube guide creators' advice on Perchta."
+description: "The strength and play of Perchta were evaluated by 春风满马 in version 4.1."
 aliases:
   - "佩施塔攻略"
   - "ペルヒタ攻略"

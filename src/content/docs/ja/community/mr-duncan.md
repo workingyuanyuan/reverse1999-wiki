@@ -1,6 +1,6 @@
 ---
 title: "ダンカン攻略"
-description: "Bilibiliの攻略投稿者によるダンカンへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成。"
+description: "ダンカンの強さと使い方は、バージョン 2.2 で春风满马が評価した。"
 aliases:
   - "Mr. Duncan guide"
   - "鄧肯先生攻略"

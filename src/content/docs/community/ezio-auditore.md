@@ -1,6 +1,6 @@
 ---
 title: "Ezio Auditore guide"
-description: "Bilibili and YouTube guide creators' advice on Ezio Auditore."
+description: "The strength and play of Ezio Auditore were evaluated by 春风满马 in version S01."
 aliases:
   - "埃齊歐·奧迪托雷攻略"
   - "エツィオ攻略"

@@ -102,3 +102,59 @@ The check caught all 139 affected pages before regeneration. All 384 rows (1,595
 The mainland character rows for Aisling (3161) and Bozzetto (3167) match both the English and Simplified Chinese values of `language_10134671` and `language_10134669` in global build 112.0.1112 (f62368e). The records now take Traditional Chinese, Japanese and Korean from those keys until the global character rows arrive. This leaves the release and kit flags unchanged. Ògail (3162) has no matching name in the pinned global tables. Its Traditional Chinese name is converted from 诺格青枝, and オーガイル and 오가일 are provisional transliterations of Ògail.
 
 An independent review checked the six new strings and all 715 name lookups. In a separate output tree, the writers produced 24 Afflatus indexes and 28 system pages, then the Simplified Chinese conversion completed. These test outputs include unrelated changes to the roster and other sections and are not part of this generator repair. A missing Japanese name failed the check without a game-data cache. A simulated change to a global name key reached the upstream report alongside an unrelated change.
+
+## 2026-12-21: community watch, unattended run (version 4.2)
+
+Written by Claude Opus 5.5 in the unattended community stage. Three sources from two videos:
+
+- `dd-tier-4.2` (绝不是dd, BV1FSCLzME5d, 2026-12-10, 507 s): 77 `tier` claims from the finished chart at 503 s (T0 9, T0.5 19, T1 17, T2 15, T3 11, T4 6). Names were read from the card labels on row crops enlarged 250%, the large portrait shown as cards were placed, and the narration (speech recognition); every tier the narration names agrees with the chart. The chart holds the 76 arcanists of `dd-tier-4.1-2` plus Aisling (T0.5, no page yet, so the tier page names her without a link). `pnpm scout read`: no description, no pinned comment, no reply by the creator. Conditions and scale are those of the 4.1 lists: the legend on screen is unchanged.
+- `chunfeng-rubuska-euphoria` and `chunfeng-kaalaa-baunaa-euphoria` (春风满马, BV1EuC4zPEkp, read from the YouTube upload afrg5-vvA-U, 737 s): 12 and 24 claims on the two arcanists' 4.2 Euphoria. Read from the speech (speech recognition, checked against the burned-in captions), the frames every 10 s and full-size frames of the summary card, team, Psychubes, Resonance and rotation chart. The pinned comment gives Kaalaa Baunaa's Resonance codes; not recorded. Euphoria claims use the existing topics (role, skills, portray, psychube, resonance, play, a team) rather than the `euphoria` topic, which no claim used before. These two pages now show only the 4.2 source; the earlier evaluations stay in the records.
+
+Checked by Claude Sonnet 5.5 (a subagent that wrote none of it, given the frames, crops, transcripts and records): all 77 tier claims card by card and all 36 other claims against speech and frames. One flag: the T0 card reads 「SP红弩箭」, which is Huntsworn Lilya (狩勋女巫红弩箭), as in `dd-tier-4.1-2`; kept. Codex could not start in the run's sandbox (read-only home).
+
+`to-zh-cn.py` needs the game-data cache for its kit, Psychube and status steps, which the run's fresh clone lacks; it was run on a root holding only `zh-tw/community`, and the zh-cn community pages copied back. Regenerating also moved three ja/ko guide pages (Drake, Huntsworn Lilya) to Psychube names that became official in global 112.0.1112.
+
+## 2026-12-22: community watch, unattended run (version 4.2)
+
+Written by Claude Opus 5.5 in the unattended community stage. Four sources, 69 claims, all version 4.2 on the mainland server:
+
+- `chunfeng-aisling` (春风满马, BV1KXC5zjE9M, mirror YouTube c6mQ_AmqBNA, 650 s): 18 claims. The YouTube copy answered 403 to every download attempt, so the Bilibili copy was read; both last 650 s, and the claims' seconds are those of the Bilibili copy. Read from the speech (speech recognition, checked against the burned-in captions), frames every 10 s from 440 s and full-size frames of the team, slot choice, rotation chart and Psychube cards. The pinned comment gives the Tuning and the Portray advice (3 claims cite it) and a Resonance code, not recorded.
+- `mianbei-aisling` (叫我棉被, BV188C7zZEDL, 451 s): 25 claims, from speech, captions and frames of the rotation, Resonance, Psychube, team and Portray screens. The Portray gains are the creator's single-target chart. Version from the release period of Aisling and the tag 荒野或仙境 (the tags give no version number).
+- `xueji-bozzetto` (雪霁霁_, BV1sZCjzSEvr, 565 s): 19 claims. The speech recognition looped after 07:20, so the burned-in captions were read with `subs --ocr` for the whole video.
+- `xueji-rubuska-euphoria` (雪霁霁_, BV1GHCLzxEPx, 268 s): 7 claims, from speech, captions and the Euphoria screen.
+
+Aisling and Bozzetto get community pages although neither has an arcanist page yet; their names come from the records. Their own Psychube (食梦者之梦) has no page, so claims describe it without its name. New creators in `watch.json`: 叫我棉被 (mid 6014992) and 雪霁霁_ (mid 5866623).
+
+Checked by Claude Sonnet 5.5 (a subagent that wrote none of it, given the videos, transcripts, comments and claims): 71 claims checked, 67 confirmed. One was wrong (Rubuska's first incantation is for a short Ultimate cycle, not a short HP burn) and was fixed. Two were uncertain because their creator replies were too short to carry the sentence (Bozzetto's Psychube, Rubuska's Portray 2), so they were dropped. Rubuska's Euphoria number (400 Max HP in the narration against 4,000 on the screen) was taken out of the Resonance claim, and her Portray 1 claim was reworded. Codex was not used. Prose ledger: 250 units read by Claude Sonnet through `PROSE_READER`. 10 guide-page descriptions in the generated pattern were flagged and accepted.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the last run, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-23: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four sources, 81 claims, mainland server, all read from the Bilibili copy (a YouTube search for 问就是操作解决 and 雪霁霁_ found no upload of theirs):
+
+- `mianbei-evelyn` (叫我棉被, BV1RxyUzREyk, 440 s, version 4.1): 27 claims. The Portrait gains are the creator's chart at 238 s; teams and Psychubes from the cards at 172 s and 204 s (the card's 昨夜雨声轻 is 昨日雨声轻).
+- `xueji-aisling` (雪霁霁_, BV1pyCLz6Eg1, 443 s, version 4.2): 22 claims.
+- `xueji-kaalaa-baunaa-euphoria` (雪霁霁_, BV1wyC7zEEXX, 432 s, version 4.2): 23 claims.
+- `caozuo-bozzetto` (问就是操作解决, BV1wfCWzAEDp, 315 s, version 4.2): 9 claims, one from the creator's reply that sets the condition of the 90% figure (full Portrait, 80% to 90%). The creator also names a later Psychube (夜以继夜 on screen), left out because it has no name record. New in `watch.json` (mid 30149084).
+
+Each video was read from its burned-in captions (OCR) with speech recognition as second reading, contact sheets of one frame per 8 s opened for the team, build and Portrait parts, and full-size frames of teams, Psychubes, Portrait and Tuning screens. Resonance codes in comments are not recorded. Nine sentences of earlier claims (Aisling, Bozzetto) that left 恍然惊诧 and 安恬泰然 in Chinese in en, ja and ko now use the official names on the Resonance page (Stupefaction, Equanimity).
+
+Checked by Claude Sonnet (a subagent that wrote none of it, given the videos, captions, transcripts, comments and claims): all 80 claims of the first draft, 68 confirmed and 12 flagged. Fixed: a Psychube called Evelyn's own that the creator only calls the event shop's, Euphoria written as Shift, one claim about the line-up written as one about Kaalaa Baunaa, Aisling's Portrait 1, a dropped version condition, and wording. The corrected and added claims were checked again and confirmed; after that, one claim, one team note and one hedge were taken out for the prose review. Prose ledger: read by Claude Sonnet through `PROSE_READER`, 257 units with 3 flagged and fixed, then 51 and 5 units with none flagged; nothing accepted. The last 5 are wording changes after the second check (`check_prose.py` refuses words such as 現在 and "according to" in ja and ko; "the current version" became version 4.2, the version of the video).
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the last runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-23: attended review of the 12/21 to 12/23 community runs (pull request 15)
+
+Reviewed and corrected by a Claude Opus 5.6 session that wrote none of the three runs; every claim they added was read again (263: 77 `tier`, 186 others), no sampling.
+
+- Video counts: `build_community.py` counted source records, and BV1EuC4zPEkp is two of them (Rubuska and Kaalaa Baunaa). Records with one address now count, are listed and are cited as one video: 92 on the index (was 93), 22 on the Mineral page (was 23).
+- Guide-page descriptions: the old sentence listed the parts of the page, which the prose rubric refuses, and it named no player, so the reasons of 14 ledger entries accepted in these runs ("names whose advice it is") did not hold. The sentence now says who evaluated the arcanist in which version, on all 86 guide pages; the reader passed it in every language. The 15 entries accepted in these runs were taken out and their units read again. Older entries with the same reason stay in the ledger, but no page has their text any more.
+- Claims: conditions put on figures (Amplification 5 and a Mineral wearer for The Silent Anthem's 16%, the first or second Euphoria, Portrait 0, slot 1), statements of time tied to a version, English commands reworded as the creator's way of playing, official terms in en, ja and ko in place of mainland or literal ones (Portrait, Critical, Nexus Points, Shadow Cloak, Energy Accumulation and others), first-choice notes on five Psychube rows, and errors of content: Kaalaa Baunaa makes a yellow orb for every 2 energy, Rubuska's 40% to 50% is her total and not the gain, Evelyn's bonus starts at 6 casts, 叫我棉被 names 食梦者之梦 rather than Aisling's own Psychube, 雪霁霁_ recommends the Pattern Overindulgence for Rubuska. The 14 older claims of `chunfeng-evelyn` with 脉络点 in en, ja and ko take the official term too, because they share her page.
+- Korean: the particle 이나/나 after a name now follows the name (19 places in ko guide pages).
+
+Checked by Claude Opus subagents that wrote none of the claims or corrections, against burned-in captions (all ten videos), speech recognition where it was ready, frames, comments and the cached game text: all 263 claims in the corrected text (234 without a remark, 10 wrong, 19 doubtful), then the 27 claims corrected after it (22, 1, 4), then 16 (13, 0, 3), then the last 6. Every wrong or doubtful point was fixed except one: 问就是操作解决 also mentions a later Psychube (夜以继夜) for Bozzetto, left out because it has no name record. The tier chart was counted card by card and agrees with all 77 claims.
+
+Left as they are: Korean particles after names that end in a digit, and 다/이다, 라면, 이며, 와의 after a name, in claims of earlier runs; older English claims worded as commands. `to-zh-cn.py` was run in full with the game-data cache at the pinned commits; what it changed outside `community/` (seven Garments rows and Night After Night) was put back, because it is not part of this change.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 408, 35 and 18 units; 51 flagged in the first pass, of which 47 descriptions were fixed by the new sentence and 4 were accepted with their reasons.

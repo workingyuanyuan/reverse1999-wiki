@@ -1,6 +1,6 @@
 ---
 title: "Anjo Nala guide"
-description: "Bilibili guide creators' advice on Anjo Nala."
+description: "The strength and play of Anjo Nala were evaluated by 春风满马 in version 2.2."
 aliases:
   - "天使娜娜攻略"
   - "アンジョナナ攻略"

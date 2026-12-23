@@ -1,6 +1,6 @@
 ---
 title: "冷週六攻略"
-description: "Bilibili 攻略創作者對冷週六的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "冷週六的強度與玩法，由春風滿馬在 2.7 版評測。"
 aliases:
   - "Hissabeth guide"
   - "サーベス攻略"

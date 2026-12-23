@@ -1,6 +1,6 @@
 ---
 title: "쌍둥이 공략"
-description: "Bilibili, YouTube 공략 제작자의 쌍둥이 조언: 역할, 주문과 통찰, 형상, 의지, 공명, 파티, 카드 운용."
+description: "쌍둥이의 성능과 운용은 S02 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "The Twins guide"
   - "雙生舞伶攻略"

@@ -1,6 +1,6 @@
 ---
 title: "潔西卡攻略"
-description: "Bilibili 攻略創作者對潔西卡的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "潔西卡的強度與玩法，由春風滿馬在 1.2 版評測。"
 aliases:
   - "Jessica guide"
   - "ジェシカ攻略"

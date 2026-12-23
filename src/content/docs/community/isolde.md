@@ -1,6 +1,6 @@
 ---
 title: "Isolde guide"
-description: "Bilibili guide creators' advice on Isolde."
+description: "The strength and play of Isolde were evaluated by 春风满马 in version 1.7."
 aliases:
   - "伊索爾德攻略"
   - "イゾルデ攻略"

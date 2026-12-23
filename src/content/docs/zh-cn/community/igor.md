@@ -1,6 +1,6 @@
 ---
 title: "伊戈尔攻略"
-description: "Bilibili、YouTube 攻略创作者对伊戈尔的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "伊戈尔的强度与玩法，由春风满马在 3.3 版评测。"
 aliases:
   - "Igor guide"
   - "イゴール攻略"

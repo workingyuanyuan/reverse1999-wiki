@@ -1,6 +1,6 @@
 ---
 title: "Everecho guide"
-description: "Bilibili guide creators' advice on Everecho."
+description: "The strength and play of Everecho were evaluated by 春风满马 in version 3.8."
 aliases:
   - "回聲謠攻略"
   - "エバーエコー攻略"

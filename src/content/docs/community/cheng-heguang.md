@@ -1,6 +1,6 @@
 ---
 title: "Cheng Heguang guide"
-description: "Bilibili guide creators' advice on Cheng Heguang."
+description: "The strength and play of Cheng Heguang were evaluated by 春风满马 in version 3.4."
 aliases:
   - "程和光攻略"
   - "정화광 공략"

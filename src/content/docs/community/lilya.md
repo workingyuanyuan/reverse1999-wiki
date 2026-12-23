@@ -1,6 +1,6 @@
 ---
 title: "Lilya guide"
-description: "Bilibili guide creators' advice on Lilya."
+description: "The strength and play of Lilya were evaluated by 春风满马 in version 1.1."
 aliases:
   - "紅弩箭攻略"
   - "リーリャ攻略"

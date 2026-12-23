@@ -1,6 +1,6 @@
 ---
 title: "소더비 공략"
-description: "Bilibili 공략 제작자의 소더비 조언: 역할, 주문과 통찰, 파티, 카드 운용."
+description: "소더비의 성능과 운용은 1.0 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Sotheby guide"
   - "蘇芙比攻略"

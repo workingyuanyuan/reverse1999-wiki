@@ -1,6 +1,6 @@
 ---
 title: "Kassandra guide"
-description: "Bilibili guide creators' advice on Kassandra."
+description: "The strength and play of Kassandra were evaluated by 春风满马 in version S01."
 aliases:
   - "卡珊卓攻略"
   - "カサンドラ攻略"

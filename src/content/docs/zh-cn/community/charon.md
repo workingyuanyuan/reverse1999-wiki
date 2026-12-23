@@ -1,6 +1,6 @@
 ---
 title: "卡戎攻略"
-description: "Bilibili、YouTube 攻略创作者对卡戎的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "卡戎的强度与玩法，由春风满马在 3.0 版评测。"
 aliases:
   - "Charon guide"
   - "カローン攻略"

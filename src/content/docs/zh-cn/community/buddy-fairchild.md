@@ -1,6 +1,6 @@
 ---
 title: "嚼嚼松果攻略"
-description: "Bilibili 攻略创作者对嚼嚼松果的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "嚼嚼松果的强度与玩法，由春风满马在 2.8 版评测。"
 aliases:
   - "Buddy Fairchild guide"
   - "もぐナッツ攻略"

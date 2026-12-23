@@ -1,6 +1,6 @@
 ---
 title: "Nautika guide"
-description: "Bilibili guide creators' advice on Nautika."
+description: "The strength and play of Nautika were evaluated by 春风满马 in version 2.8."
 aliases:
   - "諾諦卡攻略"
   - "ノーティカ攻略"

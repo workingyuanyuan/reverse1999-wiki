@@ -1,6 +1,6 @@
 ---
 title: "エニグマ攻略"
-description: "Bilibiliの攻略投稿者によるエニグマへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "エニグマの強さと使い方は、バージョン 3.6 で春风满马が評価した。"
 aliases:
   - "Enigma guide"
   - "啞謎攻略"

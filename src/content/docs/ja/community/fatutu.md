@@ -1,6 +1,6 @@
 ---
 title: "トゥトゥイ攻略"
-description: "Bilibiliの攻略投稿者によるトゥトゥイへの助言：役割、スペルと洞察、心相、共鳴、編成。"
+description: "トゥトゥイの強さと使い方は、バージョン 2.4 で春风满马が評価した。"
 aliases:
   - "Fatutu guide"
   - "圖圖石子攻略"

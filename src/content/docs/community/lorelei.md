@@ -1,6 +1,6 @@
 ---
 title: "Lorelei guide"
-description: "Bilibili guide creators' advice on Lorelei."
+description: "The strength and play of Lorelei were evaluated by 春风满马 in version 1.9."
 aliases:
   - "羅蕾萊攻略"
   - "ローレライ攻略"

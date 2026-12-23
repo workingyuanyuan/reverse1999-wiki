@@ -1,6 +1,6 @@
 ---
 title: "牙仙攻略"
-description: "Bilibili 攻略創作者對牙仙的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊。"
+description: "牙仙的強度與玩法，由春風滿馬在 1.2 版評測。"
 aliases:
   - "Tooth Fairy guide"
   - "トゥースフェアリー攻略"

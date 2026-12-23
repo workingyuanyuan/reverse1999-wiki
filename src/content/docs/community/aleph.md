@@ -1,6 +1,6 @@
 ---
 title: "Aleph guide"
-description: "Bilibili guide creators' advice on Aleph."
+description: "The strength and play of Aleph were evaluated by 春风满马 in version 2.6."
 aliases:
   - "阿萊夫攻略"
   - "エル・アレフ攻略"

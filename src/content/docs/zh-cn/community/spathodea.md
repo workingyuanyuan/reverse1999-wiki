@@ -1,6 +1,6 @@
 ---
 title: "可燃点攻略"
-description: "Bilibili 攻略创作者对可燃点的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "可燃点的强度与玩法，由春风满马在 1.5 版评测。"
 aliases:
   - "Spathodea guide"
   - "カエンボク攻略"

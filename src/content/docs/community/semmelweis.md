@@ -1,6 +1,6 @@
 ---
 title: "Semmelweis guide"
-description: "Bilibili guide creators' advice on Semmelweis."
+description: "The strength and play of Semmelweis were evaluated by 春风满马 in version 1.9."
 aliases:
   - "塞梅爾維斯攻略"
   - "センメルワイス攻略"

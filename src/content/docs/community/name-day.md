@@ -1,6 +1,6 @@
 ---
 title: "Name Day guide"
-description: "Bilibili guide creators' advice on Name Day."
+description: "The strength and play of Name Day were evaluated by 春风满马 in version 2.7."
 aliases:
   - "命名日攻略"
   - "ネイムデー攻略"

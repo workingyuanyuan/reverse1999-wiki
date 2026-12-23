@@ -1,6 +1,6 @@
 ---
 title: "塞梅爾維斯攻略"
-description: "Bilibili 攻略創作者對塞梅爾維斯的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "塞梅爾維斯的強度與玩法，由春風滿馬在 1.9 版評測。"
 aliases:
   - "Semmelweis guide"
   - "センメルワイス攻略"

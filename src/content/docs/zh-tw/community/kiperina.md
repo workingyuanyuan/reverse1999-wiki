@@ -1,6 +1,6 @@
 ---
 title: "庫珀花環攻略"
-description: "Bilibili 攻略創作者對庫珀花環的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "庫珀花環的強度與玩法，由春風滿馬在 2.7 版評測。"
 aliases:
   - "Kiperina guide"
   - "カイパリーナ攻略"

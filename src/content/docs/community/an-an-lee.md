@@ -1,6 +1,6 @@
 ---
 title: "An-an Lee guide"
-description: "Bilibili guide creators' advice on An-an Lee."
+description: "The strength and play of An-an Lee were evaluated by 春风满马 in version 1.2."
 aliases:
   - "泥鯭的士攻略"
   - "リー・アンアン攻略"

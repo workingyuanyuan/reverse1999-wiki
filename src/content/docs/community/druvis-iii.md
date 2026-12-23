@@ -1,6 +1,6 @@
 ---
 title: "Druvis III guide"
-description: "Bilibili guide creators' advice on Druvis III."
+description: "The strength and play of Druvis III were evaluated by 春风满马 in version 1.1."
 aliases:
   - "槲寄生攻略"
   - "ドルーヴィスⅢ攻略"

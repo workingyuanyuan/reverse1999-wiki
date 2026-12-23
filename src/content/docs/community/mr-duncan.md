@@ -1,6 +1,6 @@
 ---
 title: "Mr. Duncan guide"
-description: "Bilibili guide creators' advice on Mr. Duncan."
+description: "The strength and play of Mr. Duncan were evaluated by 春风满马 in version 2.2."
 aliases:
   - "鄧肯先生攻略"
   - "ダンカン攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Hissabeth guide"
-description: "Bilibili guide creators' advice on Hissabeth."
+description: "The strength and play of Hissabeth were evaluated by 春风满马 in version 2.7."
 aliases:
   - "冷週六攻略"
   - "サーベス攻略"

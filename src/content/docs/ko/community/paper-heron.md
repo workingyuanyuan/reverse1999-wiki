@@ -1,6 +1,6 @@
 ---
 title: "노사전 공략"
-description: "Bilibili, YouTube 공략 제작자의 노사전 조언: 역할, 주문과 통찰, 의지, 공명, 파티, 카드 운용."
+description: "노사전의 성능과 운용은 3.4 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Paper Heron guide"
   - "鷺鷥剪攻略"

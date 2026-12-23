@@ -1,6 +1,6 @@
 ---
 title: "Pickles guide"
-description: "Bilibili guide creators' advice on Pickles."
+description: "The strength and play of Pickles were evaluated by 春风满马 in version 1.1."
 aliases:
   - "皮克勒斯攻略"
   - "ピクルス攻略"

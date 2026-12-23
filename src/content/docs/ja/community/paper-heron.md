@@ -1,6 +1,6 @@
 ---
 title: "鷺切攻略"
-description: "Bilibili、YouTubeの攻略投稿者による鷺切への助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "鷺切の強さと使い方は、バージョン 3.4 で春风满马が評価した。"
 aliases:
   - "Paper Heron guide"
   - "鷺鷥剪攻略"

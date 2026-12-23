@@ -1,6 +1,6 @@
 ---
 title: "露西攻略"
-description: "Bilibili 攻略创作者对露西的建议：定位、咒语与洞悉、塑造、心相、共鸣、配队、出牌。"
+description: "露西的强度与玩法，由春风满马在 1.9 版评测。"
 aliases:
   - "Lucy guide"
   - "ルーシー攻略"

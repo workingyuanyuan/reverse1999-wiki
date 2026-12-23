@@ -1,6 +1,6 @@
 ---
 title: "梁月攻略"
-description: "Bilibili 攻略創作者對梁月的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "梁月的強度與玩法，由春風滿馬在 2.5 版評測。"
 aliases:
   - "Liang Yue guide"
   - "양월 공략"

@@ -1,6 +1,6 @@
 ---
 title: "遠旅攻略"
-description: "Bilibili 攻略創作者對遠旅的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "遠旅的強度與玩法，由春風滿馬在 1.1 版評測。"
 aliases:
   - "Voyager guide"
   - "ボイジャー攻略"

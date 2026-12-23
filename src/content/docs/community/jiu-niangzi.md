@@ -1,6 +1,6 @@
 ---
 title: "Jiu Niangzi guide"
-description: "Bilibili guide creators' advice on Jiu Niangzi."
+description: "The strength and play of Jiu Niangzi were evaluated by 春风满马 in version 1.6."
 aliases:
   - "曲娘攻略"
   - "곡랑 공략"

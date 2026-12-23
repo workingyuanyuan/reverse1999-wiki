@@ -1,6 +1,6 @@
 ---
 title: "Huntsworn Lilya guide"
-description: "Bilibili and YouTube guide creators' advice on Huntsworn Lilya."
+description: "The strength and play of Huntsworn Lilya were evaluated by 春风满马 in version 4.0."
 aliases:
   - "狩勳女巫紅弩箭攻略"
   - "狩勲の魔女リーリャ攻略"

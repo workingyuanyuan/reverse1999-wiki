@@ -1,6 +1,6 @@
 ---
 title: "Kiperina guide"
-description: "Bilibili guide creators' advice on Kiperina."
+description: "The strength and play of Kiperina were evaluated by 春风满马 in version 2.7."
 aliases:
   - "庫珀花環攻略"
   - "カイパリーナ攻略"

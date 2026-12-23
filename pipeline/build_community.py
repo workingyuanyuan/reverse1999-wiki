@@ -80,7 +80,7 @@ T = {
         idx_caveat='Every recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
         aff_title='{a} arcanist guides', aff_desc='Player guides: advice on {n} {a} arcanist{s} from {v} guide video{vs} on {platforms}.',
         range='Versions {a} to {b}',
-        title='{name} guide', desc='{platforms} guide creators\' advice on {name}: {topics}.', desc_short='{platforms} guide creators\' advice on {name}.',
+        title='{name} guide', desc='The strength and play of {name} were evaluated by {creators} in version {v}.',
         caveat='Every figure and rating is the creator\'s own, under the conditions in its row, for the game version and server the creator played.',
         role='Role and rating', skills='Incantations and Insight', portray='Portrait', psychube='Psychubes', resonance='Resonance',
         euphoria='Euphoria', teams='Teams', play='Card play',
@@ -103,7 +103,7 @@ T = {
         src_title='{title}（{platform}，{creator}，{date}）',
         idx_caveat='每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。',
         aff_title='{a}靈感角色攻略', aff_desc='{platforms} 上 {v} 部攻略影片對 {n} 名{a}靈感角色的建議。', range='{a} 至 {b} 版',
-        title='{name}攻略', desc='{platforms} 攻略創作者對{name}的建議：{topics}。', desc_short='{platforms} 攻略創作者對{name}的建議。',
+        title='{name}攻略', desc='{name}的強度與玩法，由{creators}在 {v} 版評測。',
         caveat='每項數字與評價都是創作者在該列條件下、於其所玩版本與伺服器的看法。',
         role='定位與評價', skills='咒語與洞悉', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='配隊', play='出牌',
@@ -127,7 +127,7 @@ T = {
         idx_caveat='どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。',
         aff_title='{a}本源キャラクター攻略', aff_desc='{platforms}の攻略動画 {v} 本による{a}本源のキャラクター {n} 人への助言。',
         range='バージョン {a}〜{b}',
-        title='{name}攻略', desc='{platforms}の攻略投稿者による{name}への助言：{topics}。', desc_short='{platforms}の攻略投稿者による{name}への助言。',
+        title='{name}攻略', desc='{name}の強さと使い方は、バージョン {v} で{creators}が評価した。',
         caveat='どの数値と評価も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて示したものである。',
         role='役割と評価', skills='スペルと洞察', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='編成', play='カードの使い方',
@@ -150,7 +150,7 @@ T = {
         src_title='{title} ({platform}, {creator}, {date})',
         idx_caveat='모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다.',
         aff_title='{a} 영감 캐릭터 공략', aff_desc='{platforms} 공략 영상 {v}편이 {a} 영감 캐릭터 {n}명에게 준 조언.', range='{a}~{b} 버전',
-        title='{name} 공략', desc='{platforms} 공략 제작자의 {name} 조언: {topics}.', desc_short='{platforms} 공략 제작자의 {name} 조언.',
+        title='{name} 공략', desc='{name}의 성능과 운용은 {v} 버전에서 {creators}의 평가를 받았다.',
         caveat='모든 수치와 평가는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 낸 것이다.',
         role='역할과 평가', skills='주문과 통찰', portray='형상', psychube='의지', resonance='공명',
         euphoria='광상', teams='파티', play='카드 운용',
@@ -165,19 +165,6 @@ T = {
         teams_caveat='모든 파티는 제작자가 자신이 플레이한 버전과 서버에서 짠 구성이다.',
         teams_part='{who}, {date}'),
 }
-# The longest answer line per language, as scripts/check-dist.mjs counts it.
-DESC_MAX = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
-# Words of a guide page's description, for the parts (h2) the page has.
-PART_WORD = {
-    'role': {'en': 'role', 'zh-tw': '定位', 'ja': '役割', 'ko': '역할'},
-    'skills': {'en': 'incantations and Insight', 'zh-tw': '咒語與洞悉', 'ja': 'スペルと洞察', 'ko': '주문과 통찰'},
-    'portray': {'en': 'Portrait', 'zh-tw': '塑造', 'ja': '塑造', 'ko': '형상'},
-    'psychube': {'en': 'Psychubes', 'zh-tw': '心相', 'ja': '心相', 'ko': '의지'},
-    'resonance': {'en': 'Resonance', 'zh-tw': '共鳴', 'ja': '共鳴', 'ko': '공명'},
-    'euphoria': {'en': 'Euphoria', 'zh-tw': '狂想', 'ja': '狂想', 'ko': '광상'},
-    'teams': {'en': 'teams', 'zh-tw': '配隊', 'ja': '編成', 'ko': '파티'},
-    'play': {'en': 'card play', 'zh-tw': '出牌', 'ja': 'カードの使い方', 'ko': '카드 운용'},
-}
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
 DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
 INDEX_ALIASES = ['社群攻略', 'Reverse: 1999 guides', '重返未來攻略', '重返未来攻略', '1999攻略']
@@ -186,8 +173,11 @@ TEAMS_ALIASES = ['配队', 'Reverse 1999 teams', '重返未來配隊', '重返�
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '春风满马': {'zh-tw': '春風滿馬'},
     '欧米嘉·风焰': {'zh-tw': '歐米嘉·風焰'},
+    '绝不是dd': {'zh-tw': '絕不是dd'},
+    '雪霁霁_': {'zh-tw': '雪霽霽_'},
+    '问就是操作解决': {'zh-tw': '問就是操作解決'},
 }
-KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
+KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('이나', '나')) for p in pair}
 PH = r'\{(arc|psy):([^}]+)\}'
 
 
@@ -281,7 +271,7 @@ def make_fill(names, wrap=None):
                     return shown + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
                 pair = KO_JOSA[p]
                 return shown + (pair[0] if jong else pair[1])
-            text = re.sub(PH + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+            text = re.sub(PH + r'(은|는|이나|이|가|을|를|과|와|으로|로|나)(?![가-힣])', josa, text)
         out = re.sub(PH, one, text)
         if re.search(r'[{}]', out):
             die(f'a brace left in {text!r}')
@@ -376,6 +366,15 @@ def validate(claims, sources, names, fill):
                     fill(c[key][lang], lang)
 
 
+def videos(srcs):
+    """The records of one video together, in the order of srcs: a video about two arcanists is two
+    records with one address, and a page counts, lists and cites it once."""
+    by = {}
+    for s in srcs:
+        by.setdefault(s['url'], []).append(s)
+    return list(by.values())
+
+
 def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
@@ -460,7 +459,7 @@ def main():
             return t['applies'].format(
                 versions=versions,
                 server=t['sep'].join(t[x] for x in sorted({s['server'] for s in srcs})),
-                n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
+                n=len(videos(srcs)), s='' if len(videos(srcs)) == 1 else 's', platforms=platforms(srcs),
                 creators=t['sep'].join(dict.fromkeys(creator(x, lang) for s in srcs for x in [s['creator']] + s.get('with', []))),
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
@@ -469,7 +468,7 @@ def main():
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
-            for s in srcs:
+            for s, *_ in videos(srcs):
                 for x in ([s['mirror']] if s.get('mirror') else []) + [s]:
                     fm += [f"  - title: {yaml_str(t['src_title'].format(title=x['title'], platform=x['platform'], creator=who(s), date=x['published']))}", f"    url: {x['url']}"]
             return fm + ['---', '']
@@ -530,7 +529,7 @@ def main():
             cs = newest([c for c in claims if sources[c['source']]['subject'] == subj])
             srcs = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
 
-            body, shown = [], []
+            body = []
             for key in PARTS:
                 got = []
                 for s in srcs:
@@ -545,14 +544,13 @@ def main():
                     got += part(key, [c for c in cs if c['source'] == s['id']], head)
                 if got:
                     body += [f"## {t[key]}", ''] + got
-                    shown.append(key)
             name = names.arcs[subj][lang]
             titles = [T[x]['title'].format(name=names.arcs[subj][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=names.arcs[subj]['zh-cn'])]
-            # The parts are listed while the sentence stays within the language's limit for an
-            # answer line (scripts/check-dist.mjs); a page with more parts names only its subject.
-            desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(PART_WORD[k][lang] for k in shown))
-            if len(desc) > DESC_MAX[lang]:
-                desc = t['desc_short'].format(name=name, platforms=platforms(srcs))
+            # Who judged the arcanist and in which version (a guide page holds one), not the page's parts:
+            # a list of the parts says what the page covers, which the prose rubric refuses.
+            by = list(dict.fromkeys(who(s) for s in srcs))
+            by = ' and '.join(filter(None, [', '.join(by[:-1]), by[-1]])) if lang == 'en' else t['sep'].join(by)
+            desc = t['desc'].format(name=name, creators=by, v=srcs[0]['version'])
             fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
@@ -595,7 +593,7 @@ def main():
                 mine = [c for c in claims if c['source'] == s['id']]
                 n += sum(1 for c in mine if c['kind'] == 'team')
                 body += [f"## {t['teams_part'].format(who=who(s), date=s['published'])}", ''] + part('teams', mine, head)
-            v = len(team_srcs)
+            v = len(videos(team_srcs))
             desc = t['teams_desc'].format(platforms=platforms(team_srcs), n=n, s='' if n == 1 else 's', v=v, vs='' if v == 1 else 's')
             titles = [T[x]['teams_title'] for x in LANGS] + TEAMS_ALIASES
             write('teams.md', front(t['teams_title'], desc, applies(team_srcs), t['teams_caveat'], team_srcs, list(dict.fromkeys(titles))), '\n'.join(body))
@@ -616,9 +614,11 @@ def main():
                 video = paren(video, f"[{s['mirror']['platform']}]({s['mirror']['url']})")
             return video
 
-        rows = []
-        for s in srcs:
-            rows.append([who(s), video_cell(s), s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), subj_link(s['subject'])])
+        def source_rows(srcs):
+            return [[who(v[0]), video_cell(v[0]), v[0]['published'], t[v[0]['server']], VERSION_WORD[lang].format(v=v[0]['version']),
+                     t['sep'].join(subj_link(s['subject']) for s in v)] for v in videos(srcs)]
+
+        rows = source_rows(srcs)
         # ---- one index page per Afflatus: its guide pages, then their sources
         aff_titles = {}
         for aff in AFFLATUS:
@@ -628,12 +628,11 @@ def main():
             a = SITE_L[lang]['afflatus'][aff]
             aff_titles[aff] = t['aff_title'].format(a=a)
             asrcs = sorted({s['id']: s for x in mine for s in subj_srcs[x]}.values(), key=lambda s: (names.order.index(s['subject']), s['published']))
-            arows = [[who(s), video_cell(s), s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']),
-                      f"[{names.arcs[s['subject']][lang]}](/{p}community/{s['subject']}/)"] for s in asrcs]
+            arows = source_rows(asrcs)
             abody = [f"- [{t['title'].format(name=names.arcs[x][lang])}](/{p}community/{x}/)" for x in mine] + ['']
             abody += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], arows)]
             n = len(mine)
-            adesc = t['aff_desc'].format(a=a, n=n, s='' if n == 1 else 's', v=len(asrcs), vs='' if len(asrcs) == 1 else 's', platforms=platforms(asrcs))
+            adesc = t['aff_desc'].format(a=a, n=n, s='' if n == 1 else 's', v=len(videos(asrcs)), vs='' if len(videos(asrcs)) == 1 else 's', platforms=platforms(asrcs))
             # The Simplified Chinese title, which scripts/to-zh-cn.py writes, is an alias of every language.
             atitles = [T[x]['aff_title'].format(a=SITE_L[x]['afflatus'][aff]) for x in LANGS] + [ZH_CN_AFF_TITLE.format(a=ZH_CN_AFF[aff])]
             write(f'{aff.lower()}.md', front(aff_titles[aff], adesc, applies(asrcs), t['idx_caveat'], asrcs, list(dict.fromkeys(atitles))), '\n'.join(abody))
@@ -642,7 +641,7 @@ def main():
                 *[f"- [{aff_titles[a]}](/{p}community/{a.lower()}/)" for a in AFFLATUS if a in aff_titles], '']
         body += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
         n = len(subjects)
-        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
+        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(videos(srcs)), vs='' if len(videos(srcs)) == 1 else 's', platforms=platforms(srcs))
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))

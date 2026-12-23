@@ -1,6 +1,6 @@
 ---
 title: "ジェシカ攻略"
-description: "Bilibiliの攻略投稿者によるジェシカへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成、カードの使い方。"
+description: "ジェシカの強さと使い方は、バージョン 1.2 で春风满马が評価した。"
 aliases:
   - "Jessica guide"
   - "潔西卡攻略"

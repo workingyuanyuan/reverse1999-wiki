@@ -1,6 +1,6 @@
 ---
 title: "The Twins guide"
-description: "Bilibili and YouTube guide creators' advice on The Twins."
+description: "The strength and play of The Twins were evaluated by 春风满马 in version S02."
 aliases:
   - "雙生舞伶攻略"
   - "双子攻略"

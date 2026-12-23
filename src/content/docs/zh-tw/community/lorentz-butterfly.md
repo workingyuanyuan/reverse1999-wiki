@@ -1,6 +1,6 @@
 ---
 title: "洛倫茲蝴蝶攻略"
-description: "Bilibili、YouTube 攻略創作者對洛倫茲蝴蝶的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "洛倫茲蝴蝶的強度與玩法，由春風滿馬在 3.5 版評測。"
 aliases:
   - "Lorentz Butterfly guide"
   - "ローレンツバタフライ攻略"

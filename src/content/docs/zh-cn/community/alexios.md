@@ -1,6 +1,6 @@
 ---
 title: "阿利克西欧斯攻略"
-description: "Bilibili、YouTube 攻略创作者对阿利克西欧斯的建议：定位、咒语与洞悉、心相、共鸣、配队。"
+description: "阿利克西欧斯的强度与玩法，由春风满马在 S01 版评测。"
 aliases:
   - "Alexios guide"
   - "アレクシオス攻略"

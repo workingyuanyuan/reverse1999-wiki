@@ -1,6 +1,6 @@
 ---
 title: "瑪爾紗攻略"
-description: "Bilibili、YouTube 攻略創作者對瑪爾紗的建議：定位、咒語與洞悉、心相、共鳴、配隊。"
+description: "瑪爾紗的強度與玩法，由春風滿馬在 3.3 版評測。"
 aliases:
   - "Marsha guide"
   - "マルシャ攻略"

@@ -1,6 +1,6 @@
 ---
 title: "Noire guide"
-description: "Bilibili guide creators' advice on Noire."
+description: "The strength and play of Noire were evaluated by 春风满马 in version 2.5."
 aliases:
   - "菲林士多攻略"
   - "ノワール攻略"

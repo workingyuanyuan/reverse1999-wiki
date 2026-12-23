@@ -1,6 +1,6 @@
 ---
 title: "아브구스트 공략"
-description: "Bilibili 공략 제작자의 아브구스트 조언: 역할, 주문과 통찰, 형상, 의지, 공명, 파티."
+description: "아브구스트의 성능과 운용은 1.8 버전에서 春风满马의 평가를 받았다."
 aliases:
   - "Avgust guide"
   - "阿夫西維攻略"

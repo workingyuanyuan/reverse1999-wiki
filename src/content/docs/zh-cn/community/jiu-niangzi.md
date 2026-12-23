@@ -1,6 +1,6 @@
 ---
 title: "曲娘攻略"
-description: "Bilibili 攻略创作者对曲娘的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "曲娘的强度与玩法，由春风满马在 1.6 版评测。"
 aliases:
   - "Jiu Niangzi guide"
   - "곡랑 공략"

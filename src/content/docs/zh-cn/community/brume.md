@@ -1,6 +1,6 @@
 ---
 title: "灰调蓝攻略"
-description: "Bilibili、YouTube 攻略创作者对灰调蓝的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "灰调蓝的强度与玩法，由春风满马在 3.2 版评测。"
 aliases:
   - "Brume guide"
   - "グレイッシュブルー攻略"

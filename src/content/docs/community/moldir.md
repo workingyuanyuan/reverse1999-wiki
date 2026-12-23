@@ -1,6 +1,6 @@
 ---
 title: "Moldir guide"
-description: "Bilibili guide creators' advice on Moldir."
+description: "The strength and play of Moldir were evaluated by 春风满马 in version 2.8."
 aliases:
   - "莫莉德爾攻略"
   - "モルダー攻略"

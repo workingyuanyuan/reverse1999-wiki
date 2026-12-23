@@ -1,6 +1,6 @@
 ---
 title: "维拉攻略"
-description: "Bilibili 攻略创作者对维拉的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "维拉的强度与玩法，由春风满马在 1.8 版评测。"
 aliases:
   - "Vila guide"
   - "ヴィラ攻略"

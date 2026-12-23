@@ -1,6 +1,6 @@
 ---
 title: "Recoleta guide"
-description: "Bilibili guide creators' advice on Recoleta."
+description: "The strength and play of Recoleta were evaluated by 春风满马 in version 2.6."
 aliases:
   - "虛構集攻略"
   - "レコレータ攻略"

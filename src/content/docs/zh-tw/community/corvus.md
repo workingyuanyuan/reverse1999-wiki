@@ -1,6 +1,6 @@
 ---
 title: "告死鳥攻略"
-description: "Bilibili、YouTube 攻略創作者對告死鳥的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "告死鳥的強度與玩法，由春風滿馬在 3.1 版評測。"
 aliases:
   - "Corvus guide"
   - "コルヴス攻略"

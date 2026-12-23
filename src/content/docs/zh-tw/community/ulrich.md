@@ -1,6 +1,6 @@
 ---
 title: "烏爾里希攻略"
-description: "Bilibili 攻略創作者對烏爾里希的建議：定位、咒語與洞悉、心相、共鳴、配隊、出牌。"
+description: "烏爾里希的強度與玩法，由春風滿馬在 2.8 版評測。"
 aliases:
   - "Ulrich guide"
   - "ウルリッヒ攻略"

@@ -1,6 +1,6 @@
 ---
 title: "羅蕾萊攻略"
-description: "Bilibili 攻略創作者對羅蕾萊的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "羅蕾萊的強度與玩法，由春風滿馬在 1.9 版評測。"
 aliases:
   - "Lorelei guide"
   - "ローレライ攻略"

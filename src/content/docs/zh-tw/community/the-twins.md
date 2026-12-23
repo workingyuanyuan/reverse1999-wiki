@@ -1,6 +1,6 @@
 ---
 title: "雙生舞伶攻略"
-description: "Bilibili、YouTube 攻略創作者對雙生舞伶的建議：定位、咒語與洞悉、塑造、心相、共鳴、配隊、出牌。"
+description: "雙生舞伶的強度與玩法，由春風滿馬在 S02 版評測。"
 aliases:
   - "The Twins guide"
   - "双子攻略"

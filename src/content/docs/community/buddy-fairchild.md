@@ -1,6 +1,6 @@
 ---
 title: "Buddy Fairchild guide"
-description: "Bilibili guide creators' advice on Buddy Fairchild."
+description: "The strength and play of Buddy Fairchild were evaluated by 春风满马 in version 2.8."
 aliases:
   - "嚼嚼松果攻略"
   - "もぐナッツ攻略"

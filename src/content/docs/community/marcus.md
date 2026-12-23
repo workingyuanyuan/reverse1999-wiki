@@ -1,6 +1,6 @@
 ---
 title: "Marcus guide"
-description: "Bilibili guide creators' advice on Marcus."
+description: "The strength and play of Marcus were evaluated by 春风满马 in version 1.7."
 aliases:
   - "馬庫斯攻略"
   - "マーカス攻略"

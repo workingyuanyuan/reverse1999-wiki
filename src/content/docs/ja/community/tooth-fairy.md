@@ -1,6 +1,6 @@
 ---
 title: "トゥースフェアリー攻略"
-description: "Bilibiliの攻略投稿者によるトゥースフェアリーへの助言：役割、スペルと洞察、塑造、心相、共鳴、編成。"
+description: "トゥースフェアリーの強さと使い方は、バージョン 1.2 で春风满马が評価した。"
 aliases:
   - "Tooth Fairy guide"
   - "牙仙攻略"

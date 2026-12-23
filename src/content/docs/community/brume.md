@@ -1,6 +1,6 @@
 ---
 title: "Brume guide"
-description: "Bilibili and YouTube guide creators' advice on Brume."
+description: "The strength and play of Brume were evaluated by 春风满马 in version 3.2."
 aliases:
   - "灰調藍攻略"
   - "グレイッシュブルー攻略"

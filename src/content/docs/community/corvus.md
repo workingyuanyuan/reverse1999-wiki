@@ -1,6 +1,6 @@
 ---
 title: "Corvus guide"
-description: "Bilibili and YouTube guide creators' advice on Corvus."
+description: "The strength and play of Corvus were evaluated by 春风满马 in version 3.1."
 aliases:
   - "告死鳥攻略"
   - "コルヴス攻略"

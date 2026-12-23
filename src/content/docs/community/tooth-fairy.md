@@ -1,6 +1,6 @@
 ---
 title: "Tooth Fairy guide"
-description: "Bilibili guide creators' advice on Tooth Fairy."
+description: "The strength and play of Tooth Fairy were evaluated by 春风满马 in version 1.2."
 aliases:
   - "牙仙攻略"
   - "トゥースフェアリー攻略"

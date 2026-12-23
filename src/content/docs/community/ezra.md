@@ -1,6 +1,6 @@
 ---
 title: "Ezra guide"
-description: "Bilibili guide creators' advice on Ezra."
+description: "The strength and play of Ezra were evaluated by 春风满马 in version 1.5."
 aliases:
   - "愛茲拉攻略"
   - "エズラ攻略"

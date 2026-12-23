@@ -1,6 +1,6 @@
 ---
 title: "卡珊德拉攻略"
-description: "Bilibili 攻略创作者对卡珊德拉的建议：定位、咒语与洞悉、心相、共鸣、配队、出牌。"
+description: "卡珊德拉的强度与玩法，由春风满马在 S01 版评测。"
 aliases:
   - "Kassandra guide"
   - "カサンドラ攻略"

@@ -1,6 +1,6 @@
 ---
 title: "曲娘攻略"
-description: "Bilibiliの攻略投稿者による曲娘への助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "曲娘の強さと使い方は、バージョン 1.6 で春风满马が評価した。"
 aliases:
   - "Jiu Niangzi guide"
   - "곡랑 공략"

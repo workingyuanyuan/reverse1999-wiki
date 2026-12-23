@@ -1,6 +1,6 @@
 ---
 title: "Narcissus guide"
-description: "Bilibili and YouTube guide creators' advice on Narcissus."
+description: "The strength and play of Narcissus were evaluated by 春风满马 in version 3.9."
 aliases:
   - "納西瑟斯攻略"
   - "ナルキッソス攻略"

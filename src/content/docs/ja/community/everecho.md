@@ -1,6 +1,6 @@
 ---
 title: "エバーエコー攻略"
-description: "Bilibiliの攻略投稿者によるエバーエコーへの助言：役割、スペルと洞察、心相、共鳴、編成、カードの使い方。"
+description: "エバーエコーの強さと使い方は、バージョン 3.8 で春风满马が評価した。"
 aliases:
   - "Everecho guide"
   - "回聲謠攻略"

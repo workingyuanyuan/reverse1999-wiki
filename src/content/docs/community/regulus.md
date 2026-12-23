@@ -1,6 +1,6 @@
 ---
 title: "Regulus guide"
-description: "Bilibili guide creators' advice on Regulus."
+description: "The strength and play of Regulus were evaluated by 春风满马 in version 1.2."
 aliases:
   - "星銻攻略"
   - "レグルス攻略"
