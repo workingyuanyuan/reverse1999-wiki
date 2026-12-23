@@ -41,6 +41,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewPlayCardItem.lua
   - title: "re1999-data-global，國際版用戶端 112.0.1112：FightSkillSelectView.lua（鎖定敵人）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightSkillSelectView.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：FightViewClothSkill.lua（律的調校）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewClothSkill.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1112：FightQuitTipView.lua（暫停選單）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightQuitTipView.lua
   - title: "re1999-data-global，國際版用戶端 112.0.1112：FightAutoBtnView.lua（自動戰鬥）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightAutoBtnView.lua
   - title: "re1999-data-global，國際版用戶端 112.0.1112：FightModel.lua（戰鬥倍速）"
@@ -59,14 +63,12 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/settings/view/KeyMapAlertView.lua
   - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-11-30）"
     url: https://www.bilibili.com/video/BV1pb4y1M7Mp/
-  - title: "【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-10-09）"
-    url: https://www.bilibili.com/video/BV1szx6zuEJi/
 ---
 ## 戰鬥按鍵
 
 | 動作 | 滑鼠或觸控 | 鍵盤（PC） |
 | --- | --- | --- |
-| 施放咒語或至終的儀式 | 點擊該張牌 | 1 至 9：該張牌在手牌中由左數來的位置 |
+| 施放咒語或至終的儀式 | 點擊該張牌 | 1 至 9：該張牌在手牌中從左數起的位置 |
 | 選中一張牌並查看詳情 | 長按該張牌；國際版也可按滑鼠右鍵 | A：往左一張。D：往右一張 |
 | 施放選中的牌 | 點擊該張牌 | 空白鍵 |
 | 移動一張牌、融合兩張牌 | 把牌拖動到新位置 | 無 |
@@ -80,18 +82,19 @@ sources:
 | 打開暫停選單（繼續戰鬥、重新開始、退出戰鬥、教學指引） | 點擊它的按鈕 | G（提示介面）或 Esc |
 | 在確認視窗中確認或取消 | 點擊按鈕 | Enter、Esc |
 
-- 數字代表位置，不代表某一張牌：有牌離開手牌後，其餘的牌會由左重新數起。
+- 數字代表位置，不代表某一張牌：有牌離開手牌後，其餘的牌會從左重新數起。
 - 沒有選中任何牌時，A 從手牌最左邊開始選，D 從最右邊開始選。
 - 回合結算時、自動戰鬥時與行為復現時，咒語牌的按鍵沒有作用。有其他視窗打開或正在進行教學步驟時，所有戰鬥按鍵都沒有作用。
 - 對單一隊友施放的咒語會打開隊友視窗：點擊要接受效果的角色。
-- 律的調校消耗司辰的激情；隊伍施放、移動、融合咒語時以及每回合都會累積司辰的激情。
+- 律的調校消耗司辰的激情；隊伍施放、移動、融合咒語時以及每回合都會累積司辰的激情。本回合還沒有任何行動時才能使用；已經行動過就要先撤銷（R）。
+- 暫停選單打開時，按 Enter 會直接退出戰鬥，不再詢問；按 Esc 會繼續戰鬥。
 
 ## 一個回合的步驟
 
 1. 數行動區的空位：每個空位是本回合的 1 個行動點。
-2. 鎖定一名敵人。靈感克制該敵人的牌會顯示「克制」標識。每張牌打向施放當下鎖定的敵人，所以同一回合的牌可以打不同的敵人。鎖定會維持到該敵人倒下，或改點另一名敵人為止。
+2. 鎖定一名敵人。靈感克制該敵人的牌會顯示「克制」標識。每張牌打向施放時鎖定的敵人，所以同一回合的牌可以打不同的敵人。鎖定會維持到該敵人倒下，或改點另一名敵人為止。
 3. 施放、移動、融合咒語，直到空位填滿。只要還剩至少 1 個行動點，點擊行動區就會撤銷本回合的所有行動，不只是最後一個。
-4. 最後一個行動點用掉後，回合自動開始。不想施放咒語時可以移動牌：移動會用掉行動點，並獲得激情。
+4. 最後一個行動點用掉後，或手牌中沒有能施放的牌時，回合自動開始。不想施放咒語時可以移動牌：移動會用掉行動點，並獲得激情。
 
 ## 各種行動的行動點與激情
 
@@ -134,7 +137,7 @@ sources:
 
 ## 更改按鍵
 
-- 在 PC 用戶端的主介面按 Tab，打開第一個分頁「鍵位設置」。分頁裡的按鍵依畫面分組：主介面、第三扇門、戰鬥介面、不休荒原。
+- 在 PC 用戶端的主介面按 Tab，打開第一個分頁「鍵位設置」。分頁裡的按鍵按畫面分組：主介面、第三扇門、戰鬥介面、不休荒原。
 - 點擊一個按鍵，按下新的鍵並確認。同一畫面的另一個動作已經使用該鍵時，兩個動作的按鍵會互換。
 - 所有畫面的 Esc，以及戰鬥與第三扇門中的 1 至 9，既不能更改，也不能指定給其他動作。劇情與確認視窗的按鍵同樣固定，不會出現在這個分頁裡。
 - 同一分頁的「鍵位提示」開關會在畫面上顯示各個按鍵，預設為關閉。
@@ -150,8 +153,6 @@ sources:
 | 攢牌、扣 | 把牌留到之後的回合 | 把行動點用在其他牌上 |
 | 過牌 | 替新的牌騰出位置 | 施放或融合手牌 |
 | 牌權 | 隊伍一回合能用的行動點 | 數行動區的空位 |
-| 21112、21212 | 同一名角色兩種咒語的施放順序；對[可燃點](/zh-tw/arcanists/spathodea/)來說，1 是小拳擊手，2 是「可燃點」，最後一個數字之後接至終的儀式[^1] | 由第一個數字到最後一個依序施放，需要幾個回合就用幾個回合 |
-| 133、1133 | 隊伍循環中每回合湧動電場的等級，例如[告死鳥](/zh-tw/arcanists/corvus/)的隊伍；不是出牌順序[^2] | 看電場的等級 |
+| 21112、21212 | 同一名角色兩種咒語的施放順序；對[可燃點](/zh-tw/arcanists/spathodea/)來說，1 是小拳擊手，2 是「可燃點」，最後一個數字之後接至終的儀式[^1] | 從第一個數字到最後一個依次施放，需要幾個回合就用幾個回合 |
 
 [^1]: [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春風滿馬，2023-11-30）](https://www.bilibili.com/video/BV1pb4y1M7Mp/)
-[^2]: [【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-10-09）](https://www.bilibili.com/video/BV1szx6zuEJi/)

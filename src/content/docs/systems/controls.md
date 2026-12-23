@@ -41,6 +41,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewPlayCardItem.lua
   - title: "re1999-data-global, global client 112.0.1112: FightSkillSelectView.lua (locking an enemy)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightSkillSelectView.lua
+  - title: "re1999-data-global, global client 112.0.1112: FightViewClothSkill.lua (Tuning)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewClothSkill.lua
+  - title: "re1999-data-global, global client 112.0.1112: FightQuitTipView.lua (pause menu)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightQuitTipView.lua
   - title: "re1999-data-global, global client 112.0.1112: FightAutoBtnView.lua (Auto Combat)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightAutoBtnView.lua
   - title: "re1999-data-global, global client 112.0.1112: FightModel.lua (battle speeds)"
@@ -59,8 +63,6 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/settings/view/KeyMapAlertView.lua
   - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-11-30)"
     url: https://www.bilibili.com/video/BV1pb4y1M7Mp/
-  - title: "【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-10-09)"
-    url: https://www.bilibili.com/video/BV1szx6zuEJi/
 ---
 ## Battle keys
 
@@ -84,14 +86,15 @@ sources:
 - With no card highlighted, A starts at the left end of the hand and D at the right end.
 - Card keys do nothing while the round plays out, during Auto Combat or in a Replay. No battle key works while another window is open or a tutorial step is running.
 - An incantation cast on one ally opens a window with the allies: click the one who should receive it.
-- Tuning spends the Timekeeper's Moxie, which grows when the team casts, moves or merges cards and at each round.
+- Tuning spends the Timekeeper's Moxie, which grows when the team casts, moves or merges cards and at each round. It can be cast only while the round has no action yet; after one, take the actions back first (R).
+- With the pause menu open, Enter leaves the battle at once, without asking again. Esc closes the menu and the battle goes on.
 
 ## A round, step by step
 
 1. Count the empty slots in the action area: each is 1 action point (AP) for this round.
 2. Lock an enemy. Cards whose Afflatus is strong against it show the sign "Stronger". A card goes to the enemy that was locked when the card was cast, so the cards of one round can hit different enemies. The lock stays until that enemy falls or another one is clicked.
 3. Cast, move and merge cards until the slots are full. While at least 1 AP is left, a click on the action area takes back every action of the round, not only the last.
-4. When the last AP is spent, the round starts by itself. To pass without casting, move cards: moving uses up AP and gives Moxie.
+4. When the last AP is spent, or no card left in the hand can be cast, the round starts by itself. To pass without casting, move cards: moving uses up AP and gives Moxie.
 
 ## AP and Moxie of each action
 
@@ -151,7 +154,5 @@ Some kits change these amounts, and eight arcanists fill another resource instea
 | 过牌 (cycle cards) | make room for new cards | Cast or merge the cards in the hand |
 | 牌权 (card plays) | the AP the team can spend in a round | Count the empty slots |
 | 21112, 21212 | the order of one arcanist's two incantations; for [Spathodea](/arcanists/spathodea/), 1 is Little Boxer and 2 is Ignition Point, and the Ultimate follows the last number[^1] | Cast the cards from the first number to the last, over as many rounds as it takes |
-| 133, 1133 | the level of the Pulsing Field in each round of a team's loop, as with [Corvus](/arcanists/corvus/); not an order of cards[^2] | Read the field level |
 
 [^1]: [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2023-11-30)](https://www.bilibili.com/video/BV1pb4y1M7Mp/)
-[^2]: [【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-10-09)](https://www.bilibili.com/video/BV1szx6zuEJi/)

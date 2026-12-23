@@ -41,6 +41,10 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewPlayCardItem.lua
   - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightSkillSelectView.lua（敵のロック）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightSkillSelectView.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightViewClothSkill.lua（調律）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightViewClothSkill.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightQuitTipView.lua（ポーズメニュー）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightQuitTipView.lua
   - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightAutoBtnView.lua（オートバトル）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/fight/view/FightAutoBtnView.lua
   - title: "re1999-data-global、グローバル版クライアント 112.0.1112：FightModel.lua（倍速の段階）"
@@ -59,8 +63,6 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/lua/modules/logic/settings/view/KeyMapAlertView.lua
   - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-11-30）"
     url: https://www.bilibili.com/video/BV1pb4y1M7Mp/
-  - title: "【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-10-09）"
-    url: https://www.bilibili.com/video/BV1szx6zuEJi/
 ---
 ## バトルのキー
 
@@ -84,14 +86,15 @@ sources:
 - カードを選択していないとき、Aは手札の左端から、Dは右端から選び始める。
 - ターンの進行中、オートバトル中、行動再現中は、カードのキーは効かない。ほかのウィンドウが開いているときやチュートリアルの手順中は、バトルのキーはどれも効かない。
 - 味方1人に使うスペルでは味方のウィンドウが開く。効果を受けるキャラクターをクリックする。
-- 調律はタイムキーパーのモキシーを消費する。チームがスペルを使う、移動する、融合するたびに、また毎ターンたまる。
+- 調律はタイムキーパーのモキシーを消費する。チームがスペルを使う、移動する、融合するたびに、また毎ターンたまる。使えるのはそのターンにまだ行動していないときだけで、行動した後は先に取り消す（R）。
+- ポーズメニューを開いた状態でEnterを押すと、確認なしですぐにバトルから退出する。Escはメニューを閉じてバトルに戻る。
 
 ## 1ターンの手順
 
 1. 行動エリアの空きスロットを数える。1つがそのターンの行動1回にあたる。
 2. 敵を1体ロックする。その敵に本源の相性が有利なカードには「有利」のマークが付く。カードは使った瞬間にロックしている敵に向かうので、同じターンのカードで別々の敵を狙える。ロックは、その敵が倒れるか別の敵をクリックするまで続く。
 3. 空きスロットが埋まるまで、スペルを使い、移動し、融合する。行動回数が1回以上残っていれば、行動エリアのクリックで、直前の1つだけでなくそのターンの行動がすべて取り消される。
-4. 最後の行動回数を使うと、ターンは自動で始まる。スペルを使わずに済ませたいときはカードを移動する。移動すると行動回数が減り、モキシーがたまる。
+4. 最後の行動回数を使うか、手札に使えるカードがなくなると、ターンは自動で始まる。スペルを使わずに済ませたいときはカードを移動する。移動すると行動回数が減り、モキシーがたまる。
 
 ## 行動ごとの行動回数とモキシー
 
@@ -151,7 +154,5 @@ sources:
 | 过牌（手札を回す） | 新しいカードの場所を空ける | 手札を使うか融合する |
 | 牌权（出せる枚数） | チームが1ターンに使える行動回数 | 空きスロットを数える |
 | 21112、21212 | 1人のキャラクターの2種類のスペルを使う順番。[カエンボク](/ja/arcanists/spathodea/)では1がリトルボクサー、2が発火点で、最後の数字の後にアルティメットが続く[^1] | 最初の数字から最後の数字まで順に使う。何ターンかかってもよい |
-| 133、1133 | チームのループで各ターンの泳動電場のレベル。[コルヴス](/ja/arcanists/corvus/)のチームなど。カードの順番ではない[^2] | 電場のレベルを見る |
 
 [^1]: [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili、春风满马、2023-11-30）](https://www.bilibili.com/video/BV1pb4y1M7Mp/)
-[^2]: [【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放（Bilibili、春风满马、2025-10-09）](https://www.bilibili.com/video/BV1szx6zuEJi/)

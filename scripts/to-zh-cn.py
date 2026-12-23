@@ -28,7 +28,7 @@ VOC = [
     ('計畫', '计划'), ('中國大陸', '中国大陆'),
     # Devices and keys (systems/controls, the keys of community/)
     ('滑鼠', '鼠标'), ('空白鍵', '空格键'), ('預設按鍵', '默认按键'), ('預設為關閉', '默认关闭'), ('暫停選單', '暂停菜单'), ('它的圖示', '它的图标'), ('分頁', '标签页'),
-    ('確認視窗', '确认窗口'), ('其他視窗', '其他窗口'), ('隊友視窗', '队友窗口'),
+    ('確認視窗', '确认窗口'), ('其他視窗', '其他窗口'), ('隊友視窗', '队友窗口'), ('會儲存記錄', '会保存记录'),
 ]
 
 # Sentences that quote a Traditional Chinese name: put the name back after conversion.
