@@ -1,7 +1,7 @@
 ---
 title: "Corvus"
 description: "Corvus is a 6-star Intellect arcanist who deals Mental DMG and builds a team-buffing array with Dynamo."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
 caveat: "Her follow-up attack Sew It All Up deals its extra damage only at Pulsing Field Lv.2 and Lv.3, which need 50 and 120 Dynamo poured into the field."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "Image file, uploaded 2025-12-12"
     url: https://static.wikia.nocookie.net/reverse1999/images/f/f3/Corvus.png/revision/latest?cb=20251212035921
 sources:
-  - title: "re1999-data-global, global client 111.0.1080: character and skill tables"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, global client 111.0.1080: English text"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1455: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1455: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1455: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1455: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1455: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, global client 112.0.1113: character and skill tables"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, global client 112.0.1113: English text"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data, mainland client 113.0.1457: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1457: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1457: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1457: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1457: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Corvus, revision 84975"
     url: https://reverse1999.fandom.com/wiki/Corvus?oldid=84975
   - title: "告死鸟机制测试及告死鸟电能队行动轴 (NGA, 欧米嘉·风焰, 2025-10-09)"

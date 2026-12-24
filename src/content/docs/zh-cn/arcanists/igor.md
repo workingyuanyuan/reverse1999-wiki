@@ -1,7 +1,7 @@
 ---
 title: "伊戈尔"
 description: "伊戈尔是 6 星兽灵感神秘学家，造成现实创伤，在回合结束时自行释放至终的仪式。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（3.9 版）与中国大陆版客户端 113.0.1457（4.1 版）"
 caveat: "伊戈尔不会获得仪式牌：他在回合结束时自行释放至终的仪式，消耗 8 点激情（塑造 5 起为 6 点）。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2026-03-11 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/b7/Igor.png/revision/latest?cb=20260311163123
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1113：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Igor，修订版 88988"
     url: https://reverse1999.fandom.com/wiki/Igor?oldid=88988
   - title: "【重返未来1999】子弹仪式？冷饭热炒，仪式队重回赛场！伊戈尔0塑造评测 丨机制解析 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春风满马，2026-01-01）"
@@ -101,7 +101,7 @@ sources:
 
 **洞悉 0・先觉**：激情上限提升至12，释放至终的仪式激情消耗提升至8点
 
-伊戈尔不会获得仪式牌，但是在回合结束时，尽可能消耗激情对【状态优先】释放至终的仪式，本次释放至终的仪式不会受到【控制】的影响
+伊戈尔不会获得仪式牌，但是在回合结束时，尽可能消耗激情对具有【重点锁定】的【状态优先】释放至终的仪式，本次释放至终的仪式不会受到【控制】的影响
 
 **洞悉 1・狮鹫军**：己方释放至终的仪式时，伊戈尔可获得1点激情；
 

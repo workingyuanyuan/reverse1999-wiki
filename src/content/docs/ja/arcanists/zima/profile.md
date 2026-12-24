@@ -1,7 +1,7 @@
 ---
 title: "ズィマー プロフィール"
 description: "ズィマーはグローバル版クライアントにコスチューム3着、ボイス34件がある。"
-appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 3.9）、日本語テキスト"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1113（バージョン 3.9）、日本語テキスト"
 caveat: "テキストはグローバル版クライアント 3.9 のもの。中国本土版は 2 バージョン先行している。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "冬 档案"
   - "겨울 프로필"
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：character_data.json、character_voice.json、skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：同じテーブルの簡体字中国語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：character_data.json、character_voice.json、skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：同じテーブルの簡体字中国語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json
 ---
 ## 表紙
 

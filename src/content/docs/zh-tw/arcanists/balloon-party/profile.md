@@ -1,7 +1,7 @@
 ---
 title: "氣球派對 檔案"
 description: "氣球派對在國際版用戶端有 3 套衣著、34 句語音。"
-appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（3.9 版），繁體中文文本"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1113（3.9 版），繁體中文文本"
 caveat: "文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "バルーンパーティー プロフィール"
   - "벌룬 파티 프로필"
 sources:
-  - title: "re1999-data-global，國際版用戶端 112.0.1112：character_data.json、character_voice.json 與 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：同一批資料表的簡體中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1113：character_data.json、character_voice.json 與 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1113：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language
+  - title: "re1999-data，中國大陸版用戶端 113.0.1457：同一批資料表的簡體中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json
 ---
 ## 封面
 
