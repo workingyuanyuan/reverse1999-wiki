@@ -724,7 +724,7 @@ mobile-starlight-toc .toggle {
 		width: min(42%, 19rem);
 		margin: 0.25rem 0 1.25rem 1.75rem;
 	}
-	.sl-markdown-content p:has(img[src*='/art/characters/']) ~ .sl-heading-wrapper.level-h2 {
+	.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ .sl-heading-wrapper.level-h2 {
 		clear: both;
 	}
 	.sl-markdown-content p:has(img[src*='/art/psychubes/']) {
@@ -732,46 +732,24 @@ mobile-starlight-toc .toggle {
 		width: min(44%, 22rem);
 		margin: 0 0 1.25rem 1.5rem;
 	}
-	.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ .sl-heading-wrapper.level-h2 {
-		clear: both;
-	}
 	/* The first table fills the width beside the picture, or the column once it is below it
 	   (root AGENTS.md, Visible page): a table next to a float stretches to the space left. */
-	.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+	.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 		display: table;
 	}
 	/* One value per @supports: in one rule the build keeps only the last. */
 	@supports (width: -webkit-fill-available) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: -webkit-fill-available;
 		}
 	}
 	@supports (width: -moz-available) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: -moz-available;
 		}
 	}
 	@supports (width: stretch) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: stretch;
-		}
-	}
-	.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-		display: table;
-	}
-	/* One value per @supports: in one rule the build keeps only the last. */
-	@supports (width: -webkit-fill-available) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: -webkit-fill-available;
-		}
-	}
-	@supports (width: -moz-available) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: -moz-available;
-		}
-	}
-	@supports (width: stretch) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: stretch;
 		}
 	}
