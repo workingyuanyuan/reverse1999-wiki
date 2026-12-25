@@ -1,12 +1,12 @@
 ---
 title: "Kaalaa Baunaa guide"
-description: "The strength and play of Kaalaa Baunaa were evaluated by 春风满马 and 雪霁霁_ in version 4.2."
+description: "The strength and play of Kaalaa Baunaa were evaluated by 春风满马, 雪霁霁_ and 问就是操作解决 in version 4.2."
 aliases:
   - "伽菈波那攻略"
   - "カーラ・ボナー攻略"
   - "갈라보나 공략"
-appliesTo: "Version 4.2, CN server; 2 guides by 春风满马, 雪霁霁_ (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-23)"
-lastVerified: 2026-12-23
+appliesTo: "Version 4.2, CN server; 3 guides by 春风满马, 雪霁霁_, 问就是操作解决 (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-23, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
@@ -15,6 +15,8 @@ sources:
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1wyC7zEEXX/
+  - title: "【重返未来1999】伽菈波那狂想增幅篇（二狂流变） (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1NBCLzyEA6/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -50,6 +52,10 @@ sources:
 | Reason | She does poorly in Focused Flashback, which rarely has a lone boss: most come with one or two other enemies. |
 | Reason | The creator's verdict on her Euphoria: a lesser substitute for The Twins, but close to a must for a Conduit team without The Twins. |
 | Tip | At high Portraits she can just about rival The Twins against a single target; the creator notes that a bug was raising her damage when the video was made, so even this is uncertain. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| Tip | Asked in the comments, the creator says a player with The Twins at Portrait 1 does not need to raise her for single-target fights. |
 
 ## Incantations and Insight
 
@@ -90,6 +96,11 @@ sources:
 | --- | --- |
 | Tip | The creator gives her Coppélia's own Psychube, The Silent Anthem. |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| Tip | The creator recommends Coppélia's Psychube for her, The Silent Anthem. |
+| Tip | In a reply the creator names Faded Epitaphs as another Psychube to consider. |
+
 ## Resonance
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -100,6 +111,17 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1wyC7zEEXX/) |
 | --- | --- |
 | Tip | The creator's Resonance Pattern for her is Genuinity; the rest of her Resonance needs no change for the Euphoria. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| Tip | Genuinity and Elucidation both work as her Resonance Pattern. |
+
+## Euphoria
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| Tip | The creator's provisional verdict on her second Euphoria, for single-target fights at Portrait 0, has two cases: above Coppélia if her Ultimate really gets both Saturn Divination and Mars Divination, which her kit text says cannot coexist; level with The Twins if that is only a display error. |
+| Tip | In a reply the creator adds: against a single target at Portrait 0, she is far stronger than The Twins as long as both Divinations count. |
 
 ## Teams
 
@@ -136,6 +158,14 @@ sources:
 | Everecho | A Dream Beyond Light | Her own Psychube. |
 | Hedone | Arrow of Verdict | Her own Psychube. |
 | Coppélia | Faded Epitaphs | Strengthens Mineral damage dealers. |
+
+### Conduit team
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| Members | [Kaalaa Baunaa](/arcanists/kaalaa-baunaa/) + [Everecho](/arcanists/everecho/) + [Coppélia](/arcanists/coppelia/) + [Hedone](/arcanists/hedone/) |
+| Reason | In this team the creator calls Everecho Kaalaa Baunaa's most important teammate. |
+| Tip | Asked whether she is the only main damage dealer, the creator answers that she and Coppélia fill the role together. |
 
 ## Card play
 

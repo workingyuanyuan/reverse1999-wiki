@@ -170,6 +170,67 @@ Prose ledger: read by Claude Sonnet through `PROSE_READER`, 408, 35 and 18 units
 - Checked by a second Claude session that wrote none of it, against the key tables, tutorial text and Lua of both clients fetched again at the pinned commits: every key, the AP and Moxie of each action, merging, taking back and the unlock stages hold; no source outside the client gives the keys, and Prydwen's beginner guide agrees that casting and moving cost AP and that casting, moving and merging give Moxie.
 - It added three conditions the page lacked (Tuning only before the round's first action; Enter in the pause menu leaves the battle without asking; the round also starts when no card in the hand can be cast) and removed the row 133 / 1133, which no source defines.
 
+## 2026-12-24: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four sources, 56 claims, mainland server, all read from the Bilibili copy (one YouTube search for each creator found no upload):
+
+- `caozuo-aisling` (问就是操作解决, BV1wyCLz6EyV, 645 s, version 4.2): 18 claims.
+- `caozuo-kaalaa-baunaa-euphoria` (问就是操作解决, BV1NBCLzyEA6, 297 s, version 4.2): 9 claims, six of them from the creator's pinned comment and replies. The video has no burned-in captions, so its three `at` claims rest on speech recognition and the frames. The creator calls the verdict provisional, because it depends on whether the Ultimate really gets two Divinations; the claims say so.
+- `caozuo-evelyn` (问就是操作解决, BV1Nny1zaE8s, 610 s, version 4.1): 16 claims, one from a reply.
+- `xueji-evelyn` (雪霁霁_, BV1m8yyziEoK, 379 s, version 4.1): 13 claims, two from replies in which the creator accepts a viewer's correction (first incantations without the rewrite count toward the Ultimate's bonus) and limits it.
+
+The videos were read from their captions (OCR), with speech recognition as second reading, contact sheets of the frames, and full-size frames of the Psychube, Resonance and team screens. Resonance codes in comments are not recorded, nor the advice to save for a later banner. 14 candidates were declined in `seen.json`; 12 were left unrecorded and are listed again.
+
+Checked by Claude Sonnet (two subagents that wrote none of it, given the videos, captions, transcripts, comments and claims): all 52 claims of the first draft, 44 confirmed, 7 doubtful and 1 wrong (it gave scarce Nexus Points as the reason to prefer long fights). All eight were corrected, one of them split in two, and three claims were added from the checker's list of what was missing. The second subagent read 15 corrected or added claims: 13 confirmed, 2 doubtful for differences between the languages; both were fixed, and one confirmed claim was tightened. Those last three wordings follow the checker's own text and were not checked again.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 209 units with 3 flagged, then 52 with none. Two were reworded; the third, the zh-tw answer line of the Evelyn guide, was accepted with its reason. `pnpm verify` then refused a source phrase in one Japanese claim (`caozuo-evelyn` at 145); its first rewording was flagged and its second passed.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-25: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four guides in six source records, 116 claims, mainland server:
+
+- `qilin-aisling` and `qilin-rubuska-euphoria` (麒麟Kt, BV1CwC6zLEQD, first part, 1251 s, version 4.2): 28 and 10 claims. The second part is a recorded fight with music only and was not used.
+- `xueji-aisling-play` (雪霁霁_, BV1EbCxzhEgS, 971 s, version 4.2): 13 claims. The creator's YouTube upload is linked first; its sound was compared with the Bilibili copy at five points and runs in step with it, so the seconds hold for both.
+- `baoyu-aisling` (暴雨科算日记, BV1djC7zqEoV, 319 s, version 4.2): 26 claims.
+- `baoyu-lucy` and `baoyu-ulrich` (暴雨科算日记, BV16tWi6AEB3, 1188 s, version 4.1): 28 and 11 claims, many from the charts in the creator's pinned comment. The Lucy and Ulrich pages now show this guide in place of the older ones by 春风满马 (`chunfeng-lucy`, 1.9, and `chunfeng-ulrich`, 2.8), whose claims stay in the records.
+
+Read from the machine subtitles, contact sheets and full-size frames, the creators' comments and their pictures; the caption OCR was started but did not finish. Resonance codes and pull advice are not recorded. 暴雨科算日记 and 麒麟Kt were added to `watch.json`. Eight candidates were left unrecorded and are listed again.
+
+Checked by Claude Sonnet (three subagents that wrote none of it, given the videos, subtitles, comments, pictures and claims): all 115 claims of the first draft. The remarks were mostly dropped conditions (Euphoria stage 4 and 50 Dynamo for the 55 of Ulrich's Ultimate, Portrait 0 or 1 of Lucy, 小零食 for the third round of Aisling's buff), a claim that the mark is worth the same on either side of a single target, one Korean term, and nine claims that cited the wrong one of two comments. 41 claims were corrected or added and read again by the same subagents; four remarks were left, and those wordings follow the checkers' text and were not read again. Nor were two claims reworded after the prose review.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 381 units with 5 flagged, then 8 with none. Three were reworded; two generated page descriptions (ja Rubuska, ko Aisling) were accepted with their reason. `pnpm verify` then refused a source phrase in two Japanese claims of `xueji-aisling-play`; both were reworded and read again.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-25: corrections to the two community batches of 4.1 and 4.2 (attended)
+
+Written by Claude Opus 5.6. GPT-6.2 Sol and Gemini 4 Neon had reviewed the pull request; each finding was checked against the mainland client's data (build 113.0.1453: `skill`, `skill_eff_desc`, `skill_buff`, `character_destiny_facets`), the fact pages, and the subtitles, comments and charts of the eight videos, read again.
+
+- Conditions added to what the creators say in their own setup: the Portrait (Aisling's 30% mark, 4% of the team's Max HP, 3-round buff and four stacks; one rank 3 card for Evelyn; the whole team at Portrait 0 in 麒麟Kt's rotation chart), the Euphoria level (Rubuska, Semmelweis, Lucy, Ulrich), the second Epiphany of Shamane and Centurion, current HP and Max HP, and the round in which Evelyn's eight casts count.
+- Wrong or misleading: Nautika's card that burns HP is Martyr of the Abyss, not the counter card or a "third skill"; Enigma's Closed-Loop Principle is an Extra Action, not a follow-up; Aisling starts with one 小零食; Rubuska's Ultimate spares its target's Shadow Cloak; at Portrait 5 two marks apply together; Portraits of Nautika raise Max HP and its conversion, not ATK itself.
+- Pull advice removed or reworded as an assessment: `caozuo-aisling` at 108, `caozuo-evelyn` at 43, `xueji-evelyn` at 346, `baoyu-aisling` at 80.
+- Members of the two Dynamo teams with Enigma in slot 1 stand in slot order; the charts give Lucy and Ulrich either middle slot.
+- English names of two Psychubes from the mainland client: An Edible Puzzle and The Dream-Eater's Dream, in the older claims on the same pages too. 洞知 is Pursuit, 洞見 and 간파, as the global client has it.
+- `build_community.py`: the sources tables link the YouTube upload first, as the guides do.
+
+Left as they were: rank, Portrait and cap details that a reader does not need for the claim.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 189 units with 1 flagged (ja Evelyn, the ceiling at Portrait 0), accepted because the reader's own reason says it passes. `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the unattended runs.
+
+Second round: GPT-6.2 Sol and Gemini 4 Neon checked the corrected claims; Claude Opus 5.6 settled their points against the client's data, the subtitles, one reply read from the comment thread, and the creators' charts.
+
+- Rotations completed: Aisling's attack card belongs in the round of the enemy's Ultimate; her 3-round loop matches the enemy only past 10 million points; Rubuska casts on Nautika before Nautika casts; Lucy's round 2 has two cards.
+- Lucy's 125 is now given as its parts, from the injection chart, so the conditions show; the line without Enigma's Ultimate names Lucy's casts; a second Closed-Loop Principle needs one already cast in the same round.
+- Evelyn's team: Centurion and Shamane need the second Epiphany, with the level where one effect depends on it; An Edible Puzzle's 24% values are those of full Amplification and three moves; four Nexus Points are enough only after a rearrangement that collects one.
+- Semmelweis's 125% and 2,000 HP are dropped, since the creator gives no setup for them; the 2 Bloodtithe come in rounds that end in Feral Instinct.
+- Portrait advice is stated as the creator's rating, and the last pull recommendation (`mianbei-evelyn` at 423) is removed.
+- The sources tables show the YouTube upload's own title.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 102 units with 1 flagged (Semmelweis as best fit, stated without its author), reworded in four languages and read again.
+
+Second-model check of the changed claims: see the pull request.
 ## 2026-12-25: upstream watch, unattended run (mainland 113.0.1457, global 112.0.1113)
 
 Written by Claude Opus 5.6 in the unattended upstream stage. `records/sources.json` pins mainland 36d5ec1 and global 9a9d30e, the commits of the report (set by hand: `fetch_data.py --update` needs `gh`, which has no token in the sandbox).

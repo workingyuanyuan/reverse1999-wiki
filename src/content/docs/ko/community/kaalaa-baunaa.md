@@ -1,12 +1,12 @@
 ---
 title: "갈라보나 공략"
-description: "갈라보나의 성능과 운용은 4.2 버전에서 春风满马, 雪霁霁_의 평가를 받았다."
+description: "갈라보나의 성능과 운용은 4.2 버전에서 春风满马, 雪霁霁_, 问就是操作解决의 평가를 받았다."
 aliases:
   - "Kaalaa Baunaa guide"
   - "伽菈波那攻略"
   - "カーラ・ボナー攻略"
-appliesTo: "4.2 버전, 중국 서버; 春风满马, 雪霁霁_의 공략 2건(Bilibili, YouTube, 2026-12-10~2026-12-11 게시, 2026-12-21, 2026-12-23 확인)"
-lastVerified: 2026-12-23
+appliesTo: "4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 问就是操作解决의 공략 3건(Bilibili, YouTube, 2026-12-10~2026-12-11 게시, 2026-12-21, 2026-12-23, 2026-12-24 확인)"
+lastVerified: 2026-12-24
 caveat: "모든 수치와 평가는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 낸 것이다."
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
@@ -15,6 +15,8 @@ sources:
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评 (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1wyC7zEEXX/
+  - title: "【重返未来1999】伽菈波那狂想增幅篇（二狂流变） (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1NBCLzyEA6/
   - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: key_binding.json(기본 키)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: fight_technique.json(전투 기술 튜토리얼)"
@@ -50,6 +52,10 @@ sources:
 | 이유 | 포커스 플래시백에서는 성적이 좋지 않다. 단독 보스는 드물고 대부분 다른 적을 하나둘 거느리기 때문이다. |
 | 이유 | 광상에 대한 제작자의 평가는 쌍둥이의 하위 대안이다. 다만 쌍둥이 없이 마도구 파티를 쓰고 싶다면 거의 필수인 캐릭터다. |
 | 팁 | 높은 형상이라면 단일 대상에서 가까스로 쌍둥이에 견줄 수 있다. 제작자는 영상 제작 당시 버그로 피해가 늘어 있었으므로 확실하지는 않다고 덧붙인다. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 팁 | 제작자는 댓글 질문에, 형상 1 쌍둥이가 있다면 단일 대상용으로 그녀를 키울 필요는 없다고 답했다. |
 
 ## 주문과 통찰
 
@@ -90,6 +96,11 @@ sources:
 | --- | --- |
 | 팁 | 의지는 코펠리아의 전용 의지 성가는 침묵하라를 고른다. |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 팁 | 의지는 코펠리아의 성가는 침묵하라를 추천한다. |
+| 팁 | 제작자는 답글에서 사라진 비문도 고려할 만하다고 했다. |
+
 ## 공명
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -100,6 +111,17 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1wyC7zEEXX/) |
 | --- | --- |
 | 팁 | 공명 변조는 정성을 고르며, 광상 때문에 공명을 바꿀 필요는 없다. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 팁 | 공명 변조는 정성과 이해 어느 쪽이든 괜찮다. |
+
+## 광상
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 팁 | 두 번째 광상에 대한 제작자의 잠정 평가(형상 0, 단일 대상)는 두 경우로 나뉜다. 스킬 설명상 공존할 수 없는 토성 점술과 화성 점술을 최종 술식이 정말 모두 받는다면 코펠리아를 넘고, 표시 오류일 뿐이라면 쌍둥이와 비슷하다. |
+| 팁 | 제작자는 답글에서 형상 0의 단일 대상 전투라면, 두 점술이 모두 적용되는 한 쌍둥이보다 훨씬 강하다고 덧붙인다. |
 
 ## 파티
 
@@ -136,6 +158,14 @@ sources:
 | 에버에코 | 빛 너머의 꿈 | 자신의 전용 의지. |
 | 헤도네 | 활시위의 선포 | 자신의 전용 의지. |
 | 코펠리아 | 사라진 비문 | 암석 딜러를 강화한다. |
+
+### 마도구 파티
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 멤버 | [갈라보나](/ko/arcanists/kaalaa-baunaa/) + [에버에코](/ko/arcanists/everecho/) + [코펠리아](/ko/arcanists/coppelia/) + [헤도네](/ko/arcanists/hedone/) |
+| 이유 | 이 파티에서 제작자가 갈라보나의 가장 중요한 동료로 꼽는 것은 에버에코다. |
+| 팁 | 그녀 혼자 메인 딜러냐는 질문에 제작자는 코펠리아와 함께 맡는다고 답했다. |
 
 ## 카드 운용
 

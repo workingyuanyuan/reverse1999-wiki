@@ -1,12 +1,12 @@
 ---
 title: "伽菈波那攻略"
-description: "伽菈波那的强度与玩法，由春风满马、雪霁霁_在 4.2 版评测。"
+description: "伽菈波那的强度与玩法，由春风满马、雪霁霁_、问就是操作解决在 4.2 版评测。"
 aliases:
   - "Kaalaa Baunaa guide"
   - "カーラ・ボナー攻略"
   - "갈라보나 공략"
-appliesTo: "4.2 版，国服；春风满马、雪霁霁_的 2 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 发布，2026-12-21、2026-12-23 读取）"
-lastVerified: 2026-12-23
+appliesTo: "4.2 版，国服；春风满马、雪霁霁_、问就是操作解决的 3 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 发布，2026-12-21、2026-12-23、2026-12-24 读取）"
+lastVerified: 2026-12-24
 caveat: "每项数字与评价都是创作者在该列条件下、于其所玩版本与服务器的看法。"
 sources:
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣（YouTube，春风满马，2026-12-13）"
@@ -15,6 +15,8 @@ sources:
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评（Bilibili，雪霁霁_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1wyC7zEEXX/
+  - title: "【重返未来1999】伽菈波那狂想增幅篇（二狂流变）（Bilibili，问就是操作解决，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1NBCLzyEA6/
   - title: "re1999-data-global，国际版客户端 112.0.1112：key_binding.json（默认按键）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global，国际版客户端 112.0.1112：fight_technique.json（战斗技巧教学）"
@@ -50,6 +52,10 @@ sources:
 | 理由 | 焦点闪回里她的表现不太好：那里很少有单体首领，基本上都是一个拖一个或拖两个。 |
 | 理由 | 创作者对她狂想的评价：是双生舞伶的下位替代；但没有双生舞伶又想玩术具队时，她似乎也是必选的角色。 |
 | 技巧 | 高塑造的她在对单环境下，勉强能媲美双生舞伶；创作者注明制作影片时有 bug 增伤，所以也不一定。 |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 技巧 | 创作者回复观众：已有 1 塑造双生舞伶的玩家，不需要为了对单再练她。 |
 
 ## 咒语与洞悉
 
@@ -90,6 +96,11 @@ sources:
 | --- | --- |
 | 技巧 | 心相选珐琅眼的专属圣歌应缄默。 |
 
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 技巧 | 心相推荐珐琅眼的圣歌应缄默。 |
+| 技巧 | 创作者在回复中说，也可以考虑碑文已逝。 |
+
 ## 共鸣
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -100,6 +111,17 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1wyC7zEEXX/) |
 | --- | --- |
 | 技巧 | 调频选赤诚，共鸣不用因狂想改变。 |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 技巧 | 共鸣调频用赤诚或洞彻都可以。 |
+
+## 狂想
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 技巧 | 创作者对第二个狂想的暂定结论（0 塑造、对单）分两种情况：若她的大招真的能同时吃到技能说明写明无法共存的土星占卜与火星占卜，会超过珐琅眼；若只是显示错误，则与双生舞伶持平。 |
+| 技巧 | 创作者在回复中补充：0 塑造对单时，只要两种占卜都吃得到，强度会比双生舞伶高很多。 |
 
 ## 配队
 
@@ -136,6 +158,14 @@ sources:
 | 回声谣 | 光之外的梦 | 带自己的专属心相。 |
 | 赫多涅 | 宣告以弦鸣 | 带自己的专属心相。 |
 | 珐琅眼 | 碑文已逝 | 强化岩系输出。 |
+
+### 术具队
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1NBCLzyEA6/) |
+| --- | --- |
+| 成员 | [伽菈波那](/zh-cn/arcanists/kaalaa-baunaa/) + [回声谣](/zh-cn/arcanists/everecho/) + [珐琅眼](/zh-cn/arcanists/coppelia/) + [赫多涅](/zh-cn/arcanists/hedone/) |
+| 理由 | 创作者认为这队里回声谣是伽菈波那最关键的队友。 |
+| 技巧 | 被问到是否由她单独担任主 C 时，创作者回复她与珐琅眼一起。 |
 
 ## 出牌
 
