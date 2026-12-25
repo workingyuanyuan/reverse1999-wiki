@@ -104,11 +104,6 @@ class Text:
 		return pf.one_line(re.sub(r'<id:\d+>', '', s or ''), self.lang)
 
 
-def has_game_kit(slug):
-	"""Whether the arcanist page's kit is written by this script: every arcanist the game has text for."""
-	return slug in GAME_KIT
-
-
 # Every arcanist with a page and a kit record.
 GAME_KIT = {p.stem for p in (ROOT / 'cache' / 'source').glob('*.json')
 	if (DOCS / 'arcanists' / f'{p.stem}.md').exists()}

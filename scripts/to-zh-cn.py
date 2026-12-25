@@ -148,7 +148,7 @@ print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
 import kit_text  # noqa: E402
 done = [m.group(1) for m in (re.match(r'arcanists/([^/]+)\.md$', os.path.relpath(f, base).replace(os.sep, '/')) for f in files) if m]
-done = [s for s in done if kit_text.has_game_kit(s)]
+done = [s for s in done if s in kit_text.GAME_KIT]
 for s in done:
     kit_text.rewrite(s, 'zh-cn')
 print(len(done), 'arcanist kits written from the mainland client')
