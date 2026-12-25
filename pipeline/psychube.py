@@ -36,11 +36,7 @@ LANGS = ['en', 'zh-tw', 'ja', 'ko']
 # Names that no global client has yet: English from the mainland client's name_en field, Traditional
 # Chinese from the Simplified name with OpenCC s2tw, Japanese and Korean translated by us.
 UNOFFICIAL = {
-	1451: {'zh-tw': '當下之喜', 'ja': '今この時の喜び', 'ko': '지금 이 순간의 기쁨'},
 	1452: {'zh-tw': '完滿之路', 'ja': '完全への道', 'ko': '완벽으로 가는 길'},
-	1577: {'zh-tw': '立於風暴脊', 'ja': '嵐の稜線に立つ', 'ko': '폭풍의 능선에 서서'},
-	1578: {'zh-tw': '宿命之向背', 'ja': '宿命に背いて', 'ko': '운명을 거슬러'},
-	1579: {'zh-tw': '靈知當齊一', 'ja': '霊知は等しく巡る', 'ko': '영지는 하나로'},
 	1580: {'zh-tw': '純潔的棺床', 'ja': '純潔なる棺', 'ko': '순결한 관'},
 }
 # Extra stat field of equip_break_attr.json -> attrType of character_attribute.json
