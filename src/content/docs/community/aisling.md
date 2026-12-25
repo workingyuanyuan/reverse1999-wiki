@@ -79,13 +79,13 @@ sources:
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
 | Reason | The ATK her Ultimate adds raises Nautika's Ultimate by about 50% and Mouth of the Mother by about 80%. |
-| Tip | After the reinforcement of version 4.2 (her arrival and Rubuska's Euphoria), a Bloodtithe team at Portrait 0 throughout is on about the same level as the Shift and 洞知 teams. |
+| Tip | After the reinforcement of version 4.2 (her arrival and Rubuska's Euphoria), a Bloodtithe team at Portrait 0 throughout is on about the same level as the Shift and Pursuit teams. |
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
-| Reason | With every team at Portrait 0, this one is first on the creator's list for 10 rounds of manual play against a single target. |
+| Reason | With all of its members at Portrait 0, this team is first on the creator's list for 10 rounds of manual play against a single target. |
 | Reason | On Auto Combat over 15 rounds the team at Portrait 0 goes from 58 points (35th) to 119 (14th) when she replaces Rhiannon and Rubuska has Euphoria. |
-| Tip | Portrait 0 is the creator's advice for anyone who mainly plays Bloodtithe, with or without Auto Combat; players with other strong Auto teams can leave Bloodtithe for later. |
+| Tip | The creator finds her worth using at Portrait 0 for anyone who mainly plays Bloodtithe, with or without Auto Combat. |
 
 ## Incantations and Insight
 
@@ -103,13 +103,13 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
 | --- | --- |
-| Reason | The creator's example of how strong her buff is: with 150,000 HP in the whole team, two stacks of 饱餐致意 doubled by 小零食 come to 4% of it, 6,000 more ATK. |
-| Reason | 小零食 comes from the Ultimate of an enemy carrying the mark, so whether she gets it depends mainly on whether that enemy casts it. |
+| Reason | The creator's example of how strong her buff is at Portrait 0: if the team's Max HP adds up to 150,000 when she casts her Ultimate, two stacks of 饱餐致意 doubled by 小零食 come to 4% of it, 6,000 more ATK for HP-based attacks. |
+| Reason | At Insight 3 she enters battle with one 小零食. After that it comes from the Ultimate of an enemy carrying the mark, so getting more depends mainly on whether that enemy casts it. |
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
-| Reason | Her mark (共食) gives an ally 30% DMG Bonus or takes 30% DMG Taken Reduction from an enemy, which the creator counts as an equivalent gain; damage alone would favor the enemy against one target and the main damage dealer against several, but the creator does not place it by that alone. |
-| Reason | In the creator's example of 130,000 team HP, two stacks of 饱餐致意 doubled by 小零食 turn 4% of it into 5,200 ATK for the HP-based attacks her Ultimate buffs. |
+| Reason | At Portrait 0 or 1 her mark (共食) gives an ally 30% DMG Bonus or takes 30% DMG Taken Reduction from an enemy, which the creator counts as an equivalent gain; damage alone would favor the enemy against one target and the main damage dealer against several, but the creator does not place it by that alone. |
+| Reason | In the creator's example at Portrait 0, with the team's Max HP adding up to 130,000, two stacks of 饱餐致意 doubled by 小零食 turn 4% of it into 5,200 ATK for the HP-based attacks her Ultimate buffs. |
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
@@ -157,7 +157,7 @@ sources:
 
 |  | 麒麟Kt |
 | --- | --- |
-| Reason | Her added ATK dilutes Nautika's high Portraits, which also add to ATK. |
+| Reason | Her added ATK dilutes Nautika's high Portraits, which mostly raise the same ATK part of the damage formula, through Max HP and the rate at which it counts as ATK. |
 | Tip | Full Portrait comes to nearly 80% over Portrait 0; the levels the creator considers worth stopping at are 0, 1, 2 and 5. |
 
 | Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/)) | Conditions |
@@ -171,7 +171,7 @@ sources:
 |  | 暴雨科算日记 |
 | --- | --- |
 | Reason | The longer Continuous Action of Portrait 1 is practically useless, as the team already keeps 5 AP at Portrait 0. |
-| Reason | Portrait 5 lets two marks stand at once, for 45% more DMG Bonus, and cuts her card plays from five in four rounds to one in four after three opening cards. |
+| Reason | Portrait 5 lets two marks stand at once, so 45% DMG Bonus on an ally and 45% less DMG Taken Reduction on an enemy apply together, which the creator counts as 45% more DMG Bonus. It also cuts her card plays from five in four rounds to one in four after three opening cards. |
 | Tip | Key Portraits of her teammates: 1, 2 and 5 for Nautika, 1 and 5 for Sentinel and Rubuska, none for Semmelweis. |
 
 ## Psychubes
@@ -182,8 +182,8 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV188C7zZEDL/) |
 | --- | --- |
-| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, 食梦者之梦, new in version 4.2's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Critical DMG stacks each time an ally takes damage suit her. |
-| Tip | The amplification gains of 食梦者之梦 are modest: from no amplification to full it adds only about 5%. |
+| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, The Dream-Eater's Dream, new in version 4.2's event shop, is in theory the best choice: both its Max HP boost for Spirit arcanists and its Critical DMG stacks each time an ally takes damage suit her. |
+| Tip | The amplification gains of The Dream-Eater's Dream are modest: from no amplification to full it adds only about 5%. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1pyCLz6Eg1/) |
 | --- | --- |
@@ -191,11 +191,11 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
 | --- | --- |
-| Tip | Her own Psychube, 食梦者之梦, is the creator's pick; until a player has it, Fatutu's Cracks in the Shell can fill in. |
+| Tip | Her own Psychube, The Dream-Eater's Dream, is the creator's pick; until a player has it, Fatutu's Cracks in the Shell can fill in. |
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
-| Tip | Her own Psychube (食梦者之梦) is the first choice, but Amplification adds only 4.3%, so in this team it comes last: Embrace the Past, The Wandering Improviser, The Third Commitment, then hers. |
+| Tip | Her own Psychube (The Dream-Eater's Dream) is the first choice, but Amplification adds only 4.3%, so in this team it comes last: Embrace the Past, The Wandering Improviser, The Third Commitment, then hers. |
 
 ## Resonance
 
@@ -281,7 +281,7 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
 | --- | --- |
-| Tip | The creator recommends her strongly to players who want to strengthen Nautika. |
+| Tip | The creator rates her highly as a way to strengthen Nautika. |
 | Reason | Nautika is the teammate the creator calls essential for her: Nautika's Ultimate comes in two parts, so one cast under the mark (共食) gives Aisling both stacks of 饱餐致意. |
 
 ### Bloodtithe team
@@ -300,8 +300,8 @@ sources:
 | --- | --- |
 | Members | [Nautika](/arcanists/nautika/) + Aisling + [Rubuska](/arcanists/rubuska/) + [Semmelweis](/arcanists/semmelweis/) or [Rhiannon](/arcanists/rhiannon/) |
 | Note | Rhiannon only with high Portraits and Afflatus advantage. |
-| Reason | Semmelweis fits best: up to 125% DMG Bonus for Nautika, 20% Critical Rate and Critical DMG, over 2,000 HP, HP burning across the whole team, and 2 extra Bloodtithe a round. |
-| Reason | Sentinel is passed over: she brings only Critical Rate conversion and bullets, has no large HP buff, costs the team Bloodtithe and is fragile herself. |
+| Reason | Semmelweis with Euphoria fits best. By the creator's count she gives Nautika up to 125% DMG Bonus, 20% Critical Rate and Critical DMG while Nautika holds Fresh Blood, and over 2,000 HP; she also burns HP across the whole team and, from Euphoria level 3, adds 2 Bloodtithe a round through Truth Revealed. |
+| Reason | Next to Semmelweis, Sentinel is passed over: her gains are Critical Rate conversion and bullets, she has no large HP buff, loading a bullet for the ally ahead costs 1 Bloodtithe, and she is fragile herself. |
 | Reason | Rhiannon matches Semmelweis only with Afflatus advantage; she burns little HP, and her extra round takes away enemy hits and shifts the enemy's Ultimate. |
 
 | Arcanist | Psychube (麒麟Kt) | Note |
@@ -333,13 +333,13 @@ sources:
 
 |  | [雪霁霁_](https://www.youtube.com/watch?v=Woy87_0-JzU) |
 | --- | --- |
-| Tip | Her second incantation is played once in each of the first four rounds to reach its 4 stacks. |
+| Tip | At Portraits 0 to 3, her second incantation is played once in each of the first four rounds to reach its 4 stacks. |
 | Tip | The mark goes on whoever casts an Ultimate this round; if several do and Nautika is one of them, it goes on Nautika. |
 | Tip | A coming enemy Ultimate overrides that: her attack card moves the mark to the enemy to collect 小零食. |
-| Tip | Heal with Rubuska first, then burn; the most efficient burning cards are Semmelweis's Ultimate, Nautika's counter card and Rubuska's attack card. |
+| Tip | Heal with Rubuska first, then burn; the most efficient burning cards are Semmelweis's Ultimate, Nautika's Martyr of the Abyss and, from Euphoria level 2, Rubuska's attack card. |
 | Tip | Semmelweis's Ultimate is held for the gaps between Nautika's Ultimates, so that the later ones also have enough Bloodtithe. |
 | Tip | The creator avoids merging cards and redraws often, keeping points of the Timekeeper's skill for that. |
-| Tip | The rotation charges in rounds 1 to 3, then casts Nautika's Ultimate three times in rounds 4 to 6 under one Ultimate buff of Aisling, which 小零食 extends to 3 rounds, and charges again; the creator calls it the easy version, not the ceiling. |
+| Tip | The rotation charges in rounds 1 to 3, then casts Nautika's Ultimate three times in rounds 4 to 6 under one Ultimate buff of Aisling, which 小零食 extends to 3 rounds at Portrait 0 or 1, and charges again; the creator calls it the easy version, not the ceiling. |
 | Tip | Against groups the creator marks an ally. |
 | Tip | Against a single enemy, marking either side is about equal. |
 
@@ -368,21 +368,21 @@ sources:
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
 | --- | --- |
 | Tip | Below full Portrait only one mark can be out, so the creator moves it: onto an ally about to cast an Ultimate, then, with her attack card, onto the enemy before the enemy casts its own. |
-| Tip | If Rubuska has Euphoria, her attack card can be played to drain the team's HP; Nautika's own cards are fine too. |
-| Tip | Her buff card is worth playing as often as possible, since its effect stacks up to 4 times. |
+| Tip | If Rubuska has Euphoria level 2 or higher, her attack card can be played to drain the team's HP; Nautika's own cards are fine too. |
+| Tip | At Portraits 0 to 3, her buff card is worth playing as often as possible, since its effect stacks up to 4 times. |
 | Tip | The creator's preferred opening: the mark on Semmelweis first, for her Ultimate in round 2, with one more marking card saved to put it on Nautika in round 3. |
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
 | Tip | The creator casts her Ultimate only once she has 小零食 and both stacks of 饱餐致意. |
-| Reason | In Mane's Bulletin the enemy casts its Ultimate every 5 rounds up to 10 million points and every 3 rounds after that, which fits her loop. |
+| Reason | In version 4.2's Mane's Bulletin the enemy casts its Ultimate every 5 rounds up to 10 million points and every 3 rounds after that, which fits her loop. |
 | Tip | At Portrait 0 the creator rotates the mark over three targets, main damage dealer, enemy and a secondary ally; simply alternating between ally and enemy drifts away from the rounds of the enemy's Ultimate. |
 | Tip | In the round the mark sits on the secondary ally, Nautika's Ultimate is held back for the other two. |
-| Tip | Until the four stacks of her second incantation are full, the creator plays it before other cards: it raises her own HP first, and then her allies' HP on the basis of hers. |
-| Tip | The ATK her Ultimate gives is fixed at the moment of casting, so the creator avoids casting it right after Rubuska's Ultimate has used up the Shadow Cloaks. |
-| Tip | In the creator's rotation chart for Portrait 0, her second incantation goes on Nautika, Semmelweis and Nautika in rounds 1 to 3, with her Ultimate in round 3; from round 4 a 3-round loop repeats: buff on Rubuska, attack card, then buff on Nautika with her Ultimate. The Tuning is First Melody. |
+| Tip | At Portraits 0 to 3, until the four stacks of her second incantation are full, the creator plays it before other cards: it raises her own HP first, and then her allies' HP on the basis of hers. |
+| Tip | The ATK her Ultimate gives is fixed at the moment of casting, so the creator avoids casting it right after Rubuska's Ultimate has cleared the Shadow Cloaks of everyone but its target. |
+| Tip | In the creator's rotation chart for a team entirely at Portrait 0, her second incantation goes on Nautika, Semmelweis and Nautika in rounds 1 to 3, with her Ultimate in round 3; from round 4 a 3-round loop repeats: buff on Rubuska, attack card, then buff on Nautika with her Ultimate. The Tuning is First Melody. |
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
 | Reason | The creator puts the weaker Auto Combat result mainly down to her not switching the mark back and forth. |
-| Tip | A 3-round loop keeps the Ultimate buff of a Portrait 0 Rubuska from lapsing: Nautika saves in the first round, both cast Ultimates in the second, and Nautika casts again in the third. |
+| Tip | With Rubuska at Portrait 0 and Euphoria level 4, a 3-round loop puts both of Nautika's Ultimates inside the 2-round buff of her Ultimate: Nautika saves in the first round, both cast Ultimates in the second, and Nautika casts again in the third. |

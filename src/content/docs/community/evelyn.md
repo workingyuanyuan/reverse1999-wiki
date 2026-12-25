@@ -54,14 +54,14 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
-| Tip | Her strength rests on having two teammates of her team, Shamane and Centurion, both with Euphoria; with them the creator puts her at the upper end of T1, and without them both her damage and how often her kit triggers drop sharply. |
-| Tip | On Auto Combat the team reaches only about 50% to 60% of manual play, by the creator's rough figure, as auto results vary a lot; the creator recommends her to players who enjoy working out manual turns for higher scores. |
+| Tip | Her strength rests on having two teammates of her team, Shamane and Centurion, both with their second Epiphany; with them the creator puts her at the upper end of T1, and without them both her damage and how often her kit triggers drop sharply. |
+| Tip | On Auto Combat the team reaches only about 50% to 60% of manual play, by the creator's rough figure, as auto results vary a lot. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
 | Reason | The creator finds the team great fun: attention shifts from Moxie and incantation cycles to where each arcanist's Nexus Points are. |
 | Reason | The team depends somewhat on luck: Nexus Points that appear close by are collected sooner and charge the arcanists faster. |
-| Tip | In version 4.1 the team is still missing many teammates, so the creator recommends her only to players who like her or who especially want to strengthen their Beast arcanists. |
+| Tip | In version 4.1 the creator finds the Shift team still short of many teammates, and expects more of it once all four members are Shift arcanists with a dedicated support among them. |
 
 ## Incantations and Insight
 
@@ -112,7 +112,7 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
-| Reason | At Portrait 0 the team already has a very high ceiling, provided both of those teammates are there. |
+| Reason | At Portrait 0 the team already has a very high ceiling, provided both of those teammates are there with their second Epiphany. |
 | Tip | The creator recommends Portraits 1, 2 and 5; Portrait 1 helps her get started faster. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
@@ -123,22 +123,22 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
-| Tip | Her best Psychube is her exclusive 可食用谜题. |
-| Reason | 可食用谜题 gives her high ATK, and 24% DMG Bonus and 24% Critical DMG at almost no cost. |
-| Tip | Without the resources to get and raise 可食用谜题, use Never-Ending Q&A, Spinning Yarns or Across the Acheron as a stand-in. |
+| Tip | Her best Psychube is An Edible Puzzle, her exclusive one. |
+| Reason | An Edible Puzzle gives her high ATK, and 24% DMG Bonus and 24% Critical DMG at almost no cost. |
+| Tip | Without the resources to get and raise An Edible Puzzle, use Never-Ending Q&A, Spinning Yarns or Across the Acheron as a stand-in. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, 可食用谜题 from version 4.1's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her. |
-| Tip | Amplifying 可食用谜题 pays little: from no amplification to full it adds about 5% damage. |
+| Reason | From the creator's expected-damage calculation for every 6-star damage Psychube, An Edible Puzzle from version 4.1's event shop is in theory the best: both its Critical DMG for Beast arcanists and its DMG Bonus after a shift suit her. |
+| Tip | Amplifying An Edible Puzzle pays little: from no amplification to full it adds about 5% damage. |
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
-| Tip | Her own Psychube, 可食用谜题, is enough; without it, Across the Acheron or Never-Ending Q&A can fill in for the time being. |
+| Tip | Her own Psychube, An Edible Puzzle, is enough; without it, Across the Acheron or Never-Ending Q&A can fill in for the time being. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
-| Tip | The creator gives her her own Psychube, 可食用谜题, from the shop, for its Critical DMG and DMG Bonus, and finds it worth amplifying for players of the Shift team. |
+| Tip | The creator gives her her own Psychube, An Edible Puzzle, from the shop: Critical DMG for a Beast wearer like her, and DMG Bonus after she has been moved. For players of the Shift team the creator finds it worth amplifying. |
 
 ## Resonance
 
@@ -158,7 +158,7 @@ sources:
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
-| Reason | The creator recommends Resonance level 10 or higher with the Pattern Aspirational, because Shamane, a fixture of the team, gives everyone 沃土 at the fourth level of his Euphoria, which turns excess Critical Rate into Critical DMG. |
+| Reason | The creator recommends Resonance level 10 or higher with the Pattern Aspirational: at level 4 of his second Epiphany Shamane, a fixture of the team, gives everyone 沃土 for 3 rounds before his Ultimate, and 沃土 turns excess Critical Rate into Critical DMG. |
 
 ## Teams
 
@@ -193,7 +193,7 @@ sources:
 
 | Arcanist | Psychube (春风满马) | Note |
 | --- | --- | --- |
-| Evelyn | — | 可食用谜题, her exclusive Psychube |
+| Evelyn | — | An Edible Puzzle, her exclusive Psychube |
 | Centurion | The Soft Rain of Yesterday | Shift Centurion; The Fluttering Moment once Shift Shamane is Portrait 2 or above |
 | Shamane | The Fluttering Moment | Shift Shamane; The Soft Rain of Yesterday at his Portrait 2 or above |
 | J | Mental Cage | J with Euphoria |
@@ -210,7 +210,7 @@ sources:
 
 | Arcanist | Psychube (叫我棉被) | Note |
 | --- | --- | --- |
-| Evelyn | — | 可食用谜题, from the event shop |
+| Evelyn | — | An Edible Puzzle, from the event shop |
 | Centurion | The Soft Rain of Yesterday or Mental Cage or Parting's Quiet Lament | First choice: The Soft Rain of Yesterday. |
 | Shamane | The Fluttering Moment or Mental Cage or Parting's Quiet Lament | First choice: The Fluttering Moment. |
 | J | Mental Cage or To Choose Against Fate or Family Mentor | First choice: Mental Cage. |
@@ -222,12 +222,12 @@ sources:
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) |
-| Note | For survival the creator recommends an arcanist who takes no card plays, and uses J. |
+| Note | For survival the creator recommends an arcanist who takes no card plays, and uses J; Centurion and Shamane have their second Epiphany. |
 | Tip | On Centurion's Ultimate, the creator replies: at 6 Nexus Points for the opening one, and earlier later on, when the points come back fast enough to overflow. |
 
 | Arcanist | Psychube (问就是操作解决) | Note |
 | --- | --- | --- |
-| Evelyn | — | 可食用谜题, her own Psychube |
+| Evelyn | — | An Edible Puzzle, her own Psychube |
 | Centurion | Parting's Quiet Lament or Across the Acheron or Never-Ending Q&A | Parting's Quiet Lament as a support; Across the Acheron or Never-Ending Q&A for her own damage. |
 | Shamane | Across the Acheron or The Soft Rain of Yesterday | Across the Acheron for his own damage, The Soft Rain of Yesterday otherwise. |
 
@@ -264,7 +264,7 @@ sources:
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
-| Tip | For full damage the creator aims for 8 first incantations before each Ultimate; with Nexus Points not plentiful, that is the goal in long fights, and at least 6 in short ones. |
-| Tip | In the rearrangement after her Ultimate (思绪重整), the creator moves everyone to where most of their own Nexus Points lie; it also gives her a rank 3 rewritten card, which helps the next cycle. |
+| Tip | For full damage the creator aims for 8 first incantations in the same round before each Ultimate; with Nexus Points not plentiful, that is the goal in long fights, and at least 6 in short ones. |
+| Tip | In the rearrangement at the start of the round after her Ultimate (思绪重整), the creator moves everyone to where most of their own Nexus Points lie. If that move collects a Nexus Point, she also gets one rank 3 rewritten card at Portrait 0, which helps the next cycle. |
 | Tip | Accepting a viewer's correction, the creator adds that first incantations without the rewrite, played in the same round, count toward the full bonus of her Ultimate too; only casting it takes 5 rewritten ones. |
 | Tip | In practice the creator thinks at most one such card would probably be added in a round, as the team has to keep reshuffling for rewritten ones. |

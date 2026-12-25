@@ -83,5 +83,5 @@ sources:
 | 春風滿馬 | [【重返未来1999】高上限的多功能奶妈！空脑袋角色评测｜技能解析  配队组合 角色塑造 心相共鸣](https://www.bilibili.com/video/BV1mswnePEKB/) | 2025-01-17 | 國服 | 2.5 版 | [空腦袋](/zh-tw/community/loggerhead/) |
 | 春風滿馬 | [【重返未来1999】一个大招！上千倍率！嚼嚼松果全面评测丨机制详解 出牌思路 配队方案 心相＆共鸣](https://www.bilibili.com/video/BV1X9JbzqE7P/) | 2025-05-20 | 國服 | 2.8 版 | [嚼嚼松果](/zh-tw/community/buddy-fairchild/) |
 | 春風滿馬 | [【重返未来1999】“一牌不出”也能每回合开大？！冷周六0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣](https://www.bilibili.com/video/BV1wtd3YSEWh/) | 2025-04-10 | 國服 | 2.7 版 | [冷週六](/zh-tw/community/hissabeth/) |
-| 春風滿馬 | [【重返未来1999】又强又省心！全自动战神！打破魔咒的新春限定！鹭鸶剪0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1BdkLBEEy6/)（[YouTube](https://www.youtube.com/watch?v=PQBF_u4_InU)） | 2026-01-20 | 國服 | 3.4 版 | [鷺鷥剪](/zh-tw/community/paper-heron/) |
-| 春風滿馬 | [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV13AXHBLEpW/)（[YouTube](https://www.youtube.com/watch?v=XEEKaf0jYZY)） | 2026-03-26 | 國服 | 3.5 版 | [拉莫納](/zh-tw/community/ramona/) |
+| 春風滿馬 | [【重返未来1999】又强又省心！全自动战神！打破魔咒的新春限定！鹭鸶剪0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放](https://www.youtube.com/watch?v=PQBF_u4_InU)（[Bilibili](https://www.bilibili.com/video/BV1BdkLBEEy6/)） | 2026-01-20 | 國服 | 3.4 版 | [鷺鷥剪](/zh-tw/community/paper-heron/) |
+| 春風滿馬 | [【重返未来1999】毒队重获新生！拉莫纳0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放](https://www.youtube.com/watch?v=XEEKaf0jYZY)（[Bilibili](https://www.bilibili.com/video/BV13AXHBLEpW/)） | 2026-03-26 | 國服 | 3.5 版 | [拉莫納](/zh-tw/community/ramona/) |

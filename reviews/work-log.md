@@ -203,3 +203,20 @@ Checked by Claude Sonnet (three subagents that wrote none of it, given the video
 Prose ledger: read by Claude Sonnet through `PROSE_READER`, 381 units with 5 flagged, then 8 with none. Three were reworded; two generated page descriptions (ja Rubuska, ko Aisling) were accepted with their reason. `pnpm verify` then refused a source phrase in two Japanese claims of `xueji-aisling-play`; both were reworded and read again.
 
 `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-25: corrections to the two community batches of 4.1 and 4.2 (attended)
+
+Written by Claude Opus 5.6. GPT-6.2 Sol and Gemini 4 Neon had reviewed the pull request; each finding was checked against the mainland client's data (build 113.0.1453: `skill`, `skill_eff_desc`, `skill_buff`, `character_destiny_facets`), the fact pages, and the subtitles, comments and charts of the eight videos, read again.
+
+- Conditions added to what the creators say in their own setup: the Portrait (Aisling's 30% mark, 4% of the team's Max HP, 3-round buff and four stacks; one rank 3 card for Evelyn; the whole team at Portrait 0 in 麒麟Kt's rotation chart), the Euphoria level (Rubuska, Semmelweis, Lucy, Ulrich), the second Epiphany of Shamane and Centurion, current HP and Max HP, and the round in which Evelyn's eight casts count.
+- Wrong or misleading: Nautika's card that burns HP is Martyr of the Abyss, not the counter card or a "third skill"; Enigma's Closed-Loop Principle is an Extra Action, not a follow-up; Aisling starts with one 小零食; Rubuska's Ultimate spares its target's Shadow Cloak; at Portrait 5 two marks apply together; Portraits of Nautika raise Max HP and its conversion, not ATK itself.
+- Pull advice removed or reworded as an assessment: `caozuo-aisling` at 108, `caozuo-evelyn` at 43, `xueji-evelyn` at 346, `baoyu-aisling` at 80.
+- Members of the two Dynamo teams with Enigma in slot 1 stand in slot order; the charts give Lucy and Ulrich either middle slot.
+- English names of two Psychubes from the mainland client: An Edible Puzzle and The Dream-Eater's Dream, in the older claims on the same pages too. 洞知 is Pursuit, 洞見 and 간파, as the global client has it.
+- `build_community.py`: the sources tables link the YouTube upload first, as the guides do.
+
+Left as they were: rank, Portrait and cap details that a reader does not need for the claim, and the 125% and 2,000 HP of Semmelweis, which are the creator's own figures and are now marked so.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 189 units with 1 flagged (ja Evelyn, the ceiling at Portrait 0), accepted because the reader's own reason says it passes. `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the unattended runs.
+
+Second-model check of the changed claims: see the pull request.

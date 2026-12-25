@@ -38,7 +38,7 @@ sources:
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV16tWi6AEB3/) |
 | --- | --- |
-| Reason | With Euphoria at stage 4, his Ultimate cast at 50 Dynamo with two Channel cards left in hand injects 55 for one AP: 30, then 15 at the end of the round, then 10 from the cards he casts while channeling. |
+| Reason | With Euphoria level 4, his Ultimate cast at 50 Dynamo, with two Channel cards left in hand and Structure Analysis and Frequency Analysis both active, injects 55 for one AP: 30, then 15 at the end of the round, then 10 from the two cards he casts automatically while channeling. |
 
 ## Teams
 
@@ -50,21 +50,21 @@ sources:
 
 |  | 暴雨科算日记 |
 | --- | --- |
-| Members | [Ulrich](/arcanists/ulrich/) + [Enigma](/arcanists/enigma/) + [Charon](/arcanists/charon/) + [Rhiannon](/arcanists/rhiannon/) |
+| Members | [Enigma](/arcanists/enigma/) + [Charon](/arcanists/charon/) + [Ulrich](/arcanists/ulrich/) + [Rhiannon](/arcanists/rhiannon/) |
 | Note | Slots 1 to 4: Enigma, Charon, Ulrich (Euphoria), Rhiannon. |
 | Tip | As main damage dealer he casts his Ultimate in round 3, regains 5 Moxie within two rounds, and from then on casts it only in Lv.1 rounds. |
 | Tip | There are many spare card plays in this team; the creator advises using Unfinished Tune often to produce his incantations. |
 
 | Arcanist | Psychube (暴雨科算日记) | Note |
 | --- | --- | --- |
-| Ulrich | On the Hand of Time | — |
 | Enigma | The Third Commitment or The Riddle's Limit | The Riddle's Limit in slot 4 when survival is under pressure. |
 | Charon | Buds Yet to Bloom | — |
+| Ulrich | On the Hand of Time | — |
 | Rhiannon | The Soft Rain of Yesterday | — |
 
 ## Card play
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV16tWi6AEB3/) |
 | --- | --- |
-| Reason | With Enigma at Portrait 0 his cap of 50 leaves only 10 Dynamo for those cards, so a third Channel card in hand adds nothing; Enigma at Portrait 1 changes that. |
+| Reason | With Enigma at Portrait 0 his cap of 50 leaves only 10 Dynamo for those cards, so a third Channel card in hand adds no Dynamo; Enigma at Portrait 1 changes that. |
 | Tip | In the Lucy team with Rhiannon, he plays two Channel cards in round 1 and renews them in round 3; after that his Ultimate comes only in Lv.1 rounds, with one Channel card between two of them. |

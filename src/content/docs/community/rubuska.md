@@ -56,7 +56,7 @@ sources:
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
-| Reason | While on the field she gives the team 4 control immunities a round and 3 stored Moxie. With Bloodtithe Ultimates outside the hand limit as well, she lacks only Perchta's 30% damage reduction, which the creator finds reasonable, since being hit also feeds Bloodtithe. |
+| Reason | From Euphoria level 3, while she is on the field the team shares 4 control immunities a round and each ally can store up to 3 extra Moxie. With the Ultimates of Bloodtithe arcanists outside the hand limit as well, she lacks only Perchta's 30% damage reduction, which the creator finds reasonable, since being hit also feeds Bloodtithe. |
 
 ## Incantations and Insight
 
@@ -100,9 +100,9 @@ sources:
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
-| Reason | Her Euphoria is worth about 2,465 HP (1,040 base HP and 18%), more than raising her Resonance from 10 to 15 (2,289); her own HP also raises the cap of Shadow Cloak. |
-| Reason | Every 200 Shadow Cloak now gives 1% Critical DMG, Incantation Might and Ultimate Might; at full Portrait every 100 does. |
-| Reason | The buff of her Ultimate lasts one round longer and gains up to 60% DMG Bonus, reached in full once she has 20,000 HP. |
+| Reason | Her Euphoria is worth about 2,465 HP (1,040 base HP and 18%), more than raising her Resonance from 10 to 15 (2,289); her own Max HP on entering battle also raises the cap of Shadow Cloak. |
+| Reason | From Euphoria level 1, every 200 Shadow Cloak gives 1% Critical DMG, Incantation Might and Ultimate Might; at full Portrait every 100 does. |
+| Reason | At Euphoria level 4 the buff of her Ultimate lasts one round longer, 2 rounds at Portrait 0, and gives its target up to 60% DMG Bonus, reached in full if she has 20,000 Max HP when she casts it. |
 
 ## Teams
 
@@ -129,4 +129,4 @@ sources:
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
-| Tip | Her attack card now burns 10% of the team's HP, so it is usable but no priority: Nautika's third skill and Semmelweis's Ultimate burn 20%. |
+| Tip | From Euphoria level 2 her attack card burns 10% of the whole team's current HP, so it is usable but no priority: Nautika's Martyr of the Abyss at rank 1 and Semmelweis's Ultimate burn 20%. |

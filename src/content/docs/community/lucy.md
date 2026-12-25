@@ -44,7 +44,7 @@ sources:
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV16tWi6AEB3/) |
 | --- | --- |
-| Reason | Each reinforced cast of hers injects 10 Dynamo, and her Ultimate, the follow-up it triggers and two incantations make four such casts, or 40. |
+| Reason | Each reinforced cast of hers injects up to 10 Dynamo. Once all three incantations and then her Ultimate are reinforced, the Ultimate, the Conservation of Energy it triggers and two incantations make four such casts, or up to 40. |
 | Tip | Reinforcement order: Electric Surge, then Power of Speed, then Conservation of Energy. |
 
 ## Portrait
@@ -63,17 +63,17 @@ sources:
 
 |  | 暴雨科算日记 |
 | --- | --- |
-| Members | [Lucy](/arcanists/lucy/) + [Ulrich](/arcanists/ulrich/) + [Enigma](/arcanists/enigma/) + [Rhiannon](/arcanists/rhiannon/) |
-| Note | Lucy and Ulrich with Euphoria; Enigma in slot 1, Rhiannon in slot 4. |
-| Reason | Rhiannon plays her attack card in round 1, when damage is still low, so that her ATK buff is full from round 2. |
+| Members | [Enigma](/arcanists/enigma/) + [Ulrich](/arcanists/ulrich/) + [Lucy](/arcanists/lucy/) + [Rhiannon](/arcanists/rhiannon/) |
+| Note | Lucy and Ulrich with Euphoria, in either of the middle slots; Enigma in slot 1, Rhiannon in slot 4. |
+| Reason | Rhiannon plays her attack card in round 1, when damage is still low, so that the ATK her Ultimate gives is at its cap from round 2. |
 | Tip | At Portrait 0 Enigma casts an Ultimate every 2 rounds; at Portrait 1 every 3, only in the Lv.1 round, which leaves many card plays free. |
 | Tip | Asked with Lucy at Portrait 3, the creator prefers Rhiannon at Portrait 0 to Charon at Portrait 1. |
 
 | Arcanist | Psychube (暴雨科算日记) | Note |
 | --- | --- | --- |
-| Lucy | A Tingle of a Thought or Steps Forward | A Tingle of a Thought for long fights, Steps Forward for short ones. |
-| Ulrich | On the Hand of Time or Buds Yet to Bloom | On the Hand of Time for damage, Buds Yet to Bloom for support. |
 | Enigma | The Third Commitment or The Riddle's Limit | The Riddle's Limit in slot 4 when survival is under pressure. |
+| Ulrich | On the Hand of Time or Buds Yet to Bloom | On the Hand of Time for damage, Buds Yet to Bloom for support. |
+| Lucy | A Tingle of a Thought or Steps Forward | A Tingle of a Thought for long fights, Steps Forward for short ones. |
 | Rhiannon | The Soft Rain of Yesterday | — |
 
 ### Dynamo team with Charon
@@ -82,7 +82,7 @@ sources:
 | --- | --- |
 | Members | [Enigma](/arcanists/enigma/) + [Charon](/arcanists/charon/) + [Lucy](/arcanists/lucy/) + [Ulrich](/arcanists/ulrich/) |
 | Note | In this order, slots 1 to 4; Lucy and Ulrich with Euphoria. |
-| Tip | This team is easier to play: it needs only 90 Dynamo in the round, with Enigma and Lucy each casting an Ultimate every 2 rounds. |
+| Tip | This team is easier to play: Charon takes the field from Lv.1 straight to Lv.3, so it needs only 90 Dynamo in the round, with Enigma and Lucy each casting an Ultimate every 2 rounds. |
 
 | Arcanist | Psychube (暴雨科算日记) | Note |
 | --- | --- | --- |
@@ -96,10 +96,10 @@ sources:
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV16tWi6AEB3/) |
 | --- | --- |
 | Tip | The aim in a Pulsing Field Lv.1 round is 120 Dynamo with 4 AP: two for her, one for Ulrich and one left flexible. |
-| Tip | The guaranteed line reaches 125: the Ultimates of Enigma, Ulrich and Lucy and one incantation of hers, with two Channel cards of Ulrich kept in hand. |
-| Tip | To carry Ciphertext over, she acts early in the second Lv.3 round, before Enigma's follow-up, and spends the 5 stacks with Electric Surge in the Lv.1 round, neither too early nor so late that they pass the cap of 10. |
-| Tip | Without Enigma's Ultimate, the creator checks for a second follow-up: it comes if Enigma and Ulrich already show 5 Ciphertext, or if Loop Chain plus the cards played in this Lv.1 round reaches 10. |
-| Tip | If it will not come, one Channel card of Ulrich is played before his Ultimate, with two more still in hand; together with the 5 Ciphertext she carried over, the round just reaches 120. |
+| Tip | With her casts reinforced and Ulrich at Euphoria level 4 holding 50 Dynamo, the guaranteed line reaches 125: the Ultimates of Enigma, Ulrich and Lucy and one incantation of hers, with two Channel cards of Ulrich kept in hand. |
+| Tip | To carry Ciphertext over, she acts early in the second Lv.3 round, before Enigma's Closed-Loop Principle, and spends the 5 stacks with Electric Surge in the Lv.1 round, neither too early nor so late that they pass the cap of 10. |
+| Tip | Without Enigma's Ultimate, the creator checks for a second Closed-Loop Principle: it comes if Enigma and Ulrich already show 5 Ciphertext each, or if Loop Chain plus the cards played in this Lv.1 round reaches 10. |
+| Tip | If it will not come in that round without Enigma's Ultimate, one Channel card of Ulrich is played before his Ultimate, with two more still in hand; together with the 5 Ciphertext she carried over, the round just reaches 120. |
 | Tip | For the Dynamo teams of Lucy and Ulrich the creator recommends the Tuning Unfinished Tune. |
 | Tip | Opening: the reinforced Electric Surge in round 1, a merge by moving cards in round 2 to reach 5 Moxie, and her Ultimate in round 3. |
 | Tip | Between two of her Ultimates come four incantations; too many of her cards in Lv.1 rounds are a waste, as they do little damage there. |
