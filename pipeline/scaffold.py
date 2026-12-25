@@ -6,12 +6,12 @@
 
 <lang> is en, zh-tw, ja or ko (zh-cn is written by scripts/to-zh-cn.py).
 
-The skeleton holds everything the records decide: the frontmatter except description and caveat,
-the art line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments), the Stats
-table (stats()), the Insight material table, the Ultimate heading and the names
-table. The rest is marked <!-- WRITE ... -->: the writer restates the kit in the site's words.
+The skeleton holds the frontmatter, with description and caveat marked <!-- WRITE ... -->, the art
+line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments) and the names
+table. `pipeline/kit_text.py write` then puts the kit between the two tables, with the Stats table (stats()),
+the Insight material table and the Ultimate heading.
 
-`check` regenerates those blocks and fails when the page lacks one of them word for word, when a
+`check` regenerates the blocks that the records decide and fails when the page lacks one of them word for word, when a
 WRITE or TODO mark is left, or when a number in the written parts (description, caveat and every
 section but the generated tables) is not in the game's text of that arcanist in any language
 (cache/source/<slug>.json). Whole numbers up to 10 pass: ranks, Insight steps, levels, counts.
@@ -437,8 +437,7 @@ def blocks(slug, lang):
 
 
 def skeleton(slug, lang):
-	a, t, b = REC[slug], L[lang], blocks(slug, lang)
-	sec = t['sec']
+	t, b = L[lang], blocks(slug, lang)
 	fm = [ '---', b['title'], 'description: "<!-- WRITE: one sentence, what the arcanist is -->"', b['appliesTo'],
 		'caveat: "<!-- WRITE: the one qualifier a reader most likely misses -->"', b['lastVerified']] + ([b['aliases']] if b['aliases'] else [])
 	if 'art' in b:
@@ -447,16 +446,7 @@ def skeleton(slug, lang):
 	body = []
 	if 'art line' in b:
 		body += [b['art line'], '']
-	body += [b['profile'], '', b['stats'], '', '<!-- WRITE: a short paragraph on how the kit works -->', '',
-		f'## {sec["inc"]}', '', '<!-- WRITE: table of the two incantations by rank, then notes -->', '',
-		b.get('ultimate', f'## {sec["ult"].format(n="<!-- WRITE: name -->")}'), '', '<!-- WRITE: what the Ultimate does; statuses the kit uses -->', '',
-		f'## {sec["inh"]}', '', '<!-- WRITE: table of the Insight passives -->', '']
-	if 'materials' in b:
-		body += [b['materials'], '']
-	body += [f'## {sec["por"]}', '', '<!-- WRITE: table of the five Portrait levels -->', '']
-	if a['euphoria']:
-		body += [f'## {sec["eup"]}', '', '<!-- WRITE: when it opens, then a table of the Epiphanies -->', '']
-	body += [f'## {sec["names"]}', '', b['names'], '']
+	body += [b['profile'], '', f'## {t["sec"]["names"]}', '', b['names'], '']
 	return '\n'.join(fm + body)
 
 
