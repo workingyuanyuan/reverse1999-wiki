@@ -72,6 +72,8 @@ function sections(html) {
 
 export default {
 	derived: ['zh-cn'],
+	// skip() reads the page itself, which the key of its units covers already.
+	skipKey: () => null,
 	skip(path) {
 		const bare = path.replace(/^(zh-tw|zh-cn|ja|ko)\//, '');
 		if (/^story\/[^/]+\/[^/]+\/$/.test(bare)) {
