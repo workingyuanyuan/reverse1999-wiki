@@ -86,32 +86,28 @@ RT = {
 		lead='Of the {n} arcanists out on both services, {same} came to the global service on the same day as the mainland service: {samelist}. The others came {lo2} to {hi} days later, {med} days at the median; for those released on the mainland since 2025-06-01, the median is {med2} days.',
 		only='Out only on the mainland service', all='Release dates of every arcanist',
 		cols=('Arcanist', 'Rarity', 'Mainland release', 'Global release', 'Days later'),
-		src='Reverse: 1999 Wiki (Fandom): release dates in each arcanist\'s infobox, read 2026-11-22',
-		aliases=REL_ALIASES),
+		src='Reverse: 1999 Wiki (Fandom): release dates in each arcanist\'s infobox, read 2026-11-22'),
 	'zh-tw': dict(
 		title='上線日期', desc='重返未來：1999 多數神秘學家在國際版上線的時間比中國大陸版晚 {lo2} 到 {hi} 天。',
 		caveat='國際版的神秘學家比中國大陸版晚 {lo} 到 {hi} 天上線；只在中國大陸版推出的神秘學家，在公布之前沒有國際版日期。',
 		lead='兩個版本都已上線的 {n} 位神秘學家中，有 {same} 位在國際版與中國大陸版同一天上線：{samelist}。其餘晚 {lo2} 到 {hi} 天，中位數 {med} 天；2025-06-01 以後在中國大陸版上線的，中位數 {med2} 天。',
 		only='僅中國大陸版', all='全部神秘學家的上線日期',
 		cols=('神秘學家', '稀有度', '中國大陸版上線', '國際版上線', '相隔天數'),
-		src='Reverse: 1999 Wiki (Fandom)：各神秘學家資訊框的上線日期，2026-11-22 讀取',
-		aliases=REL_ALIASES),
+		src='Reverse: 1999 Wiki (Fandom)：各神秘學家資訊框的上線日期，2026-11-22 讀取'),
 	'ja': dict(
 		title='実装日', desc='リバース：1999 の神秘学家の多くは、中国本土版の{lo2}〜{hi}日後にグローバル版へ実装される。',
 		caveat='グローバル版の実装は中国本土版の {lo} 日後から {hi} 日後まで。中国本土版にのみ実装された神秘学家には、発表されるまでグローバル版の日付がない。',
 		lead='両方の版に実装された {n} 人の神秘学家のうち、{same} 人はグローバル版にも中国本土版と同じ日に実装された：{samelist}。ほかは {lo2} 日後から {hi} 日後で、中央値は {med} 日。2025-06-01 以降に中国本土版に実装された神秘学家では、中央値は {med2} 日。',
 		only='中国本土版のみ', all='すべての神秘学家の実装日',
 		cols=('神秘学家', 'レア度', '中国本土版の実装', 'グローバル版の実装', '日数'),
-		src='Reverse: 1999 Wiki (Fandom)：各神秘学家のインフォボックスの実装日、2026-11-22 に読んだもの',
-		aliases=REL_ALIASES),
+		src='Reverse: 1999 Wiki (Fandom)：各神秘学家のインフォボックスの実装日、2026-11-22 に読んだもの'),
 	'ko': dict(
 		title='출시일', desc='리버스: 1999 마도학자 대부분은 중국 본토보다 {lo2}~{hi}일 늦게 글로벌 서비스에 나온다.',
 		caveat='글로벌 서비스의 출시는 중국 본토 서비스보다 {lo}일에서 {hi}일 늦었다. 중국 본토 서비스에만 나온 마도학자는 발표되기 전까지 글로벌 날짜가 없다.',
 		lead='두 서비스에 모두 나온 마도학자 {n}명 중 {same}명은 글로벌 서비스에도 중국 본토와 같은 날 나왔다: {samelist}. 나머지는 {lo2}일에서 {hi}일 늦었고 중앙값은 {med}일이다. 2025-06-01 이후 중국 본토에 나온 마도학자의 중앙값은 {med2}일이다.',
 		only='중국 본토 한정', all='모든 마도학자의 출시일',
 		cols=('마도학자', '희귀도', '중국 본토 출시', '글로벌 출시', '일수'),
-		src='Reverse: 1999 Wiki (Fandom): 각 마도학자 정보 상자의 출시일, 2026-11-22에 읽음',
-		aliases=REL_ALIASES),
+		src='Reverse: 1999 Wiki (Fandom): 각 마도학자 정보 상자의 출시일, 2026-11-22에 읽음'),
 }
 
 
@@ -149,7 +145,7 @@ def releases(lang):
 		(wi.T[lang]['src'][1][0].format(gl=s.GL['build']), s.GL_CHAR),
 		(wi.T[lang]['src'][0][0].format(cn=s.CN['build']), s.CN_CHAR)]
 	body = [f'## {FIRST["releases"][lang]}', '', lead, '', f'## {t["only"]}', '', only, '', f'## {t["all"]}', '', head] + rows
-	return fm(t['title'], t['desc'].format(lo2=min(later), hi=max(later)), l['applies_gl'], caveat, t['aliases'], srcs) + '\n'.join(body) + '\n'
+	return fm(t['title'], t['desc'].format(lo2=min(later), hi=max(later)), l['applies_gl'], caveat, REL_ALIASES, srcs) + '\n'.join(body) + '\n'
 
 
 # ---------------------------------------------------------------- birthdays
@@ -231,8 +227,7 @@ IT = {
 			('re1999-data, mainland client {cn}: HeroConfig.lua (cost of a level-up)', 'heroconfig'),
 			('re1999-data, mainland client {cn}: SkillConfig.lua (stats each Insight adds)', 'skillconfig'),
 			('re1999-data-global, global client {gl}: character_rank.json and the names of materials', 'gl'),
-			('Reverse: 1999 Wiki (Fandom), Insight, revision 20796', FANDOM_INSIGHT)],
-		aliases=INS_ALIASES),
+			('Reverse: 1999 Wiki (Fandom), Insight, revision 20796', FANDOM_INSIGHT)]),
 	'zh-tw': dict(
 		title='洞悉與等級', desc='重返未來：1999 的洞悉：5、6 星神秘學家在洞悉三達到 60 級，2 至 4 星最高 50 級。',
 		caveat='洞悉後神秘學家回到 1 級、上限提高；2、3、4 星神秘學家最高到洞悉二 50 級。',
@@ -254,8 +249,7 @@ IT = {
 			('re1999-data，中國大陸版用戶端 {cn}：HeroConfig.lua（升級消耗的計算）', 'heroconfig'),
 			('re1999-data，中國大陸版用戶端 {cn}：SkillConfig.lua（洞悉增加的屬性）', 'skillconfig'),
 			('re1999-data-global，國際版用戶端 {gl}：character_rank.json 與材料名稱', 'gl'),
-			('Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796', FANDOM_INSIGHT)],
-		aliases=INS_ALIASES),
+			('Reverse: 1999 Wiki (Fandom)，Insight，修訂版 20796', FANDOM_INSIGHT)]),
 	'ja': dict(
 		title='洞察とレベル', desc='リバース：1999 の洞察：★5・★6は洞察3でレベル60、★2〜★4はレベル50まで。',
 		caveat='洞察するとレベル1に戻り、上限が上がる。★2、★3、★4の神秘学家は洞察2のレベル50が最大。',
@@ -277,8 +271,7 @@ IT = {
 			('re1999-data、中国本土版クライアント {cn}：HeroConfig.lua（レベルアップ消費の計算）', 'heroconfig'),
 			('re1999-data、中国本土版クライアント {cn}：SkillConfig.lua（洞察で上がるステータス）', 'skillconfig'),
 			('re1999-data-global、グローバル版クライアント {gl}：character_rank.json と素材名', 'gl'),
-			('Reverse: 1999 Wiki (Fandom)、Insight、版 20796', FANDOM_INSIGHT)],
-		aliases=INS_ALIASES),
+			('Reverse: 1999 Wiki (Fandom)、Insight、版 20796', FANDOM_INSIGHT)]),
 	'ko': dict(
 		title='통찰과 레벨', desc='리버스: 1999 통찰: 5·6성은 통찰 3에서 레벨 60, 2~4성은 레벨 50까지다.',
 		caveat='통찰하면 마도학자는 레벨 1로 돌아가고 상한이 오른다. 2, 3, 4성 마도학자는 통찰 2 레벨 50이 최대다.',
@@ -300,8 +293,7 @@ IT = {
 			('re1999-data, 중국 본토 클라이언트 {cn}: HeroConfig.lua(레벨업 소모 계산)', 'heroconfig'),
 			('re1999-data, 중국 본토 클라이언트 {cn}: SkillConfig.lua(통찰로 오르는 능력치)', 'skillconfig'),
 			('re1999-data-global, 글로벌 클라이언트 {gl}: character_rank.json과 재료 이름', 'gl'),
-			('Reverse: 1999 Wiki (Fandom), Insight, 판 20796', FANDOM_INSIGHT)],
-		aliases=INS_ALIASES),
+			('Reverse: 1999 Wiki (Fandom), Insight, 판 20796', FANDOM_INSIGHT)]),
 }
 
 
@@ -413,7 +405,7 @@ def insight(lang):
 		'| ' + ' | '.join(t['lvcols']) + ' |', '| --- | --- | --- | --- | --- | --- |'] + lv_rows + [
 		'', t['lvnote'].format(dust=dust_name, sharp=sharp_name), '', f'## {t["gives"]}', '', '| ' + ' | '.join(t['givescols']) + ' |', '| --- | --- |'] + gives + [
 		'', t['eup'], '', f'## {t["por"]}', '', t['porline']]
-	text = fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], t['aliases'], srcs) + '\n'.join(body) + '\n'
+	text = fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], INS_ALIASES, srcs) + '\n'.join(body) + '\n'
 	return text
 
 
