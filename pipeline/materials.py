@@ -21,7 +21,6 @@ resource-stages: cost in Cellular Activity (episode cost `2#4#n`), the drops of 
 The two clients agree on every value read here (checked in check_clients()); the page gives one.
 """
 import collections
-import re
 import sys
 from pathlib import Path
 
@@ -30,7 +29,6 @@ import gamedata as g  # noqa: E402
 import scaffold as s  # noqa: E402
 
 VERIFIED = '2026-12-09'
-GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 KINDS = [(301, 11), (303, 12), (304, 18), (302, 19)]  # formula showType and item subType, in page order
 STORY, HARD = range(101, 108), range(201, 208)
 RESOURCE = [401, 501, 601, 701, 702, 703, 704, 1001]
@@ -55,7 +53,6 @@ FANDOM_ITEMS = {
 	'Kern Madam': 'https://reverse1999.fandom.com/wiki/Kern_Madam?oldid=34282',
 }
 STORY_PIN = __import__('json').loads((Path(__file__).resolve().parent.parent / 'records' / 'story.json').read_text())
-CN_JSON, GL_JSON = g.CN_JSON, g.GL_JSON
 
 
 def parts(spec):
@@ -64,7 +61,7 @@ def parts(spec):
 
 
 def coder(key, lang):
-	return g.text({r['id']: r['lang'] for r in g.gl('language_coder')}[key], GLK[lang])
+	return g.text({r['id']: r['lang'] for r in g.gl('language_coder')}[key], s.KEY[lang])
 
 
 def flag(n, lang):
@@ -74,13 +71,13 @@ def flag(n, lang):
 def name(kind, i, lang):
 	"""The global client's name of an item (1), currency (2) or Psychube (9)."""
 	t = {1: 'item', 2: 'currency', 9: 'equip'}[kind]
-	n = g.gl_text(t, i, 'name', GLK[lang])
+	n = g.gl_text(t, i, 'name', s.KEY[lang])
 	assert n, f'no {lang} name for {t} {i}'
 	return n
 
 
-def num(n, lang):
-	return s.L[lang]['num'].format(n)
+def num(n):
+	return f'{n:,}'
 
 
 def stage_codes():
@@ -216,10 +213,10 @@ MAT_FILES = 'item.json, formula.json, episode.json, bonus.json, chapter.json, ju
 
 def other(j, lang, t):
 	"""The obtain-list entry's name; a stage outside the scanned chapters is named with its chapter."""
-	n = g.gl_text('jump', j, 'name', GLK[lang])
+	n = g.gl_text('jump', j, 'name', s.KEY[lang])
 	kind, *arg = g.cn_row('jump', j)['param'].split('#')
 	if kind == '4':
-		n = t['colon'].format(f=g.gl_text('chapter', g.cn_row('episode', int(arg[0]))['chapterId'], 'name', GLK[lang]), v=n)
+		n = t['colon'].format(f=g.gl_text('chapter', g.cn_row('episode', int(arg[0]))['chapterId'], 'name', s.KEY[lang]), v=n)
 	return n
 
 
@@ -230,7 +227,7 @@ def materials(lang, fm):
 	hard = coder('dungeon_lock_tips_hard2', lang)
 	body = []
 	for show, _ in KINDS:
-		kind = g.text(g.gl_row('formula_showtype', show)['name'], GLK[lang])
+		kind = g.text(g.gl_row('formula_showtype', show)['name'], s.KEY[lang])
 		mine = [r for r in rows if r['kind'] == show]
 		body += [f'## {t["sec"].format(x=kind)}', '']
 		# A long kind gets a table per rarity: one table of 58 rows is all a readability-style
@@ -245,7 +242,7 @@ def materials(lang, fm):
 			rec = '—'
 			if r['recipe']:
 				ins = [t['times'].format(n=name(1, i, lang), k=n) for i, n in r['recipe']['in']]
-				ins.append(t['times'].format(n=name(2, 3, lang), k=num(r['recipe']['sharp'], lang)))
+				ins.append(t['times'].format(n=name(2, 3, lang), k=num(r['recipe']['sharp'])))
 				rec = t['sep'].join(ins)
 			groups = []
 			for f in FLAGS:
@@ -265,8 +262,8 @@ def materials(lang, fm):
 			body.append(f'| {name(1, r["id"], lang)} |{rar} {rec} | {t["group"].join(groups) or "—"} | {others} |')
 		body.append('')
 	n, c = len(rows), sum(bool(r['recipe']) for r in rows)
-	srcs = [(t['src'][0].format(cn=s.CN['build'], f=MAT_FILES), CN_JSON.rstrip('/')),
-		(t['src'][1].format(gl=s.GL['build'], f=MAT_FILES), GL_JSON.rstrip('/'))]
+	srcs = [(t['src'][0].format(cn=s.CN['build'], f=MAT_FILES), g.CN_JSON.rstrip('/')),
+		(t['src'][1].format(gl=s.GL['build'], f=MAT_FILES), g.GL_JSON.rstrip('/'))]
 	srcs.append((t['story'].format(c=STORY_PIN['commit'][:7]), f'https://github.com/{STORY_PIN["repo"]}/tree/{STORY_PIN["commit"]}'))
 	srcs += [(RT[lang]['fandom'].format(p=p, r=u.rsplit('=', 1)[1]), u) for p, u in FANDOM_ITEMS.items()]
 	return fm(t['title'], t['desc'].format(n=n, c=c), s.L[lang]['applies_gl'], t['caveat'], MAT_ALIASES, srcs, VERIFIED) + '\n'.join(body).rstrip('\n') + '\n'
@@ -354,13 +351,13 @@ def resource_stages(lang, fm):
 	check_clients()
 	t, l = RT[lang], s.L[lang]
 	data, codes = resource_data(), stage_codes()
-	chap = lambda cid: g.gl_text('chapter', cid, 'name', GLK[lang])  # noqa: E731
-	stage = lambda e: f'{codes[e]} {g.gl_text("episode", e, "name", GLK[lang])}'  # noqa: E731
+	chap = lambda cid: g.gl_text('chapter', cid, 'name', s.KEY[lang])  # noqa: E731
+	stage = lambda e: f'{codes[e]} {g.gl_text("episode", e, "name", s.KEY[lang])}'  # noqa: E731
 
 	def item(p, with_n):
 		k, i = p[0], p[1]
 		n = name(k, i, lang)
-		return t['times'].format(n=n, k=num(p[-1], lang)) if with_n else n
+		return t['times'].format(n=n, k=num(p[-1])) if with_n else n
 
 	def labelled(ps):
 		"""rewardList parts: `type#id#flag` or, with a count, `type#id#flag#n`."""
@@ -406,8 +403,8 @@ def resource_stages(lang, fm):
 	sp, it = (t['and_'].join(chap(c) for c in aff[a]) for a in ('Spirit', 'Intellect'))
 	pn = g.gl_text('chapter', 601, 'name', 'en')
 	files = RES_FILES + ', battle.json, monster_group.json, monster.json, monster_skill_template.json'
-	srcs = [(t['src'][0].format(cn=s.CN['build'], f=files), CN_JSON.rstrip('/')),
-		(t['src'][1].format(gl=s.GL['build'], f=files), GL_JSON.rstrip('/'))]
+	srcs = [(t['src'][0].format(cn=s.CN['build'], f=files), g.CN_JSON.rstrip('/')),
+		(t['src'][1].format(gl=s.GL['build'], f=files), g.GL_JSON.rstrip('/'))]
 	srcs += [(t['fandom'].format(p=p, r=u.rsplit('=', 1)[1]), u) for p, u in FANDOM.items()]
 	note = f'[^1]: [{t["fandom"].format(p=pn, r=FANDOM[pn].rsplit("=", 1)[1])}]({FANDOM[pn]})'
 	desc = t['desc'].format(k=len(RESOURCE), lo=min(counts), hi=max(counts), c0=min(costs), c1=max(costs))

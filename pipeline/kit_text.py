@@ -30,9 +30,6 @@ import profile as pf  # noqa: E402  the rich-text conversion of the profile page
 import scaffold as sc  # noqa: E402  section names, the material table and the arcanists' names
 
 DOCS = ROOT / 'src' / 'content' / 'docs'
-KEY = {'en': 'en', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', 'ja': 'ja', 'ko': 'ko'}
-DIRS = {'en': '', 'zh-tw': 'zh-tw/', 'zh-cn': 'zh-cn/', 'ja': 'ja/', 'ko': 'ko/'}
-CJK = {'zh-tw', 'zh-cn', 'ja'}
 # Our own headings and column labels.
 LAB = {
 	'en': dict(rank='Rank {n}', inc='Incantation', eff='Effect', st='Statuses', st_col='Status', ins='Insight', name='Name',
@@ -52,7 +49,7 @@ SEC = {**{k: sc.L[k]['sec'] for k in ('en', 'zh-tw', 'ja', 'ko')},
 
 def kit_of(slug, lang):
 	src = json.loads((ROOT / 'cache' / 'source' / f'{slug}.json').read_text())
-	return src.get(KEY[lang])
+	return src.get(pf.LANGS[lang])
 
 
 def arcanist_name(slug, lang):
@@ -105,11 +102,6 @@ class Text:
 
 	def term(self, s):
 		return pf.one_line(re.sub(r'<id:\d+>', '', s or ''), self.lang)
-
-
-def has_game_kit(slug):
-	"""Whether the arcanist page's kit is written by this script: every arcanist the game has text for."""
-	return slug in GAME_KIT
 
 
 # Every arcanist with a page and a kit record.
@@ -195,8 +187,8 @@ def sections(slug, lang):
 			raise SystemExit(f'{slug}: {e}')
 	kit = with_insight_kit(slug, kit)
 	t, lab, sec = Text(slug, lang, kit), LAB[lang], SEC[lang]
-	colon = '：' if lang in CJK else ': '
-	dot = '・' if lang in CJK else ' · '
+	colon = '：' if lang in pf.CJK else ': '
+	dot = '・' if lang in pf.CJK else ' · '
 
 	def entry(label, desc, indent=''):
 		lines = t.lines(desc)
@@ -271,20 +263,8 @@ def sections(slug, lang):
 
 
 def rewrite(slug, lang):
-	path = DOCS / f'{DIRS[lang]}arcanists/{slug}.md'
-	text = path.read_text()
-	head, sep, body = text.partition('\n---\n')
-	names = f'\n## {SEC[lang]["names"]}\n'
-	# The kit starts after the profile table (the first table of the body) and its paragraph.
-	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
-	end = body.find(names)
-	if not m or end < 0:
-		raise SystemExit(f'{path.relative_to(ROOT)}: no profile table or names heading')
-	new = body[:m.end()] + '\n' + sections(slug, lang) + '\n' + body[end:]
-	if new != body:
-		path.write_text(head + sep + new)
-		return True
-	return False
+	path = DOCS / f'{pf.DIR[lang]}arcanists/{slug}.md'
+	return sc.replace_section(path, SEC[lang]['names'], sections(slug, lang))
 
 
 def main(argv):
@@ -293,7 +273,7 @@ def main(argv):
 		return 0
 	if argv[:1] == ['write'] and len(argv) > 1:
 		for slug in argv[1:]:
-			changed = [lang for lang in DIRS if rewrite(slug, lang)]
+			changed = [lang for lang in pf.DIR if rewrite(slug, lang)]
 			print(f'{slug}: {", ".join(changed) or "unchanged"}')
 		return 0
 	print(__doc__)

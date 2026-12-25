@@ -689,17 +689,11 @@ mobile-starlight-toc .toggle {
 	font-weight: 600;
 	color: var(--sl-color-white);
 }
-.sl-markdown-content td code {
-	overflow-wrap: anywhere;
-}
 
 /* Character art: the full-length figure on its transparent ground, with no frame. On a wide
    window it stands to the right of the profile table and the opening paragraph; the first
    section starts below it. A Psychube's illustration (brushed edge, about square) takes the same
    place, narrower, beside the profile table. */
-.sl-markdown-content a:has(> img[src*='/art/']) {
-	display: block;
-}
 .sl-markdown-content img[src*='/art/'] {
 	display: block;
 	width: auto;
@@ -730,7 +724,7 @@ mobile-starlight-toc .toggle {
 		width: min(42%, 19rem);
 		margin: 0.25rem 0 1.25rem 1.75rem;
 	}
-	.sl-markdown-content p:has(img[src*='/art/characters/']) ~ .sl-heading-wrapper.level-h2 {
+	.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ .sl-heading-wrapper.level-h2 {
 		clear: both;
 	}
 	.sl-markdown-content p:has(img[src*='/art/psychubes/']) {
@@ -738,46 +732,24 @@ mobile-starlight-toc .toggle {
 		width: min(44%, 22rem);
 		margin: 0 0 1.25rem 1.5rem;
 	}
-	.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ .sl-heading-wrapper.level-h2 {
-		clear: both;
-	}
 	/* The first table fills the width beside the picture, or the column once it is below it
 	   (root AGENTS.md, Visible page): a table next to a float stretches to the space left. */
-	.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+	.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 		display: table;
 	}
 	/* One value per @supports: in one rule the build keeps only the last. */
 	@supports (width: -webkit-fill-available) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: -webkit-fill-available;
 		}
 	}
 	@supports (width: -moz-available) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: -moz-available;
 		}
 	}
 	@supports (width: stretch) {
-		.sl-markdown-content p:has(img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: stretch;
-		}
-	}
-	.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-		display: table;
-	}
-	/* One value per @supports: in one rule the build keeps only the last. */
-	@supports (width: -webkit-fill-available) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: -webkit-fill-available;
-		}
-	}
-	@supports (width: -moz-available) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
-			width: -moz-available;
-		}
-	}
-	@supports (width: stretch) {
-		.sl-markdown-content p:has(img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		.sl-markdown-content p:has(img[src*='/art/characters/'], img[src*='/art/psychubes/']) ~ table:first-of-type:not(:where(.not-content *)) {
 			width: stretch;
 		}
 	}
@@ -809,8 +781,7 @@ mobile-starlight-toc .toggle {
 }
 
 /* Sidebar: group names in serif; the current page has a copper edge. */
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--rv-serif);
 	font-size: 0.95rem;
 	font-weight: 600;
@@ -832,7 +803,6 @@ mobile-starlight-toc .toggle {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-size: 0.8rem;
 	font-weight: 600;

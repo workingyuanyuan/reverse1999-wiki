@@ -3,6 +3,7 @@
   python3 -I pipeline/psychube.py list                       slug, rarity and names of every Psychube
   python3 -I pipeline/psychube.py text <slug> [lang ...]     effect text by Amplification (default zh-CN en)
   python3 -I pipeline/psychube.py write <lang> <slug|all> ...   page skeletons (never overwrites)
+  python3 -I pipeline/psychube.py effects                    the game's effect text in every page
   python3 -I pipeline/psychube.py check <page.md> ...        exit 1 on a difference
   python3 -I pipeline/psychube.py indexes                    the four index pages in en, zh-tw, ja, ko; records/psychubes.json
   python3 -I pipeline/psychube.py art                        put the art line and credits of records/art-psychubes.json in every page
@@ -17,7 +18,7 @@ equip_break_attr.json at the highest break level, in tenths of a percent. The ga
 recommendations are character_recommend.json, field equipRec.
 
 The skeleton holds the frontmatter but description and caveat, the profile table and the names
-table; the writer restates the effect in the marked places. `check` fails on a changed generated
+table; `effects` then puts the game's effect text between the two tables. `check` fails on a changed generated
 block, a mark left, or a number in the written parts that is not in the game text of that
 Psychube (any language, any Amplification).
 """
@@ -33,15 +34,10 @@ import scaffold as s  # noqa: E402
 
 LAST_VERIFIED = '2026-11-23'
 LANGS = ['en', 'zh-tw', 'ja', 'ko']
-GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 # Names that no global client has yet: English from the mainland client's name_en field, Traditional
 # Chinese from the Simplified name with OpenCC s2tw, Japanese and Korean translated by us.
 UNOFFICIAL = {
-	1451: {'zh-tw': '當下之喜', 'ja': '今この時の喜び', 'ko': '지금 이 순간의 기쁨'},
 	1452: {'zh-tw': '完滿之路', 'ja': '完全への道', 'ko': '완벽으로 가는 길'},
-	1577: {'zh-tw': '立於風暴脊', 'ja': '嵐の稜線に立つ', 'ko': '폭풍의 능선에 서서'},
-	1578: {'zh-tw': '宿命之向背', 'ja': '宿命に背いて', 'ko': '운명을 거슬러'},
-	1579: {'zh-tw': '靈知當齊一', 'ja': '霊知は等しく巡る', 'ko': '영지는 하나로'},
 	1580: {'zh-tw': '純潔的棺床', 'ja': '純潔なる棺', 'ko': '순결한 관'},
 }
 # Extra stat field of equip_break_attr.json -> attrType of character_attribute.json
@@ -61,8 +57,6 @@ L = {
 			extra='Extra stat at max level', rec='Recommended in game for', gl='Global client'),
 		yes='yes', notyet='no, mainland China client only', none='—',
 		sec=dict(effect='Effect', names='Names'),
-		names=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
-		unofficial='{n} (not yet official)', nonename='not yet official',
 		index=dict(
 			titles={'critical': 'Critical Psychubes', 'damage-6': '6-star damage Psychubes', 'damage-5': '5-star damage Psychubes', 'might': 'Might Psychubes', 'survival': 'Survival and healing Psychubes'},
 			desc={'critical': 'Reverse: 1999 has {n} Psychubes that add Critical Rate or Critical DMG.',
@@ -82,8 +76,6 @@ L = {
 			extra='滿級附加屬性', rec='遊戲內推薦的神秘學家', gl='國際版用戶端'),
 		yes='有', notyet='無，僅中國大陸版用戶端', none='—',
 		sec=dict(effect='效果', names='名稱'),
-		names=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
-		unofficial='{n}（非官方）', nonename='尚無官方譯名',
 		index=dict(
 			titles={'critical': '暴擊心相', 'damage-6': '6 星輸出心相', 'damage-5': '5 星輸出心相', 'might': '威力心相', 'survival': '生存與治療心相'},
 			desc={'critical': '重返未來：1999 附加暴擊率或暴擊創傷的心相共 {n} 個。',
@@ -103,8 +95,6 @@ L = {
 			extra='最大レベルの追加ステータス', rec='ゲーム内のおすすめ神秘学家', gl='グローバル版クライアント'),
 		yes='収録', notyet='なし、中国本土版クライアントのみ', none='—',
 		sec=dict(effect='効果', names='名前'),
-		names=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
-		unofficial='{n}（非公式）', nonename='公式名なし',
 		index=dict(
 			titles={'critical': 'クリティカルの心相', 'damage-6': '★6の攻撃心相', 'damage-5': '★5の攻撃心相', 'might': '威力の心相', 'survival': '生存と回復の心相'},
 			desc={'critical': 'リバース：1999 のクリティカル率かクリティカルダメージを上げる心相は{n}個。',
@@ -124,8 +114,6 @@ L = {
 			extra='최대 레벨 추가 스탯', rec='게임 내 추천 마도학자', gl='글로벌 클라이언트'),
 		yes='있음', notyet='없음, 중국 본토 클라이언트만', none='—',
 		sec=dict(effect='효과', names='이름'),
-		names=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
-		unofficial='{n} (비공식)', nonename='공식 명칭 없음',
 		index=dict(
 			titles={'critical': '치명타 의지', 'damage-6': '6성 공격 의지', 'damage-5': '5성 공격 의지', 'might': '위력 의지', 'survival': '생존과 치료 의지'},
 			desc={'critical': '리버스: 1999 치명타율이나 치명타 피해를 올리는 의지는 {n}개다.',
@@ -142,16 +130,12 @@ L = {
 }
 
 
-def slugify(name):
-	return re.sub(r'[^a-z0-9]+', '-', name.lower().replace("'", '').replace('’', '')).strip('-')
-
-
 def _attr_name(attr_type, lang):
 	"""Official stat name: global client by language, mainland text for zh-CN."""
 	row = next(r for r in g.cn('character_attribute') if r['attrType'] == attr_type)
 	if lang == 'zh-CN':
 		return row['name']
-	return g.gl_text('character_attribute', row['id'], 'name', GLK.get(lang, lang))
+	return g.gl_text('character_attribute', row['id'], 'name', s.KEY.get(lang, lang))
 
 
 def records():
@@ -191,7 +175,7 @@ def records():
 		if ge:
 			for lang in ('en', 'ja', 'ko', 'zh-TW'):
 				text[lang] = [g.text(gl_skills[e['id']][lv]['baseDesc'], lang) for lv in range(1, 6)]
-		slug = slugify(names['en'])  # the global client's English name where it has one
+		slug = g.slugify(names['en'])  # the global client's English name where it has one
 		out[slug] = {
 			'id': e['id'], 'slug': slug, 'stars': rare + 1, 'inGlobal': bool(ge), 'names': names, 'skill': skill,
 			'tags': [tags[int(t)] for t in e['tag'].split('#') if t],
@@ -205,7 +189,7 @@ REC = records()
 
 
 def name(p, lang):
-	key = GLK[lang]
+	key = s.KEY[lang]
 	if p['inGlobal'] and p['names'].get(key):
 		return p['names'][key]
 	if lang == 'en':
@@ -236,11 +220,11 @@ def blocks(slug, lang):
 		out['art'] = (f'art:\n  - title: "{c[0].format(f=f["file"])}"\n    url: {f["page"]}\n'
 			f'  - title: "{c[1].format(d=f["uploaded"])}"\n    url: {f["url"]}')
 		out['art line'] = f'![{ALT[lang].format(n=title)}](/art/psychubes/{slug}.webp)'
-	tagnames = [g.gl_text('equip_tag', tg['id'], 'name', GLK[lang]) or tg['name'] for tg in p['tags']]
+	tagnames = [g.gl_text('equip_tag', tg['id'], 'name', s.KEY[lang]) or tg['name'] for tg in p['tags']]
 	rows = [(t['rows']['rarity'], t['stars'].format(n=p['stars']))]
 	if tagnames:
 		rows.append((t['rows']['tags'], t['tagsep'].join(tagnames)))
-	sk = p['skill'].get(GLK[lang]) if p['inGlobal'] else ''
+	sk = p['skill'].get(s.KEY[lang]) if p['inGlobal'] else ''
 	if sk:
 		rows.append((t['rows']['skill'], sk))
 	rows.append((t['rows']['level'], str(p['maxLevel'])))
@@ -256,15 +240,15 @@ def blocks(slug, lang):
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |'] + [f'| {k} | {v} |' for k, v in rows])
 
 	def cell(lang2):
-		key2 = GLK[lang2]
+		key2 = s.KEY[lang2]
 		if p['inGlobal'] and p['names'].get(key2):
 			return p['names'][key2]
 		if lang == 'en' and lang2 != 'zh-tw':
-			return t['nonename']
-		return t['unofficial'].format(n=name(p, lang2))
-	en = p['names']['en'] if p['inGlobal'] else t['unofficial'].format(n=p['names']['en'])
+			return s.L[lang]['none']
+		return s.L[lang]['unofficial'].format(n=name(p, lang2))
+	en = p['names']['en'] if p['inGlobal'] else s.L[lang]['unofficial'].format(n=p['names']['en'])
 	row = [en, p['names']['zh-CN'], cell('zh-tw'), cell('ja'), cell('ko')]
-	out['names'] = '\n'.join([f'| {" | ".join(t["names"])} |', '| --- | --- | --- | --- | --- |', f'| {" | ".join(row)} |'])
+	out['names'] = '\n'.join([f'| {" | ".join(s.L[lang]["names"])} |', '| --- | --- | --- | --- | --- |', f'| {" | ".join(row)} |'])
 	return out
 
 
@@ -273,9 +257,7 @@ def skeleton(slug, lang):
 	fm = ['---', b['title'], 'description: "<!-- WRITE: one sentence, what the Psychube is and does -->"', b['appliesTo'],
 		'caveat: "<!-- WRITE: the one qualifier a reader most likely misses -->"', b['lastVerified']]
 	fm += ([b['aliases']] if b['aliases'] else []) + ([b['art']] if 'art' in b else []) + [b['sources'], '---', '']
-	body = ([b['art line'], ''] if 'art line' in b else []) + [b['profile'], '', f'## {t["sec"]["effect"]}', '',
-		'<!-- WRITE: the effect in our words, every value that changes given for Amplification 1 to 5 as 16/20/24/28/32% -->', '',
-		f'## {t["sec"]["names"]}', '', b['names'], '']
+	body = ([b['art line'], ''] if 'art line' in b else []) + [b['profile'], '', f'## {t["sec"]["names"]}', '', b['names'], '']
 	return '\n'.join(fm + body)
 
 
@@ -297,7 +279,7 @@ def raw_effect(p, lang):
 		return [rows[lv]['baseDesc'] for lv in range(1, 6)]
 	if not p['inGlobal']:
 		return None
-	return [g._lang(g.LANG_FILE[GLK[lang]]).get(rows[lv]['baseDesc'], '') for lv in range(1, 6)]
+	return [g._lang(g.LANG_FILE[s.KEY[lang]]).get(rows[lv]['baseDesc'], '') for lv in range(1, 6)]
 
 
 def effect(slug, lang):
@@ -322,18 +304,7 @@ def rewrite_effect(slug, lang):
 	"""Put the effect section in a page, between the profile table and the names heading."""
 	d = {'en': '', 'zh-cn': 'zh-cn/'}.get(lang, f'{lang}/')
 	path = s.DOCS / d / 'psychubes' / f'{slug}.md'
-	text = path.read_text()
-	head, sep, body = text.partition('\n---\n')
-	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
-	end = body.find(f'\n## {NAMES_HEAD[lang]}\n')
-	if not m or end < 0:
-		raise SystemExit(f'{path.relative_to(s.ROOT)}: no profile table or names heading')
-	sec = effect(slug, lang)
-	new = body[:m.end()] + ('\n' + sec + '\n' if sec else '') + body[end:]
-	if new != body:
-		path.write_text(head + sep + new)
-		return True
-	return False
+	return s.replace_section(path, NAMES_HEAD[lang], effect(slug, lang))
 
 
 def source_numbers(p):
@@ -391,7 +362,7 @@ def index_page(lang, key):
 	members = sorted((p for p in REC.values() if group(p) == key), key=lambda p: (-p['stars'], name(p, 'en').lower()))
 	rows = []
 	for p in members:
-		n = name(p, lang) if p['inGlobal'] else t['unofficial'].format(n=name(p, lang))
+		n = name(p, lang) if p['inGlobal'] else s.L[lang]['unofficial'].format(n=name(p, lang))
 		if (s.DOCS / t['dir'] / 'psychubes' / f'{p["slug"]}.md').exists():
 			n = f'[{n}](/{t["dir"]}psychubes/{p["slug"]}/)'
 		extra = t['sep'].join(f'{_attr_name(a, lang)} +{fmt(v)}' for a, v in p['extra'])

@@ -39,9 +39,6 @@ The data, as the client reads it (re1999-data at the pinned commits):
 A boss page is one name of the global client: monsters of several templates under one name are
 variants on that page. Parts named <stem> α to θ (Converged Mind) share one page titled by the stem.
 check_clients() compares every field read here between the two clients for the stages both have.
-
-Data layer for later modes: a boss is a list of appearances (place, stage, mode, level, HP,
-monster ids); appearances() is the only reader of the stage tables.
 """
 import collections
 import functools
@@ -54,6 +51,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gamedata as g  # noqa: E402
 import enemy_modes as em  # noqa: E402
+from profile import LIMIT, fit, q  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
@@ -328,12 +326,12 @@ def bosses():
 		if m:
 			stem = {lang: PART.match(text(key, lang)).group(1).strip(' ·・') for lang in ('en', 'zh-tw', 'ja', 'ko')}
 			stem['zh-cn'] = PART.match(client('cn').name(rows[0]['monster'])).group(1).strip(' ·・')
-			slug = slugify(stem['en'])
+			slug = g.slugify(stem['en'])
 			p = pages.setdefault(slug, {'keys': [], 'stem': stem, 'apps': [], 'global': True})
 			p['keys'].append(key)
 			p['apps'] += rows
 		else:
-			pages[slugify(en)] = {'keys': [key], 'stem': None, 'apps': rows, 'global': True}
+			pages[g.slugify(en)] = {'keys': [key], 'stem': None, 'apps': rows, 'global': True}
 	# Parts appear together: every stage that has one part has all of them.
 	for slug, p in pages.items():
 		if p['stem']:
@@ -343,22 +341,14 @@ def bosses():
 			for w, ks in waves.items():
 				if ks != set(p['keys']):
 					raise SystemExit(f'{slug}: battle {w[0]} wave {w[1]} has the parts {sorted(ks)}, not all of {p["keys"]}')
-	# A boss gets a page where the global client names it.
-	for p in pages.values():
-		p['page'] = p['global']
 	return pages
-
-
-def slugify(s):
-	s = s.lower().replace("'", '').replace('’', '')
-	return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
 
 
 def boss_of(mid):
 	"""Slug of the boss page that a monster's name belongs to, if any."""
 	key = name_key(mid)
 	for slug, p in bosses().items():
-		if key in p['keys'] and p['page']:
+		if key in p['keys'] and p['global']:
 			return slug
 	return None
 
@@ -526,7 +516,6 @@ L = {
 		cav_story1='Many bosses are met in more than one chapter, or in both Story and Hard Mode, at different levels and HP.',
 		cav_res='A boss met in several stages of one kind has a stronger form in the later stages.',
 		cav_lineup='A Hard Mode stage carries the code of the Story Mode stage it follows, with its own enemies, levels and HP.',
-		cav_nocount='A boss without a count is in the wave\'s list of bosses but not on the Enemy info screen.',
 		gl_aff='global client: {a}', difforder='The global client lists wave {w} in the order {x}.', diffaff='In the global client, {name} in {stage} has the Afflatus {a}.', diff='Edition differences', difflevel='The global client gives {stage} {what}.',
 		src_cn='re1999-data, mainland client {cn}: {f}', src_gl='re1999-data-global, global client {gl}: {f} and the text in each language',
 		src_lua='re1999-data, mainland client {cn}: CharacterDataConfig.lua (the HP of an enemy)',
@@ -576,7 +565,6 @@ L = {
 		cav_story1='許多首領出現在不只一章，或同時出現在故事模式與厄險模式，等級與生命各不相同。',
 		cav_res='在同一種資源關卡的多個關卡出現的首領，後面的關卡較強。',
 		cav_lineup='厄險模式關卡沿用其前置故事模式關卡的代號，敵人、等級與生命各自不同。',
-		cav_nocount='沒有數量的首領列在該波的首領名單中，但不在敵方資訊畫面上。',
 		gl_aff='國際版用戶端：{a}', difforder='國際版用戶端的第 {w} 波依序為{x}。', diffaff='國際版用戶端中，{stage}的{name}的靈感為{a}。', diff='版本差異', difflevel='國際版用戶端的 {stage} 為{what}。',
 		src_cn='re1999-data，中國大陸版用戶端 {cn}：{f}', src_gl='re1999-data-global，國際版用戶端 {gl}：{f}與各語言的文字',
 		src_lua='re1999-data，中國大陸版用戶端 {cn}：CharacterDataConfig.lua（敵人的生命）',
@@ -626,7 +614,6 @@ L = {
 		cav_story1='多くのボスは複数の章や、ストーリーとデンジャラスの両方に登場し、レベルとHPはそれぞれ違う。',
 		cav_res='同じ種類の資源ステージの複数のステージに登場するボスは、後のステージほど強い。',
 		cav_lineup='デンジャラスのステージは、前のストーリーのステージのコードを持ち、敵・レベル・HPはそれぞれ違う。',
-		cav_nocount='数のないボスは、そのウェーブのボス一覧にあるが、敵情報画面には表示されない。',
 		gl_aff='グローバル版クライアント：{a}', difforder='グローバル版クライアントでは、ウェーブ{w}の並びは{x}。', diffaff='グローバル版クライアントでは、{stage}の{name}の本源は{a}。', diff='版による違い', difflevel='グローバル版クライアントでは {stage} は{what}。',
 		src_cn='re1999-data、中国本土版クライアント {cn}：{f}', src_gl='re1999-data-global、グローバル版クライアント {gl}：{f}と各言語のテキスト',
 		src_lua='re1999-data、中国本土版クライアント {cn}：CharacterDataConfig.lua（敵のHP）',
@@ -676,7 +663,6 @@ L = {
 		cav_story1='많은 보스가 여러 챕터에, 또는 스토리 모드와 하드 모드 모두에 등장하며, 레벨과 HP는 각각 다르다.',
 		cav_res='같은 종류의 자원 스테이지 여러 곳에 나오는 보스는 뒤의 스테이지일수록 강하다.',
 		cav_lineup='하드 모드 스테이지는 앞선 스토리 모드 스테이지의 코드를 쓰며, 적과 레벨, HP는 각각 다르다.',
-		cav_nocount='수가 없는 보스는 그 웨이브의 보스 목록에 있지만 적군 정보 화면에는 나오지 않는다.',
 		gl_aff='글로벌 클라이언트: {a}', difforder='글로벌 클라이언트에서 웨이브 {w}의 순서는 {x}이다.', diffaff='글로벌 클라이언트에서 {stage}의 {name} 영감은 {a}이다.', diff='서비스별 차이', difflevel='글로벌 클라이언트에서 {stage}{neun} {what}이다.',
 		src_cn='re1999-data, 중국 본토 클라이언트 {cn}: {f}', src_gl='re1999-data-global, 글로벌 클라이언트 {gl}: {f} 및 각 언어의 텍스트',
 		src_lua='re1999-data, 중국 본토 클라이언트 {cn}: CharacterDataConfig.lua(적의 HP)',
@@ -706,7 +692,6 @@ L = {
 		desc_bww='{only}에만 등장하는 보스 {n}명으로, {m} {a}~{b}회차에 처음 등장한다.', both_ww='{l}·{u}',
 		cav_bww='같은 보스라도 회차마다 영감이 다를 수 있다.'),
 }
-LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 FILES = 'episode.json, battle.json, monster_group.json, monster.json, monster_skill_template.json, monster_template.json, monster_instance.json, monster_sub.json, monster_level.json, monster_job.json, fight_monster_unique_index.json, skill.json, skill_effect.json, skill_eff_desc.json, const.json, language_coder.json'
 SIMPLIFIED_TITLES = {'bosses-story': '主线首领 I', 'bosses-story-2': '主线首领 II', 'bosses-resource': '资源关卡首领', 'resource-stages': '资源关卡敌人', 'lineup': '{code} 敌人'}
 _CONV = None  # the zh-tw -> zh-cn converter of scripts/to-zh-cn.py, set by write_zh_cn()
@@ -736,23 +721,11 @@ def num(n, lang):
 	return lab(lang)['num'].format(n)
 
 
-def q(s):
-	return s.replace('\\', '\\\\').replace('"', '\\"')
-
-
 def join_and(items, lang):
 	"""`A, B and C` in a page language."""
 	t = lab(lang)
 	items = list(items)
 	return items[0] if len(items) == 1 else t['sep'].join(items[:-1]) + t['and_'] + items[-1]
-
-
-def fit(lang, options, **kw):
-	for o in options:
-		s = o.format(**kw)
-		if len(s) <= LIMIT[lang]:
-			return s
-	return options[-1].format(**kw)
 
 
 def afflatus(career, lang):
@@ -971,7 +944,7 @@ def boss_titles():
 	taken = {lang: all_titles(lang) for lang in langs}
 	out = {}
 	for slug, p in bosses().items():
-		if not p['page']:
+		if not p['global']:
 			continue
 		names = {lang: boss_names(p, lang) for lang in langs}
 		clash = any(names[lang] in taken[lang] for lang in langs)
@@ -1300,7 +1273,6 @@ def lineup_page(cid, lang):
 	n_story = len({a['episode'] for a in apps if a['chapter'] == cid}) if cid else 0
 	n_hard = len({a['episode'] for a in apps if a['chapter'] == cid + 100}) if cid else 0
 	if cid:
-		import story
 		kw = dict(code=chapter_code(cid), chapter=chapter_name(cid, lang), n=n_story, h=n_hard, b=len(bosses_here))
 		desc = fit(lang, t['desc_lineup'], **kw)
 		names = [chapter_name(cid, x) for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')]
@@ -1308,9 +1280,7 @@ def lineup_page(cid, lang):
 		n = len({a['episode'] for a in apps if a['place'][0] == 'resource'})
 		desc = t['desc_reslineup'].format(k=len(RESOURCE), n=n, b=len(bosses_here))
 		names = []
-	caveat = t['cav_nocount'] if nocount_any else t['cav_lineup']
-	if not cid:
-		caveat = t['cav_nocount'] if nocount_any else t['cav_res']
+	caveat = t['nocount'].format(info=word('info', lang)) if nocount_any else t['cav_lineup' if cid else 'cav_res']
 	aliases = [titles[x] for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')] + names
 	# The table of contents lists the modes or kinds only: a stage heading each would put the answer past
 	# the first 5,000 characters of the HTML (Starlight prints the list twice, ahead of the article).
@@ -1358,7 +1328,7 @@ def index_page(key, lang):
 		n_gl += p['global']
 		careers = list(dict.fromkeys(c.field(a['monster'], 'career') for a in apps))
 		dmgs = list(dict.fromkeys(c.field(a['monster'], 'dmgType') for a in apps))
-		name = boss_link(slug, lang) if p['page'] else t['mainland'].format(n=boss_names(p, 'zh-cn') if p['stem'] else g.clean(c.name(p['apps'][0]['monster'])))
+		name = boss_link(slug, lang) if p['global'] else t['mainland'].format(n=boss_names(p, 'zh-cn') if p['stem'] else g.clean(c.name(p['apps'][0]['monster'])))
 		# A mode's index names the other places only: its own mode follows the table, under Stages.
 		others = [k for k in kinds if k != mode]
 		cells = [name, t['sep'].join(afflatus(x, lang) for x in careers), t['sep'].join(damage(d, lang) for d in dmgs),
@@ -1535,7 +1505,7 @@ def ww_parts():
 	listed under (Limbo where met in both) and the issue they are first met in there."""
 	by_mode = {'limbo': [], 'lucid': []}
 	for slug, p in bosses().items():
-		if not p['page'] or not all(a['chapter'] in ('limbo', 'lucid') for a in p['apps']):
+		if not p['global'] or not all(a['chapter'] in ('limbo', 'lucid') for a in p['apps']):
 			continue
 		mode = 'limbo' if any(a['chapter'] == 'limbo' for a in p['apps']) else 'lucid'
 		first = min(a['stage']['issue']['issue'] for a in p['apps'] if a['chapter'] == mode)
@@ -1594,7 +1564,7 @@ def pages(lang):
 	for key in WW_INDEX:
 		out[f'enemies/{key}.md'] = ww_index_page(key, lang)
 	for slug, p in bosses().items():
-		if p['page']:
+		if p['global']:
 			out[f'enemies/bosses/{slug}.md'] = boss_page(slug, lang)
 	return out
 
@@ -1619,12 +1589,6 @@ def write_zh_cn(conv):
 	global _CONV
 	_CONV = conv
 	return write('zh-cn')
-
-
-def sidebar():
-	"""The Enemies group's items (astro.config.mjs): the two boss indexes, then the line-up pages."""
-	return ([f'enemies/{k}' for k in INDEX_TITLES] + [f'enemies/{lineup_slug(c)}' for c in STORY] + ['enemies/resource-stages']
-		+ ['enemies/bosses-manes', 'enemies/manes-bulletin', 'enemies/bosses-isle', 'enemies/isle-of-echoes', 'enemies/limbo', 'enemies/lucidscape'])
 
 
 def facts():
@@ -1681,8 +1645,8 @@ def main(argv):
 		for x in d:
 			print(x)
 		print(f'HP: {len(FANDOM_HP)} monsters agree with Fandom; clients: {len(d)} difference(s); '
-			f'{sum(p["page"] for p in bosses().values())} boss pages, {sum(not p["global"] for p in bosses().values())} boss(es) in the mainland client only, '
-			f'{sum(p["page"] and all(a["chapter"] in ("limbo", "lucid") for a in p["apps"]) for p in bosses().values())} of them met in Limbo or Lucidscape alone')
+			f'{sum(p["global"] for p in bosses().values())} boss pages, {sum(not p["global"] for p in bosses().values())} boss(es) in the mainland client only, '
+			f'{sum(p["global"] and all(a["chapter"] in ("limbo", "lucid") for a in p["apps"]) for p in bosses().values())} of them met in Limbo or Lucidscape alone')
 		return 1 if d else 0
 	if argv[:1] == ['write']:
 		check_hp()

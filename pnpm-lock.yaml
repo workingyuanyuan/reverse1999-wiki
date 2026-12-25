@@ -17,9 +17,6 @@ importers:
       '@astrojs/starlight':
         specifier: ^0.43.1
         version: 0.43.1(astro@7.4.13(@types/node@26.6.6)(yaml@2.9.1))
-      '@fontsource-variable/lexend':
-        specifier: ^5.3.0
-        version: 5.3.0
       '@fontsource/noto-serif-jp':
         specifier: ^5.3.1
         version: 5.3.1
@@ -38,9 +35,6 @@ importers:
       satteri:
         specifier: 0.11.7
         version: 0.11.7
-      sharp:
-        specifier: ^0.35.3
-        version: 0.35.5(@types/node@26.6.6)
       starlight-links-validator:
         specifier: ^0.27.0
         version: 0.27.0(@astrojs/starlight@0.43.1(astro@7.4.13(@types/node@26.6.6)(yaml@2.9.1)))(astro@7.4.13(@types/node@26.6.6)(yaml@2.9.1))
@@ -364,9 +358,6 @@ packages:
 
   '@expressive-code/plugin-text-markers@0.44.4':
     resolution: {integrity: sha512-cfjqsNh4oYikxFeylXKhZ0BxvrwIIztu+g5JFFObYMO3YTmHwv66DrHCh91wTgTGz0q4+Tj/iTIYkngqCpX0Cg==}
-
-  '@fontsource-variable/lexend@5.3.0':
-    resolution: {integrity: sha512-3SXtiZ8rFbT0oaPzEboCG5RM3jtyhpNxandh1jWNLqvrJRfV/eP3R+GGw+o5e3hS1uqmAGutKxSvaWG5oyrimA==}
 
   '@fontsource/noto-serif-jp@5.3.1':
     resolution: {integrity: sha512-ewMVFXmG1Ip5u1Po1E1M3qqm8hsFqja0/26vkoaNylPXW9pnmEcBREqXxp+Fs03wpmhICE6qyYBN2bbfNtsR9Q==}
@@ -2260,8 +2251,6 @@ snapshots:
   '@expressive-code/plugin-text-markers@0.44.4':
     dependencies:
       '@expressive-code/core': 0.44.4
-
-  '@fontsource-variable/lexend@5.3.0': {}
 
   '@fontsource/noto-serif-jp@5.3.1': {}
 

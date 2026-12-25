@@ -158,8 +158,8 @@ def main(argv):
 				print(f'{os.path.relpath(path, ROOT)}: text that is not the game\'s: {" | ".join(left)[:300]}')
 	print(f'check_profile: {pages} pages, {faults} with faults')
 	kit_faults = check_kits(argv)
-	cube_faults = check_psychubes(argv, gl, cn)
-	status_faults = 0 if argv else check_statuses(gl, cn)
+	cube_faults = check_psychubes(argv, gl, cn, text)
+	status_faults = 0 if argv else check_statuses(gl, cn, text)
 	stat_faults = check_stats(argv, gl, cn, arcs)
 	return 1 if faults or record_faults or kit_faults or cube_faults or status_faults or stat_faults else 0
 
@@ -225,18 +225,15 @@ def check_stats(argv, gl, cn, arcs):
 	return faults
 
 
-def check_statuses(gl, cn):
+def check_statuses(gl, cn, text):
 	"""The effect column of the Statuses page in every language, against skill_eff_desc.json: the rows
 	come in the order of records/statuses.json, and each effect cell is the game's text of that id
 	(the mainland client's on zh-cn) or, for a status the global client lacks, the one phrase saying so."""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
 	from write_systems import NO_GL_TEXT
 	st = json.loads((ROOT / 'records' / 'statuses.json').read_text())
 	ids = [r['id'] for sec in st['sections'] for r in sec['rows']]
 	desc = {srv: {r['id']: r.get('desc', '') for r in json.loads((base / 'data' / 'json' / 'skill_eff_desc.json').read_text())}
 		for srv, base in (('gl', gl), ('cn', cn))}
-	text = {lang: {r['key']: r['content'] for r in json.loads((gl / 'data' / 'configs' / 'language' / f'language_{code}.json').read_text())}
-		for lang, code in LANG_FILE.items() if lang != 'zh-cn'}
 	faults = 0
 	for lang, d in DIRS.items():
 		path = DOCS / f'{d}systems/statuses.md'
@@ -256,19 +253,16 @@ def check_statuses(gl, cn):
 	return faults
 
 
-def check_psychubes(argv, gl, cn):
+def check_psychubes(argv, gl, cn, text):
 	"""The effect section of every Psychube page (pipeline/psychube.py), against equip_skill.json and
 	the language files: each paragraph is a label of ours (an Amplification level) and baseDesc of
 	that level, the mainland client's on zh-cn pages, the global client's elsewhere."""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
 	from psychube import AMP, EFFECT_HEAD, NAMES_HEAD
 	cubes = json.loads((ROOT / 'records' / 'psychubes.json').read_text())['psychubes']
 	rows = {srv: {} for srv in ('gl', 'cn')}
 	for srv, base in (('gl', gl), ('cn', cn)):
 		for r in json.loads((base / 'data' / 'json' / 'equip_skill.json').read_text()):
 			rows[srv].setdefault(r['id'], {})[r['skillLv']] = r['baseDesc']
-	text = {lang: {r['key']: r['content'] for r in json.loads((gl / 'data' / 'configs' / 'language' / f'language_{code}.json').read_text())}
-		for lang, code in LANG_FILE.items() if lang != 'zh-cn'}
 	faults = pages = 0
 	for c in cubes:
 		if argv and c['slug'] not in argv:
@@ -317,13 +311,12 @@ def check_kits(argv):
 	what is left must be our labels (section names, a rank, Insight, Portray or Epiphany with its
 	number) or the arcanist's name.
 	"""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
-	from kit_text import GAME_KIT, LAB, SEC, KEY, arcanist_name
+	from kit_text import GAME_KIT, LAB, SEC, arcanist_name, pf
 	faults = pages = 0
 	for slug in sorted(s for s in GAME_KIT if not argv or s in argv):
 		src = json.loads((ROOT / 'cache' / 'source' / f'{slug}.json').read_text())
 		for lang, d in DIRS.items():
-			kit = src.get(KEY[lang])
+			kit = src.get(pf.LANGS[lang])
 			if not kit:
 				continue
 			pages += 1

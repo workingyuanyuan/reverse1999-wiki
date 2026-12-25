@@ -31,15 +31,11 @@ VOC = [
     ('確認視窗', '确认窗口'), ('其他視窗', '其他窗口'), ('隊友視窗', '队友窗口'), ('會儲存記錄', '会保存记录'),
 ]
 
-# Sentences that quote a Traditional Chinese name: put the name back after conversion.
 # Names whose Simplified form in the game is not the plain conversion of the Traditional one
 # (written by pipeline/names_voc.py from the records). Longest first, before the wording list.
 import json  # noqa: E402
 _names = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'records', 'names-voc.json')
-if os.path.exists(_names):
-    VOC = [tuple(p) for p in json.load(open(_names, encoding='utf-8')) if tuple(p) not in VOC] + VOC
-
-FIXES = {}
+VOC = [tuple(p) for p in json.load(open(_names, encoding='utf-8')) if tuple(p) not in VOC] + VOC
 
 # Table columns and row labels whose cells are names in another language or script (see page()).
 KEEP_COLUMNS = {'繁體中文', '日文', '日本語', '其他語言'}
@@ -115,10 +111,6 @@ def page(src, rel):
         out_lines.append('|' + '|'.join(c if i in keep_cols or (row and i > 0) else conv(c)
                                         for i, c in enumerate(cells)) + '|')
     body = '\n'.join(out_lines)
-    for a, b in FIXES.get(rel, []):
-        if a not in front + body:
-            sys.exit(f'{rel}: FIXES entry no longer matches: {a}')
-        front, body = front.replace(a, b), body.replace(a, b)
     body = body.replace('/zh-tw/', '/zh-cn/')
     # Japanese is never converted: every Japanese run of the zh-tw page is still there.
     for run in sorted(set(KANA_RUN.findall(m.group(2)))):
@@ -148,7 +140,7 @@ print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pipeline'))
 import kit_text  # noqa: E402
 done = [m.group(1) for m in (re.match(r'arcanists/([^/]+)\.md$', os.path.relpath(f, base).replace(os.sep, '/')) for f in files) if m]
-done = [s for s in done if kit_text.has_game_kit(s)]
+done = [s for s in done if s in kit_text.GAME_KIT]
 for s in done:
     kit_text.rewrite(s, 'zh-cn')
 print(len(done), 'arcanist kits written from the mainland client')

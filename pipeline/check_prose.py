@@ -9,8 +9,6 @@ Each hit is one of:
            carries a footnote, whose note line is not checked.
   HEDGE    a disclaimer: what is unknown, unannounced, not stated, or true "as of" a date.
   TIMED    time-limited content: events, sales, sign-ins, compensation, pre-downloads.
-  SERVER   a second server's date or a region label beside a date; dates are UTC+8 server
-           time, stated once on the home page and on systems/servers-and-time.
   SELF     a sentence about the site or the page instead of the game: who runs the site, what
            it covers, how many pages a section has. The header's "unofficial" label and
            llms.txt say it is unofficial; the description says what the page is about.
@@ -35,7 +33,6 @@ PATTERNS = {
     'TIMED': [r'補償', r'預先下載', r'預下載', r'簽到', r'限時', r'登入活動', r'compensation', r'pre-?download',
               r'limited-time', r'sign-in', r'log-in event', r'過期', r'expire'],
     # This site compares the mainland and global services on purpose; no server pattern.
-    'SERVER': [],
     'SELF': [r'本站', r'this site', r'not run by', r'(並非|不是|非).{0,12}(經營|營運|官方網站)',
              r'(?<![第前後0-9])([2-9]|[1-9][0-9]+|[二三四五六七八九十兩][一二三四五六七八九十]*) ?頁', r'\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|[0-9]+) pages\b'],
 }
@@ -51,7 +48,6 @@ PATTERNS_JAKO = {
               r'발표되지 않', r'공개되지 않', r'언급(이|은) 없', r'이 페이지', r'본 페이지'],
     'TIMED': [r'補填', r'お詫び', r'事前ダウンロード', r'ログインボーナス', r'ログイン(イベント|キャンペーン)', r'期間限定', r'有効期限', r'期限切れ',
               r'점검 보상', r'보상 지급', r'사전 다운로드', r'출석', r'기간 한정', r'로그인 이벤트', r'만료'],
-    'SERVER': [],
     'SELF': [r'このサイト', r'当サイト', r'本サイト', r'運営(する|して|では)', r'(?<![0-9])([2-9]|[1-9][0-9]+) ?ページ', r'이 사이트', r'본 사이트', r'운영하지', r'(?<![0-9])([2-9]|[1-9][0-9]+) ?개 페이지'],
 }
 # Pages that explain a pattern on purpose.
@@ -64,7 +60,6 @@ ALLOW = {
 }
 
 
-ALL_PAGES = False
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # Every arcanist page's kit is written by pipeline/kit_text.py. Read from the records, not from
 # cache/source as kit_text.py does: the deploy has no cache/.
@@ -145,7 +140,6 @@ def check(path):
 
 if __name__ == '__main__':
     bad = False
-    ALL_PAGES = not sys.argv[1:]
     paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md') if 'zh-cn' not in f.parts)
     for path in paths:
         hits = check(path)

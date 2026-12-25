@@ -41,13 +41,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gamedata as g  # noqa: E402
+from profile import LIMIT, q  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
 VERIFIED = '2026-12-10'
 LANGS = ['en', 'zh-tw', 'ja', 'ko']
 GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
-LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 ROUTES = ('store', 'pass', 'events')
 STORE = {'store': '510', 'pass': '801', 'events': '802'}
 # Counts read on 2026-12-10 at the pinned builds; check() fails when the tables give others.
@@ -321,7 +321,6 @@ L = {
 # Titles of the zh-cn pages: the mainland client's words (衣着, 衣着风尚, 吼吼点唱机); the gallery's
 # title is not in the mainland tables, so the global client's Simplified string (皮肤图鉴).
 ZH_CN_TITLES = {'index': '衣着', 'store': '衣着风尚', 'pass': '吼吼点唱机衣着', 'events': '活动衣着', 'sets': '皮肤图鉴'}
-SLUG = {'index': 'garments/index', 'store': 'garments/store', 'pass': 'garments/pass', 'events': 'garments/events', 'sets': 'garments/sets'}
 
 
 def lab(lang):
@@ -431,10 +430,6 @@ def sale_cells(i, key, lang):
 
 
 # ---------------------------------------------------------------- pages
-
-def q(s):
-	return s.replace('\\', '\\\\').replace('"', '\\"')
-
 
 def fit(lang, options, **kw):
 	for o in options:

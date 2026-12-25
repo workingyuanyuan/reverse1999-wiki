@@ -17,7 +17,6 @@ CN, GL = PINS['cn'], PINS['gl']
 LANG_FILE = {'en': 'en', 'ja': 'jp', 'ko': 'kr', 'zh-TW': 'tw', 'zh-CN': 'zh'}
 CN_JSON = f'https://github.com/St-Pavlov-Foundation/re1999-data/blob/{CN["commit"]}/data/json/'
 GL_JSON = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/json/'
-GL_LANG = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/configs/language/'
 
 
 def use(pins):
@@ -46,6 +45,10 @@ def _lang(code):
 
 def clean(s):
 	return re.sub(r'<[^>]+>', '', s or '').strip()
+
+
+def slugify(name):
+	return re.sub(r'[^a-z0-9]+', '-', name.lower().replace("'", '').replace('’', '')).strip('-')
 
 
 def text(key, lang):

@@ -14,7 +14,6 @@ Psychube's own screen, with its lettering, on a transparent ground with a brushe
 records/art-psychubes.json; pipeline/psychube.py writes the art line and credits from it.
 """
 import json
-import re
 import subprocess
 import sys
 import tempfile
@@ -23,7 +22,6 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCS = ROOT / 'src' / 'content' / 'docs'
 KINDS = {
 	'arcanists': dict(out=ROOT / 'public' / 'art' / 'characters', record=ROOT / 'records' / 'art.json', file='{n}.png',
 		names=lambda: {a['slug']: a['names']['en'] for a in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}),

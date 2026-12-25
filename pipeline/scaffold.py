@@ -6,12 +6,12 @@
 
 <lang> is en, zh-tw, ja or ko (zh-cn is written by scripts/to-zh-cn.py).
 
-The skeleton holds everything the records decide: the frontmatter except description and caveat,
-the art line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments), the Stats
-table (stats()), the Insight material table, the Ultimate heading and the names
-table. The rest is marked <!-- WRITE ... -->: the writer restates the kit in the site's words.
+The skeleton holds the frontmatter, with description and caveat marked <!-- WRITE ... -->, the art
+line, the profile table (with the Resonance set and its patterns, the Psychubes the game recommends and the garments) and the names
+table. `pipeline/kit_text.py write` then puts the kit between the two tables, with the Stats table (stats()),
+the Insight material table and the Ultimate heading.
 
-`check` regenerates those blocks and fails when the page lacks one of them word for word, when a
+`check` regenerates the blocks that the records decide and fails when the page lacks one of them word for word, when a
 WRITE or TODO mark is left, or when a number in the written parts (description, caveat and every
 section but the generated tables) is not in the game's text of that arcanist in any language
 (cache/source/<slug>.json). Whole numbers up to 10 pass: ranks, Insight steps, levels, counts.
@@ -65,7 +65,6 @@ L = {
 		afflatus={'Star': 'Star', 'Mineral': 'Mineral', 'Beast': 'Beast', 'Plant': 'Plant', 'Spirit': 'Spirit', 'Intellect': 'Intellect', 101: 'Mineral and Star'},
 		damage={'Reality': 'Reality', 'Mental': 'Mental'}, tagsep=', ',
 		version='version {v}', bday=lambda m, d: ('January February March April May June July August September October November December'.split()[m - 1] + f' {d}'), unknown='—', notyet='not yet', unplayable='not playable', inclient='in the global client',
-		num='{:,}',
 		names=('English', 'Simplified Chinese', 'Traditional Chinese', 'Japanese', 'Korean'),
 		unofficial='{n} (not yet official)', none='not yet official',
 		sec=dict(inc='Incantations', ult='Ultimate: {n}', inh='Inheritance', por='Portrait', eup='Euphoria', names='Names'),
@@ -93,7 +92,6 @@ L = {
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獸', 'Plant': '木', 'Spirit': '靈', 'Intellect': '智', 101: '岩與星'},
 		damage={'Reality': '現實', 'Mental': '精神'}, tagsep='、',
 		version='{v} 版', bday=lambda m, d: f'{m} 月 {d} 日', unknown='—', notyet='尚未上線', unplayable='未開放為可用角色', inclient='已在國際版用戶端中',
-		num='{:,}',
 		names=('英文', '簡體中文', '繁體中文', '日文', '韓文'),
 		unofficial='{n}（非官方）', none='尚無官方譯名',
 		sec=dict(inc='咒語', ult='至終的儀式：{n}', inh='傳承', por='塑造', eup='狂想', names='名稱'),
@@ -121,7 +119,6 @@ L = {
 		afflatus={'Star': '星', 'Mineral': '岩', 'Beast': '獣', 'Plant': '木', 'Spirit': '霊', 'Intellect': '知', 101: '岩と星'},
 		damage={'Reality': 'リアル', 'Mental': 'メンタル'}, tagsep='、',
 		version='バージョン {v}', bday=lambda m, d: f'{m}月{d}日', unknown='—', notyet='未実装', unplayable='プレイアブル未実装', inclient='グローバル版クライアントに収録',
-		num='{:,}',
 		names=('英語', '簡体字中国語', '繁体字中国語', '日本語', '韓国語'),
 		unofficial='{n}（非公式）', none='公式名なし',
 		sec=dict(inc='スペル', ult='アルティメット：{n}', inh='伝承', por='塑造', eup='狂想', names='名前'),
@@ -149,7 +146,6 @@ L = {
 		afflatus={'Star': '천체', 'Mineral': '암석', 'Beast': '야수', 'Plant': '나무', 'Spirit': '영혼', 'Intellect': '지능', 101: '암석과 천체'},
 		damage={'Reality': '현실', 'Mental': '정신'}, tagsep=', ',
 		version='{v} 버전', bday=lambda m, d: f'{m}월 {d}일', unknown='—', notyet='출시 전', unplayable='플레이 불가', inclient='글로벌 클라이언트에 있음',
-		num='{:,}',
 		names=('영어', '간체 중국어', '번체 중국어', '일본어', '한국어'),
 		unofficial='{n} (비공식)', none='공식 명칭 없음',
 		sec=dict(inc='주문', ult='최종 술식: {n}', inh='계승', por='형상', eup='광상', names='이름'),
@@ -267,7 +263,7 @@ def psychubes(slug, lang):
 	out = []
 	for p in psychube.REC.values():
 		if slug in p['recommended']:
-			n = psychube.name(p, lang) if p['inGlobal'] else t['unofficial'].format(n=psychube.name(p, lang))
+			n = psychube.name(p, lang) if p['inGlobal'] else L[lang]['unofficial'].format(n=psychube.name(p, lang))
 			if (DOCS / t['dir'] / 'psychubes' / f'{p["slug"]}.md').exists():
 				n = f'[{n}](/{t["dir"]}psychubes/{p["slug"]}/)'
 			out.append((_rec_order(slug).get(p['id'], 99), n))
@@ -441,8 +437,7 @@ def blocks(slug, lang):
 
 
 def skeleton(slug, lang):
-	a, t, b = REC[slug], L[lang], blocks(slug, lang)
-	sec = t['sec']
+	t, b = L[lang], blocks(slug, lang)
 	fm = [ '---', b['title'], 'description: "<!-- WRITE: one sentence, what the arcanist is -->"', b['appliesTo'],
 		'caveat: "<!-- WRITE: the one qualifier a reader most likely misses -->"', b['lastVerified']] + ([b['aliases']] if b['aliases'] else [])
 	if 'art' in b:
@@ -451,17 +446,22 @@ def skeleton(slug, lang):
 	body = []
 	if 'art line' in b:
 		body += [b['art line'], '']
-	body += [b['profile'], '', b['stats'], '', '<!-- WRITE: a short paragraph on how the kit works -->', '',
-		f'## {sec["inc"]}', '', '<!-- WRITE: table of the two incantations by rank, then notes -->', '',
-		b.get('ultimate', f'## {sec["ult"].format(n="<!-- WRITE: name -->")}'), '', '<!-- WRITE: what the Ultimate does; statuses the kit uses -->', '',
-		f'## {sec["inh"]}', '', '<!-- WRITE: table of the Insight passives -->', '']
-	if 'materials' in b:
-		body += [b['materials'], '']
-	body += [f'## {sec["por"]}', '', '<!-- WRITE: table of the five Portrait levels -->', '']
-	if a['euphoria']:
-		body += [f'## {sec["eup"]}', '', '<!-- WRITE: when it opens, then a table of the Epiphanies -->', '']
-	body += [f'## {sec["names"]}', '', b['names'], '']
+	body += [b['profile'], '', f'## {t["sec"]["names"]}', '', b['names'], '']
 	return '\n'.join(fm + body)
+
+
+def replace_section(path, names_heading, section):
+	"""Put a section between the profile table (the first table of the body) and the names heading of a
+	page (kit_text.py, psychube.py); whether the page changed."""
+	head, sep, body = path.read_text().partition('\n---\n')
+	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
+	end = body.find(f'\n## {names_heading}\n')
+	if not m or end < 0:
+		raise SystemExit(f'{path.relative_to(ROOT)}: no profile table or names heading')
+	new = body[:m.end()] + (f'\n{section}\n' if section else '') + body[end:]
+	if new != body:
+		path.write_text(head + sep + new)
+	return new != body
 
 
 GENERATED = ('profile', 'stats', 'materials', 'names')

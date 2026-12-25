@@ -44,39 +44,26 @@ def main(slugs, out=None):
 	for r in en_rows:
 		by_text[r['content'].strip()].append(r['key'])
 
-	def lookup(term):
-		keys = by_text.get(term, [])
-		if not keys:
-			return None
+	by_zh = collections.defaultdict(list)
+	for k, v in langs['zh-CN-global'].items():
+		by_zh[v.strip()].append(k)
+	langs_en = {'en': {r['key']: r['content'] for r in en_rows}, **langs}
+
+	def lookup(term, index, maps):
 		out = {}
-		for lang, m in langs.items():
-			vals = collections.Counter(re.sub(r'<[^>]+>', '', m[k]).strip() for k in keys if m.get(k))
+		for lang, m in maps.items():
+			vals = collections.Counter(re.sub(r'<[^>]+>', '', m[k]).strip() for k in index.get(term, []) if m.get(k))
 			if vals:
 				out[lang] = vals.most_common(1)[0][0]
 		return out
 
-	zh_rows = json.loads((ROOT / 'cache' / 'gl' / g / 'data' / 'configs' / 'language' / 'language_zh.json').read_text())
-	by_zh = collections.defaultdict(list)
-	for r in zh_rows:
-		by_zh[r['content'].strip()].append(r['key'])
-	en_map = {r['key']: r['content'] for r in en_rows}
-
-	def lookup_zh(term):
-		keys = by_zh.get(term, [])
-		out = {}
-		for lang, m in (('en', en_map), *langs.items()):
-			vals = collections.Counter(re.sub(r'<[^>]+>', '', m[k]).strip() for k in keys if m.get(k))
-			if vals:
-				out[lang] = vals.most_common(1)[0][0]
-		return out or None
-
 	gloss = {'wordsByChinese': {}, 'words': {}, 'arcanists': {}}
 	for w in WORDS_ZH:
-		hit = lookup_zh(w)
+		hit = lookup(w, by_zh, langs_en)
 		if hit:
 			gloss['wordsByChinese'][w] = hit
 	for w in WORDS:
-		hit = lookup(w)
+		hit = lookup(w, by_text, langs)
 		if hit:
 			gloss['words'][w] = hit
 	records = {r['slug']: r for r in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}
@@ -101,7 +88,7 @@ def main(slugs, out=None):
 					entry['skills'].append(row)
 			text = json.dumps(src['en'], ensure_ascii=False)
 			for term in sorted(set(re.findall(r'\[([^\[\]<]+)', text))):
-				hit = lookup(term)
+				hit = lookup(term, by_text, langs)
 				if hit:
 					entry['statuses'][term] = hit
 		for step in records[slug]['insight']:

@@ -1,14 +1,14 @@
 ---
 // Override of Starlight's SiteTitle: the site name, a mark that the site is not the
 // publisher's, and a link to the first page of each top-level sidebar group, in the
-// sidebar's order and labels. A site with one group shows no section links. The Markdown
+// sidebar's order and labels. The Markdown
 // twin, llms.txt and index.json are linked from the page notes (MarkdownContent.astro).
 import { LABELS, pageId, localeOf, isStoryText, isProfile } from '../lib/site.mjs';
 
 const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
 const t = LABELS[localeOf(pageId(routeId)).lang];
 const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
-const groups = sidebar
+const sections = sidebar
 	.filter((entry) => entry.type === 'group')
 	.map((group) => {
 		const inner = links(group.entries);
@@ -19,7 +19,6 @@ const groups = sidebar
 		return { label: group.label, href: inner[0]?.href, current: story || profile || inner.some((e) => e.isCurrent) };
 	})
 	.filter((s) => s.href);
-const sections = groups.length > 1 ? groups : [];
 ---
 
 <a href={siteTitleHref} class="site-title" translate="no">
