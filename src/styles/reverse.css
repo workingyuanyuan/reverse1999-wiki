@@ -689,9 +689,6 @@ mobile-starlight-toc .toggle {
 	font-weight: 600;
 	color: var(--sl-color-white);
 }
-.sl-markdown-content td code {
-	overflow-wrap: anywhere;
-}
 
 /* Character art: the full-length figure on its transparent ground, with no frame. On a wide
    window it stands to the right of the profile table and the opening paragraph; the first
