@@ -21,7 +21,6 @@ resource-stages: cost in Cellular Activity (episode cost `2#4#n`), the drops of 
 The two clients agree on every value read here (checked in check_clients()); the page gives one.
 """
 import collections
-import re
 import sys
 from pathlib import Path
 
