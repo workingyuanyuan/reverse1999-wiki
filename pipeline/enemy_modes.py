@@ -206,14 +206,11 @@ def check_clients():
 	for s in stages():
 		if not s['global']:
 			continue
-		if s['mode'] == 'manes':
-			b = _battle_of(g.gl, s['target']['episode'])
+		if s['mode'] in ('manes', 'isle'):
+			ep = s['target' if s['mode'] == 'manes' else 'layer']['episode']
+			b = _battle_of(g.gl, ep)
 			if b != s['battle']:
-				diffs.append(('episode', s['target']['episode'], 'battleId', s['battle'], b))
-		if s['mode'] == 'isle':
-			b = _battle_of(g.gl, s['layer']['episode'])
-			if b != s['battle']:
-				diffs.append(('episode', s['layer']['episode'], 'battleId', s['battle'], b))
+				diffs.append(('episode', ep, 'battleId', s['battle'], b))
 	return diffs
 
 
