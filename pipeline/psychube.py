@@ -33,7 +33,6 @@ import scaffold as s  # noqa: E402
 
 LAST_VERIFIED = '2026-11-23'
 LANGS = ['en', 'zh-tw', 'ja', 'ko']
-GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 # Names that no global client has yet: English from the mainland client's name_en field, Traditional
 # Chinese from the Simplified name with OpenCC s2tw, Japanese and Korean translated by us.
 UNOFFICIAL = {
@@ -147,7 +146,7 @@ def _attr_name(attr_type, lang):
 	row = next(r for r in g.cn('character_attribute') if r['attrType'] == attr_type)
 	if lang == 'zh-CN':
 		return row['name']
-	return g.gl_text('character_attribute', row['id'], 'name', GLK.get(lang, lang))
+	return g.gl_text('character_attribute', row['id'], 'name', s.KEY.get(lang, lang))
 
 
 def records():
@@ -201,7 +200,7 @@ REC = records()
 
 
 def name(p, lang):
-	key = GLK[lang]
+	key = s.KEY[lang]
 	if p['inGlobal'] and p['names'].get(key):
 		return p['names'][key]
 	if lang == 'en':
@@ -232,11 +231,11 @@ def blocks(slug, lang):
 		out['art'] = (f'art:\n  - title: "{c[0].format(f=f["file"])}"\n    url: {f["page"]}\n'
 			f'  - title: "{c[1].format(d=f["uploaded"])}"\n    url: {f["url"]}')
 		out['art line'] = f'![{ALT[lang].format(n=title)}](/art/psychubes/{slug}.webp)'
-	tagnames = [g.gl_text('equip_tag', tg['id'], 'name', GLK[lang]) or tg['name'] for tg in p['tags']]
+	tagnames = [g.gl_text('equip_tag', tg['id'], 'name', s.KEY[lang]) or tg['name'] for tg in p['tags']]
 	rows = [(t['rows']['rarity'], t['stars'].format(n=p['stars']))]
 	if tagnames:
 		rows.append((t['rows']['tags'], t['tagsep'].join(tagnames)))
-	sk = p['skill'].get(GLK[lang]) if p['inGlobal'] else ''
+	sk = p['skill'].get(s.KEY[lang]) if p['inGlobal'] else ''
 	if sk:
 		rows.append((t['rows']['skill'], sk))
 	rows.append((t['rows']['level'], str(p['maxLevel'])))
@@ -252,7 +251,7 @@ def blocks(slug, lang):
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |'] + [f'| {k} | {v} |' for k, v in rows])
 
 	def cell(lang2):
-		key2 = GLK[lang2]
+		key2 = s.KEY[lang2]
 		if p['inGlobal'] and p['names'].get(key2):
 			return p['names'][key2]
 		if lang == 'en' and lang2 != 'zh-tw':
@@ -293,7 +292,7 @@ def raw_effect(p, lang):
 		return [rows[lv]['baseDesc'] for lv in range(1, 6)]
 	if not p['inGlobal']:
 		return None
-	return [g._lang(g.LANG_FILE[GLK[lang]]).get(rows[lv]['baseDesc'], '') for lv in range(1, 6)]
+	return [g._lang(g.LANG_FILE[s.KEY[lang]]).get(rows[lv]['baseDesc'], '') for lv in range(1, 6)]
 
 
 def effect(slug, lang):
