@@ -246,9 +246,6 @@ class Names:
                 if key:
                     self.arc_by[norm(key)] = a['slug']
         self.pages = {a['slug'] for a in arcs if os.path.exists(os.path.join(DOCS, 'arcanists', a['slug'] + '.md'))}
-        alias = os.path.join(REC, 'names.json')
-        for k, v in (json.load(open(alias, encoding='utf-8')).get('arcanists', {}) if os.path.exists(alias) else {}).items():
-            self.arc_by[norm(k)] = v
         self.psys, self.psy_by = {}, {}
         for f in sorted(os.listdir(os.path.join(DOCS, 'psychubes'))):
             if not f.endswith('.md') or f == 'index.md':
