@@ -64,31 +64,28 @@ export const onRequest = defineRouteMiddleware((context) => {
 			: inCommunity
 				? community
 				: (g: SidebarEntry) => !community(g) && (inEnemies || !enemies(g));
-	if (keep) {
-		const first = (entries: SidebarEntry[]): SidebarEntry[] => {
-			for (const e of entries) {
-				if (e.type === 'link') return [e];
-				const inner = first(e.entries);
-				if (inner.length) return inner;
+	const first = (entries: SidebarEntry[]): SidebarEntry[] => {
+		for (const e of entries) {
+			if (e.type === 'link') return [e];
+			const inner = first(e.entries);
+			if (inner.length) return inner;
+		}
+		return [];
+	};
+	// A kept group stays whole when its entries are links, and keeps only the kept groups
+	// among its groups whole (the Arcanists group: the arcanist's Afflatus).
+	const trim = (entries: SidebarEntry[]): SidebarEntry[] =>
+		entries.map((g) => {
+			if (g.type !== 'group') return g;
+			if (!keep(g)) {
+				const entries = inCommunity ? g.entries.flatMap((e) => (e.type === 'link' ? [e] : first(e.entries))) : first(g.entries);
+				return { ...g, entries };
 			}
-			return [];
-		};
-		// A kept group stays whole when its entries are links, and keeps only the kept groups
-		// among its groups whole (the Arcanists group: the arcanist's Afflatus).
-		const trim = (entries: SidebarEntry[]): SidebarEntry[] =>
-			entries.map((g) => {
-				if (g.type !== 'group') return g;
-				if (!keep(g)) {
-					const entries = inCommunity ? g.entries.flatMap((e) => (e.type === 'link' ? [e] : first(e.entries))) : first(g.entries);
-					return { ...g, entries };
-				}
-				return g.entries.some((e) => e.type === 'group') ? { ...g, entries: trim(g.entries) } : g;
-			});
-		route.sidebar = trim(route.sidebar as SidebarEntry[]) as typeof route.sidebar;
-	}
+			return g.entries.some((e) => e.type === 'group') ? { ...g, entries: trim(g.entries) } : g;
+		});
+	route.sidebar = trim(route.sidebar as SidebarEntry[]) as typeof route.sidebar;
 
 	const { data } = route.entry;
-	const id = pageId(route.entry.id);
 	// Starlight's built-in 404 page has no contract fields and no Markdown twin.
 	if (!data.lastVerified || !data.sources) return;
 
@@ -102,7 +99,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 		route.head.push({ tag: 'meta', attrs: { name: 'robots', content: 'noindex' }, content: '' });
 		route.head.push({
 			tag: 'link',
-			attrs: { rel: 'alternate', type: 'text/markdown', href: SITE + mdPath(id) },
+			attrs: { rel: 'alternate', type: 'text/markdown', href: SITE + mdPath(pid) },
 			content: '',
 		});
 		return;
@@ -113,12 +110,12 @@ export const onRequest = defineRouteMiddleware((context) => {
 		const lang = tag.tag === 'link' ? tag.attrs?.hreflang : undefined;
 		if (!lang || lang === 'x-default') return true;
 		const locale = LOCALES.find((l) => l.lang === lang);
-		return Boolean(locale && existing.has(idInLocale(id, locale)));
+		return Boolean(locale && existing.has(idInLocale(pid, locale)));
 	});
 
 	route.head.push({
 		tag: 'link',
-		attrs: { rel: 'alternate', type: 'text/markdown', href: SITE + mdPath(id) },
+		attrs: { rel: 'alternate', type: 'text/markdown', href: SITE + mdPath(pid) },
 		content: '',
 	});
 
@@ -127,8 +124,8 @@ export const onRequest = defineRouteMiddleware((context) => {
 		'@type': 'Article',
 		headline: data.title,
 		description: data.description,
-		inLanguage: localeOf(id).lang,
-		url: SITE + htmlPath(id),
+		inLanguage: localeOf(pid).lang,
+		url: SITE + htmlPath(pid),
 		dateModified: isoDate(data.lastVerified),
 		...(data.effectiveDate ? { datePublished: isoDate(data.effectiveDate) } : {}),
 		...(data.aliases?.length ? { alternativeHeadline: data.aliases.join(', ') } : {}),
@@ -138,7 +135,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 			alternateName: ['Reverse 1999', '重返未來：1999', '重返未来：1999', 'リバース：1999', '리버스: 1999'],
 		},
 		citation: data.sources.map((s: { url: string }) => s.url),
-		encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: SITE + mdPath(id) },
+		encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: SITE + mdPath(pid) },
 	};
 	route.head.push({
 		tag: 'script',
