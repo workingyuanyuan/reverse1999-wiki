@@ -402,8 +402,7 @@ def insight(lang):
 		'| ' + ' | '.join(t['lvcols']) + ' |', '| --- | --- | --- | --- | --- | --- |'] + lv_rows + [
 		'', t['lvnote'].format(dust=dust_name, sharp=sharp_name), '', f'## {t["gives"]}', '', '| ' + ' | '.join(t['givescols']) + ' |', '| --- | --- |'] + gives + [
 		'', t['eup'], '', f'## {t["por"]}', '', t['porline']]
-	text = fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], INS_ALIASES, srcs) + '\n'.join(body) + '\n'
-	return text
+	return fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], INS_ALIASES, srcs) + '\n'.join(body) + '\n'
 
 
 # ---------------------------------------------------------------- statuses
