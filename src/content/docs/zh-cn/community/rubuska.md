@@ -1,13 +1,13 @@
 ---
 title: "野树莓攻略"
-description: "野树莓的强度与玩法，由春风满马、雪霁霁_、麒麟Kt在 4.2 版评测。"
+description: "野树莓的强度与玩法，由春风满马、雪霁霁_、麒麟Kt、问就是操作解决在 4.2 版评测。"
 aliases:
   - "Rubuska guide"
   - "ルブシカ攻略"
   - "루부스카 공략"
   - "野樹莓攻略"
-appliesTo: "4.2 版，国服；春风满马、雪霁霁_、麒麟Kt的 3 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 发布，2026-12-21、2026-12-22、2026-12-25 读取）"
-lastVerified: 2026-12-25
+appliesTo: "4.2 版，国服；春风满马、雪霁霁_、麒麟Kt、问就是操作解决的 4 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 发布，2026-12-21、2026-12-22、2026-12-25、2026-12-26 读取）"
+lastVerified: 2026-12-26
 caveat: "每项数字与评价都是创作者在该列条件下、于其所玩版本与服务器的看法。"
 sources:
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣（YouTube，春风满马，2026-12-13）"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
   - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析（Bilibili，麒麟Kt，2026-12-10）"
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
+  - title: "【重返未来1999】野树莓狂想增幅篇（Bilibili，问就是操作解决，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1vfCLzcEEq/
   - title: "re1999-data-global，国际版客户端 112.0.1112：key_binding.json（默认按键）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global，国际版客户端 112.0.1112：fight_technique.json（战斗技巧教学）"
@@ -85,6 +87,12 @@ sources:
 | --- | --- |
 | 技巧 | 狂想直接送了一塑的部分效果，但一塑除了前两行字，后面仍能正常提升伤害；两者叠加后持续三回合。 |
 
+## 心相
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| 技巧 | 被问到心相带什么，创作者回答她自己的专属心相流浪即兴曲。 |
+
 ## 共鸣
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
@@ -103,6 +111,11 @@ sources:
 | 理由 | 她的狂想约值 2,465 点生命（1,040 基础生命加 18%），比共鸣 10 升到 15 的 2,289 还多；她进场时自身的生命上限又会提高影子行头的上限。 |
 | 理由 | 狂想 1 级起，每 200 点影子行头提供 1% 暴击创伤、术法威力与仪式威力；满塑造时每 100 点就有。 |
 | 理由 | 狂想 4 级时，大招增益多持续 1 回合（0 塑造共 2 回合），并给目标最高 60% 创伤加成，开大时她有 2 万生命上限就能吃满。 |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| 技巧 | 创作者建议薪血队玩家直接开她的狂想；非薪血队玩家可以看重她的保人能力，当通用生存位使用；除此之外不推荐开。 |
+| 理由 | 创作者估计她的狂想综合提升约 40% 到 50%，仅供参考。 |
 
 ## 配队
 

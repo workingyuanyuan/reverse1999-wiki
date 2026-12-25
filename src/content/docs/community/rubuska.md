@@ -1,13 +1,13 @@
 ---
 title: "Rubuska guide"
-description: "The strength and play of Rubuska were evaluated by 春风满马, 雪霁霁_ and 麒麟Kt in version 4.2."
+description: "The strength and play of Rubuska were evaluated by 春风满马, 雪霁霁_, 麒麟Kt and 问就是操作解决 in version 4.2."
 aliases:
   - "野樹莓攻略"
   - "ルブシカ攻略"
   - "루부스카 공략"
   - "野树莓攻略"
-appliesTo: "Version 4.2, CN server; 3 guides by 春风满马, 雪霁霁_, 麒麟Kt (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-22, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 4.2, CN server; 4 guides by 春风满马, 雪霁霁_, 麒麟Kt, 问就是操作解决 (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-22, 2026-12-25, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
   - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析 (Bilibili, 麒麟Kt, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
+  - title: "【重返未来1999】野树莓狂想增幅篇 (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1vfCLzcEEq/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -85,6 +87,12 @@ sources:
 | --- | --- |
 | Tip | Her Euphoria grants part of what Portrait 1 gives, and Portrait 1 still raises damage normally; with both, the effect lasts 3 rounds. |
 
+## Psychubes
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| Tip | Asked which Psychube to give her, the creator answers: her own, The Wandering Improviser. |
+
 ## Resonance
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
@@ -103,6 +111,11 @@ sources:
 | Reason | Her Euphoria is worth about 2,465 HP (1,040 base HP and 18%), more than raising her Resonance from 10 to 15 (2,289); her own Max HP on entering battle also raises the cap of Shadow Cloak. |
 | Reason | From Euphoria level 1, every 200 Shadow Cloak gives 1% Critical DMG, Incantation Might and Ultimate Might; at full Portrait every 100 does. |
 | Reason | At Euphoria level 4 the buff of her Ultimate lasts one round longer, 2 rounds at Portrait 0, and gives its target up to 60% DMG Bonus, reached in full if she has 20,000 Max HP when she casts it. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| Tip | The creator tells Bloodtithe players to unlock her Euphoria outright. Others can consider it for how well she keeps a team alive, as a general survival pick; beyond that it is not advised. |
+| Reason | By the creator's rough figure, given for reference only, her Euphoria is an overall gain of about 40% to 50%. |
 
 ## Teams
 

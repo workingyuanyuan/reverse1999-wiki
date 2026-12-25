@@ -1,13 +1,13 @@
 ---
 title: "루부스카 공략"
-description: "루부스카의 성능과 운용은 4.2 버전에서 春风满马, 雪霁霁_, 麒麟Kt의 평가를 받았다."
+description: "루부스카의 성능과 운용은 4.2 버전에서 春风满马, 雪霁霁_, 麒麟Kt, 问就是操作解决의 평가를 받았다."
 aliases:
   - "Rubuska guide"
   - "野樹莓攻略"
   - "ルブシカ攻略"
   - "野树莓攻略"
-appliesTo: "4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 麒麟Kt의 공략 3건(Bilibili, YouTube, 2026-12-10~2026-12-11 게시, 2026-12-21, 2026-12-22, 2026-12-25 확인)"
-lastVerified: 2026-12-25
+appliesTo: "4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 麒麟Kt, 问就是操作解决의 공략 4건(Bilibili, YouTube, 2026-12-10~2026-12-11 게시, 2026-12-21, 2026-12-22, 2026-12-25, 2026-12-26 확인)"
+lastVerified: 2026-12-26
 caveat: "모든 수치와 평가는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 낸 것이다."
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
   - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析 (Bilibili, 麒麟Kt, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
+  - title: "【重返未来1999】野树莓狂想增幅篇 (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1vfCLzcEEq/
   - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: key_binding.json(기본 키)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: fight_technique.json(전투 기술 튜토리얼)"
@@ -85,6 +87,12 @@ sources:
 | --- | --- |
 | 팁 | 광상이 형상 1 효과의 일부를 주지만, 형상 1은 나머지 부분으로 여전히 피해를 올린다. 둘 다 있으면 효과가 3턴 지속된다. |
 
+## 의지
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| 팁 | 어떤 의지를 쓰느냐는 질문에 제작자는 전용 의지인 방랑 즉흥곡라고 답했다. |
+
 ## 공명
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
@@ -103,6 +111,11 @@ sources:
 | 이유 | 광상은 약 2,465 HP(기초 HP 1,040과 18%)에 해당해 공명을 10에서 15로 올린 2,289보다 많다. 전투에 들어갈 때 그녀 자신의 최대 HP는 그림자 옷의 최대치도 높인다. |
 | 이유 | 광상 레벨 1부터 그림자 옷 200마다 치명타 피해, 마법 위력, 최종 술식 위력이 1%씩 오르며, 풀 형상이면 100마다 오른다. |
 | 이유 | 광상 레벨 4에서는 최종 술식 버프가 1턴 더 유지되고(형상 0에서 총 2턴) 대상에게 최대 60% 피해 보너스가 추가된다. 쓰는 시점에 그녀의 최대 HP가 2만이면 최대치가 된다. |
+
+|  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
+| --- | --- |
+| 팁 | 제작자는 신혈 파티를 쓰는 사람에게는 광상을 바로 열라고 권한다. 그 밖의 사람도 아군을 지키는 능력을 보고 범용 생존 자리로 고려할 수 있으며, 그 외에는 권하지 않는다. |
+| 이유 | 제작자의 어림값으로 광상의 종합 상승폭은 약 40~50%이며, 참고용이다. |
 
 ## 파티
 

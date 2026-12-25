@@ -1,12 +1,12 @@
 ---
 title: "Evelyn guide"
-description: "The strength and play of Evelyn were evaluated by 春风满马, 叫我棉被, 问就是操作解决 and 雪霁霁_ in version 4.1."
+description: "The strength and play of Evelyn were evaluated by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_ and 暴雨科算日记 in version 4.1."
 aliases:
   - "伊芙琳攻略"
   - "エヴリン攻略"
   - "에블린 공략"
-appliesTo: "Version 4.1, CN server; 4 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_ (Bilibili, published 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24)"
-lastVerified: 2026-12-24
+appliesTo: "Version 4.1, CN server; 5 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_, 暴雨科算日记 (Bilibili, published 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未来1999】我闪转腾挪，你转瞬即死！伊芙琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-11-26)"
@@ -17,6 +17,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Nny1zaE8s/
   - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队 (Bilibili, 雪霁霁_, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
+  - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法 (Bilibili, 暴雨科算日记, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1B7yUzcE6W/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -63,6 +65,11 @@ sources:
 | Reason | The team depends somewhat on luck: Nexus Points that appear close by are collected sooner and charge the arcanists faster. |
 | Tip | In version 4.1 the creator finds the Shift team still short of many teammates, and expects more of it once all four members are Shift arcanists with a dedicated support among them. |
 
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Reason | With every member at Portrait 0, the Shift team is first on the creator's list for 10 rounds of manual play against a single target, which assumes Afflatus advantage, fully amplified Psychubes and Resonance 10 with a Pattern. Its damage varies a lot, and the list takes one of the better runs. |
+| Reason | On Auto Combat over 15 rounds the team at Portrait 0 is fourth, but the least consistent of all the teams the creator tested. |
+
 ## Incantations and Insight
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -86,6 +93,10 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
 | Reason | To the creator she handles somewhat like The Twins, while her mechanics resemble Recoleta. |
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Reason | Her own damage is about 60% from incantations and 40% from her Ultimate; for the whole team, with Centurion and Shamane, the two come out about even. |
 
 ## Portrait
 
@@ -119,6 +130,19 @@ sources:
 | --- | --- |
 | Tip | Portrait 1 smooths her cycle and Portrait 2 adds damage; Portrait 1 makes the larger difference in version 4.1, while her team still lacks teammates. |
 
+| Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/)) | Conditions |
+| --- | --- | --- |
+| Portrait 1 | 37% | — |
+| Portrait 2 | 9.6% | — |
+| Portrait 3 | 5.8% | — |
+| Portrait 4 | 4.9% | — |
+| Portrait 5 | 29% | — |
+
+|  | 暴雨科算日记 |
+| --- | --- |
+| Reason | Her key Portraits are 1 and 5: both greatly raise her first incantation and add one more rank 3 copy of it after her Ultimate, and Portrait 1 also speeds up her start. |
+| Reason | The higher the Portraits, the less the pure Shift team stands out: only hers add much, while those of Centurion, Shamane and the survival slot add almost nothing. At Portrait 5 the creator would pair her with Lorentz Butterfly at Portrait 5. |
+
 ## Psychubes
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -140,6 +164,10 @@ sources:
 | --- | --- |
 | Tip | The creator gives her her own Psychube, An Edible Puzzle, from the shop: Critical DMG for a Beast wearer like her, and DMG Bonus after she has been moved. For players of the Shift team the creator finds it worth amplifying. |
 
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Tip | An Edible Puzzle is the first choice, and the creator rather recommends amplifying it, for 7%; Never-Ending Q&A can fill in. |
+
 ## Resonance
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -159,6 +187,10 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
 | Reason | The creator recommends Resonance level 10 or higher with the Pattern Aspirational: at level 4 of his second Epiphany Shamane, a fixture of the team, gives everyone 沃土 for 3 rounds before his Ultimate, and 沃土 turns excess Critical Rate into Critical DMG. |
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Tip | The creator recommends Aspirational as the Resonance Pattern. |
 
 ## Teams
 
@@ -239,6 +271,22 @@ sources:
 | Note | Shamane and Centurion with their second Epiphany. |
 | Reason | The creator counts only Shamane as a dedicated support of the team; Centurion is a damage dealer given some Shift support, whose buffs and Nexus Points are needed but whom the creator expects to be a stopgap. |
 
+### Shift team
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Narcissus](/arcanists/narcissus/) or [Perchta](/arcanists/perchta/) |
+| Note | Centurion and Shamane with their second Epiphany, J with Euphoria. |
+| Tip | Evelyn must stand in slot 1 with Centurion and Shamane right behind her, and J last. |
+| Reason | Team damage by survival pick, once set up: 39.15 million with J, 38.92 million with Narcissus kept at 60% Ultimate Might, 36.03 million with her at 30%, 33.51 million with Perchta. |
+
+| Arcanist | Psychube (暴雨科算日记) | Note |
+| --- | --- | --- |
+| Evelyn | — | An Edible Puzzle |
+| Centurion | The Soft Rain of Yesterday | — |
+| Shamane | Mental Cage or The Fluttering Moment | Mental Cage when J has To Choose Against Fate; The Fluttering Moment when J has Mental Cage. The two sets are almost equal: use the one with the higher Amplification. |
+| J | To Choose Against Fate or Mental Cage | — |
+
 ## Card play
 
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
@@ -269,3 +317,11 @@ sources:
 | Tip | In the rearrangement at the start of the round after her Ultimate (思绪重整), the creator moves everyone to where most of their own Nexus Points lie. If that move collects a Nexus Point, she also gets one rank 3 rewritten card at Portrait 0, which helps the next cycle. |
 | Tip | Accepting a viewer's correction, the creator adds that first incantations without the rewrite, played in the same round, count toward the full bonus of her Ultimate too; only casting it takes 5 rewritten ones. |
 | Tip | In practice the creator thinks at most one such card would probably be added in a round. |
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
+| --- | --- |
+| Tip | As the team's source of Nexus Points, Centurion should cast her Ultimate often, for 鸿运, but only with 6 Nexus Points. |
+| Reason | The Ultimate of Shamane gains nothing when no Nexus Points lie on the field, so cast that of Centurion first or wait until many are out; in round 1 he should hold his unless she can cast hers too. |
+| Tip | When unsure what to play, use the single-target attack of Shamane, which gets his Ultimate up more often. |
+| Tip | When you need the Mass Attack of Centurion, merging it to rank 2 first yields one more Nexus Point; do it only if enough will be left to pay for the reshuffle next round. |
+| Tip | In the rearrangement after her Ultimate, send the others to where the most Nexus Points lie and place her further back. She is then moved up to slot 1 step by step and back again by the Ultimate of Shamane, so she crosses the points twice; placed in slot 1 at once, she crosses them only once and may miss some. |

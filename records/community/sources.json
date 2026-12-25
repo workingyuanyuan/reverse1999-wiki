@@ -1505,6 +1505,32 @@
       "version": "4.1",
       "server": "cn",
       "subject": "ulrich"
+    },
+    {
+      "id": "baoyu-evelyn",
+      "creator": "暴雨科算日记",
+      "platform": "Bilibili",
+      "title": "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法",
+      "url": "https://www.bilibili.com/video/BV1B7yUzcE6W/",
+      "published": "2026-11-26",
+      "read": "2026-12-26",
+      "seconds": 305,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "evelyn"
+    },
+    {
+      "id": "caozuo-rubuska-euphoria",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】野树莓狂想增幅篇",
+      "url": "https://www.bilibili.com/video/BV1vfCLzcEEq/",
+      "published": "2026-12-10",
+      "read": "2026-12-26",
+      "seconds": 40,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "rubuska"
     }
   ]
 }

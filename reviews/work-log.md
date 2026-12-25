@@ -250,3 +250,20 @@ Written by Claude Opus 5.6 (delegated session). The pages called mainland 113.0.
 - 113.0.1422 stays 4.1; 111.0.1077 and 111.0.1080 stay 3.9.
 - `fetch_data.py` now writes `version` beside `build` in `records/sources.json`, read from the banner pictures in `summon_pool.json`; it gives the versions above for all seven builds. `scaffold.py`, `profile.py`, `story.py` and `garments.py` read it from there.
 - 578 pages changed in the label beside the four builds and in the profile caveat that names the version, by script, in all five languages; nothing else on them was read again, so `lastVerified` stays.
+
+## 2026-12-26: community guides, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage: two guides, 27 claims.
+
+- `baoyu-evelyn` (暴雨科算日记, BV1B7yUzcE6W, 305 s, version 4.1): 24 claims, two of them from the charts in the creator's pinned comment.
+- `caozuo-rubuska-euphoria` (问就是操作解决, BV1vfCLzcEEq, 40 s, version 4.2): 3 claims, one from the creator's reply.
+
+Read from the captions, contact sheets and larger frames, the creators' comments and their pictures. Resonance codes and pull advice were not recorded.
+
+Two more guides were read, written and checked, then held in `seen.json`: 元气少年老约翰 on Aisling (BV17GCLzaEAG, 24 claims) and on Evelyn (BV1fvymzfEoh, 18 claims). `build_community.py` names every creator in a guide page's description, and with them the descriptions pass the limit of `check-dist.mjs`: 118 characters on the English Aisling page and 111 on the English Evelyn page (limit 110), 73 on the Japanese Aisling page (limit 70). They can be taken once the script shortens the description.
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, captions, comments, charts and claims): all 69 claims of the four guides in the four languages. Of its seven remarks, six were applied, on the guides of Evelyn and Aisling. One was left: whether "if you lack materials" qualifies the advice on Rubuska's Euphoria, since the clause also reads as the start of the next sentence. The corrected wordings were not read again by the checker.
+
+Prose review: read by Claude Sonnet through `PROSE_READER` while all four guides were on the pages, so the ledger also holds units of the two held guides. Eight units were flagged: one table condition of a held guide was reworded in four languages, and four generated page descriptions were accepted with their reason (two of them, ko Aisling and ko Evelyn, are of the pages with the held guides).
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
