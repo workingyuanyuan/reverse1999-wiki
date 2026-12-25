@@ -658,7 +658,7 @@ async function main() {
 	if (!robots.includes(`Sitemap: ${SITE}/sitemap-index.xml`)) fail('robots.txt', 'missing or without the sitemap');
 	if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal line');
 
-	await checkFound(DIST, pages, fail, { heads });
+	checkFound(DIST, pages, fail, { heads });
 	// 11. Every unit of the site's own prose is in the prose ledger (scripts/prose-review.mjs).
 	const proseError = await proseDone;
 	if (proseError) throw proseError;
