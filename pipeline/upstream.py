@@ -307,12 +307,10 @@ def main():
 			for page in ('statuses', 'insight', 'combat', 'controls', 'resonance', 'materials', 'resource-stages'):
 				for part in diff_parts(old[page], new[page]):
 					lines.append(f'systems/{page}: {part} changed')
-			for page in diff_parts(old['garments'], new['garments']):
-				parts = diff_parts(old['garments'].get(page, {}), new['garments'].get(page, {}))
-				lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')
-			for page in diff_parts(old['enemies'], new['enemies']):
-				parts = diff_parts(old['enemies'].get(page, {}), new['enemies'].get(page, {}))
-				lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')
+			for kind in ('garments', 'enemies'):
+				for page in diff_parts(old[kind], new[kind]):
+					parts = diff_parts(old[kind].get(page, {}), new[kind].get(page, {}))
+					lines.append(f'{page}: changed in {", ".join(parts[:8])}{" …" if len(parts) > 8 else ""}')
 		lines += fandom_notes()
 		lines += story_notes()
 	except Exception as e:  # noqa: BLE001
