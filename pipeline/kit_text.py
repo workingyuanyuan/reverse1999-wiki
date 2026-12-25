@@ -30,9 +30,6 @@ import profile as pf  # noqa: E402  the rich-text conversion of the profile page
 import scaffold as sc  # noqa: E402  section names, the material table and the arcanists' names
 
 DOCS = ROOT / 'src' / 'content' / 'docs'
-KEY = {'en': 'en', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', 'ja': 'ja', 'ko': 'ko'}
-DIRS = {'en': '', 'zh-tw': 'zh-tw/', 'zh-cn': 'zh-cn/', 'ja': 'ja/', 'ko': 'ko/'}
-CJK = {'zh-tw', 'zh-cn', 'ja'}
 # Our own headings and column labels.
 LAB = {
 	'en': dict(rank='Rank {n}', inc='Incantation', eff='Effect', st='Statuses', st_col='Status', ins='Insight', name='Name',
@@ -52,7 +49,7 @@ SEC = {**{k: sc.L[k]['sec'] for k in ('en', 'zh-tw', 'ja', 'ko')},
 
 def kit_of(slug, lang):
 	src = json.loads((ROOT / 'cache' / 'source' / f'{slug}.json').read_text())
-	return src.get(KEY[lang])
+	return src.get(pf.LANGS[lang])
 
 
 def arcanist_name(slug, lang):
@@ -195,8 +192,8 @@ def sections(slug, lang):
 			raise SystemExit(f'{slug}: {e}')
 	kit = with_insight_kit(slug, kit)
 	t, lab, sec = Text(slug, lang, kit), LAB[lang], SEC[lang]
-	colon = '：' if lang in CJK else ': '
-	dot = '・' if lang in CJK else ' · '
+	colon = '：' if lang in pf.CJK else ': '
+	dot = '・' if lang in pf.CJK else ' · '
 
 	def entry(label, desc, indent=''):
 		lines = t.lines(desc)
@@ -271,7 +268,7 @@ def sections(slug, lang):
 
 
 def rewrite(slug, lang):
-	path = DOCS / f'{DIRS[lang]}arcanists/{slug}.md'
+	path = DOCS / f'{pf.DIR[lang]}arcanists/{slug}.md'
 	text = path.read_text()
 	head, sep, body = text.partition('\n---\n')
 	names = f'\n## {SEC[lang]["names"]}\n'
@@ -293,7 +290,7 @@ def main(argv):
 		return 0
 	if argv[:1] == ['write'] and len(argv) > 1:
 		for slug in argv[1:]:
-			changed = [lang for lang in DIRS if rewrite(slug, lang)]
+			changed = [lang for lang in pf.DIR if rewrite(slug, lang)]
 			print(f'{slug}: {", ".join(changed) or "unchanged"}')
 		return 0
 	print(__doc__)

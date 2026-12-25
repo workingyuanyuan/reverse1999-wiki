@@ -311,12 +311,12 @@ def check_kits(argv):
 	what is left must be our labels (section names, a rank, Insight, Portray or Epiphany with its
 	number) or the arcanist's name.
 	"""
-	from kit_text import GAME_KIT, LAB, SEC, KEY, arcanist_name
+	from kit_text import GAME_KIT, LAB, SEC, arcanist_name, pf
 	faults = pages = 0
 	for slug in sorted(s for s in GAME_KIT if not argv or s in argv):
 		src = json.loads((ROOT / 'cache' / 'source' / f'{slug}.json').read_text())
 		for lang, d in DIRS.items():
-			kit = src.get(KEY[lang])
+			kit = src.get(pf.LANGS[lang])
 			if not kit:
 				continue
 			pages += 1
