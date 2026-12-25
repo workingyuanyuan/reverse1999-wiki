@@ -245,7 +245,7 @@ L = {
 			index='Many Roar Jukebox and event garments were also sold later in the Miracle Mart.',
 			sale='Each price and sale window is the latest {shop} listing that each client holds, not the garment\'s first release.',
 			sets='A set can hold fewer garments in the global client than in the mainland China client, and some sets are in the mainland client only.'),
-		applies='Reverse: 1999, mainland China client {cn} (version 4.1) and global client {gl} (version 3.9)',
+		applies='Reverse: 1999, mainland China client {cn} (version {cnv}) and global client {gl} (version {glv})',
 		src_cn='re1999-data, mainland client {cn}: {f}', src_gl='re1999-data-global, global client {gl}: {f} and the text in each language',
 		src_lua='re1999-data, mainland client {cn}: {f}', row='Garments'),
 	'zh-tw': dict(dir='zh-tw/', sep='、', semi='；', or_='或', num='{:,}', span='{a} 至 {b}', none='—',
@@ -268,7 +268,7 @@ L = {
 			index='許多吼吼點唱機與活動衣著後來也在驚奇百貨販售。',
 			sale='價格與販售期間是各用戶端所存的最近一次{shop}上架，不是衣著首次推出時的。',
 			sets='同一套組在國際版用戶端可能比中國大陸版用戶端少幾套衣著，有些套組只在中國大陸版用戶端。'),
-		applies='重返未來：1999，中國大陸版用戶端 {cn}（4.1 版）與國際版用戶端 {gl}（3.9 版）',
+		applies='重返未來：1999，中國大陸版用戶端 {cn}（{cnv} 版）與國際版用戶端 {gl}（{glv} 版）',
 		src_cn='re1999-data，中國大陸版用戶端 {cn}：{f}', src_gl='re1999-data-global，國際版用戶端 {gl}：{f}與各語言的文字',
 		src_lua='re1999-data，中國大陸版用戶端 {cn}：{f}', row='衣著'),
 	'ja': dict(dir='ja/', sep='、', semi='；', or_='または', num='{:,}', span='{a}〜{b}', none='—',
@@ -291,7 +291,7 @@ L = {
 			index='ジュークボックスやイベントのコスチュームの多くは後にミラクルマートでも販売された。',
 			sale='価格と販売期間は各クライアントが持つ最新の{shop}の販売のもので、初登場時のものではない。',
 			sets='同じセットでもグローバル版クライアントは中国本土版クライアントよりコスチュームが少ないことがあり、中国本土版クライアントにしかないセットもある。'),
-		applies='リバース：1999、中国本土版クライアント {cn}（バージョン 4.1）とグローバル版クライアント {gl}（バージョン 3.9）',
+		applies='リバース：1999、中国本土版クライアント {cn}（バージョン {cnv}）とグローバル版クライアント {gl}（バージョン {glv}）',
 		src_cn='re1999-data、中国本土版クライアント {cn}：{f}', src_gl='re1999-data-global、グローバル版クライアント {gl}：{f}と各言語のテキスト',
 		src_lua='re1999-data、中国本土版クライアント {cn}：{f}', row='コスチューム'),
 	'ko': dict(dir='ko/', sep=', ', semi='; ', or_=' 또는 ', num='{:,}', span='{a}~{b}', none='—',
@@ -314,7 +314,7 @@ L = {
 			index='유후 주크박스와 이벤트 의상 다수는 나중에 미라클 백화점에서도 판매되었다.',
 			sale='가격과 판매 기간은 각 클라이언트가 가진 가장 최근의 {shop} 판매이며, 의상이 처음 나왔을 때의 것이 아니다.',
 			sets='같은 세트라도 글로벌 클라이언트에는 중국 본토 클라이언트보다 의상이 적을 수 있고, 중국 본토 클라이언트에만 있는 세트도 있다.'),
-		applies='리버스: 1999, 중국 본토 클라이언트 {cn}(4.1 버전)와 글로벌 클라이언트 {gl}(3.9 버전)',
+		applies='리버스: 1999, 중국 본토 클라이언트 {cn}({cnv} 버전)와 글로벌 클라이언트 {gl}({glv} 버전)',
 		src_cn='re1999-data, 중국 본토 클라이언트 {cn}: {f}', src_gl='re1999-data-global, 글로벌 클라이언트 {gl}: {f}와 각 언어의 텍스트',
 		src_lua='re1999-data, 중국 본토 클라이언트 {cn}: {f}', row='의상'),
 }
@@ -462,7 +462,7 @@ def head(lang, page, desc, caveat, extra=()):
 	for part in ('route',) + tuple(extra):
 		for f in LUA[part]:
 			src.append((t['src_lua'].format(cn=cn, f=f.rsplit('/', 1)[1]), lua_url(f)))
-	fm = ['---', f'title: "{q(title)}"', f'description: "{q(desc)}"', f'appliesTo: "{t["applies"].format(cn=cn, gl=gl)}"',
+	fm = ['---', f'title: "{q(title)}"', f'description: "{q(desc)}"', f'appliesTo: "{t["applies"].format(cn=cn, gl=gl, cnv=g.CN["version"], glv=g.GL["version"])}"',
 		f'caveat: "{q(caveat)}"', f'lastVerified: {VERIFIED}', 'aliases:'] + [f'  - "{q(x)}"' for x in aliases]
 	fm += ['sources:'] + [f'  - title: "{q(s)}"\n    url: {u}' for s, u in src] + ['---', '']
 	return '\n'.join(fm)

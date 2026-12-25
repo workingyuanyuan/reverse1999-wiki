@@ -41,41 +41,41 @@ T = {
 	'en': dict(title='{n} profile', skins='Garments', line='Line', label='Voice',
 		desc=['{n} has {s} garments and {v} voice lines in the global client.',
 			'{n} has {s} garments and {v} voice lines.', '{n}\'s profile.'],
-		applies='Reverse: 1999, global client {b} (version 3.9), English text',
+		applies='Reverse: 1999, global client {b} (version {glv}), English text',
 		caveat_skin='A voice line with a garment name in brackets after its label plays only while {n} wears that garment.',
-		caveat='The text is the global client\'s, version 3.9; the mainland client is two versions ahead.',
+		caveat='The text is the global client\'s, version {glv}; the mainland client is two versions ahead.',
 		src=['re1999-data-global, global client {b}: character_data.json, character_voice.json and skin.json',
 			're1999-data-global, global client {b}: text in English, Japanese, Korean and Traditional Chinese; the text belongs to Bluepoch',
 			're1999-data, mainland client {c}: the same tables with the Simplified Chinese text']),
 	'zh-tw': dict(title='{n} 檔案', skins='衣著', line='台詞', label='語音',
 		desc=['{n}在國際版用戶端有 {s} 套衣著、{v} 句語音。', '{n}有 {s} 套衣著、{v} 句語音。', '{n}的檔案。'],
-		applies='重返未來：1999，國際版用戶端 {b}（3.9 版），繁體中文文本',
+		applies='重返未來：1999，國際版用戶端 {b}（{glv} 版），繁體中文文本',
 		caveat_skin='標籤後括號內寫有衣著名的語音，只在{n}換上該衣著時播放。',
-		caveat='文本是國際版用戶端 3.9 版的；中國大陸版領先兩個版本。',
+		caveat='文本是國際版用戶端 {glv} 版的；中國大陸版領先兩個版本。',
 		src=['re1999-data-global，國際版用戶端 {b}：character_data.json、character_voice.json 與 skin.json',
 			're1999-data-global，國際版用戶端 {b}：英文、日文、韓文與繁體中文文本；文本的權利屬於深藍互動（Bluepoch）',
 			're1999-data，中國大陸版用戶端 {c}：同一批資料表的簡體中文文本']),
 	'zh-cn': dict(title='{n} 档案', skins='衣着', line='台词', label='语音',
 		desc=['{n}在国际版客户端有 {s} 套衣着、{v} 句语音。', '{n}有 {s} 套衣着、{v} 句语音。', '{n}的档案。'],
-		applies='重返未来：1999，中国大陆版客户端 {b}（4.1 版），简体中文文本',
+		applies='重返未来：1999，中国大陆版客户端 {b}（{cnv} 版），简体中文文本',
 		caveat_skin='标签后括号内写有衣着名的语音，只在{n}换上该衣着时播放。',
-		caveat='简体中文是中国大陆版客户端 4.1 版的文本，其他语言是国际版 3.9 版的。',
+		caveat='简体中文是中国大陆版客户端 {cnv} 版的文本，其他语言是国际版 {glv} 版的。',
 		src=['re1999-data-global，国际版客户端 {b}：character_data.json、character_voice.json 与 skin.json',
 			're1999-data-global，国际版客户端 {b}：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）',
 			're1999-data，中国大陆版客户端 {c}：同一批数据表的简体中文文本']),
 	'ja': dict(title='{n} プロフィール', skins='コスチューム', line='セリフ', label='ボイス',
 		desc=['{n}はグローバル版クライアントにコスチューム{s}着、ボイス{v}件がある。', '{n}はコスチューム{s}着、ボイス{v}件。', '{n}のプロフィール。'],
-		applies='リバース：1999、グローバル版クライアント {b}（バージョン 3.9）、日本語テキスト',
+		applies='リバース：1999、グローバル版クライアント {b}（バージョン {glv}）、日本語テキスト',
 		caveat_skin='ラベルの後の括弧にコスチューム名があるボイスは、{n}がそのコスチュームを着ているときだけ流れる。',
-		caveat='テキストはグローバル版クライアント 3.9 のもの。中国本土版は 2 バージョン先行している。',
+		caveat='テキストはグローバル版クライアント {glv} のもの。中国本土版は 2 バージョン先行している。',
 		src=['re1999-data-global、グローバル版クライアント {b}：character_data.json、character_voice.json、skin.json',
 			're1999-data-global、グローバル版クライアント {b}：英語、日本語、韓国語、繁体字中国語のテキスト。テキストの権利は Bluepoch に帰属',
 			're1999-data、中国本土版クライアント {c}：同じテーブルの簡体字中国語テキスト']),
 	'ko': dict(title='{n} 프로필', skins='의상', line='대사', label='음성',
 		desc=['글로벌 클라이언트에서 {n}의 의상은 {s}벌, 음성은 {v}개다.', '{n}의 의상은 {s}벌, 음성은 {v}개다.', '{n}의 프로필.'],
-		applies='리버스: 1999, 글로벌 클라이언트 {b}(3.9 버전), 한국어 텍스트',
+		applies='리버스: 1999, 글로벌 클라이언트 {b}({glv} 버전), 한국어 텍스트',
 		caveat_skin='라벨 뒤 괄호에 의상 이름이 있는 음성은 {n}에게 그 의상을 입혔을 때만 나온다.',
-		caveat='텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다.',
+		caveat='텍스트는 글로벌 클라이언트 {glv} 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다.',
 		src=['re1999-data-global, 글로벌 클라이언트 {b}: character_data.json, character_voice.json, skin.json',
 			're1999-data-global, 글로벌 클라이언트 {b}: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다',
 			're1999-data, 중국 본토 클라이언트 {c}: 같은 테이블의 간체 중국어 텍스트']),
@@ -371,11 +371,11 @@ def page(a, m, lang):
 	title = t['title'].format(n=n)
 	desc = fit(lang, t['desc'], n=n, s=len(m['skins']), v=len(m['voices']))
 	if lang == 'zh-cn':
-		applies = t['applies'].format(b=g.CN['build'])
+		applies = t['applies'].format(b=g.CN['build'], cnv=g.CN['version'])
 	else:
-		applies = t['applies'].format(b=g.GL['build'])
+		applies = t['applies'].format(b=g.GL['build'], glv=g.GL['version'])
 	# The qualifier a reader most likely misses: lines heard only in one skin, where the page has them.
-	caveat = (t['caveat_skin'] if m['skin_lines'] else t['caveat']).format(n=n)
+	caveat = (t['caveat_skin'] if m['skin_lines'] else t['caveat']).format(n=n, cnv=g.CN['version'], glv=g.GL['version'])
 	# The same set of names in every language: the title of each language's page.
 	aliases = [x for x in dict.fromkeys(T[o]['title'].format(n=name(a, o)) for o in LANGS) if x != title]
 	urls = [f'https://github.com/{g.GL["repo"]}/tree/{g.GL["commit"]}/data/json',
