@@ -781,8 +781,7 @@ mobile-starlight-toc .toggle {
 }
 
 /* Sidebar: group names in serif; the current page has a copper edge. */
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--rv-serif);
 	font-size: 0.95rem;
 	font-weight: 600;
