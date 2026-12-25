@@ -10,7 +10,7 @@ python3 -I pipeline/build_records.py             # cache -> records/arcanists.js
 python3 -I pipeline/fetch_releases.py            # release dates from the Fandom infobox -> records/releases.json
 python3 -I pipeline/glossary.py <slug> ... [--out F]      # official strings in five languages -> cache/glossary.json
 python3 -I pipeline/kit.py <slug> [lang ...]              # an arcanist's kit text side by side, for writers
-python3 -I pipeline/scaffold.py write <lang> <slug> ...   # page skeleton: generated blocks plus WRITE marks
+python3 -I pipeline/scaffold.py write <lang> <slug> ...   # page skeleton: frontmatter with WRITE marks, profile table and names; then kit_text.py write
 python3 -I pipeline/scaffold.py profile <page.md> ...     # rewrite the profile table of finished pages (then to-zh-cn)
 python3 -I pipeline/write_indexes.py             # the Afflatus index pages and the home page's generated parts
 python3 -I pipeline/write_systems.py [lang ...]  # systems/releases, birthdays, insight, statuses, resonance, materials and resource-stages (materials.py)
