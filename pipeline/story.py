@@ -24,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'pipeline'))
 import gamedata as g  # noqa: E402
+from profile import ARC, DIR, LANGS, fit, q  # noqa: E402
 
 DOCS = ROOT / 'src' / 'content' / 'docs'
 STORY = json.loads((ROOT / 'records' / 'story.json').read_text())
@@ -31,10 +32,7 @@ REPO, COMMIT = STORY['repo'], STORY['commit']
 CLONE = ROOT / 'cache' / 'story' / 'repo'
 READER = 'readable/story_reader_linked'
 TREE = f'https://github.com/{REPO}/tree/{COMMIT}/{READER}'
-ARC = json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']
 LAST_VERIFIED = '2026-11-23'
-LANGS = {'en': 'en', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', 'ja': 'ja', 'ko': 'ko'}
-DIR = {'en': '', 'zh-tw': 'zh-tw/', 'zh-cn': 'zh-cn/', 'ja': 'ja/', 'ko': 'ko/'}
 # Compendium folder -> index page. The two chapters of standalone Trails go with the other stories.
 CATS = [('mainline', 'main'), ('activity', 'events'), ('character', 'characters'), ('anecdote', 'anecdotes'),
 	('other', 'other'), ('trails', 'other')]
@@ -42,7 +40,6 @@ INDEXES = ['main', 'events', 'characters', 'characters-2', 'anecdotes', 'other']
 # An index page links each chapter with the full address, about 140 characters a row: past about 28
 # rows the last links fall beyond the first 5,000 characters, so the character stories take two pages.
 SPLIT = {'characters': 'characters-2'}
-LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 
 T = {
 	'en': dict(
@@ -312,10 +309,6 @@ def arc_link(slug, lang):
 	return n
 
 
-def q(s):
-	return s.replace('\\', '\\\\').replace('"', '\\"')
-
-
 def neun(word):
 	"""The Korean topic particle after a word: 은 after a final consonant, 는 after a vowel or a non-Hangul end."""
 	w = re.sub(r'[\s」』"\'.,!?…)）]+$', '', word)
@@ -323,14 +316,6 @@ def neun(word):
 	if '가' <= c <= '힣':
 		return '은' if (ord(c) - 0xAC00) % 28 else '는'
 	return '은(는)'
-
-
-def fit(lang, options, **kw):
-	for o in options:
-		s = o.format(**kw)
-		if len(s) <= LIMIT[lang]:
-			return s
-	return options[-1].format(**kw)
 
 
 def frontmatter(lang, title, desc, aliases):
