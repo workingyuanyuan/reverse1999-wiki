@@ -29,7 +29,6 @@ import gamedata as g  # noqa: E402
 import scaffold as s  # noqa: E402
 
 VERIFIED = '2026-12-09'
-GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
 KINDS = [(301, 11), (303, 12), (304, 18), (302, 19)]  # formula showType and item subType, in page order
 STORY, HARD = range(101, 108), range(201, 208)
 RESOURCE = [401, 501, 601, 701, 702, 703, 704, 1001]
@@ -63,7 +62,7 @@ def parts(spec):
 
 
 def coder(key, lang):
-	return g.text({r['id']: r['lang'] for r in g.gl('language_coder')}[key], GLK[lang])
+	return g.text({r['id']: r['lang'] for r in g.gl('language_coder')}[key], s.KEY[lang])
 
 
 def flag(n, lang):
@@ -73,7 +72,7 @@ def flag(n, lang):
 def name(kind, i, lang):
 	"""The global client's name of an item (1), currency (2) or Psychube (9)."""
 	t = {1: 'item', 2: 'currency', 9: 'equip'}[kind]
-	n = g.gl_text(t, i, 'name', GLK[lang])
+	n = g.gl_text(t, i, 'name', s.KEY[lang])
 	assert n, f'no {lang} name for {t} {i}'
 	return n
 
@@ -215,10 +214,10 @@ MAT_FILES = 'item.json, formula.json, episode.json, bonus.json, chapter.json, ju
 
 def other(j, lang, t):
 	"""The obtain-list entry's name; a stage outside the scanned chapters is named with its chapter."""
-	n = g.gl_text('jump', j, 'name', GLK[lang])
+	n = g.gl_text('jump', j, 'name', s.KEY[lang])
 	kind, *arg = g.cn_row('jump', j)['param'].split('#')
 	if kind == '4':
-		n = t['colon'].format(f=g.gl_text('chapter', g.cn_row('episode', int(arg[0]))['chapterId'], 'name', GLK[lang]), v=n)
+		n = t['colon'].format(f=g.gl_text('chapter', g.cn_row('episode', int(arg[0]))['chapterId'], 'name', s.KEY[lang]), v=n)
 	return n
 
 
@@ -229,7 +228,7 @@ def materials(lang, fm):
 	hard = coder('dungeon_lock_tips_hard2', lang)
 	body = []
 	for show, _ in KINDS:
-		kind = g.text(g.gl_row('formula_showtype', show)['name'], GLK[lang])
+		kind = g.text(g.gl_row('formula_showtype', show)['name'], s.KEY[lang])
 		mine = [r for r in rows if r['kind'] == show]
 		body += [f'## {t["sec"].format(x=kind)}', '']
 		# A long kind gets a table per rarity: one table of 58 rows is all a readability-style
@@ -353,8 +352,8 @@ def resource_stages(lang, fm):
 	check_clients()
 	t, l = RT[lang], s.L[lang]
 	data, codes = resource_data(), stage_codes()
-	chap = lambda cid: g.gl_text('chapter', cid, 'name', GLK[lang])  # noqa: E731
-	stage = lambda e: f'{codes[e]} {g.gl_text("episode", e, "name", GLK[lang])}'  # noqa: E731
+	chap = lambda cid: g.gl_text('chapter', cid, 'name', s.KEY[lang])  # noqa: E731
+	stage = lambda e: f'{codes[e]} {g.gl_text("episode", e, "name", s.KEY[lang])}'  # noqa: E731
 
 	def item(p, with_n):
 		k, i = p[0], p[1]
