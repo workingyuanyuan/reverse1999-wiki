@@ -1591,12 +1591,6 @@ def write_zh_cn(conv):
 	return write('zh-cn')
 
 
-def sidebar():
-	"""The Enemies group's items (astro.config.mjs): the two boss indexes, then the line-up pages."""
-	return ([f'enemies/{k}' for k in INDEX_TITLES] + [f'enemies/{lineup_slug(c)}' for c in STORY] + ['enemies/resource-stages']
-		+ ['enemies/bosses-manes', 'enemies/manes-bulletin', 'enemies/bosses-isle', 'enemies/isle-of-echoes', 'enemies/limbo', 'enemies/lucidscape'])
-
-
 def facts():
 	"""{page: {part: value}}: what each enemy page rests on, for pipeline/upstream.py. Both clients'
 	values are read, so a change in either shows; check_clients() reports where they part."""

@@ -68,7 +68,7 @@ export default defineConfig({
 					items: ['summoning', 'controls', 'combat', 'statuses', 'insight', 'resonance', 'materials', 'resource-stages', 'releases', 'birthdays'].map((p) => ({ slug: `systems/${p}` })),
 				},
 				{
-					// Boss indexes and the enemy line-ups of each chapter (pipeline/enemies.py: sidebar()).
+					// Boss indexes and the enemy line-ups of each chapter (pipeline/enemies.py).
 					// Boss pages are not listed; each index links them.
 					label: 'Enemies',
 					translations: { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
