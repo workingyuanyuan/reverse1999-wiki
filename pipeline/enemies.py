@@ -340,9 +340,6 @@ def bosses():
 			for w, ks in waves.items():
 				if ks != set(p['keys']):
 					raise SystemExit(f'{slug}: battle {w[0]} wave {w[1]} has the parts {sorted(ks)}, not all of {p["keys"]}')
-	# A boss gets a page where the global client names it.
-	for p in pages.values():
-		p['page'] = p['global']
 	return pages
 
 
@@ -355,7 +352,7 @@ def boss_of(mid):
 	"""Slug of the boss page that a monster's name belongs to, if any."""
 	key = name_key(mid)
 	for slug, p in bosses().items():
-		if key in p['keys'] and p['page']:
+		if key in p['keys'] and p['global']:
 			return slug
 	return None
 
@@ -968,7 +965,7 @@ def boss_titles():
 	taken = {lang: all_titles(lang) for lang in langs}
 	out = {}
 	for slug, p in bosses().items():
-		if not p['page']:
+		if not p['global']:
 			continue
 		names = {lang: boss_names(p, lang) for lang in langs}
 		clash = any(names[lang] in taken[lang] for lang in langs)
@@ -1355,7 +1352,7 @@ def index_page(key, lang):
 		n_gl += p['global']
 		careers = list(dict.fromkeys(c.field(a['monster'], 'career') for a in apps))
 		dmgs = list(dict.fromkeys(c.field(a['monster'], 'dmgType') for a in apps))
-		name = boss_link(slug, lang) if p['page'] else t['mainland'].format(n=boss_names(p, 'zh-cn') if p['stem'] else g.clean(c.name(p['apps'][0]['monster'])))
+		name = boss_link(slug, lang) if p['global'] else t['mainland'].format(n=boss_names(p, 'zh-cn') if p['stem'] else g.clean(c.name(p['apps'][0]['monster'])))
 		# A mode's index names the other places only: its own mode follows the table, under Stages.
 		others = [k for k in kinds if k != mode]
 		cells = [name, t['sep'].join(afflatus(x, lang) for x in careers), t['sep'].join(damage(d, lang) for d in dmgs),
@@ -1532,7 +1529,7 @@ def ww_parts():
 	listed under (Limbo where met in both) and the issue they are first met in there."""
 	by_mode = {'limbo': [], 'lucid': []}
 	for slug, p in bosses().items():
-		if not p['page'] or not all(a['chapter'] in ('limbo', 'lucid') for a in p['apps']):
+		if not p['global'] or not all(a['chapter'] in ('limbo', 'lucid') for a in p['apps']):
 			continue
 		mode = 'limbo' if any(a['chapter'] == 'limbo' for a in p['apps']) else 'lucid'
 		first = min(a['stage']['issue']['issue'] for a in p['apps'] if a['chapter'] == mode)
@@ -1591,7 +1588,7 @@ def pages(lang):
 	for key in WW_INDEX:
 		out[f'enemies/{key}.md'] = ww_index_page(key, lang)
 	for slug, p in bosses().items():
-		if p['page']:
+		if p['global']:
 			out[f'enemies/bosses/{slug}.md'] = boss_page(slug, lang)
 	return out
 
@@ -1678,8 +1675,8 @@ def main(argv):
 		for x in d:
 			print(x)
 		print(f'HP: {len(FANDOM_HP)} monsters agree with Fandom; clients: {len(d)} difference(s); '
-			f'{sum(p["page"] for p in bosses().values())} boss pages, {sum(not p["global"] for p in bosses().values())} boss(es) in the mainland client only, '
-			f'{sum(p["page"] and all(a["chapter"] in ("limbo", "lucid") for a in p["apps"]) for p in bosses().values())} of them met in Limbo or Lucidscape alone')
+			f'{sum(p["global"] for p in bosses().values())} boss pages, {sum(not p["global"] for p in bosses().values())} boss(es) in the mainland client only, '
+			f'{sum(p["global"] and all(a["chapter"] in ("limbo", "lucid") for a in p["apps"]) for p in bosses().values())} of them met in Limbo or Lucidscape alone')
 		return 1 if d else 0
 	if argv[:1] == ['write']:
 		check_hp()
