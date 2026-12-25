@@ -79,7 +79,6 @@ class Side:
 	"""One client's tables, with a text function that resolves language keys."""
 
 	def __init__(self, key, text):
-		self.key = key
 		self.text = text
 		self.char = by_id(table(key, 'character'))
 		self.skill = by_id(table(key, 'skill'))
