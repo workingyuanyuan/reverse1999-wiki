@@ -803,7 +803,6 @@ mobile-starlight-toc .toggle {
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-size: 0.8rem;
 	font-weight: 600;
