@@ -1,7 +1,7 @@
 ---
 title: "A 나이트 프로필"
 description: "글로벌 클라이언트에서 A 나이트의 의상은 4벌, 음성은 49개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1113(3.9 버전), 한국어 텍스트"
 caveat: "라벨 뒤 괄호에 의상 이름이 있는 음성은 A 나이트에게 그 의상을 입혔을 때만 나온다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "未锈铠 档案"
   - "ナイト プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json
 ---
 ## 표지
 
@@ -125,9 +125,7 @@ A 나이트: 당신의 마도술로 필부의 갑옷에 입을 만들어 주실 
 
 > 칼끝의 위, 모래의 아래, 늘 그렇듯 영웅의 꿈이다.
 
-황사가 휘몰아쳐 철마를 뒤흔들고, 고삐를 쥔 채 앉아 청아하게 울리는 쇳소리에 귀를 기울입니다. 전승을 축하하는 연회에서 전우들은 A 나이트에게 그의 내력을 물었습니다. 그러자 그는 겸손하게 대답했습니다. 이름 없는 떠돌이 기사일 뿐이라고요.
-
-황사가 휘몰아쳐 철마를 뒤흔들어도, 그는 고삐를 쥔 채 앉아 맑게 울리는 소리에 귀를 기울였다. 승전을 축하하는 연회에서 전우들이 A 나이트에게 어디서 온 누구냐고 묻자, 그는 겸손하게 답했다. 이름 없는 떠돌이 기사일 뿐이라고.
+황사가 휘몰아쳐 철마를 뒤흔들어도, 그는 고삐를 쥔 채 앉아 청아하게 울리는 쇳소리에 귀를 기울였다. 승전을 축하하는 연회에서 전우들이 A 나이트에게 어디서 온 누구냐고 묻자, 그는 겸손하게 답했다. 이름 없는 떠돌이 기사일 뿐이라고.
 
 그럼 기사란 무엇인가? 전우가 다시 물었다.
 

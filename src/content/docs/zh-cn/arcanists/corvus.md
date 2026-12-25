@@ -1,7 +1,7 @@
 ---
 title: "告死鸟"
 description: "告死鸟是 6 星智灵感神秘学家，造成精神创伤，以电能建立增益全队的术阵。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1080（3.9 版）与中国大陆版客户端 113.0.1455（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（3.9 版）与中国大陆版客户端 113.0.1457（4.1 版）"
 caveat: "她的追击暴力缝合只在涌动电场 Lv.2 与 Lv.3 造成额外伤害，这两级分别需要向电场注入 50 与 120 层电能。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2025-12-12 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/f/f3/Corvus.png/revision/latest?cb=20251212035921
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1080：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1080：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1113：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Corvus，修订版 84975"
     url: https://reverse1999.fandom.com/wiki/Corvus?oldid=84975
   - title: "告死鸟机制测试及告死鸟电能队行动轴（NGA，欧米嘉·风焰，2025-10-09）"
@@ -132,7 +132,7 @@ sources:
 - **电弧光**：攻击提升0.3%，最多叠加60层（效果可叠加）
 - **断裂点**：受到【暴力缝合】攻击消耗并触发额外效果
 - **高温焊合**：受到攻击后，告死鸟获得1层【电弧光】；若为精神攻击，使精神防御降低1%，最多总计降低50%，告死鸟额外获得1层【电弧光】；【暴力缝合】会优先攻击处于【高温焊合】的敌人，同时只能存在1个【高温焊合】
-- **缝合**：回合结束时，根据【涌动电场】等级对【状态优先】释放【暴力缝合】；重复获取时回合数相加
+- **缝合**：回合结束时，根据【涌动电场】等级对具有【高温焊合】的【状态优先】释放【暴力缝合】；重复获取时回合数相加
 - **暴力缝合**：单体攻击，对目标造成400%精神创伤，将至多20层【电能】注入【涌动电场】，本次攻击受到100%仪式威力影响，本次攻击为一次额外行动；
 
   若处于【涌动电场lv1】，消耗目标1层【断裂点】，使自身获得3层【电弧光】

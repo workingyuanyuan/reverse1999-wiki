@@ -1,7 +1,7 @@
 ---
 title: "未锈铠 档案"
 description: "未锈铠在国际版客户端有 4 套衣着、49 句语音。"
-appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1455（4.1 版），简体中文文本"
+appliesTo: "重返未来：1999，中国大陆版客户端 113.0.1457（4.1 版），简体中文文本"
 caveat: "标签后括号内写有衣着名的语音，只在未锈铠换上该衣着时播放。"
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "ナイト プロフィール"
   - "A 나이트 프로필"
 sources:
-  - title: "re1999-data-global，国际版客户端 112.0.1112：character_data.json、character_voice.json 与 skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global，国际版客户端 112.0.1112：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：同一批数据表的简体中文文本"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：character_data.json、character_voice.json 与 skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文、日文、韩文与繁体中文文本；文本的权利属于深蓝互动（Bluepoch）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：同一批数据表的简体中文文本"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json
 ---
 ## 封面
 

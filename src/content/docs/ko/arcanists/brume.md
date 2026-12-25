@@ -1,7 +1,7 @@
 ---
 title: "브룸"
 description: "브룸은 추가 행동 공격, 연소, 전기장으로 정신 피해를 주는 6성 야수 영감 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 111.0.1080(3.9 버전)와 중국 본토 클라이언트 113.0.1455(4.1 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1113(3.9 버전)와 중국 본토 클라이언트 113.0.1457(4.1 버전)"
 caveat: "적 전체에 대한 추가 행동 공격인 종점 결산은 통찰 3 계승에서만 발동하며, 보석 차징 음송 한 번에 열전 효과를 최소 40스택 소모해야 한다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2026-01-29 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/2/24/Brume.png/revision/latest?cb=20260129135128
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 111.0.1080: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Brume, 판 84967"
     url: https://reverse1999.fandom.com/wiki/Brume?oldid=84967
   - title: "【重返未来1999】电能体系新开拓！不止于告死鸟专辅！灰调蓝0塑造评测丨机制解析 实战手法 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-11-20)"

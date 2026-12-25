@@ -1,7 +1,1 @@
-{
-	"garments/events: changed in gl 302507, gl 304203, gl 30660001, gl 30880001, gl 309103": "pipeline/garments.py check fails on the counts it expects (mainland 172 garments and global 157 against the 167 and 149 written in the script); garments.py write runs that check first, and updating the counts is a change to pipeline/, outside the paths of an unattended run",
-	"garments/index: changed in check fails, mainland only": "pipeline/garments.py check fails on the counts it expects (mainland 172 garments and global 157 against the 167 and 149 written in the script); updating them is a change to pipeline/, outside the paths of an unattended run",
-	"garments/pass: changed in gl 304704, gl 306605, gl 307705, gl 308004, gl 309804, gl 310404, gl 311404, gl 311705": "pipeline/garments.py check fails on the counts it expects (mainland 172 garments and global 157 against the 167 and 149 written in the script); garments.py write runs that check first, and updating the counts is a change to pipeline/, outside the paths of an unattended run",
-	"garments/sets: changed in gl, gl coming soon": "pipeline/garments.py check fails on the counts it expects (global 13 collections and 29 sets against 12 and 27 written in the script); garments.py write runs that check first, and updating the counts is a change to pipeline/, outside the paths of an unattended run",
-	"garments/store: changed in gl 302504, gl 304805, gl 305305, gl 306604, gl 307004, gl 307905, gl 308104, gl 308603 …": "pipeline/garments.py check fails on the counts it expects (mainland 172 garments and global 157 against the 167 and 149 written in the script); garments.py write runs that check first, and updating the counts is a change to pipeline/, outside the paths of an unattended run"
-}
+{}
