@@ -659,7 +659,7 @@ def main():
         def subj_link(subj):
             return f"[{topic_title[subj] if subj in TOPIC_PAGES else names.arcs[subj][lang]}](/{p}community/{subj}/)"
         def video_cell(s):
-            video = f"[{s['title']}]({link(s)})"
+            video = f"[{(s.get('mirror') or s)['title']}]({link(s)})"
             if s.get('mirror'):
                 video = paren(video, f"[{s['platform']}]({s['url']})")
             return video

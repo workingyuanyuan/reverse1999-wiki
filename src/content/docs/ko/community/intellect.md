@@ -48,7 +48,7 @@ sources:
 | 春风满马 | [【重返未来1999】BUFF机器？6 0塑造全面评测丨新心相评测 技能解析 各组合适配性](https://www.bilibili.com/video/BV1xz4y1P7SC/) | 2023-11-09 | 중국 서버 | 1.4 버전 | [6](/ko/community/6/) |
 | 暴雨科算日记 | [【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法 配队/共鸣/心相/调频/站位](https://www.bilibili.com/video/BV16tWi6AEB3/) | 2026-11-13 | 중국 서버 | 4.1 버전 | [루시](/ko/community/lucy/), [울리히](/ko/community/ulrich/) |
 | 春风满马 | [【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣](https://www.bilibili.com/video/BV1LkXPYLER2/) | 2025-03-20 | 중국 서버 | 2.6 버전 | [알레프](/ko/community/aleph/) |
-| 春风满马 | [【重返未来1999】超长线暖机换来的超高输出上限？告死鸟0塑造评测丨机制详解 优势分析 配队思路 心相选择 共鸣摆放](https://www.youtube.com/watch?v=LwSjXNtBB_A)([Bilibili](https://www.bilibili.com/video/BV1szx6zuEJi/)) | 2025-10-09 | 중국 서버 | 3.1 버전 | [코르부스](/ko/community/corvus/) |
-| 春风满马 | [【重返未来1999】颜色决定战术！更新、更好的 “燃烧” 大C！贝丽尔0塑造评测丨机制解析 水晶选择 配队思路 心相选择 共鸣摆放](https://www.youtube.com/watch?v=O6S3YnkZpAM)([Bilibili](https://www.bilibili.com/video/BV1L2yhBtEUu/)) | 2025-10-30 | 중국 서버 | 3.2 버전 | [베릴](/ko/community/beryl/) |
-| 春风满马 | [【重返未来1999】余辉队最后一块拼图！洛伦兹蝴蝶0塑造评测丨机制解析 出牌思路 配队建议 心相选择 共鸣摆放](https://www.youtube.com/watch?v=hEdFD0MuMFc)([Bilibili](https://www.bilibili.com/video/BV1R6PzzAE9k/)) | 2026-03-05 | 중국 서버 | 3.5 버전 | [로렌츠 버터플라이](/ko/community/lorentz-butterfly/) |
+| 春风满马 | [【重返未來1999】超長線暖機換來的超高輸出上限？告死鳥0塑造評測丨機制詳解 優勢分析 配隊思路 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=LwSjXNtBB_A)([Bilibili](https://www.bilibili.com/video/BV1szx6zuEJi/)) | 2025-10-09 | 중국 서버 | 3.1 버전 | [코르부스](/ko/community/corvus/) |
+| 春风满马 | [【重返未來1999】顏色決定戰術！更新、更好的 “燃燒” 大C！貝麗爾0塑造評測丨機制解析 水晶選擇 配隊思維 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=O6S3YnkZpAM)([Bilibili](https://www.bilibili.com/video/BV1L2yhBtEUu/)) | 2025-10-30 | 중국 서버 | 3.2 버전 | [베릴](/ko/community/beryl/) |
+| 春风满马 | [【重返未來1999】餘輝隊最後一塊拼圖！洛倫茲蝴蝶0塑造評測丨機制解析 出牌思路 配隊建議 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=hEdFD0MuMFc)([Bilibili](https://www.bilibili.com/video/BV1R6PzzAE9k/)) | 2026-03-05 | 중국 서버 | 3.5 버전 | [로렌츠 버터플라이](/ko/community/lorentz-butterfly/) |
 | 春风满马 | [【重返未来1999】新形态泛用盾辅！ 哑谜0塑造评测丨机制解析  配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1BiDpB9EEJ/) | 2026-04-09 | 중국 서버 | 3.6 버전 | [이니그마](/ko/community/enigma/) |

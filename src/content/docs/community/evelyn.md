@@ -50,7 +50,7 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
 | Tip | She is a high-quality burst damage dealer of the Shift team, who keeps moving and swapping places with teammates to collect the resources her burst needs. |
-| Tip | She fills the damage slot the Shift team lacked, and the creator recommends her to players who like that team. |
+| Tip | She fills the damage slot the Shift team lacked. |
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
@@ -79,8 +79,8 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
-| Reason | Because her Ultimate itself hands her one more special first incantation, 4 Nexus Points are in effect enough to trigger it. |
-| Reason | Her cap is 6 Nexus Points, and 8 with the passive of Shift Shamane when she stands in slot 1; with a full stock she can play up to 9 rewritten cards in one round. |
+| Reason | The rearrangement after her Ultimate hands her one more special first incantation if it collects a Nexus Point, so 4 Nexus Points are then enough for the next Ultimate. |
+| Reason | Her cap is 6 Nexus Points, and 8 with the passive of Shift Shamane (Insight 3, second Epiphany level 3) when she stands in slot 1; with a full stock she can play up to 9 rewritten cards in one round. |
 | Reason | Her Ultimate is an AoE burst whose multiplier also grows with the first incantations played that round, and from 6 of them on it gains DMG Bonus and Critical DMG too, so the kit rewards hoarding first incantations for one round. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
@@ -108,12 +108,12 @@ sources:
 
 |  | 叫我棉被 |
 | --- | --- |
-| Tip | To strengthen her further, the creator considers Portrait 1, then 2, then 5. |
+| Tip | The Portraits the creator counts for her strength are 1, 2 and 5, in that order. |
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1Nny1zaE8s/) |
 | --- | --- |
 | Reason | At Portrait 0 the team already has a very high ceiling, provided both of those teammates are there with their second Epiphany. |
-| Tip | The creator recommends Portraits 1, 2 and 5; Portrait 1 helps her get started faster. |
+| Tip | The creator rates Portraits 1, 2 and 5 highest; Portrait 1 helps her get started faster. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
@@ -124,7 +124,7 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1bjySzDEXC/) |
 | --- | --- |
 | Tip | Her best Psychube is An Edible Puzzle, her exclusive one. |
-| Reason | An Edible Puzzle gives her high ATK, and 24% DMG Bonus and 24% Critical DMG at almost no cost. |
+| Reason | Fully amplified, An Edible Puzzle gives her high ATK, 24% Critical DMG and, once she has been moved 3 times, 24% DMG Bonus, at almost no cost. |
 | Tip | Without the resources to get and raise An Edible Puzzle, use Never-Ending Q&A, Spinning Yarns or Across the Acheron as a stand-in. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
@@ -172,8 +172,8 @@ sources:
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Perchta](/arcanists/perchta/) or [Kiperina](/arcanists/kiperina/) |
 | Note | At Portrait 0 this is her best team: Shift Centurion and Shift Shamane supply Nexus Points and movement, and J with Euphoria or another survival arcanist that needs few card plays keeps it alive. |
-| Reason | Shift Centurion gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as Nexus Points for the Shift arcanists, making her the strongest Nexus Point producer in the team. |
-| Reason | Shift Shamane adds strong DMG buffs, raises her Nexus Point cap so she can hold more cards, and his Ultimate gives the vital step back that sweeps up Nexus Points on the ground. |
+| Reason | From level 4 of her second Epiphany, Shift Centurion gives 3 stacks of 鸿运 with each 6-point Ultimate, and they all end up as Nexus Points for the Shift arcanists, making her the strongest Nexus Point producer in the team. |
+| Reason | Shift Shamane adds strong DMG buffs. From level 3 of his second Epiphany he also raises her Nexus Point cap in slot 1, so she can hold more cards, and his Ultimate gives the vital step back that sweeps up Nexus Points on the ground. |
 | Reason | Without Shift Centurion and Shift Shamane, the Shift team falls apart. |
 | Tip | For the survival slot, take a general-purpose survival arcanist that uses few card plays, such as J with Euphoria, Perchta or Kiperina. |
 | Tip | Bring the reshuffle option of the Tuning: one arcanist's step forward is another's step back, so teammates' cards matter, and the reshuffle keeps them coming steadily. |
@@ -203,9 +203,9 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1RxyUzREyk/) |
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Narcissus](/arcanists/narcissus/) or [Perchta](/arcanists/perchta/) |
-| Note | Centurion, Shamane and J with Euphoria. |
-| Tip | With Euphoria, J gives large shields and some support, while Centurion and Shamane give strong support and extra Nexus Points; she, the main damage dealer, deals a very high burst every 3 rounds. |
-| Tip | The creator puts her in slot 1, so that the opening buff of Shamane raises her Nexus Point cap by 2 and with it the damage of her burst round. |
+| Note | Centurion and Shamane with their second Epiphany, J with Euphoria. |
+| Tip | With Euphoria, J gives large shields and some support, while Centurion and Shamane with their second Epiphany give strong support and extra Nexus Points; she, the main damage dealer, deals a very high burst every 3 rounds. |
+| Tip | The creator puts her in slot 1, so that the opening buff of Shamane (Insight 3, second Epiphany level 3) raises her Nexus Point cap by 2 and with it the damage of her burst round. |
 | Tip | In ordinary fights the survival slot can also go to Narcissus or Perchta, who need few card plays and still give decent support. |
 
 | Arcanist | Psychube (叫我棉被) | Note |
@@ -236,6 +236,7 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1m8yyziEoK/) |
 | --- | --- |
 | Members | Evelyn + [Shamane](/arcanists/shamane/) + [Centurion](/arcanists/centurion/) or [Rhiannon](/arcanists/rhiannon/) + [J](/arcanists/j/) or [Marsha](/arcanists/marsha/) |
+| Note | Shamane and Centurion with their second Epiphany. |
 | Reason | The creator counts only Shamane as a dedicated support of the team; Centurion is a damage dealer given some Shift support, whose buffs and Nexus Points are needed but whom the creator expects to be a stopgap. |
 
 ## Card play
@@ -267,4 +268,4 @@ sources:
 | Tip | For full damage the creator aims for 8 first incantations in the same round before each Ultimate; with Nexus Points not plentiful, that is the goal in long fights, and at least 6 in short ones. |
 | Tip | In the rearrangement at the start of the round after her Ultimate (思绪重整), the creator moves everyone to where most of their own Nexus Points lie. If that move collects a Nexus Point, she also gets one rank 3 rewritten card at Portrait 0, which helps the next cycle. |
 | Tip | Accepting a viewer's correction, the creator adds that first incantations without the rewrite, played in the same round, count toward the full bonus of her Ultimate too; only casting it takes 5 rewritten ones. |
-| Tip | In practice the creator thinks at most one such card would probably be added in a round, as the team has to keep reshuffling for rewritten ones. |
+| Tip | In practice the creator thinks at most one such card would probably be added in a round. |

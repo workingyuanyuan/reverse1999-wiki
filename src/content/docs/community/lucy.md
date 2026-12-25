@@ -65,7 +65,7 @@ sources:
 | --- | --- |
 | Members | [Enigma](/arcanists/enigma/) + [Ulrich](/arcanists/ulrich/) + [Lucy](/arcanists/lucy/) + [Rhiannon](/arcanists/rhiannon/) |
 | Note | Lucy and Ulrich with Euphoria, in either of the middle slots; Enigma in slot 1, Rhiannon in slot 4. |
-| Reason | Rhiannon plays her attack card in round 1, when damage is still low, so that the ATK her Ultimate gives is at its cap from round 2. |
+| Reason | Rhiannon plays her attack card in round 1, when damage is still low, to help the ATK her Ultimate gives reach its cap in round 2. |
 | Tip | At Portrait 0 Enigma casts an Ultimate every 2 rounds; at Portrait 1 every 3, only in the Lv.1 round, which leaves many card plays free. |
 | Tip | Asked with Lucy at Portrait 3, the creator prefers Rhiannon at Portrait 0 to Charon at Portrait 1. |
 
@@ -96,10 +96,10 @@ sources:
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV16tWi6AEB3/) |
 | --- | --- |
 | Tip | The aim in a Pulsing Field Lv.1 round is 120 Dynamo with 4 AP: two for her, one for Ulrich and one left flexible. |
-| Tip | With her casts reinforced and Ulrich at Euphoria level 4 holding 50 Dynamo, the guaranteed line reaches 125: the Ultimates of Enigma, Ulrich and Lucy and one incantation of hers, with two Channel cards of Ulrich kept in hand. |
+| Tip | The creator's safest line injects 125 if nothing is wasted: the Ultimates of Enigma, Ulrich and Lucy and one reinforced incantation of hers. She gives 30, and Ulrich 55 (Euphoria level 4, 50 Dynamo, both Analyses active, two Channel cards left in hand); Enigma adds 10 at the end of the round, and Ciphertext gained twice in the round adds 30. |
 | Tip | To carry Ciphertext over, she acts early in the second Lv.3 round, before Enigma's Closed-Loop Principle, and spends the 5 stacks with Electric Surge in the Lv.1 round, neither too early nor so late that they pass the cap of 10. |
-| Tip | Without Enigma's Ultimate, the creator checks for a second Closed-Loop Principle: it comes if Enigma and Ulrich already show 5 Ciphertext each, or if Loop Chain plus the cards played in this Lv.1 round reaches 10. |
-| Tip | If it will not come in that round without Enigma's Ultimate, one Channel card of Ulrich is played before his Ultimate, with two more still in hand; together with the 5 Ciphertext she carried over, the round just reaches 120. |
+| Tip | Without Enigma's Ultimate, the creator checks for a second Closed-Loop Principle in this Lv.1 round: it comes if one has already fired this round, shown by 5 Ciphertext on both Enigma and Ulrich, or if Loop Chain plus the cards played in the round reaches 10. |
+| Tip | If it will not come in that round without Enigma's Ultimate, Ulrich plays one Channel card before his Ultimate, with two more still in hand, and Lucy casts her reinforced Ultimate and one reinforced incantation; with the 5 Ciphertext she carried over, the round just reaches 120. |
 | Tip | For the Dynamo teams of Lucy and Ulrich the creator recommends the Tuning Unfinished Tune. |
-| Tip | Opening: the reinforced Electric Surge in round 1, a merge by moving cards in round 2 to reach 5 Moxie, and her Ultimate in round 3. |
+| Tip | Opening: the reinforced Electric Surge in round 1; Electric Surge again in round 2, then move her cards to merge them and play Power of Speed at rank 2, for 5 Moxie; her Ultimate in round 3. |
 | Tip | Between two of her Ultimates come four incantations; too many of her cards in Lv.1 rounds are a waste, as they do little damage there. |

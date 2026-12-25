@@ -85,7 +85,7 @@ sources:
 | --- | --- |
 | Reason | With all of its members at Portrait 0, this team is first on the creator's list for 10 rounds of manual play against a single target. |
 | Reason | On Auto Combat over 15 rounds the team at Portrait 0 goes from 58 points (35th) to 119 (14th) when she replaces Rhiannon and Rubuska has Euphoria. |
-| Tip | The creator finds her worth using at Portrait 0 for anyone who mainly plays Bloodtithe, with or without Auto Combat. |
+| Tip | The creator sees her as a worthwhile reinforcement for a Bloodtithe team, with or without Auto Combat. |
 
 ## Incantations and Insight
 
@@ -144,7 +144,7 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1wyCLz6EyV/) |
 | --- | --- |
-| Tip | The creator recommends Portrait 1 first, for its very large gain, then 2 and 5. |
+| Tip | The creator rates Portrait 1 highest, for its very large gain, then 2 and 5. |
 | Reason | Portrait 5 makes her far easier to play: with two marks out at once, there is no more need to watch who carries the mark. |
 
 | Item | Gain ([麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/)) | Conditions |
@@ -158,7 +158,7 @@ sources:
 |  | 麒麟Kt |
 | --- | --- |
 | Reason | Her added ATK dilutes Nautika's high Portraits, which mostly raise the same ATK part of the damage formula, through Max HP and the rate at which it counts as ATK. |
-| Tip | Full Portrait comes to nearly 80% over Portrait 0; the levels the creator considers worth stopping at are 0, 1, 2 and 5. |
+| Tip | Full Portrait comes to nearly 80% over Portrait 0; the creator counts 1, 2 and 5 as the larger steps. |
 
 | Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/)) | Conditions |
 | --- | --- | --- |
@@ -300,7 +300,7 @@ sources:
 | --- | --- |
 | Members | [Nautika](/arcanists/nautika/) + Aisling + [Rubuska](/arcanists/rubuska/) + [Semmelweis](/arcanists/semmelweis/) or [Rhiannon](/arcanists/rhiannon/) |
 | Note | Rhiannon only with high Portraits and Afflatus advantage. |
-| Reason | Semmelweis with Euphoria fits best. By the creator's count she gives Nautika up to 125% DMG Bonus, 20% Critical Rate and Critical DMG while Nautika holds Fresh Blood, and over 2,000 HP; she also burns HP across the whole team and, from Euphoria level 3, adds 2 Bloodtithe a round through Truth Revealed. |
+| Reason | The creator finds Semmelweis with Euphoria the best fit: she raises Nautika's DMG Bonus and HP, adds 20% Critical Rate and Critical DMG while Nautika holds Fresh Blood (Euphoria level 2), and burns HP across the whole team. From Euphoria level 3, each round that ends in Feral Instinct also gives 2 more Bloodtithe. |
 | Reason | Next to Semmelweis, Sentinel is passed over: her gains are Critical Rate conversion and bullets, she has no large HP buff, loading a bullet for the ally ahead costs 1 Bloodtithe, and she is fragile herself. |
 | Reason | Rhiannon matches Semmelweis only with Afflatus advantage; she burns little HP, and her extra round takes away enemy hits and shifts the enemy's Ultimate. |
 
@@ -375,14 +375,14 @@ sources:
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
 | Tip | The creator casts her Ultimate only once she has 小零食 and both stacks of 饱餐致意. |
-| Reason | In version 4.2's Mane's Bulletin the enemy casts its Ultimate every 5 rounds up to 10 million points and every 3 rounds after that, which fits her loop. |
+| Reason | In version 4.2's Mane's Bulletin the enemy casts its Ultimate every 5 rounds up to 10 million points and every 3 rounds after that, the stage that matches her 3-round loop. |
 | Tip | At Portrait 0 the creator rotates the mark over three targets, main damage dealer, enemy and a secondary ally; simply alternating between ally and enemy drifts away from the rounds of the enemy's Ultimate. |
 | Tip | In the round the mark sits on the secondary ally, Nautika's Ultimate is held back for the other two. |
 | Tip | At Portraits 0 to 3, until the four stacks of her second incantation are full, the creator plays it before other cards: it raises her own HP first, and then her allies' HP on the basis of hers. |
 | Tip | The ATK her Ultimate gives is fixed at the moment of casting, so the creator avoids casting it right after Rubuska's Ultimate has cleared the Shadow Cloaks of everyone but its target. |
-| Tip | In the creator's rotation chart for a team entirely at Portrait 0, her second incantation goes on Nautika, Semmelweis and Nautika in rounds 1 to 3, with her Ultimate in round 3; from round 4 a 3-round loop repeats: buff on Rubuska, attack card, then buff on Nautika with her Ultimate. The Tuning is First Melody. |
+| Tip | In the creator's rotation chart for a team entirely at Portrait 0, her second incantation goes on Nautika, Semmelweis and Nautika in rounds 1 to 3, with her Ultimate in round 3; from round 4 a 3-round loop repeats: buff on Rubuska, attack card, by default in the round of the enemy's Ultimate, then buff on Nautika with her Ultimate. The Tuning is First Melody. |
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
 | Reason | The creator puts the weaker Auto Combat result mainly down to her not switching the mark back and forth. |
-| Tip | With Rubuska at Portrait 0 and Euphoria level 4, a 3-round loop puts both of Nautika's Ultimates inside the 2-round buff of her Ultimate: Nautika saves in the first round, both cast Ultimates in the second, and Nautika casts again in the third. |
+| Tip | With Rubuska at Portrait 0 and Euphoria level 4, a 3-round loop puts both of Nautika's Ultimates inside the 2-round buff of her Ultimate: Nautika saves in the first round, Rubuska casts hers on Nautika before Nautika's in the second, and Nautika casts again in the third. |

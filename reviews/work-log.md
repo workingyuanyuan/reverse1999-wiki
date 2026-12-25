@@ -215,9 +215,20 @@ Written by Claude Opus 5.6. GPT-6.2 Sol and Gemini 4 Neon had reviewed the pull 
 - English names of two Psychubes from the mainland client: An Edible Puzzle and The Dream-Eater's Dream, in the older claims on the same pages too. 洞知 is Pursuit, 洞見 and 간파, as the global client has it.
 - `build_community.py`: the sources tables link the YouTube upload first, as the guides do.
 
-Left as they were: rank, Portrait and cap details that a reader does not need for the claim, and the 125% and 2,000 HP of Semmelweis, which are the creator's own figures and are now marked so.
+Left as they were: rank, Portrait and cap details that a reader does not need for the claim.
 
 Prose ledger: read by Claude Sonnet through `PROSE_READER`, 189 units with 1 flagged (ja Evelyn, the ceiling at Portrait 0), accepted because the reader's own reason says it passes. `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the unattended runs.
+
+Second round: GPT-6.2 Sol and Gemini 4 Neon checked the corrected claims; Claude Opus 5.6 settled their points against the client's data, the subtitles, one reply read from the comment thread, and the creators' charts.
+
+- Rotations completed: Aisling's attack card belongs in the round of the enemy's Ultimate; her 3-round loop matches the enemy only past 10 million points; Rubuska casts on Nautika before Nautika casts; Lucy's round 2 has two cards.
+- Lucy's 125 is now given as its parts, from the injection chart, so the conditions show; the line without Enigma's Ultimate names Lucy's casts; a second Closed-Loop Principle needs one already cast in the same round.
+- Evelyn's team: Centurion and Shamane need the second Epiphany, with the level where one effect depends on it; An Edible Puzzle's 24% values are those of full Amplification and three moves; four Nexus Points are enough only after a rearrangement that collects one.
+- Semmelweis's 125% and 2,000 HP are dropped, since the creator gives no setup for them; the 2 Bloodtithe come in rounds that end in Feral Instinct.
+- Portrait advice is stated as the creator's rating, and the last pull recommendation (`mianbei-evelyn` at 423) is removed.
+- The sources tables show the YouTube upload's own title.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 102 units with 1 flagged (Semmelweis as best fit, stated without its author), reworded in four languages and read again.
 
 Second-model check of the changed claims: see the pull request.
 ## 2026-12-25: upstream watch, unattended run (mainland 113.0.1457, global 112.0.1113)

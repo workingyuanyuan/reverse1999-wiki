@@ -129,4 +129,4 @@ sources:
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
-| Tip | From Euphoria level 2 her attack card burns 10% of the whole team's current HP, so it is usable but no priority: Nautika's Martyr of the Abyss at rank 1 and Semmelweis's Ultimate burn 20%. |
+| Tip | From Euphoria level 2 her attack card burns 10% of the whole team's current HP, so it is usable but no priority: Nautika's Martyr of the Abyss at rank 1 and Semmelweis's Ultimate burn 20% of it, the former up to 20% of Nautika's own Max HP per ally. |
