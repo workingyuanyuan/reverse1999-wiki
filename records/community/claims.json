@@ -74211,6 +74211,366 @@
     "ja": "{arc:哑谜}がいない場合、投稿者は彼の電力編成を基本的に勧めない。",
     "ko": "{arc:哑谜}가 없으면 제작자는 그의 전력 파티를 대체로 권하지 않는다."
    }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "at": 22,
+   "topic": "role",
+   "text": {
+    "en": "With every member at Portrait 0, the Shift team is first on the creator's list for 10 rounds of manual play against a single target, which assumes Afflatus advantage, fully amplified Psychubes and Resonance 10 with a Pattern. Its damage varies a lot, and the list takes one of the better runs.",
+    "zh-tw": "全 0 塑造下，位移隊在創作者的手動十回合單體榜排第一（以主 C 剋制、心相滿增幅、共鳴 10 開調頻為前提）；這隊傷害波動大，榜上取的是較優的情況。",
+    "ja": "全員塑造0で、位置移動編成は投稿者の手動10ターン単体ランキングの1位（相性有利、心相の増幅最大、共鳴10で変調ありが前提）。ダメージの振れ幅が大きく、順位は良いほうの結果による。",
+    "ko": "전원 형상 0 기준으로 변위 파티는 제작자의 수동 10턴 단일 대상 순위에서 1위다(상성 우위, 의지 최대 증폭, 변조를 켠 공명 10 기준). 피해 편차가 커서 순위에는 좋은 편의 결과를 썼다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "at": 30,
+   "topic": "role",
+   "text": {
+    "en": "On Auto Combat over 15 rounds the team at Portrait 0 is fourth, but the least consistent of all the teams the creator tested.",
+    "zh-tw": "全 0 塑造自動十五回合排第四，但穩定性是創作者測過的隊伍裡最差的。",
+    "ja": "全員塑造0のオート15ターンでは4位だが、安定性は投稿者が試した編成の中で最も低い。",
+    "ko": "전원 형상 0의 자동 15턴에서는 4위지만, 안정성은 제작자가 시험한 파티 중 가장 낮다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "at": 82,
+   "topic": "skills",
+   "text": {
+    "en": "Her own damage is about 60% from incantations and 40% from her Ultimate; for the whole team, with {arc:百夫长} and {arc:鬃毛沙砾}, the two come out about even.",
+    "zh-tw": "她自身的傷害約六成來自小技能、四成來自大招；算上{arc:百夫长}與{arc:鬃毛沙砾}後，全隊的小技能與大招大致各半。",
+    "ja": "彼女自身のダメージは約6割がスペル、4割がアルティメット。{arc:百夫长}と{arc:鬃毛沙砾}を含めた編成全体ではほぼ半々になる。",
+    "ko": "그녀 자신의 피해는 약 60%가 주문, 40%가 최종 술식이다. {arc:百夫长}와 {arc:鬃毛沙砾}를 포함한 파티 전체로는 거의 반반이다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "gain",
+   "at": 94,
+   "item": {
+    "portray": 1
+   },
+   "value": {
+    "en": "37%",
+    "zh-tw": "37%",
+    "ja": "37%",
+    "ko": "37%"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "gain",
+   "at": 108,
+   "item": {
+    "portray": 2
+   },
+   "value": {
+    "en": "9.6%",
+    "zh-tw": "9.6%",
+    "ja": "9.6%",
+    "ko": "9.6%"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "gain",
+   "at": 112,
+   "item": {
+    "portray": 3
+   },
+   "value": {
+    "en": "5.8%",
+    "zh-tw": "5.8%",
+    "ja": "5.8%",
+    "ko": "5.8%"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "gain",
+   "at": 117,
+   "item": {
+    "portray": 4
+   },
+   "value": {
+    "en": "4.9%",
+    "zh-tw": "4.9%",
+    "ja": "4.9%",
+    "ko": "4.9%"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "gain",
+   "at": 119,
+   "item": {
+    "portray": 5
+   },
+   "value": {
+    "en": "29%",
+    "zh-tw": "29%",
+    "ja": "29%",
+    "ko": "29%"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "at": 94,
+   "topic": "portray",
+   "text": {
+    "en": "Her key Portraits are 1 and 5: both greatly raise her first incantation and add one more rank 3 copy of it after her Ultimate, and Portrait 1 also speeds up her start.",
+    "zh-tw": "她的關鍵塑造是 1 和 5：兩者都大幅提升一技能倍率，並讓大招多給一張三階一技能；1 塑造還加快了啟動。",
+    "ja": "重要な塑造は1と5。どちらも1つ目のスペルの倍率を大きく上げ、アルティメットでもらえる3段階目のカードを1枚増やす。塑造1は立ち上がりも早める。",
+    "ko": "핵심 형상은 1과 5다. 둘 다 첫 번째 주문의 배율을 크게 올리고 최종 술식으로 받는 3단계 카드를 한 장 늘리며, 형상 1은 시동도 빠르게 한다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "reply": 325182152976,
+   "topic": "portray",
+   "text": {
+    "en": "The higher the Portraits, the less the pure Shift team stands out: only hers add much, while those of {arc:百夫长}, {arc:鬃毛沙砾} and the survival slot add almost nothing. At Portrait 5 the creator would pair her with {arc:洛伦兹蝴蝶} at Portrait 5.",
+    "zh-tw": "塑造越高，正統位移隊越沒優勢：只有她的塑造提升明顯，{arc:百夫长}、{arc:鬃毛沙砾}與生存位幾乎沒提升。5 塑造的她，創作者建議改和 5 塑造{arc:洛伦兹蝴蝶}搭配。",
+    "ja": "塑造が上がるほど純粋な位置移動編成の優位は薄れる。大きく伸びるのは彼女の塑造だけで、{arc:百夫长}、{arc:鬃毛沙砾}、生存枠の塑造はほぼ伸びない。塑造5の彼女は、塑造5の{arc:洛伦兹蝴蝶}と組ませるのが投稿者のおすすめ。",
+    "ko": "형상이 높아질수록 정통 변위 파티의 우위는 줄어든다. 뚜렷이 오르는 것은 그녀의 형상뿐이고 {arc:百夫长}, {arc:鬃毛沙砾}, 생존 자리의 형상은 거의 오르지 않는다. 형상 5의 그녀는 형상 5 {arc:洛伦兹蝴蝶}와 함께 쓰기를 권한다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 127,
+   "topic": "psychube",
+   "text": {
+    "en": "An Edible Puzzle is the first choice, and the creator rather recommends amplifying it, for 7%; {psy:双焦点问答} can fill in.",
+    "zh-tw": "心相首選可食用謎題，增幅提升 7%，較推薦增幅；可用{psy:双焦点问答}過渡。",
+    "ja": "心相は可食用谜题が第一候補で、増幅で7%伸びるため増幅もどちらかといえばおすすめ。つなぎには{psy:双焦点问答}が使える。",
+    "ko": "의지는 可食用谜题가 1순위이며, 증폭으로 7% 올라 증폭도 권하는 편이다. 임시로는 {psy:双焦点问答}를 쓸 수 있다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 125,
+   "topic": "resonance",
+   "text": {
+    "en": "The creator recommends Aspirational as the Resonance Pattern.",
+    "zh-tw": "共鳴調頻推薦希冀。",
+    "ja": "共鳴の変調は希望をすすめる。",
+    "ko": "공명 변조는 희망을 추천한다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "team",
+   "at": 47,
+   "key": "位移队",
+   "label": {
+    "en": "Shift team",
+    "zh-tw": "位移隊",
+    "ja": "位置移動編成",
+    "ko": "변위 파티"
+   },
+   "members": [
+    [
+     "伊芙琳"
+    ],
+    [
+     "百夫长"
+    ],
+    [
+     "鬃毛沙砾"
+    ],
+    [
+     "J",
+     "纳西索斯",
+     "佩施塔"
+    ]
+   ],
+   "note": {
+    "en": "{arc:百夫长} and {arc:鬃毛沙砾} with their second Epiphany, {arc:J} with Euphoria.",
+    "zh-tw": "{arc:百夫长}、{arc:鬃毛沙砾}開閃念 2，{arc:J}為狂想。",
+    "ja": "{arc:百夫长}と{arc:鬃毛沙砾}は瞬想 2 を開き、{arc:J}は狂想。",
+    "ko": "{arc:百夫长}과 {arc:鬃毛沙砾}는 발상 2를 열고, {arc:J}는 광상."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 47,
+   "topic": "team:位移队",
+   "text": {
+    "en": "{arc:伊芙琳} must stand in slot 1 with {arc:百夫长} and {arc:鬃毛沙砾} right behind her, and {arc:J} last.",
+    "zh-tw": "{arc:伊芙琳}必須站 1 號位，{arc:百夫长}、{arc:鬃毛沙砾}與她相鄰，{arc:J}站最後。",
+    "ja": "{arc:伊芙琳}は必ず1番に置き、{arc:百夫长}と{arc:鬃毛沙砾}を隣り合わせに続け、{arc:J}は最後尾。",
+    "ko": "{arc:伊芙琳}은 반드시 1번 자리에 두고 {arc:百夫长}와 {arc:鬃毛沙砾}를 바로 붙여 세우며, {arc:J}는 맨 뒤에 둔다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "reply": 325182152976,
+   "topic": "team:位移队",
+   "text": {
+    "en": "Team damage by survival pick, once set up: 39.15 million with {arc:J}, 38.92 million with {arc:纳西索斯} kept at 60% Ultimate Might, 36.03 million with her at 30%, 33.51 million with {arc:佩施塔}.",
+    "zh-tw": "依生存位比較暖機後的全隊總傷：{arc:J} 3915 萬，{arc:纳西索斯}維持 60% 儀式威力時 3892 萬、維持 30% 時 3603 萬，{arc:佩施塔} 3351 萬。",
+    "ja": "生存枠ごとの、準備が整った後の編成ダメージは、{arc:J}が3,915万、アルティメット威力60%を保つ{arc:纳西索斯}が3,892万、30%なら3,603万、{arc:佩施塔}が3,351万。",
+    "ko": "생존 자리별 준비가 끝난 뒤의 파티 총피해는 {arc:J} 3,915만, 최종 술식 위력 60%를 유지하는 {arc:纳西索斯} 3,892만, 30%면 3,603만, {arc:佩施塔} 3,351만이다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "build",
+   "at": 56,
+   "team": "位移队",
+   "arcanist": "伊芙琳",
+   "psychubes": [],
+   "note": {
+    "en": "An Edible Puzzle",
+    "zh-tw": "可食用謎題",
+    "ja": "可食用谜题",
+    "ko": "可食用谜题"
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "build",
+   "at": 56,
+   "team": "位移队",
+   "arcanist": "百夫长",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "build",
+   "at": 59,
+   "team": "位移队",
+   "arcanist": "鬃毛沙砾",
+   "psychubes": [
+    "脑室即囚室",
+    "振翅一瞬间"
+   ],
+   "note": {
+    "en": "{psy:脑室即囚室} when {arc:J} has {psy:宿命之向背}; {psy:振翅一瞬间} when {arc:J} has {psy:脑室即囚室}. The two sets are almost equal: use the one with the higher Amplification.",
+    "zh-tw": "{arc:J}帶{psy:宿命之向背}時用{psy:脑室即囚室}，{arc:J}帶{psy:脑室即囚室}時用{psy:振翅一瞬间}；兩套差距極小，哪個增幅高用哪個。",
+    "ja": "{arc:J}が{psy:宿命之向背}なら{psy:脑室即囚室}、{arc:J}が{psy:脑室即囚室}なら{psy:振翅一瞬间}。2組の差はごく小さく、増幅の高いほうを使う。",
+    "ko": "{arc:J}가 {psy:宿命之向背}이면 {psy:脑室即囚室}, {arc:J}가 {psy:脑室即囚室}이면 {psy:振翅一瞬间}. 두 조합의 차이는 아주 작으니 증폭이 높은 쪽을 쓴다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "build",
+   "at": 59,
+   "team": "位移队",
+   "arcanist": "J",
+   "psychubes": [
+    "宿命之向背",
+    "脑室即囚室"
+   ]
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 141,
+   "topic": "play",
+   "text": {
+    "en": "As the team's source of Nexus Points, {arc:百夫长} should cast her Ultimate often, for 鸿运, but only with 6 Nexus Points.",
+    "zh-tw": "{arc:百夫长}是產出脈絡點的核心，要頻繁開大給鴻運，開大前要保證有 6 點脈絡點。",
+    "ja": "{arc:百夫长}は脈絡ポイントを生む要なので、鸿运のために何度もアルティメットを使う。ただし6点たまってから使う。",
+    "ko": "{arc:百夫长}는 맥 포인트 생산의 핵심이라 鸿运을 위해 최종 술식을 자주 써야 하지만, 6점을 채운 뒤에 쓴다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "reason",
+   "at": 163,
+   "topic": "play",
+   "text": {
+    "en": "The Ultimate of {arc:鬃毛沙砾} gains nothing when no Nexus Points lie on the field, so cast that of {arc:百夫长} first or wait until many are out; in round 1 he should hold his unless she can cast hers too.",
+    "zh-tw": "場上沒有脈絡點時，{arc:鬃毛沙砾}開大沒有收益：要麼先讓{arc:百夫长}開大給鴻運，要麼等場上點數多了再開；第 1 回合除非{arc:百夫长}也能開大，否則不太建議他開。",
+    "ja": "場に脈絡ポイントがなければ{arc:鬃毛沙砾}のアルティメットは得がない。先に{arc:百夫长}のアルティメットを使うか、ポイントが増えるのを待つ。1ターン目は{arc:百夫长}も使える場合を除き控える。",
+    "ko": "필드에 맥 포인트가 없으면 {arc:鬃毛沙砾}의 최종 술식은 이득이 없다. 먼저 {arc:百夫长}의 최종 술식을 쓰거나 포인트가 많아질 때까지 기다린다. 1턴에는 {arc:百夫长}도 쓸 수 있을 때가 아니면 아끼는 편이 좋다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 176,
+   "topic": "play",
+   "text": {
+    "en": "When unsure what to play, use the single-target attack of {arc:鬃毛沙砾}, which gets his Ultimate up more often.",
+    "zh-tw": "不知道出什麼時，可以打{arc:鬃毛沙砾}的單體攻擊牌，提高他的大招頻率。",
+    "ja": "何を出すか迷ったら{arc:鬃毛沙砾}の単体攻撃を使うと、アルティメットの回転が上がる。",
+    "ko": "무엇을 쓸지 모르겠으면 {arc:鬃毛沙砾}의 단일 공격을 써서 최종 술식 빈도를 높인다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 183,
+   "topic": "play",
+   "text": {
+    "en": "When you need the Mass Attack of {arc:百夫长}, merging it to rank 2 first yields one more Nexus Point; do it only if enough will be left to pay for the reshuffle next round.",
+    "zh-tw": "需要打{arc:百夫长}的群攻牌時，可以先手動合成二階，多拿 1 點脈絡點；但要確保下回合還有足夠的司辰激情，否則刷新不出手牌。",
+    "ja": "{arc:百夫长}の範囲攻撃を使うときは、先に2段階目へ合成すると脈絡ポイントが1点多く得られる。ただし次のターンのシャッフルに必要な分が残る場合に限る。",
+    "ko": "{arc:百夫长}의 광역 공격을 써야 할 때 먼저 2단계로 합치면 맥 포인트를 1점 더 얻는다. 단, 다음 턴 카드 섞기에 쓸 자원이 남을 때만 한다."
+   }
+  },
+  {
+   "source": "baoyu-evelyn",
+   "kind": "tip",
+   "at": 233,
+   "topic": "play",
+   "text": {
+    "en": "In the rearrangement after her Ultimate, send the others to where the most Nexus Points lie and place her further back. She is then moved up to slot 1 step by step and back again by the Ultimate of {arc:鬃毛沙砾}, so she crosses the points twice; placed in slot 1 at once, she crosses them only once and may miss some.",
+    "zh-tw": "她開大後可以重新排位：其他角色往脈絡點多的地方去，她可以適當靠後，再一步步移到 1 號位，然後靠{arc:鬃毛沙砾}開大後退吃點，等於掃過兩次；直接放在 1 號位只掃一次，可能漏掉前面的點。",
+    "ja": "アルティメット後の並べ替えでは、ほかの味方を脈絡ポイントの多い場所へ、彼女はやや後ろへ置く。そこから少しずつ1番へ進め、{arc:鬃毛沙砾}のアルティメットで後退させれば2度通って拾える。最初から1番に置くと1度しか通らず、取り逃すことがある。",
+    "ko": "최종 술식 뒤의 재배치에서는 다른 아군을 맥 포인트가 많은 곳으로 보내고 그녀는 조금 뒤에 둔다. 거기서 한 걸음씩 1번 자리로 옮긴 뒤 {arc:鬃毛沙砾}의 최종 술식으로 후퇴시키면 두 번 지나가며 줍는다. 바로 1번에 두면 한 번만 지나가 일부를 놓칠 수 있다."
+   }
+  },
+  {
+   "source": "caozuo-rubuska-euphoria",
+   "kind": "tip",
+   "at": 13,
+   "topic": "euphoria",
+   "text": {
+    "en": "The creator tells Bloodtithe players to unlock her Euphoria outright. Others can consider it for how well she keeps a team alive, as a general survival pick; beyond that it is not advised.",
+    "zh-tw": "創作者建議薪血隊玩家直接開她的狂想；非薪血隊玩家可以看重她的保人能力，當通用生存位使用；除此之外不推薦開。",
+    "ja": "血の薪編成を使う人には、狂想をすぐ開くようすすめる。それ以外の人も、味方を守る力を買って汎用の生存枠として検討できる。それ以外の目的ではすすめない。",
+    "ko": "제작자는 신혈 파티를 쓰는 사람에게는 광상을 바로 열라고 권한다. 그 밖의 사람도 아군을 지키는 능력을 보고 범용 생존 자리로 고려할 수 있으며, 그 외에는 권하지 않는다."
+   }
+  },
+  {
+   "source": "caozuo-rubuska-euphoria",
+   "kind": "reason",
+   "at": 27,
+   "topic": "euphoria",
+   "text": {
+    "en": "By the creator's rough figure, given for reference only, her Euphoria is an overall gain of about 40% to 50%.",
+    "zh-tw": "創作者估計她的狂想綜合提升約 40% 到 50%，僅供參考。",
+    "ja": "投稿者の目安では、狂想による総合的な伸びは約40〜50%（参考値）。",
+    "ko": "제작자의 어림값으로 광상의 종합 상승폭은 약 40~50%이며, 참고용이다."
+   }
+  },
+  {
+   "source": "caozuo-rubuska-euphoria",
+   "kind": "tip",
+   "reply": 322755754961,
+   "topic": "psychube",
+   "text": {
+    "en": "Asked which Psychube to give her, the creator answers: her own, {psy:流浪即兴曲}.",
+    "zh-tw": "被問到心相帶什麼，創作者回答她自己的專屬心相{psy:流浪即兴曲}。",
+    "ja": "心相は何がよいかと聞かれ、投稿者は専用の{psy:流浪即兴曲}と答えている。",
+    "ko": "어떤 의지를 쓰느냐는 질문에 제작자는 전용 의지인 {psy:流浪即兴曲}라고 답했다."
+   }
   }
  ]
 }

@@ -1,13 +1,13 @@
 ---
 title: "兽灵感角色攻略"
-description: "Bilibili、YouTube 上 21 部攻略影片对 18 名兽灵感角色的建议。"
+description: "Bilibili、YouTube 上 22 部攻略影片对 18 名兽灵感角色的建议。"
 aliases:
   - "Beast arcanist guides"
   - "獣本源キャラクター攻略"
   - "야수 영감 캐릭터 공략"
   - "獸靈感角色攻略"
-appliesTo: "1.1 至 4.1 版，国服；春风满马、叫我棉被、问就是操作解决、雪霁霁_的 21 份攻略（Bilibili、YouTube，2023-06-20 至 2026-11-26 发布，2026-12-02、2026-12-23、2026-12-24 读取）"
-lastVerified: 2026-12-24
+appliesTo: "1.1 至 4.1 版，国服；春风满马、叫我棉被、问就是操作解决、雪霁霁_、暴雨科算日记的 22 份攻略（Bilibili、YouTube，2023-06-20 至 2026-11-26 发布，2026-12-02、2026-12-23、2026-12-24、2026-12-26 读取）"
+lastVerified: 2026-12-26
 caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili，春风满马，2023-09-18）"
@@ -64,6 +64,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Nny1zaE8s/
   - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队（Bilibili，雪霁霁_，2026-11-26）"
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
+  - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法（Bilibili，暴雨科算日记，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1B7yUzcE6W/
 ---
 
 - [百夫长攻略](/zh-cn/community/centurion/)
@@ -110,3 +112,4 @@ sources:
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | 国服 | 4.1 版 | [伊芙琳](/zh-cn/community/evelyn/) |
 | 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 国服 | 4.1 版 | [伊芙琳](/zh-cn/community/evelyn/) |
 | 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 国服 | 4.1 版 | [伊芙琳](/zh-cn/community/evelyn/) |
+| 暴雨科算日记 | [【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法](https://www.bilibili.com/video/BV1B7yUzcE6W/) | 2026-11-26 | 国服 | 4.1 版 | [伊芙琳](/zh-cn/community/evelyn/) |
