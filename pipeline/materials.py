@@ -53,7 +53,6 @@ FANDOM_ITEMS = {
 	'Kern Madam': 'https://reverse1999.fandom.com/wiki/Kern_Madam?oldid=34282',
 }
 STORY_PIN = __import__('json').loads((Path(__file__).resolve().parent.parent / 'records' / 'story.json').read_text())
-CN_JSON, GL_JSON = g.CN_JSON, g.GL_JSON
 
 
 def parts(spec):
@@ -263,8 +262,8 @@ def materials(lang, fm):
 			body.append(f'| {name(1, r["id"], lang)} |{rar} {rec} | {t["group"].join(groups) or "—"} | {others} |')
 		body.append('')
 	n, c = len(rows), sum(bool(r['recipe']) for r in rows)
-	srcs = [(t['src'][0].format(cn=s.CN['build'], f=MAT_FILES), CN_JSON.rstrip('/')),
-		(t['src'][1].format(gl=s.GL['build'], f=MAT_FILES), GL_JSON.rstrip('/'))]
+	srcs = [(t['src'][0].format(cn=s.CN['build'], f=MAT_FILES), g.CN_JSON.rstrip('/')),
+		(t['src'][1].format(gl=s.GL['build'], f=MAT_FILES), g.GL_JSON.rstrip('/'))]
 	srcs.append((t['story'].format(c=STORY_PIN['commit'][:7]), f'https://github.com/{STORY_PIN["repo"]}/tree/{STORY_PIN["commit"]}'))
 	srcs += [(RT[lang]['fandom'].format(p=p, r=u.rsplit('=', 1)[1]), u) for p, u in FANDOM_ITEMS.items()]
 	return fm(t['title'], t['desc'].format(n=n, c=c), s.L[lang]['applies_gl'], t['caveat'], MAT_ALIASES, srcs, VERIFIED) + '\n'.join(body).rstrip('\n') + '\n'
@@ -404,8 +403,8 @@ def resource_stages(lang, fm):
 	sp, it = (t['and_'].join(chap(c) for c in aff[a]) for a in ('Spirit', 'Intellect'))
 	pn = g.gl_text('chapter', 601, 'name', 'en')
 	files = RES_FILES + ', battle.json, monster_group.json, monster.json, monster_skill_template.json'
-	srcs = [(t['src'][0].format(cn=s.CN['build'], f=files), CN_JSON.rstrip('/')),
-		(t['src'][1].format(gl=s.GL['build'], f=files), GL_JSON.rstrip('/'))]
+	srcs = [(t['src'][0].format(cn=s.CN['build'], f=files), g.CN_JSON.rstrip('/')),
+		(t['src'][1].format(gl=s.GL['build'], f=files), g.GL_JSON.rstrip('/'))]
 	srcs += [(t['fandom'].format(p=p, r=u.rsplit('=', 1)[1]), u) for p, u in FANDOM.items()]
 	note = f'[^1]: [{t["fandom"].format(p=pn, r=FANDOM[pn].rsplit("=", 1)[1])}]({FANDOM[pn]})'
 	desc = t['desc'].format(k=len(RESOURCE), lo=min(counts), hi=max(counts), c0=min(costs), c1=max(costs))
