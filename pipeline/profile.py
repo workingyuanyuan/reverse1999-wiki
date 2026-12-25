@@ -296,10 +296,9 @@ def model(a):
 	skins, skin_name = [], {}
 	for sid in sorted(gl_skins):
 		s, c = gl_skins[sid], cn_skins.get(sid)
-		default = sid % 100 == 1
 		# The default and the Insight skin are named by kind ("Default Skin", "Advanced Skin"), as the game lists them.
 		label = s.get('des') if s.get('des') in (UI['default'], UI['insight']) else None
-		sk = {'id': sid, 'name': {}, 'desc': {}, 'story': {}, 'default': default,
+		sk = {'id': sid, 'name': {}, 'desc': {}, 'story': {},
 			'items': [entry(r) for r in gl_data if r['type'] == 2 and r['skinId'] == sid]}
 		for lang in LANGS:
 			if lang == 'zh-cn':
