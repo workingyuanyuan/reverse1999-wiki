@@ -1273,7 +1273,6 @@ def lineup_page(cid, lang):
 	n_story = len({a['episode'] for a in apps if a['chapter'] == cid}) if cid else 0
 	n_hard = len({a['episode'] for a in apps if a['chapter'] == cid + 100}) if cid else 0
 	if cid:
-		import story
 		kw = dict(code=chapter_code(cid), chapter=chapter_name(cid, lang), n=n_story, h=n_hard, b=len(bosses_here))
 		desc = fit(lang, t['desc_lineup'], **kw)
 		names = [chapter_name(cid, x) for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')]
