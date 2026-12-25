@@ -64,9 +64,8 @@ ZH_CN_AFF = {'Star': '星', 'Mineral': '岩', 'Beast': '兽', 'Plant': '木', 'S
 ZH_CN_AFF_TITLE = '{a}灵感角色攻略'
 # role: what the arcanist does and how the creator rates it; skills: incantations, ultimate, Insight
 # and level; portray: Portrait levels; psychube; resonance; euphoria; teams (and team:<key>); play:
-# how to play the cards.
+# how to play the cards. The order is that of the h2 sections of a guide page.
 TOPICS = ('role', 'skills', 'portray', 'psychube', 'resonance', 'euphoria', 'teams', 'play')
-PARTS = ('role', 'skills', 'portray', 'psychube', 'resonance', 'euphoria', 'teams', 'play')  # h2 order
 VIDEO = ('Bilibili', 'YouTube')
 # The default keys that open every guide page with advice on card play, so that one page is enough to
 # go from an order of cards to the actions. The facts are those of systems/controls.md, which holds
@@ -120,7 +119,6 @@ T = {
         euphoria='Euphoria', teams='Teams', play='Card play',
         item='Item', gain='Gain ({who})', cond='Conditions', portray_n='Portrait {n}',
         members='Members', reason='Reason', tip='Tip', arcanist='Arcanist', psy='Psychube ({who})', note='Note',
-        
         tier_title='Tier list', tier_desc='Reverse: 1999 tier list for version {v}: {creators} rated {n} arcanists.',
         tier_caveat='A tier means something only within its own list: {scales}. Each creator states other conditions.',
         tier_scale='{who} uses {k} tiers ({a} to {b})', tiers='Tiers by arcanist', tier='Tier ({who})', tier_euph='{v} (with Euphoria)',
@@ -143,7 +141,6 @@ T = {
         euphoria='狂想', teams='配隊', play='出牌',
         item='項目', gain='收益（{who}）', cond='條件', portray_n='塑造 {n}',
         members='成員', reason='理由', tip='技巧', arcanist='角色', psy='心相（{who}）', note='備註',
-        
         tier_title='強度榜', tier_desc='《重返未來：1999》{v} 版強度榜：{creators}為 {n} 名角色排的梯度。',
         tier_caveat='梯度只在各自的榜內有意義：{scales}。各榜的評估條件也不同。',
         tier_scale='{who}分 {k} 級（{a} 到 {b}）', tiers='各角色的梯度', tier='梯度（{who}）', tier_euph='{v}（含狂想）',
@@ -167,7 +164,6 @@ T = {
         euphoria='狂想', teams='編成', play='カードの使い方',
         item='項目', gain='効果（{who}）', cond='条件', portray_n='塑造{n}',
         members='メンバー', reason='理由', tip='コツ', arcanist='キャラクター', psy='心相（{who}）', note='注記',
-        
         tier_title='ティア表', tier_desc='『リバース：1999』Ver.{v}のティア表：{creators}がキャラクター {n} 人に付けた段階。',
         tier_caveat='段階はそれぞれの表の中でのみ意味を持つ：{scales}。表ごとに評価の条件も異なる。',
         tier_scale='{who}は {k} 段階（{a}〜{b}）', tiers='キャラクターごとの段階', tier='段階（{who}）', tier_euph='{v}（狂想込み）',
@@ -190,7 +186,6 @@ T = {
         euphoria='광상', teams='파티', play='카드 운용',
         item='항목', gain='효과({who})', cond='조건', portray_n='형상 {n}',
         members='멤버', reason='이유', tip='팁', arcanist='캐릭터', psy='의지({who})', note='비고',
-        
         tier_title='티어표', tier_desc='리버스: 1999 {v} 버전 티어표: {creators}의 캐릭터 {n}명 등급.',
         tier_caveat='등급은 각 표 안에서만 의미가 있다: {scales}. 표마다 평가 조건도 다르다.',
         tier_scale='{who}의 {k}단계({a}~{b})', tiers='캐릭터별 등급', tier='등급({who})', tier_euph='{v}(광상 포함)',
@@ -548,10 +543,8 @@ def main():
             return [table(['', head()], [[label(c), fill(c['text'][lang], lang)] for c in rows])] if rows else []
 
         def part(key, mine, head):
-            if key == 'portray':
-                return gains(mine, head, 'portray') + tips(mine, head, 'portray')
-            if key == 'psychube':
-                return gains(mine, head, 'psychube') + tips(mine, head, 'psychube')
+            if key in ('portray', 'psychube'):
+                return gains(mine, head, key) + tips(mine, head, key)
             if key != 'teams':
                 return tips(mine, head, key)
             out = tips(mine, head, 'teams')
@@ -577,7 +570,7 @@ def main():
             srcs = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
 
             body = []
-            for key in PARTS:
+            for key in TOPICS:
                 got = []
                 for s in srcs:
                     linked = []
