@@ -60,7 +60,6 @@ ALLOW = {
 }
 
 
-ALL_PAGES = False
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # Every arcanist page's kit is written by pipeline/kit_text.py. Read from the records, not from
 # cache/source as kit_text.py does: the deploy has no cache/.
@@ -141,7 +140,6 @@ def check(path):
 
 if __name__ == '__main__':
     bad = False
-    ALL_PAGES = not sys.argv[1:]
     paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md') if 'zh-cn' not in f.parts)
     for path in paths:
         hits = check(path)
