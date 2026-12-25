@@ -593,7 +593,6 @@ async function main() {
 			if (Boolean(data.aliases) !== Boolean(twin.aliases)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
 			else if (data.aliases && !same(names(data), names(twin))) failHere(id, `title and aliases do not name the same set as ${otherId}`);
 			if (!same(data.sources?.map((s) => s.url), twin.sources?.map((s) => s.url))) failHere(id, `source URLs differ from ${otherId}`);
-			// The twin of a page in another language; a missing one stops the run, as it did before.
 			const otherFacts = factsOf(otherId);
 			if (factsOf(id).code !== otherFacts.code) failHere(id, `code blocks differ from ${otherId}`);
 			// A stage's Trails can differ between the mainland text (zh-cn) and the global text.
