@@ -694,9 +694,6 @@ mobile-starlight-toc .toggle {
    window it stands to the right of the profile table and the opening paragraph; the first
    section starts below it. A Psychube's illustration (brushed edge, about square) takes the same
    place, narrower, beside the profile table. */
-.sl-markdown-content a:has(> img[src*='/art/']) {
-	display: block;
-}
 .sl-markdown-content img[src*='/art/'] {
 	display: block;
 	width: auto;
