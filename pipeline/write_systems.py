@@ -669,10 +669,9 @@ def resonance_data():
 		for key, item in RES_ITEMS.items():
 			per[(b, key)].add(tuple(sum(n for k, i, n in _parts(r['consume']) if k == '1' and i == item) for r in rs))
 		per[(b, 'adv')].add(tuple(sum(n for k, i, n in _parts(r['consume']) if k == '1' and i in RES_ADV) for r in rs))
-	for h in rows:
-		for r in g.cn('talent_style_cost'):
-			if r['heroId'] == h:
-				per[(band(rec[h]['stars']), 'style')].add(sum(n for k, i, n in _parts(r['consume']) if k == '2' and i == 3))
+	for r in g.cn('talent_style_cost'):
+		if r['heroId'] in rows:
+			per[(band(rec[r['heroId']]['stars']), 'style')].add(sum(n for k, i, n in _parts(r['consume']) if k == '2' and i == 3))
 	for k, v in per.items():
 		if len(v) != 1:
 			sys.exit(f'Resonance {k}: values differ between arcanists: {sorted(v)}')
