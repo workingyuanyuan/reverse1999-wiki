@@ -74,33 +74,19 @@ export default {
 	derived: ['zh-cn'],
 	skip(path) {
 		const bare = path.replace(/^(zh-tw|zh-cn|ja|ko)\//, '');
-		if (/^story\/[^/]+\/[^/]+\/$/.test(bare)) {
+		if (/^story\/[^/]+\/[^/]+\/$/.test(bare) || /^arcanists\/[^/]+\/profile\/$/.test(bare)) {
 			return sections(content(path)).slice(1).flatMap((s) => elements(s.html, 'p|li|h3|h4|td'));
 		}
-		if (/^arcanists\/[^/]+\/profile\/$/.test(bare)) {
-			return sections(content(path)).slice(1).flatMap((s) => elements(s.html, 'p|li|h3|h4|td'));
-		}
-		if (/^(arcanists|psychubes)\/[^/]+\/$/.test(bare)) {
+		if (/^(arcanists|psychubes|enemies\/bosses)\/[^/]+\/$/.test(bare)) {
 			const out = [];
-			for (const s of sections(content(path)).slice(1)) {
+			for (const s of sections(content(path)).slice(bare.startsWith('enemies/') ? 2 : 1)) {
 				if (NAMES.has(s.head)) break;
 				if (STATS.has(s.head)) continue;
 				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
 			}
 			return out;
 		}
-		if (/^enemies\/bosses\/[^/]+\/$/.test(bare)) {
-			const out = [];
-			for (const s of sections(content(path)).slice(2)) {
-				if (NAMES.has(s.head)) break;
-				out.push(...elements(s.html.replace(/<table[\s\S]*?<\/table>/g, ''), 'p|li|h3|h4'));
-			}
-			return out;
-		}
-		if (/^community\/((star|mineral|beast|plant|spirit|intellect)\/)?$/.test(bare)) {
-			return [...content(path).matchAll(/<tr>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/g)].map((m) => text(m[1]));
-		}
-		if (bare === 'systems/statuses/') {
+		if (/^community\/((star|mineral|beast|plant|spirit|intellect)\/)?$/.test(bare) || bare === 'systems/statuses/') {
 			return [...content(path).matchAll(/<tr>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/g)].map((m) => text(m[1]));
 		}
 		return [];
