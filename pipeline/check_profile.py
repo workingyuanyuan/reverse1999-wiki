@@ -229,7 +229,6 @@ def check_statuses(gl, cn):
 	"""The effect column of the Statuses page in every language, against skill_eff_desc.json: the rows
 	come in the order of records/statuses.json, and each effect cell is the game's text of that id
 	(the mainland client's on zh-cn) or, for a status the global client lacks, the one phrase saying so."""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
 	from write_systems import NO_GL_TEXT
 	st = json.loads((ROOT / 'records' / 'statuses.json').read_text())
 	ids = [r['id'] for sec in st['sections'] for r in sec['rows']]
@@ -260,7 +259,6 @@ def check_psychubes(argv, gl, cn):
 	"""The effect section of every Psychube page (pipeline/psychube.py), against equip_skill.json and
 	the language files: each paragraph is a label of ours (an Amplification level) and baseDesc of
 	that level, the mainland client's on zh-cn pages, the global client's elsewhere."""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
 	from psychube import AMP, EFFECT_HEAD, NAMES_HEAD
 	cubes = json.loads((ROOT / 'records' / 'psychubes.json').read_text())['psychubes']
 	rows = {srv: {} for srv in ('gl', 'cn')}
@@ -317,7 +315,6 @@ def check_kits(argv):
 	what is left must be our labels (section names, a rank, Insight, Portray or Epiphany with its
 	number) or the arcanist's name.
 	"""
-	sys.path.insert(0, str(ROOT / 'pipeline'))
 	from kit_text import GAME_KIT, LAB, SEC, KEY, arcanist_name
 	faults = pages = 0
 	for slug in sorted(s for s in GAME_KIT if not argv or s in argv):
