@@ -3,6 +3,7 @@
   python3 -I pipeline/psychube.py list                       slug, rarity and names of every Psychube
   python3 -I pipeline/psychube.py text <slug> [lang ...]     effect text by Amplification (default zh-CN en)
   python3 -I pipeline/psychube.py write <lang> <slug|all> ...   page skeletons (never overwrites)
+  python3 -I pipeline/psychube.py effects                    the game's effect text in every page
   python3 -I pipeline/psychube.py check <page.md> ...        exit 1 on a difference
   python3 -I pipeline/psychube.py indexes                    the four index pages in en, zh-tw, ja, ko; records/psychubes.json
   python3 -I pipeline/psychube.py art                        put the art line and credits of records/art-psychubes.json in every page
@@ -17,7 +18,7 @@ equip_break_attr.json at the highest break level, in tenths of a percent. The ga
 recommendations are character_recommend.json, field equipRec.
 
 The skeleton holds the frontmatter but description and caveat, the profile table and the names
-table; the writer restates the effect in the marked places. `check` fails on a changed generated
+table; `effects` then puts the game's effect text between the two tables. `check` fails on a changed generated
 block, a mark left, or a number in the written parts that is not in the game text of that
 Psychube (any language, any Amplification).
 """
@@ -256,9 +257,7 @@ def skeleton(slug, lang):
 	fm = ['---', b['title'], 'description: "<!-- WRITE: one sentence, what the Psychube is and does -->"', b['appliesTo'],
 		'caveat: "<!-- WRITE: the one qualifier a reader most likely misses -->"', b['lastVerified']]
 	fm += ([b['aliases']] if b['aliases'] else []) + ([b['art']] if 'art' in b else []) + [b['sources'], '---', '']
-	body = ([b['art line'], ''] if 'art line' in b else []) + [b['profile'], '', f'## {t["sec"]["effect"]}', '',
-		'<!-- WRITE: the effect in our words, every value that changes given for Amplification 1 to 5 as 16/20/24/28/32% -->', '',
-		f'## {t["sec"]["names"]}', '', b['names'], '']
+	body = ([b['art line'], ''] if 'art line' in b else []) + [b['profile'], '', f'## {t["sec"]["names"]}', '', b['names'], '']
 	return '\n'.join(fm + body)
 
 
