@@ -1,7 +1,7 @@
 ---
 title: "Anjo Nala"
 description: "Anjo Nala is a 6-star Beast arcanist who deals Mental DMG and binds an ally to cast its Ultimate."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The ally Anjo Nala binds cannot gain Moxie or cast its Ultimate on its own; it casts one only inside her Ultimate, which costs it 50% of its current HP (15% from Euphoria level 2)."
 lastVerified: 2026-11-22
 aliases:

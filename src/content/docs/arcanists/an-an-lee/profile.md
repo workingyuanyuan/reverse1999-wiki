@@ -1,8 +1,8 @@
 ---
 title: "An-an Lee profile"
 description: "An-an Lee has 4 garments and 34 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9), English text"
-caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0), English text"
+caveat: "The text is the global client's, version 4.0; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
   - "泥鯭的士 檔案"

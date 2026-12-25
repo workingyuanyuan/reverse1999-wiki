@@ -1,7 +1,7 @@
 ---
 title: "Statuses"
 description: "Reverse: 1999 statuses are positive or negative: a dispel removes positive ones, Purify removes negative ones."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1); global client 112.0.1112 (version 3.9)"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.2); global client 112.0.1112 (version 4.0)"
 caveat: "Petrify ends when the holder takes a Reality DMG attack and Freeze when it takes a Mental DMG attack, so an attack of that type frees a controlled enemy."
 lastVerified: 2026-11-23
 aliases:

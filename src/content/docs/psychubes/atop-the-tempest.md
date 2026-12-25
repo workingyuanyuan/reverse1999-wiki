@@ -1,7 +1,7 @@
 ---
 title: "Atop the Tempest"
 description: "Atop the Tempest is a 6-star ATK Psychube for Star Pursuit arcanists."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The damage bonus needs a Star carrier, and the Pursuit DMG Bonus stacks are removed after Full Pursuit."
 lastVerified: 2026-11-23
 aliases:

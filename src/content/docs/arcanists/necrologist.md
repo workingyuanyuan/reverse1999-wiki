@@ -1,7 +1,7 @@
 ---
 title: "Necrologist"
 description: "Necrologist is a 5-star Mineral arcanist who deals Mental DMG, strips enemy buffs and keeps allies alive."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Ultimate gives Prayer and DMG Dealt to the other allies only; she gets her own Prayer once, on entering battle, from Insight 1."
 lastVerified: 2026-11-22
 aliases:

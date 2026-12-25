@@ -1,7 +1,7 @@
 ---
 title: "Enigma"
 description: "Enigma is a 6-star Intellect Dynamo support who deals Reality DMG and guards the team with Bastion."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Enigma's Bastion, which guards the whole team, cannot coexist with a Shield."
 lastVerified: 2026-11-22
 aliases:

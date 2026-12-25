@@ -1,7 +1,7 @@
 ---
 title: "Cornerstone"
 description: "Cornerstone is a 6-star Mineral DPS who deals Reality DMG through ripostes fed by the damage her team avoids."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Cornerstone's Ultimate deals no damage when cast: it starts Delivery Process, and its attack, Delivery Feedback, comes at the end of the enemy round."
 lastVerified: 2026-11-22
 aliases:

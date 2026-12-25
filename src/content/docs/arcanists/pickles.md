@@ -1,7 +1,7 @@
 ---
 title: "Pickles"
 description: "Pickles is a 6-star Mineral arcanist who deals Mental DMG and raises the team's damage with his Ultimate."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Pickles gains Clarified Topic only at the end of a round in which he actively cast no incantation, and each enhanced card uses one stack."
 lastVerified: 2026-11-22
 aliases:

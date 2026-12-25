@@ -1,7 +1,7 @@
 ---
 title: "Igor"
 description: "Igor is a 6-star Beast arcanist who deals Reality DMG with an Ultimate he casts on his own at round end."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1457 (version 4.2)"
 caveat: "Igor never gets an Ultimate card: he casts his Ultimate by himself at the end of a round, for 8 Moxie (6 from Portrait 5)."
 lastVerified: 2026-11-22
 aliases:

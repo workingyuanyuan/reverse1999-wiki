@@ -1,7 +1,7 @@
 ---
 title: "Reverse: 1999 wiki"
 description: "Reverse: 1999 is Bluepoch's time-travel strategy RPG; mainland China release 2023-05-31, global 2023-10-26."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1) and global client 112.0.1112 (version 3.9)"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1422 (version 4.1) and global client 112.0.1112 (version 4.0)"
 caveat: "The mainland China service runs about two versions ahead of the global service: arcanists out on the mainland are not yet in the global game."
 lastVerified: 2026-11-22
 aliases:

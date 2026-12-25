@@ -1,7 +1,7 @@
 ---
 title: "Huntsworn Lilya"
 description: "Huntsworn Lilya is a 6-star Star Pursuit DPS who deals Reality DMG."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Huntsworn Lilya is a separate arcanist from Lilya, another 6-star Star arcanist."
 lastVerified: 2026-11-22
 aliases:

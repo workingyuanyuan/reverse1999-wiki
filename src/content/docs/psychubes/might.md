@@ -1,7 +1,7 @@
 ---
 title: "Might Psychubes"
 description: "Reverse: 1999 has 19 Psychubes that add Incantation Might or Ultimate Might."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The extra stat is the value at max level; a Psychube whose name says not yet official is in the mainland China client only."
 lastVerified: 2026-11-23
 aliases:

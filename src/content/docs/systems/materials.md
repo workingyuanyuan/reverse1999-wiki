@@ -1,7 +1,7 @@
 ---
 title: "Materials"
 description: "Reverse: 1999 has 72 materials for Insight, Resonance, Psychubes and the Wilderness; 41 can be crafted."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "A stage code marked Hard is the Hard Mode of that main-story stage, which drops other materials than its Story Mode."
 lastVerified: 2026-12-09
 aliases:

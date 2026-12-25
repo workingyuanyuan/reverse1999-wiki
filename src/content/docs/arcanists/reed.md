@@ -1,7 +1,7 @@
 ---
 title: "Reed"
 description: "Reed is a 4-star Plant support who deals Mental DMG and shares her cycling Wither and Bloom stage with allies."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Reed's Ultimate gives the other allies a copy of whichever Wither and Bloom stage she holds when she casts it, and she cannot cast it at all in stage I."
 lastVerified: 2026-11-22
 aliases:

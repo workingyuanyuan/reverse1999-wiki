@@ -1,7 +1,7 @@
 ---
 title: "Marsha"
 description: "Marsha is a 6-star Beast arcanist who deals Reality DMG, shields the team and burns enemies (Lingering Glow)."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The Burden Unspoken that Frontline Care casts when an ally is hit is always rank 1 and gets no Critical Rate bonus; only her own cast adds it and removes debuffs."
 lastVerified: 2026-11-22
 aliases:

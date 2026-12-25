@@ -1,7 +1,7 @@
 ---
 title: "Ezra"
 description: "Ezra is a 6-star Star support who pays HP to shield the team and plants mushrooms that buff or debuff."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Both of Ezra's incantations cost him part of his current HP: 15% at ranks 1 and 2, 10% at rank 3."
 lastVerified: 2026-11-22
 aliases:

@@ -1,7 +1,7 @@
 ---
 title: "Resource stages"
 description: "Reverse: 1999 has 8 kinds of resource stage, each of 4 to 7 stages that cost 12 to 30 Cellular Activity."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Spirit arcanists take the Insight materials of Sylvanus Shape and Brutes Wilds, Intellect arcanists those of Mountain Echoes and Starfall Locale."
 lastVerified: 2026-12-09
 aliases:

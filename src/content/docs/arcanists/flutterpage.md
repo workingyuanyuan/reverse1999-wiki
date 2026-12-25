@@ -1,7 +1,7 @@
 ---
 title: "Flutterpage"
 description: "Flutterpage is a 6-star Star arcanist who deals Reality DMG and adds damage to every ally's attacks."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Force Field follows her Gust stacks only at the start of a round: Paper Parade at 5, Wave of Sheets at 15, Adieu, Mother Earth at 25."
 lastVerified: 2026-11-22
 aliases:

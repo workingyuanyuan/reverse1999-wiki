@@ -1,7 +1,7 @@
 ---
 title: "Semmelweis"
 description: "Semmelweis is a 6-star Mineral arcanist who spends HP to deal Reality DMG and buff the team; she has Euphoria."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Ultimate takes 20% of current HP from every ally, not only from her; her Blood Domain then turns the missing HP into DMG Bonus."
 lastVerified: 2026-11-22
 aliases:

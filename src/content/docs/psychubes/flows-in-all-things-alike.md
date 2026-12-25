@@ -1,7 +1,7 @@
 ---
 title: "Flows in All Things Alike"
 description: "Flows in All Things Alike is a 6-star Critical and Support Psychube for Star Pursuit teams."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The Critical DMG bonus needs a Star carrier, and the team Pursuit DMG Bonus comes only from the carrier's extra-action attacks."
 lastVerified: 2026-11-23
 aliases:

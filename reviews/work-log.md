@@ -240,3 +240,13 @@ Written by Claude Opus 5.6 in the unattended upstream stage. `records/sources.js
 - Aisling's Portrait 1 text changed on the mainland too; she has no page yet.
 - `upstream/held.json` is emptied: its five garments lines are no longer reported, because the pins already hold that data. The garment pages are still not rewritten: `garments.py check` fails on 12 counts, which needs a change to the script.
 - Checked by script against the cached tables: `scaffold.py check` (20 pages), `check_profile.py`, `check_pairs.py`, no problem. No independent reader: every changed sentence is the game's own text. Prose ledger: no unread unit. `upstream.py` with the Story Compendium note left out (it needs `gh`): 0 differences.
+
+## 2026-12-25: version labels of the client builds
+
+Written by Claude Opus 5.6 (delegated session). The pages called mainland 113.0.1455 and 113.0.1457 version 4.1 and global 112.0.1112 and 112.0.1113 version 3.9, because the versions were constants in four scripts while the pins moved. They are 4.2 and 4.0.
+
+- Mainland 4.2: the activity table of 113.0.1455 holds 荒野或仙境 and 4.2活动掉落 (ids 14201 to 14235), absent from 113.0.1422; the mainland official site gives 荒野或仙境 as version 4.2.0, updated 2026-12-10, and the game's Bilibili account announced it for that day.
+- Global 4.0: the tables of 112.0.1112 add Pa gur yv y porthaur? (ids 14001 to 14043) and the banners of Huntsworn Lilya and Drake, absent from 111.0.1077 and 111.0.1080; the official Japanese X account announced the maintenance for version 4.0 on 2026-12-17 (read in a search result, since X refuses the fetch).
+- 113.0.1422 stays 4.1; 111.0.1077 and 111.0.1080 stay 3.9.
+- `fetch_data.py` now writes `version` beside `build` in `records/sources.json`, read from the banner pictures in `summon_pool.json`; it gives the versions above for all seven builds. `scaffold.py`, `profile.py`, `story.py` and `garments.py` read it from there.
+- 578 pages changed in the label beside the four builds and in the profile caveat that names the version, by script, in all five languages; nothing else on them was read again, so `lastVerified` stays.

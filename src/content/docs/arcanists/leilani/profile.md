@@ -1,8 +1,8 @@
 ---
 title: "Leilani profile"
 description: "Leilani has 2 garments and 33 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
-caveat: "The text is the global client's, version 3.9; the mainland client is two versions ahead."
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0), English text"
+caveat: "The text is the global client's, version 4.0; the mainland client is two versions ahead."
 lastVerified: 2026-11-24
 aliases:
   - "莉拉妮 檔案"

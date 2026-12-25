@@ -1,7 +1,7 @@
 ---
 title: "Narcissus"
 description: "Narcissus is a 6-star Beast healer who raises the team's Ultimate Might and shields allies with Ripple."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her team Ultimate Might buff, the cleanse of Go Go Daffodil and Oracle's Riddle work only while she is in Zero-Proof Revelry, which her Ultimate gives for 3 rounds."
 lastVerified: 2026-11-22
 aliases:

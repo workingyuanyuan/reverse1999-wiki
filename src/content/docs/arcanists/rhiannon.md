@@ -1,7 +1,7 @@
 ---
 title: "Rhiannon"
 description: "Rhiannon is a 6-star Beast support who deals Mental DMG, buffs the team and gives it an extra round."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Raptor Kinship starts at 0% charge and needs 100% before it gives the team an extra round; Insight III starts it at 70%."
 lastVerified: 2026-11-22
 aliases:

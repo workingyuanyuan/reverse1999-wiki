@@ -1,7 +1,7 @@
 ---
 title: "Lopera"
 description: "Lopera is a 6-star Beast support who deals Reality DMG, inflicts Burn and arms allies with Bullets."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1457 (version 4.2)"
 caveat: "Double Backups gives Incantation Bullets only to allies in front of Lopera and Ritual Bullets only to allies behind her, and it makes them from her own Flaming Bullets."
 lastVerified: 2026-11-22
 aliases:
