@@ -1,7 +1,7 @@
 ---
 title: "Willow"
 description: "Willow is a 6-star Plant arcanist who deals Mental DMG through Poison and Hag's Bane; she has Euphoria."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Ancient Ritual costs more Moxie each round it lasts; when her Moxie falls short, Willow casts Ending Pose and the channel ends."
 lastVerified: 2026-11-22
 aliases:

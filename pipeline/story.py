@@ -336,9 +336,9 @@ def fit(lang, options, **kw):
 def frontmatter(lang, title, desc, aliases):
 	t = T[lang]
 	if lang == 'zh-cn':
-		applies, caveat = t['applies_cn'].format(b=g.CN['build'], v='4.1'), t['caveat_cn']
+		applies, caveat = t['applies_cn'].format(b=g.CN['build'], v=g.CN['version']), t['caveat_cn']
 	else:
-		applies, caveat = t['applies_gl'].format(b=g.GL['build'], v='3.9'), t['caveat_gl']
+		applies, caveat = t['applies_gl'].format(b=g.GL['build'], v=g.GL['version']), t['caveat_gl']
 	al = [a for a in dict.fromkeys(aliases) if a != title]
 	url = {'tree': TREE, 'gl': g.GL_JSON + 'episode.json'}
 	src = '\n'.join(f'  - title: "{q(s.format(c=COMMIT[:7], gl=g.GL["build"]))}"\n    url: {url[k]}' for s, k in t['src'])

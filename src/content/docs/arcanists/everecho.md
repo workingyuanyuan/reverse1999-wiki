@@ -1,7 +1,7 @@
 ---
 title: "Everecho"
 description: "Everecho is a 6-star Mineral Conduit arcanist who heals the team and raises its damage with Past Shadows."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1457 (version 4.2)"
 caveat: "Tomorrow's Hope, her heal, can be cast only by spending a stack of Long-Lost Light from a Light's Might Energy card; without one, her Conduit falls back to Yesterday's Yearning."
 lastVerified: 2026-11-22
 aliases:

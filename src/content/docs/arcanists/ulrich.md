@@ -1,7 +1,7 @@
 ---
 title: "Ulrich"
 description: "Ulrich is a 6-star Intellect arcanist who deals Reality DMG and powers the team through a Dynamo array."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Ulrich's Euphoria is out only on the mainland China service."
 lastVerified: 2026-11-22
 aliases:

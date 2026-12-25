@@ -1,7 +1,7 @@
 ---
 title: "Jiu Niangzi"
 description: "Jiu Niangzi is a 6-star Mineral arcanist who deals Reality DMG, stacks Liquor and casts follow-up attacks."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Ultimate spends 6 Liquor for Penetration Rate +100% only when she holds 6 or more; with fewer, she gains 6 Liquor and 2 Cheers instead."
 lastVerified: 2026-11-22
 aliases:

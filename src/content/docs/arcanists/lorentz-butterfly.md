@@ -1,7 +1,7 @@
 ---
 title: "Lorentz Butterfly"
 description: "Lorentz Butterfly is a 6-star Intellect arcanist who deals Mental DMG and supports Lingering Glow teams."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her team bonus to DMG Bonus and Incantation Might grows with the number of Lingering Glow allies (1, 2 or 3) and counts at most 600 Lingering Glow."
 lastVerified: 2026-11-22
 aliases:

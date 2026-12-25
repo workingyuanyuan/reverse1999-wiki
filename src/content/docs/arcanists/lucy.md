@@ -1,7 +1,7 @@
 ---
 title: "Lucy"
 description: "Lucy is a 6-star Intellect arcanist who deals Reality DMG, runs on Dynamo stacks and reinforces her own cards."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Lucy's cards are reinforced one at a time, each by an Advancement earned for every 20 Dynamo the team gains; her Ultimate is reinforced only after all three of her incantations are."
 lastVerified: 2026-11-22
 aliases:

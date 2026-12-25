@@ -1,7 +1,7 @@
 ---
 title: "Release dates"
 description: "Most Reverse: 1999 arcanists reach the global service 78 to 209 days after the mainland China service."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The global service has brought arcanists between 0 and 209 days after the mainland service; an arcanist out only on the mainland service has no global date until one is announced."
 lastVerified: 2026-11-23
 aliases:

@@ -1,7 +1,7 @@
 ---
 title: "Ulu"
 description: "Ulu is a 5-star Mineral arcanist who deals Mental DMG, spreads Burn and buffs the whole team."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Ultimate doubles only its DMG Dealt bonus, and only while the enemies carry 15 or more stacks of Burn in total; the DMG Taken reduction stays at 15%."
 lastVerified: 2026-11-22
 aliases:

@@ -1,7 +1,7 @@
 ---
 title: "Liang Yue"
 description: "Liang Yue is a 6-star Star arcanist who deals Reality DMG, grants the team Immunity and damage reduction."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Talons and Bane of All Evil work only while Arise, Qiangliang! from her Ultimate lasts; when it ends, all her talons are cleared."
 lastVerified: 2026-11-22
 aliases:

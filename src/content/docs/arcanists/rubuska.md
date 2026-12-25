@@ -1,7 +1,7 @@
 ---
 title: "Rubuska"
 description: "Rubuska is a 6-star Mineral healer and Bloodtithe support who deals Reality DMG based on her Max HP."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "While Rubuska is on the field, Shadow Friend costs every ally 10% of current HP at the start of each round; that HP loss feeds Shadow Cloak and Bloodtithe."
 lastVerified: 2026-11-22
 aliases:

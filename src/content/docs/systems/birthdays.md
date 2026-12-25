@@ -1,7 +1,7 @@
 ---
 title: "Birthdays"
 description: "Each of the 139 arcanists of Reverse: 1999 has a birthday; 23 dates are shared by two or three."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "A birthday is a month and a day, with no year; the mainland and global clients give the same date for every arcanist in both."
 lastVerified: 2026-12-09
 aliases:

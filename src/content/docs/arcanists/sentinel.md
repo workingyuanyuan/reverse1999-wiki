@@ -1,7 +1,7 @@
 ---
 title: "Sentinel"
 description: "Sentinel is a 6-star Mineral arcanist who deals Reality DMG based on Max HP and gives allies Dread Bullets."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Sentinel's Retribution attacks and the Dread Bullets count their damage from 20% of Max HP instead of ATK."
 lastVerified: 2026-11-22
 aliases:

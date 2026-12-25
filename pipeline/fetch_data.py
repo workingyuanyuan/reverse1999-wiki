@@ -10,6 +10,7 @@ They carry no licence, so the files go to cache/ (not committed) and the pages r
 Exit 0 on success, 2 when a file could not be fetched.
 """
 import json
+import re
 import subprocess
 import sys
 import urllib.request
@@ -85,6 +86,14 @@ def fetch(key, sha, quiet=False):
 	return failed
 
 
+def game_version(key, sha):
+	"""The game version of a client, which its build number does not tell (113.0.1422 is 4.1, 113.0.1455 is 4.2):
+	the newest one that names a banner picture in summon_pool.json (v4a2_...)."""
+	rows = json.loads(path_of(key, sha, 'data/json/summon_pool.json').read_text())
+	found = (re.match(r'v(\d+)a(\d+)_', r['banner']) for r in rows)
+	return '.'.join(map(str, max((int(m[1]), int(m[2])) for m in found if m)))
+
+
 def main():
 	pins = json.loads(PINS.read_text()) if PINS.exists() else {}
 	if '--update' in sys.argv or not pins:
@@ -97,6 +106,7 @@ def main():
 		meta = json.loads(path_of(key, sha, 'data/meta.json').read_text())
 		pins[key]['build'] = meta['version']
 		pins[key]['server'] = meta['server']
+		pins[key]['version'] = game_version(key, sha)
 	PINS.write_text(json.dumps(pins, ensure_ascii=False, indent='\t') + '\n')
 	print(json.dumps(pins, ensure_ascii=False))
 	return 2 if failed else 0

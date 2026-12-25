@@ -1,7 +1,7 @@
 ---
 title: "Tennant"
 description: "Tennant is a 5-star Beast arcanist who deals Reality DMG, shields the team and lowers enemy Reality DEF."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "The shield of A Bouquet of Galaxy lasts 1 round, and its DMG Taken -20% holds only while the shield is still up."
 lastVerified: 2026-11-22
 aliases:

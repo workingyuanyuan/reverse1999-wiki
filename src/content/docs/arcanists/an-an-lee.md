@@ -1,7 +1,7 @@
 ---
 title: "An-an Lee"
 description: "An-an Lee is a 6-star Plant arcanist who deals Reality DMG and buffs the whole team; she has Euphoria."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Break Time and Exorcism Time alternate each round, so her rank-up of her rightmost incantation comes only every other round."
 lastVerified: 2026-11-22
 aliases:

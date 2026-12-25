@@ -39,7 +39,7 @@ Exit 0: no difference. 1: differences. 2: the comparison could not be made (netw
 
 ## Updating the pages
 
-1. `python3 -I pipeline/fetch_data.py --update` pins both repositories to their current head and fetches the tables.
+1. `python3 -I pipeline/fetch_data.py --update` pins both repositories to their current head and fetches the tables. After a commit set by hand, run it without `--update`: it writes the build and the game version of the pinned commits, which the pages' `appliesTo` states.
 2. `python3 -I pipeline/build_records.py` rebuilds `records/arcanists.json` and `cache/source/`.
 3. Correct the English pages named in the report, then the zh-TW, ja and ko pages; write zh-CN with `scripts/to-zh-cn.py`.
 4. Update `appliesTo` and the source links (commit and build) of every page that was read again, and its `lastVerified`.

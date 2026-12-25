@@ -1,7 +1,7 @@
 ---
 title: "White Rum"
 description: "White Rum is a 4-star Intellect arcanist who deals Reality DMG to all enemies, shifts position and dazes."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Her Ultimate can be cast only while she is in Boarding Assault, which she enters with Prepare to Board!, and casting it ends that status."
 lastVerified: 2026-11-22
 aliases:

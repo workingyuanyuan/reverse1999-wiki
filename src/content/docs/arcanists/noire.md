@@ -1,7 +1,7 @@
 ---
 title: "Noire"
 description: "Noire is a 6-star Plant arcanist who deals Mental DMG; her Ultimate grows with the Neg Status on enemies."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Noire's Euphoria takes away the random recast of her Ultimate: Genius Idea then becomes stacks of Endless Inspiration, gained at the start of a round only while she has 5 Moxie."
 lastVerified: 2026-11-22
 aliases:

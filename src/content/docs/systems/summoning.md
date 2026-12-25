@@ -1,7 +1,7 @@
 ---
 title: "Summoning and pity"
 description: "Reverse: 1999 summon rates and pity: a 1.5% 6-star rate that rises after 60 summons, a 6-star by 70."
-appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.1) and global client 112.0.1112 (version 3.9); the rules of the banner types both clients have read the same"
+appliesTo: "Reverse: 1999, mainland China client 113.0.1455 (version 4.2) and global client 112.0.1112 (version 4.0); the rules of the banner types both clients have read the same"
 caveat: "Only Time-limited Banners share the pity count and carry it to the next one; that rule names the count and the raised rate, while the guarantee after a lost 50/50 names the current rate-up arcanist."
 lastVerified: 2026-12-16
 aliases:

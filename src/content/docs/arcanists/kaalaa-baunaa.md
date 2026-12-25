@@ -1,7 +1,7 @@
 ---
 title: "Kaalaa Baunaa"
 description: "Kaalaa Baunaa is a 6-star Mineral arcanist who deals Mental DMG with planet buffs and follow-up attacks."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Kaalaa Baunaa carries at most 3 planets of all kinds together (4 from Portrait 1), and her Ultimate removes all of them before it hits."
 lastVerified: 2026-11-22
 aliases:

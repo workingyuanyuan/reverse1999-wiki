@@ -1,7 +1,7 @@
 ---
 title: "Corvus"
 description: "Corvus is a 6-star Intellect arcanist who deals Mental DMG and builds a team-buffing array with Dynamo."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1457 (version 4.2)"
 caveat: "Her follow-up attack Sew It All Up deals its extra damage only at Pulsing Field Lv.2 and Lv.3, which need 50 and 120 Dynamo poured into the field."
 lastVerified: 2026-11-22
 aliases:

@@ -1,7 +1,7 @@
 ---
 title: "Pickles profile"
 description: "Pickles has 3 garments and 35 voice lines in the global client."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9), English text"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0), English text"
 caveat: "A voice line with a garment name in brackets after its label plays only while Pickles wears that garment."
 lastVerified: 2026-11-24
 aliases:

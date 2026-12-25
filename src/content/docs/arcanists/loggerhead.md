@@ -1,7 +1,7 @@
 ---
 title: "Loggerhead"
 description: "Loggerhead is a 5-star Plant healer who deals Mental DMG and spreads Neg Status effects through counters."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Loggerhead heals only allies in Memory Replay, by 1.2% of their own Max HP for each Clear Headed stack she holds at the end of the round."
 lastVerified: 2026-11-22
 aliases:

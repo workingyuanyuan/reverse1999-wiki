@@ -1,7 +1,7 @@
 ---
 title: "Ramona"
 description: "Ramona is a 6-star Plant arcanist who deals Mental DMG through Poison and rewrites allied incantations."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Marigold Method fires only when an ally actively casts an incantation rewritten with Possessed, and each rewrite lasts 1 round."
 lastVerified: 2026-11-22
 aliases:

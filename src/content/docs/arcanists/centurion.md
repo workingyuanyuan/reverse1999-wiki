@@ -1,7 +1,7 @@
 ---
 title: "Centurion"
 description: "Centurion is a 6-star Beast arcanist whose Reality DMG grows with the Moxie she holds; she has Euphoria."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "From her second Epiphany on, Centurion builds Nexus Points instead of Moxie, and every effect that counted Moxie counts those points."
 lastVerified: 2026-11-22
 aliases:

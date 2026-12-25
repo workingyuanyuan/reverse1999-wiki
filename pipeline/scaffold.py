@@ -38,7 +38,7 @@ CN_LUA = f'https://github.com/St-Pavlov-Foundation/re1999-data/blob/{CN["commit"
 GL_TREE = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/{GL["commit"]}/data/json'
 GL_CHAR = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/json/character.json'
 GL_EN = f'https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/{GL["commit"]}/data/configs/language/language_en.json'
-CN_VER, GL_VER = '4.1', '3.9'
+CN_VER, GL_VER = CN['version'], GL['version']
 LAST_VERIFIED = '2026-11-22'
 # Names that no client has yet in that language: translated (site AGENTS.md, Languages); the
 # Traditional Chinese one is the Simplified name converted with OpenCC s2tw.

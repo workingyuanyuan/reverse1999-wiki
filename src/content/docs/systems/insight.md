@@ -1,7 +1,7 @@
 ---
 title: "Insight and levels"
 description: "Reverse: 1999 Insight: 5- and 6-star arcanists reach level 60 at Insight III, 2- to 4-star ones level 50."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Insight resets the arcanist to level 1 with a higher cap; 2-, 3- and 4-star arcanists stop at Insight II, level 50."
 lastVerified: 2026-11-23
 aliases:

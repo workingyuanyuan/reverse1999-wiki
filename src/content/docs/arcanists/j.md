@@ -1,7 +1,7 @@
 ---
 title: "J"
 description: "J is a 6-star Beast arcanist who deals Reality DMG with Burn and ripostes and shields allies; he has Euphoria."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "J's own Burn hurts him each time he attacks: 50% less, never below 15% HP, and only from Euphoria level 1 is he immune to it."
 lastVerified: 2026-11-22
 art:

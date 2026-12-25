@@ -1,7 +1,7 @@
 ---
 title: "Nautika"
 description: "Nautika is a 6-star Spirit Bloodtithe arcanist who spends her own HP to deal Reality DMG based on Max HP."
-appliesTo: "Reverse: 1999, global client 112.0.1112 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1112 (version 4.0) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "Nautika's Ultimate does not use Moxie: it opens at 8 Faith, and she gains 1 Faith each time the team's Bloodtithe rises."
 lastVerified: 2026-11-22
 aliases:

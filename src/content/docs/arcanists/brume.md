@@ -1,7 +1,7 @@
 ---
 title: "Brume"
 description: "Brume is a 6-star Beast arcanist who deals Mental DMG with extra-action attacks, Burn and an electric field."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 3.9) and mainland China client 113.0.1457 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1457 (version 4.2)"
 caveat: "End of the Ride, her extra-action attack on all enemies, comes only from the Insight 3 passive, and only when one Prismatic Power channel consumes at least 40 stacks of Thermoelectric Conversion."
 lastVerified: 2026-11-22
 aliases:

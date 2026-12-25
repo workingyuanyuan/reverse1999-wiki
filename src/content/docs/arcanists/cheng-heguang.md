@@ -1,7 +1,7 @@
 ---
 title: "Cheng Heguang"
 description: "Cheng Heguang is a 6-star Star arcanist who deals Reality DMG and follows up after each ally's attack."
-appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.1)"
+appliesTo: "Reverse: 1999, global client 111.0.1080 (version 3.9) and mainland China client 113.0.1455 (version 4.2)"
 caveat: "His Ultimate destroys all of his incantations, and for 2 rounds after it the team draws 2 fewer incantations while his draws turn into his allies' incantations."
 lastVerified: 2026-11-22
 aliases:
