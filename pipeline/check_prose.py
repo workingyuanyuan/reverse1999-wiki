@@ -77,6 +77,18 @@ def body_of(text):
     return text[m.end():] if m else text
 
 
+def patterns_in(text, allowed, jako):
+    """The patterns of each kind that match anywhere in the text. No pattern crosses a line, so only
+    these can match one of its lines; one search of the page replaces a search of every line."""
+    out = {}
+    for kind, pats in PATTERNS.items():
+        if kind not in allowed:
+            found = [p for p in pats + (PATTERNS_JAKO[kind] if jako else []) if re.search(p, text, flags=re.I)]
+            if found:
+                out[kind] = found
+    return out
+
+
 def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|zh-cn/|ja/|ko/)?', '', norm)
@@ -114,13 +126,16 @@ def check(path):
     # hold the game's names, the game's text and links.
     if rel == 'systems/statuses.md':
         lines = ['' if l.startswith('| ') else l for l in lines]
+    rows = []
     for n, line in enumerate(lines, 1):
         if re.match(r'\[\^\w+\]:', line):
             continue  # a footnote's note names its source on purpose
-        for kind, pats in PATTERNS.items():
-            if kind in allowed:
-                continue
-            for p in pats + (PATTERNS_JAKO[kind] if jako else []):
+        rows.append((n, line))
+    # '\0' between the lines: a pattern with \s must not look past the end of its line.
+    found = patterns_in('\n\0\n'.join(line for _, line in rows), allowed, jako)
+    for n, line in rows if found else ():
+        for kind, pats in found.items():
+            for p in pats:
                 m = re.search(p, line, flags=re.I)
                 if m:
                     hits.append(f'{kind:6} {path}:{n}: "{m.group(0)}" in: {line.strip()[:90]}')
