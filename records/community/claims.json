@@ -72833,10 +72833,10 @@
    "reply": 326577853744,
    "topic": "portray",
    "text": {
-    "en": "Full Portrait comes to nearly 80% over Portrait 0; the creator counts 1, 2 and 5 as the larger steps.",
-    "zh-tw": "滿塑造比 0 塑造總共提升將近 80%；創作者認為提升較大的是 1、2、5 塑造。",
-    "ja": "完全塑造は塑造0より合計で80%近く伸びる。投稿者が伸びの大きい段階とするのは塑造1、2、5。",
-    "ko": "풀 형상은 형상 0보다 총 80% 가까이 오르며, 제작자가 상승 폭이 큰 단계로 꼽는 것은 형상 1, 2, 5다."
+    "en": "Full Portrait comes to nearly 80% over Portrait 0; the creator counts 1, 2 and 5 as the larger steps, and says the gain of Portrait 1 and those of {arc:诺谛卡}'s Portraits dilute each other.",
+    "zh-tw": "滿塑造比 0 塑造總共提升將近 80%；創作者認為提升較大的是 1、2、5 塑造，其中 1 塑的提升會與{arc:诺谛卡}的塑造互相稀釋。",
+    "ja": "完全塑造は塑造0より合計で80%近く伸びる。投稿者が伸びの大きい段階とするのは塑造1、2、5で、塑造1の伸びは{arc:诺谛卡}の塑造と互いに薄め合うという。",
+    "ko": "풀 형상은 형상 0보다 총 80% 가까이 오르며, 제작자가 상승 폭이 큰 단계로 꼽는 것은 형상 1, 2, 5이며, 형상 1의 상승분은 {arc:诺谛卡}의 형상과 서로 희석된다고 한다."
    }
   },
   {
@@ -73781,10 +73781,10 @@
    "at": 634,
    "topic": "play",
    "text": {
-    "en": "If it will not come in that round without {arc:哑谜}'s Ultimate, {arc:乌尔里希} plays one Channel card before his Ultimate, with two more still in hand, and {arc:露西} casts her reinforced Ultimate and one reinforced incantation; with the 5 Ciphertext she carried over, the round just reaches 120.",
-    "zh-tw": "沒有{arc:哑谜}大招又觸發不出第二次時，就讓{arc:乌尔里希}開大前先出一張吟誦牌，手上仍留兩張；{arc:露西}照樣放昇華的大招和一張昇華小技能，再加上她留存的 5 層密文，剛好 120 點。",
-    "ja": "{arc:哑谜}のアルティメットがなく2回目も出ないときは、{arc:乌尔里希}のアルティメットの前にチャネルカードを1枚使って手札に2枚残し、{arc:露西}は進化したアルティメットと進化したスペル1枚を使う。彼女が持ち越した暗号文5と合わせてちょうど120に届く。",
-    "ko": "{arc:哑谜}의 최종 술식이 없고 두 번째도 나오지 않으면 {arc:乌尔里希}의 최종 술식 전에 음송 카드를 한 장 쓰고 손에 두 장을 남기며, {arc:露西}는 업그레이드된 최종 술식과 업그레이드된 주문 한 장을 쓴다. 그녀가 넘겨 온 암호문 5와 합쳐 딱 120이 된다."
+    "en": "If it will not come in that round without {arc:哑谜}'s Ultimate, {arc:乌尔里希} plays one Channel card before his Ultimate, with two more still in hand, and {arc:露西} casts her reinforced Ultimate and one reinforced incantation; with the 5 Ciphertext she carried over, the round just reaches 120, if both Analyses are active.",
+    "zh-tw": "沒有{arc:哑谜}大招又觸發不出第二次時，就讓{arc:乌尔里希}開大前先出一張吟誦牌，手上仍留兩張；{arc:露西}照樣放昇華的大招和一張昇華小技能，再加上她留存的 5 層密文，剛好 120 點（兩種分析都要在）。",
+    "ja": "{arc:哑谜}のアルティメットがなく2回目も出ないときは、{arc:乌尔里希}のアルティメットの前にチャネルカードを1枚使って手札に2枚残し、{arc:露西}は進化したアルティメットと進化したスペル1枚を使う。彼女が持ち越した暗号文5と合わせてちょうど120に届く（両方の解析が付いていること）。",
+    "ko": "{arc:哑谜}의 최종 술식이 없고 두 번째도 나오지 않으면 {arc:乌尔里希}의 최종 술식 전에 음송 카드를 한 장 쓰고 손에 두 장을 남기며, {arc:露西}는 업그레이드된 최종 술식과 업그레이드된 주문 한 장을 쓴다. 그녀가 넘겨 온 암호문 5와 합쳐 딱 120이 된다(두 분석이 모두 있어야 한다)."
    }
   },
   {

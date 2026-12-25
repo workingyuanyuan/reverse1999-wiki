@@ -158,7 +158,7 @@ sources:
 |  | 麒麟Kt |
 | --- | --- |
 | Reason | Her added ATK dilutes Nautika's high Portraits, which mostly raise the same ATK part of the damage formula, through Max HP and the rate at which it counts as ATK. |
-| Tip | Full Portrait comes to nearly 80% over Portrait 0; the creator counts 1, 2 and 5 as the larger steps. |
+| Tip | Full Portrait comes to nearly 80% over Portrait 0; the creator counts 1, 2 and 5 as the larger steps, and says the gain of Portrait 1 and those of Nautika's Portraits dilute each other. |
 
 | Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/)) | Conditions |
 | --- | --- | --- |
