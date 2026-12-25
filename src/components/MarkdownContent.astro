@@ -18,7 +18,6 @@ const hasFacts = Boolean(data.lastVerified && data.sources);
 // Chinese and Japanese take full-width punctuation; English and Korean take Latin punctuation.
 const cjk = ['zh-TW', 'zh-CN', 'ja'].includes(localeOf(id).lang);
 const p = cjk ? { sep: '：', stop: '。', list: '、' } : { sep: ': ', stop: '. ', list: ', ' };
-const sep = p.sep;
 // An arcanist's profile and a story stage show no answer line (hidesAnswer in site.mjs).
 const showAnswer = hasFacts && !hidesAnswer(id);
 const agentNote = hasFacts
@@ -83,7 +82,7 @@ const agentNote = hasFacts
 			<>
 				<dt>{t.art}</dt>
 				<dd>
-					{t.artBy}{sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
+					{t.artBy}{p.sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
 				</dd>
 			</>
 		)
