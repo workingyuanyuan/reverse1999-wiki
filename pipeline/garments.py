@@ -41,13 +41,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gamedata as g  # noqa: E402
+from profile import LIMIT, q  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
 VERIFIED = '2026-12-10'
 LANGS = ['en', 'zh-tw', 'ja', 'ko']
 GLK = {'en': 'en', 'zh-tw': 'zh-TW', 'ja': 'ja', 'ko': 'ko'}
-LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 ROUTES = ('store', 'pass', 'events')
 STORE = {'store': '510', 'pass': '801', 'events': '802'}
 # Counts read on 2026-12-10 at the pinned builds; check() fails when the tables give others.
@@ -431,10 +431,6 @@ def sale_cells(i, key, lang):
 
 
 # ---------------------------------------------------------------- pages
-
-def q(s):
-	return s.replace('\\', '\\\\').replace('"', '\\"')
-
 
 def fit(lang, options, **kw):
 	for o in options:
