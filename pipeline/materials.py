@@ -76,8 +76,8 @@ def name(kind, i, lang):
 	return n
 
 
-def num(n, lang):
-	return s.L[lang]['num'].format(n)
+def num(n):
+	return f'{n:,}'
 
 
 def stage_codes():
@@ -242,7 +242,7 @@ def materials(lang, fm):
 			rec = '—'
 			if r['recipe']:
 				ins = [t['times'].format(n=name(1, i, lang), k=n) for i, n in r['recipe']['in']]
-				ins.append(t['times'].format(n=name(2, 3, lang), k=num(r['recipe']['sharp'], lang)))
+				ins.append(t['times'].format(n=name(2, 3, lang), k=num(r['recipe']['sharp'])))
 				rec = t['sep'].join(ins)
 			groups = []
 			for f in FLAGS:
@@ -357,7 +357,7 @@ def resource_stages(lang, fm):
 	def item(p, with_n):
 		k, i = p[0], p[1]
 		n = name(k, i, lang)
-		return t['times'].format(n=n, k=num(p[-1], lang)) if with_n else n
+		return t['times'].format(n=n, k=num(p[-1])) if with_n else n
 
 	def labelled(ps):
 		"""rewardList parts: `type#id#flag` or, with a count, `type#id#flag#n`."""
