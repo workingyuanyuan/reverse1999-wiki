@@ -1,13 +1,13 @@
 ---
 title: "Rubuska guide"
-description: "The strength and play of Rubuska were evaluated by 春风满马 and 雪霁霁_ in version 4.2."
+description: "The strength and play of Rubuska were evaluated by 春风满马, 雪霁霁_ and 麒麟Kt in version 4.2."
 aliases:
   - "野樹莓攻略"
   - "ルブシカ攻略"
   - "루부스카 공략"
   - "野树莓攻略"
-appliesTo: "Version 4.2, CN server; 2 guides by 春风满马, 雪霁霁_ (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 4.2, CN server; 3 guides by 春风满马, 雪霁霁_, 麒麟Kt (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-22, 2026-12-25)"
+lastVerified: 2026-12-25
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版） (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
+  - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析 (Bilibili, 麒麟Kt, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -52,6 +54,10 @@ sources:
 | Reason | Her Euphoria raises her a great deal, but only to the level a new Bloodtithe healer should have, because she was so weak before, lacking both mechanics and numbers. |
 | Tip | By the creator's estimate, the damage increase she brings to a Bloodtithe team once she has her Euphoria totals about 40% to 50%, considerably more than before. |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Reason | While on the field she gives the team 4 control immunities a round and 3 stored Moxie. With Bloodtithe Ultimates outside the hand limit as well, she lacks only Perchta's 30% damage reduction, which the creator finds reasonable, since being hit also feeds Bloodtithe. |
+
 ## Incantations and Insight
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -69,6 +75,10 @@ sources:
 | Reason | The key change is that Bloodtithe arcanists' Ultimates no longer count toward the hand limit: before, a full hand kept buff cards and Nautika's counter card from being played. |
 | Reason | With her Euphoria, Moxie storage works for the whole team, which makes her more versatile and lets fast-cycling teammates such as Sentinel and Semmelweis cast their Ultimates freely. |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Reason | The 60% DMG Bonus of her Ultimate goes to its one target, not to the whole team. |
+
 ## Portrait
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
@@ -81,6 +91,32 @@ sources:
 | --- | --- |
 | Tip | The creator strongly advises raising her Resonance and setting its Pattern to Overindulgence: all her mechanics depend on Max HP, her Euphoria adds a damage bonus that grows with her Max HP, and Resonance can only raise her own HP. |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Tip | In the Bloodtithe team she is second in line for Resonance, right after Nautika. |
+| Tip | The Resonance Pattern the creator lists for her is Overindulgence. |
+
+## Euphoria
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Reason | Her Euphoria is worth about 2,465 HP (1,040 base HP and 18%), more than raising her Resonance from 10 to 15 (2,289); her own HP also raises the cap of Shadow Cloak. |
+| Reason | Every 200 Shadow Cloak now gives 1% Critical DMG, Incantation Might and Ultimate Might; at full Portrait every 100 does. |
+| Reason | The buff of her Ultimate lasts one round longer and gains up to 60% DMG Bonus, reached in full once she has 20,000 HP. |
+
+## Teams
+
+### Bloodtithe team
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Members | [Nautika](/arcanists/nautika/) + Aisling + [Rubuska](/arcanists/rubuska/) + [Semmelweis](/arcanists/semmelweis/) or [Rhiannon](/arcanists/rhiannon/) |
+| Note | Nautika, Aisling and Rubuska are the fixed three; Rhiannon only with high Portraits and Afflatus advantage. |
+
+| Arcanist | Psychube (麒麟Kt) | Note |
+| --- | --- | --- |
+| Rubuska | The Wandering Improviser | Her own Psychube. |
+
 ## Card play
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -90,3 +126,7 @@ sources:
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
 | --- | --- |
 | Tip | With her Euphoria, her first incantation burns the whole team's HP, as Nautika's does; hers takes 10% of current HP. When the team is short on its Ultimate cycle, playing it gives the most. |
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| Tip | Her attack card now burns 10% of the team's HP, so it is usable but no priority: Nautika's third skill and Semmelweis's Ultimate burn 20%. |

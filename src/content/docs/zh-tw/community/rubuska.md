@@ -1,13 +1,13 @@
 ---
 title: "野樹莓攻略"
-description: "野樹莓的強度與玩法，由春風滿馬、雪霽霽_在 4.2 版評測。"
+description: "野樹莓的強度與玩法，由春風滿馬、雪霽霽_、麒麟Kt在 4.2 版評測。"
 aliases:
   - "Rubuska guide"
   - "ルブシカ攻略"
   - "루부스카 공략"
   - "野树莓攻略"
-appliesTo: "4.2 版，國服；春風滿馬、雪霽霽_的 2 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 發布，2026-12-21、2026-12-22 讀取）"
-lastVerified: 2026-12-22
+appliesTo: "4.2 版，國服；春風滿馬、雪霽霽_、麒麟Kt的 3 份攻略（Bilibili、YouTube，2026-12-10 至 2026-12-11 發布，2026-12-21、2026-12-22、2026-12-25 讀取）"
+lastVerified: 2026-12-25
 caveat: "每項數字與評價都是創作者在該列條件下、於其所玩版本與伺服器的看法。"
 sources:
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴（YouTube，春風滿馬，2026-12-13）"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
   - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）（Bilibili，雪霽霽_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
+  - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析（Bilibili，麒麟Kt，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "re1999-data-global，國際版用戶端 112.0.1112：key_binding.json（預設按鍵）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global，國際版用戶端 112.0.1112：fight_technique.json（戰鬥技巧教學）"
@@ -52,6 +54,10 @@ sources:
 | 理由 | 狂想的增幅程度非常高，但其實只是把她提升到一位新薪血奶媽應有的強度，因為之前的她太弱，要機制沒機制、要數值沒數值。 |
 | 技巧 | 創作者的結論是：狂想後她對薪血隊內的傷害提升總量大約在 40% 到 50% 之間，比之前可謂相當不小。 |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 理由 | 她在場時全隊每回合 4 次免控、可儲存 3 點激情，薪血大招也不佔手牌上限，她只少了佩施塔那樣的 30% 減傷；創作者認為合理，畢竟薪血隊挨打也能攢薪血。 |
+
 ## 咒語與洞悉
 
 |  | [春風滿馬](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -69,6 +75,10 @@ sources:
 | 理由 | 關鍵點是體系內儀式不再佔用手牌上限：原本手裡的增益卡開不出來，諾諦卡的反擊卡也開不了，非常難受。 |
 | 理由 | 狂想後，激情存儲改為我方全體生效，一方面提升泛用性，另一方面讓循環過快的角色（例如瑪麗安娜、塞梅爾維斯）的儀式可以隨便開。 |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 理由 | 她大招的 60% 創傷加成只給單一目標，不是全隊。 |
+
 ## 塑造
 
 |  | [雪霽霽_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
@@ -81,6 +91,32 @@ sources:
 | --- | --- |
 | 技巧 | 非常建議提升她的共鳴並調頻饜足：她所有機制都與生命值掛鉤，狂想更依最大生命提升創傷加成，而共鳴管不著別人，只能提升她自己的生命。 |
 
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 技巧 | 在薪血隊裡，她的共鳴順位第二，僅次於諾諦卡。 |
+| 技巧 | 創作者為她列的共鳴調頻是饜足。 |
+
+## 狂想
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 理由 | 她的狂想約值 2,465 點生命（1,040 基礎生命加 18%），比共鳴 10 升到 15 的 2,289 還多；她自身的生命又會提高影子行頭的上限。 |
+| 理由 | 現在每 200 點影子行頭提供 1% 暴擊創傷、術法威力與儀式威力；滿塑造時每 100 點就有。 |
+| 理由 | 大招增益多持續 1 回合，並新增最高 60% 創傷加成，她有 2 萬生命就能吃滿。 |
+
+## 配隊
+
+### 薪血隊
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 成員 | [諾諦卡](/zh-tw/arcanists/nautika/) + 愛絲琳 + [野樹莓](/zh-tw/arcanists/rubuska/) + [塞梅爾維斯](/zh-tw/arcanists/semmelweis/)或[小瑞安儂](/zh-tw/arcanists/rhiannon/) |
+| 備註 | 諾諦卡、愛絲琳、野樹莓是固定的三人；小瑞安儂僅限高塑造且有剋制時。 |
+
+| 角色 | 心相（麒麟Kt） | 備註 |
+| --- | --- | --- |
+| 野樹莓 | 流浪即興曲 | 專屬心相。 |
+
 ## 出牌
 
 |  | [春風滿馬](https://www.youtube.com/watch?v=afrg5-vvA-U) |
@@ -90,3 +126,7 @@ sources:
 |  | [雪霽霽_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
 | --- | --- |
 | 技巧 | 狂想後，一技能和諾諦卡一樣能燒全隊的血，她的是讓己方全體失去 10% 當前生命；缺循環時直接放一技能，收益最大。 |
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
+| --- | --- |
+| 技巧 | 她的攻擊牌現在會燒全隊 10% 生命，能出但不必優先：諾諦卡的三技能與塞梅爾維斯的大招都是 20%。 |

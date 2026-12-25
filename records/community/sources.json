@@ -1421,6 +1421,90 @@
       "version": "4.1",
       "server": "cn",
       "subject": "evelyn"
+    },
+    {
+      "id": "qilin-aisling",
+      "creator": "麒麟Kt",
+      "platform": "Bilibili",
+      "title": "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析",
+      "url": "https://www.bilibili.com/video/BV1CwC6zLEQD/",
+      "published": "2026-12-10",
+      "read": "2026-12-25",
+      "seconds": 1251,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "qilin-rubuska-euphoria",
+      "creator": "麒麟Kt",
+      "platform": "Bilibili",
+      "title": "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析",
+      "url": "https://www.bilibili.com/video/BV1CwC6zLEQD/",
+      "published": "2026-12-10",
+      "read": "2026-12-25",
+      "seconds": 1251,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "rubuska"
+    },
+    {
+      "id": "xueji-aisling-play",
+      "creator": "雪霁霁_",
+      "platform": "Bilibili",
+      "title": "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解",
+      "url": "https://www.bilibili.com/video/BV1EbCxzhEgS/",
+      "published": "2026-12-11",
+      "mirror": {
+        "platform": "YouTube",
+        "title": "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解",
+        "url": "https://www.youtube.com/watch?v=Woy87_0-JzU",
+        "published": "2026-12-11"
+      },
+      "read": "2026-12-25",
+      "seconds": 971,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "baoyu-aisling",
+      "creator": "暴雨科算日记",
+      "platform": "Bilibili",
+      "title": "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣",
+      "url": "https://www.bilibili.com/video/BV1djC7zqEoV/",
+      "published": "2026-12-10",
+      "read": "2026-12-25",
+      "seconds": 319,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "baoyu-lucy",
+      "creator": "暴雨科算日记",
+      "platform": "Bilibili",
+      "title": "【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法 配队/共鸣/心相/调频/站位",
+      "url": "https://www.bilibili.com/video/BV16tWi6AEB3/",
+      "published": "2026-11-13",
+      "read": "2026-12-25",
+      "seconds": 1188,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "lucy"
+    },
+    {
+      "id": "baoyu-ulrich",
+      "creator": "暴雨科算日记",
+      "platform": "Bilibili",
+      "title": "【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法 配队/共鸣/心相/调频/站位",
+      "url": "https://www.bilibili.com/video/BV16tWi6AEB3/",
+      "published": "2026-11-13",
+      "read": "2026-12-25",
+      "seconds": 1188,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "ulrich"
     }
   ]
 }

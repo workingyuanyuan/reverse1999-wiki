@@ -186,3 +186,20 @@ Checked by Claude Sonnet (two subagents that wrote none of it, given the videos,
 Prose ledger: read by Claude Sonnet through `PROSE_READER`, 209 units with 3 flagged, then 52 with none. Two were reworded; the third, the zh-tw answer line of the Evelyn guide, was accepted with its reason. `pnpm verify` then refused a source phrase in one Japanese claim (`caozuo-evelyn` at 145); its first rewording was flagged and its second passed.
 
 `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-25: community watch, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage. Four guides in six source records, 116 claims, mainland server:
+
+- `qilin-aisling` and `qilin-rubuska-euphoria` (麒麟Kt, BV1CwC6zLEQD, first part, 1251 s, version 4.2): 28 and 10 claims. The second part is a recorded fight with music only and was not used.
+- `xueji-aisling-play` (雪霁霁_, BV1EbCxzhEgS, 971 s, version 4.2): 13 claims. The creator's YouTube upload is linked first; its sound was compared with the Bilibili copy at five points and runs in step with it, so the seconds hold for both.
+- `baoyu-aisling` (暴雨科算日记, BV1djC7zqEoV, 319 s, version 4.2): 26 claims.
+- `baoyu-lucy` and `baoyu-ulrich` (暴雨科算日记, BV16tWi6AEB3, 1188 s, version 4.1): 28 and 11 claims, many from the charts in the creator's pinned comment. The Lucy and Ulrich pages now show this guide in place of the older ones by 春风满马 (`chunfeng-lucy`, 1.9, and `chunfeng-ulrich`, 2.8), whose claims stay in the records.
+
+Read from the machine subtitles, contact sheets and full-size frames, the creators' comments and their pictures; the caption OCR was started but did not finish. Resonance codes and pull advice are not recorded. 暴雨科算日记 and 麒麟Kt were added to `watch.json`. Eight candidates were left unrecorded and are listed again.
+
+Checked by Claude Sonnet (three subagents that wrote none of it, given the videos, subtitles, comments, pictures and claims): all 115 claims of the first draft. The remarks were mostly dropped conditions (Euphoria stage 4 and 50 Dynamo for the 55 of Ulrich's Ultimate, Portrait 0 or 1 of Lucy, 小零食 for the third round of Aisling's buff), a claim that the mark is worth the same on either side of a single target, one Korean term, and nine claims that cited the wrong one of two comments. 41 claims were corrected or added and read again by the same subagents; four remarks were left, and those wordings follow the checkers' text and were not read again. Nor were two claims reworded after the prose review.
+
+Prose ledger: read by Claude Sonnet through `PROSE_READER`, 381 units with 5 flagged, then 8 with none. Three were reworded; two generated page descriptions (ja Rubuska, ko Aisling) were accepted with their reason. `pnpm verify` then refused a source phrase in two Japanese claims of `xueji-aisling-play`; both were reworded and read again.
+
+`to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.

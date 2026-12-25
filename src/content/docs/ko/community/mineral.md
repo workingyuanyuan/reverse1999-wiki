@@ -1,13 +1,13 @@
 ---
 title: "암석 영감 캐릭터 공략"
-description: "Bilibili, YouTube 공략 영상 23편이 암석 영감 캐릭터 20명에게 준 조언."
+description: "Bilibili, YouTube 공략 영상 24편이 암석 영감 캐릭터 20명에게 준 조언."
 aliases:
   - "Mineral arcanist guides"
   - "岩靈感角色攻略"
   - "岩本源キャラクター攻略"
   - "岩灵感角色攻略"
-appliesTo: "1.1~4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 问就是操作解决의 공략 23건(Bilibili, YouTube, 2023-07-06~2026-12-11 게시, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24 확인)"
-lastVerified: 2026-12-24
+appliesTo: "1.1~4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 问就是操作解决, 麒麟Kt의 공략 24건(Bilibili, YouTube, 2023-07-06~2026-12-11 게시, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25 확인)"
+lastVerified: 2026-12-25
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
   - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版） (Bilibili, 雪霁霁_, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
+  - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析 (Bilibili, 麒麟Kt, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "【重返未來1999】薪血+子彈！體系專拐更有輸出實力！瑪麗安娜0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放 (YouTube, 春风满马, 2025-06-27)"
     url: https://www.youtube.com/watch?v=CJhReycKVE0
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
@@ -105,6 +107,7 @@ sources:
 | 春风满马 | [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣](https://www.bilibili.com/video/BV1dwdoYPEJ2/) | 2025-04-12 | 중국 서버 | 2.7 버전 | [네임데이](/ko/community/name-day/) |
 | 春风满马 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | 중국 서버 | S01 버전 | [카산드라](/ko/community/kassandra/) |
 | 雪霁霁_ | [【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）](https://www.bilibili.com/video/BV1GHCLzxEPx/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [루부스카](/ko/community/rubuska/) |
+| 麒麟Kt | [【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析](https://www.bilibili.com/video/BV1CwC6zLEQD/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [루부스카](/ko/community/rubuska/) |
 | 春风满马 | [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1uEKdzgEHx/)([YouTube](https://www.youtube.com/watch?v=CJhReycKVE0)) | 2025-06-26 | 중국 서버 | 3.0 버전 | [센티널](/ko/community/sentinel/) |
 | 春风满马 | [【重返未来1999】直击反击痛点！土木学姐的终极秘诀！奠基石0塑造评测 ／ 技能讲解 心相共鸣 配队推荐 实战手法](https://www.bilibili.com/video/BV1C6Tr6rEvt/) | 2026-07-02 | 중국 서버 | 3.8 버전 | [코너스톤](/ko/community/cornerstone/) |
 | 春风满马 | [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1yA9hBFEXp/) | 2026-04-30 | 중국 서버 | 3.7 버전 | [코펠리아](/ko/community/coppelia/) |

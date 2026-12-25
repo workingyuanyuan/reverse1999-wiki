@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《重返未來：1999》玩家攻略：Bilibili、YouTube 上 96 部攻略影片對 86 名角色的建議。"
+description: "《重返未來：1999》玩家攻略：Bilibili、YouTube 上 98 部攻略影片對 86 名角色的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "1.0 至 4.2 版，國服；絕不是dd、春風滿馬、雪霽霽_、問就是操作解決、叫我棉被的 96 份攻略（Bilibili、YouTube，2023-05-31 至 2026-12-11 發布，2026-12-01、2026-12-02、2026-12-21、2026-12-22、2026-12-23、2026-12-24 讀取）"
-lastVerified: 2026-12-24
+appliesTo: "1.0 至 4.2 版，國服；絕不是dd、春風滿馬、雪霽霽_、問就是操作解決、暴雨科算日记、麒麟Kt、叫我棉被的 98 份攻略（Bilibili、YouTube，2023-05-31 至 2026-12-11 發布，2026-12-01、2026-12-02、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25 讀取）"
+lastVerified: 2026-12-25
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！（Bilibili，絕不是dd，2026-12-10）"
@@ -75,8 +75,8 @@ sources:
     url: https://www.bilibili.com/video/BV1FQ4y1L7d6/
   - title: "【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性（Bilibili，春風滿馬，2024-02-01）"
     url: https://www.bilibili.com/video/BV1NJ4m1b7dw/
-  - title: "【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2024-05-16）"
-    url: https://www.bilibili.com/video/BV1vx4y1p7FD/
+  - title: "【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法 配队/共鸣/心相/调频/站位（Bilibili，暴雨科算日记，2026-11-13）"
+    url: https://www.bilibili.com/video/BV16tWi6AEB3/
   - title: "【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路（Bilibili，春風滿馬，2024-04-11）"
     url: https://www.bilibili.com/video/BV1uC41157Td/
   - title: "【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣（Bilibili，春風滿馬，2024-05-17）"
@@ -109,8 +109,6 @@ sources:
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造（Bilibili，春風滿馬，2024-11-22）"
     url: https://www.bilibili.com/video/BV16GBvYKEv4/
-  - title: "【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春風滿馬，2025-05-19）"
-    url: https://www.bilibili.com/video/BV1yNE9zWEF4/
   - title: "【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-12）"
     url: https://www.bilibili.com/video/BV1Y4qbYBEQH/
   - title: "【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 | 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春風滿馬，2024-12-26）"
@@ -149,6 +147,8 @@ sources:
     url: https://www.bilibili.com/video/BV1JoeXzXEJ5/
   - title: "【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）（Bilibili，雪霽霽_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
+  - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析（Bilibili，麒麟Kt，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "【重返未來1999】薪血+子彈！體系專拐更有輸出實力！瑪麗安娜0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放（YouTube，春風滿馬，2025-06-27）"
     url: https://www.youtube.com/watch?v=CJhReycKVE0
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放（Bilibili，春風滿馬，2025-06-26）"
@@ -241,6 +241,12 @@ sources:
     url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
   - title: "【重返未来1999】爱丝琳角色测评解析（Bilibili，問就是操作解決，2026-12-10）"
     url: https://www.bilibili.com/video/BV1wyCLz6EyV/
+  - title: "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣（Bilibili，暴雨科算日记，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1djC7zqEoV/
+  - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解（YouTube，雪霽霽_，2026-12-11）"
+    url: https://www.youtube.com/watch?v=Woy87_0-JzU
+  - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解（Bilibili，雪霽霽_，2026-12-11）"
+    url: https://www.bilibili.com/video/BV1EbCxzhEgS/
   - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析（Bilibili，雪霽霽_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
   - title: "【重返未来1999】波泽蒂角色测评解析（Bilibili，問就是操作解決，2026-12-11）"
@@ -291,7 +297,7 @@ sources:
 | 春風滿馬 | [【重返未来1999】不绑可燃点能玩？伊索尔德0塑造全面评测丨机制详解 技能解析 循环建议  副本表现](https://www.bilibili.com/video/BV15v421C7AR/) | 2024-02-22 | 國服 | 1.7 版 | [伊索爾德](/zh-tw/community/isolde/) |
 | 春風滿馬 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | 國服 | 1.6 版 | [曲娘](/zh-tw/community/jiu-niangzi/) |
 | 春風滿馬 | [【重返未来1999】术阵新宠！0塑造葛天全面评测丨洞悉解析 技能评测 人物适配性](https://www.bilibili.com/video/BV1NJ4m1b7dw/) | 2024-02-01 | 國服 | 1.6 版 | [葛天](/zh-tw/community/getian/) |
-| 春風滿馬 | [【重返未来1999】加入光荣的进化吧——露西0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣](https://www.bilibili.com/video/BV1vx4y1p7FD/) | 2024-05-16 | 國服 | 1.9 版 | [露西](/zh-tw/community/lucy/) |
+| 暴雨科算日记 | [【出牌手法】4.1版本 露西/组长电能队 最新养成与出牌手法 配队/共鸣/心相/调频/站位](https://www.bilibili.com/video/BV16tWi6AEB3/) | 2026-11-13 | 國服 | 4.1 版 | [露西](/zh-tw/community/lucy/)、[烏爾里希](/zh-tw/community/ulrich/) |
 | 春風滿馬 | [【重返未来1999】史上最强售后？维拉0塑造全面评测丨机制详解 技能解析 出牌思路](https://www.bilibili.com/video/BV1uC41157Td/) | 2024-04-11 | 國服 | 1.8 版 | [維拉](/zh-tw/community/vila/) |
 | 春風滿馬 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | 國服 | 1.9 版 | [塞梅爾維斯](/zh-tw/community/semmelweis/) |
 | 春風滿馬 | [【重返未来1999】手牌检索？挂机辅助！——罗蕾莱0塑造全面评测丨强度简评 技能解析 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV1Uw4m1i7Pf/) | 2024-06-01 | 國服 | 1.9 版 | [羅蕾萊](/zh-tw/community/lorelei/) |
@@ -307,7 +313,6 @@ sources:
 | 春風滿馬 | [【重返未来1999】 毒队「全新」升级！笃笃骨0塑造全面评测丨机制解析 出牌思路 角色定位 适配队友 心相＆共鸣](https://www.bilibili.com/video/BV1cGSEYHEYB/) | 2024-10-31 | 國服 | 2.3 版 | [篤篤骨](/zh-tw/community/willow/) |
 | 春風滿馬 | [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣](https://www.bilibili.com/video/BV1gkUUYJEuY/) | 2024-11-21 | 國服 | 2.3 版 | [紙信圈兒](/zh-tw/community/flutterpage/) |
 | 春風滿馬 | [【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造](https://www.bilibili.com/video/BV16GBvYKEv4/) | 2024-11-22 | 國服 | 2.3 版 | [寬簷帽](/zh-tw/community/brimley/) |
-| 春風滿馬 | [【重返未来1999】输出惊人的体系大拐！乌尔里希0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣](https://www.bilibili.com/video/BV1yNE9zWEF4/) | 2025-05-19 | 國服 | 2.8 版 | [烏爾里希](/zh-tw/community/ulrich/) |
 | 春風滿馬 | [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 ／ 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣](https://www.bilibili.com/video/BV1Y4qbYBEQH/) | 2024-12-12 | 國服 | 2.4 版 | [芭卡洛兒](/zh-tw/community/barcarola/) |
 | 春風滿馬 | [【重返未来1999】强力群奶！拒绝暴毙！图图石子0塑造全面评测 ／ 技能解析 出牌思路 配队组合 心相共鸣](https://www.bilibili.com/video/BV1PhCqY8EwV/) | 2024-12-26 | 國服 | 2.4 版 | [圖圖石子](/zh-tw/community/fatutu/) |
 | 春風滿馬 | [【重返未来1999】追击+升阶+异常！功能最多的一集！0塑造梁月角色评测｜强梁机制 技能解析 角色定位 配队组合 心相共鸣](https://www.bilibili.com/video/BV1HAwVeKEAG/) | 2025-01-16 | 國服 | 2.5 版 | [梁月](/zh-tw/community/liang-yue/) |
@@ -325,6 +330,7 @@ sources:
 | 春風滿馬 | [【重返未来1999】万事皆允！进队范围最广的限定角色降临!丨艾吉奥0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1qrtvzJEp8/)（[YouTube](https://www.youtube.com/watch?v=1v-3pzitBYY)） | 2025-08-07 | 國服 | S01 版 | [埃齊歐·奧迪托雷](/zh-tw/community/ezio-auditore/) |
 | 春風滿馬 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | 國服 | S01 版 | [卡珊卓](/zh-tw/community/kassandra/) |
 | 雪霽霽_ | [【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）](https://www.bilibili.com/video/BV1GHCLzxEPx/) | 2026-12-10 | 國服 | 4.2 版 | [野樹莓](/zh-tw/community/rubuska/) |
+| 麒麟Kt | [【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析](https://www.bilibili.com/video/BV1CwC6zLEQD/) | 2026-12-10 | 國服 | 4.2 版 | [野樹莓](/zh-tw/community/rubuska/)、[愛絲琳](/zh-tw/community/aisling/) |
 | 春風滿馬 | [【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1uEKdzgEHx/)（[YouTube](https://www.youtube.com/watch?v=CJhReycKVE0)） | 2025-06-26 | 國服 | 3.0 版 | [瑪麗安娜](/zh-tw/community/sentinel/) |
 | 春風滿馬 | [【重返未来1999】护盾、免控永不断档？余辉队最强生存降临！玛尔纱0塑造评测丨机制解析 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV1MWmMBdE6p/)（[YouTube](https://www.youtube.com/watch?v=0dJBO313sr0)） | 2025-12-11 | 國服 | 3.3 版 | [瑪爾紗](/zh-tw/community/marsha/) |
 | 春風滿馬 | [【重返未来1999】超级快充上线！电能专辅降临！卡戎0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放](https://www.bilibili.com/video/BV15AgcziEnV/)（[YouTube](https://www.youtube.com/watch?v=NhZJ3YVnBA0)） | 2025-07-17 | 國服 | 3.0 版 | [卡戎](/zh-tw/community/charon/) |
@@ -355,5 +361,7 @@ sources:
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
 | 雪霽霽_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
 | 問就是操作解決 | [【重返未来1999】爱丝琳角色测评解析](https://www.bilibili.com/video/BV1wyCLz6EyV/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
+| 暴雨科算日记 | [【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣](https://www.bilibili.com/video/BV1djC7zqEoV/) | 2026-12-10 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
+| 雪霽霽_ | [【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解](https://www.bilibili.com/video/BV1EbCxzhEgS/)（[YouTube](https://www.youtube.com/watch?v=Woy87_0-JzU)） | 2026-12-11 | 國服 | 4.2 版 | [愛絲琳](/zh-tw/community/aisling/) |
 | 雪霽霽_ | [【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析](https://www.bilibili.com/video/BV1sZCjzSEvr/) | 2026-12-10 | 國服 | 4.2 版 | [波澤蒂](/zh-tw/community/bozzetto/) |
 | 問就是操作解決 | [【重返未来1999】波泽蒂角色测评解析](https://www.bilibili.com/video/BV1wfCWzAEDp/) | 2026-12-11 | 國服 | 4.2 版 | [波澤蒂](/zh-tw/community/bozzetto/) |

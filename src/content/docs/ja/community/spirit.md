@@ -1,13 +1,13 @@
 ---
 title: "霊本源キャラクター攻略"
-description: "Bilibili、YouTubeの攻略動画 11 本による霊本源のキャラクター 8 人への助言。"
+description: "Bilibili、YouTubeの攻略動画 14 本による霊本源のキャラクター 8 人への助言。"
 aliases:
   - "Spirit arcanist guides"
   - "靈靈感角色攻略"
   - "영혼 영감 캐릭터 공략"
   - "灵灵感角色攻略"
-appliesTo: "バージョン 1.0〜4.2、中国サーバー；春风满马、叫我棉被、雪霁霁_、问就是操作解决の攻略 11 件（Bilibili、YouTube、2023-06-12〜2026-12-10 投稿、2026-12-02、2026-12-22、2026-12-23、2026-12-24 確認）"
-lastVerified: 2026-12-24
+appliesTo: "バージョン 1.0〜4.2、中国サーバー；春风满马、叫我棉被、雪霁霁_、问就是操作解决、麒麟Kt、暴雨科算日记の攻略 14 件（Bilibili、YouTube、2023-06-12〜2026-12-11 投稿、2026-12-02、2026-12-22、2026-12-23、2026-12-24、2026-12-25 確認）"
+lastVerified: 2026-12-25
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境（Bilibili、春风满马、2023-06-12）"
@@ -36,6 +36,14 @@ sources:
     url: https://www.bilibili.com/video/BV1pyCLz6Eg1/
   - title: "【重返未来1999】爱丝琳角色测评解析（Bilibili、问就是操作解决、2026-12-10）"
     url: https://www.bilibili.com/video/BV1wyCLz6EyV/
+  - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析（Bilibili、麒麟Kt、2026-12-10）"
+    url: https://www.bilibili.com/video/BV1CwC6zLEQD/
+  - title: "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣（Bilibili、暴雨科算日记、2026-12-10）"
+    url: https://www.bilibili.com/video/BV1djC7zqEoV/
+  - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解（YouTube、雪霁霁_、2026-12-11）"
+    url: https://www.youtube.com/watch?v=Woy87_0-JzU
+  - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解（Bilibili、雪霁霁_、2026-12-11）"
+    url: https://www.bilibili.com/video/BV1EbCxzhEgS/
 ---
 
 - [ナイト攻略](/ja/community/a-knight/)
@@ -62,3 +70,6 @@ sources:
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
 | 雪霁霁_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
 | 问就是操作解决 | [【重返未来1999】爱丝琳角色测评解析](https://www.bilibili.com/video/BV1wyCLz6EyV/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
+| 麒麟Kt | [【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析](https://www.bilibili.com/video/BV1CwC6zLEQD/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
+| 暴雨科算日记 | [【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣](https://www.bilibili.com/video/BV1djC7zqEoV/) | 2026-12-10 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
+| 雪霁霁_ | [【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解](https://www.bilibili.com/video/BV1EbCxzhEgS/)（[YouTube](https://www.youtube.com/watch?v=Woy87_0-JzU)） | 2026-12-11 | 中国サーバー | バージョン 4.2 | [アシュリン](/ja/community/aisling/) |
