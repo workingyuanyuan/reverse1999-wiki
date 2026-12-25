@@ -502,8 +502,6 @@ def st_text(lang):
 	"""The Statuses page text in one language: records/statuses.json (English) or records/statuses.<lang>.json,
 	the same structure with the same section keys and row ids."""
 	f = s.ROOT / 'records' / ('statuses.json' if lang == 'en' else f'statuses.{lang}.json')
-	if not f.exists():
-		return None
 	d = json.loads(f.read_text())
 	if lang != 'en':
 		ids = lambda x: [(sec['key'], [r['id'] for r in sec['rows']]) for sec in x['sections']]  # noqa: E731
@@ -864,8 +862,6 @@ def main():
 		d = s.DOCS / s.L[lang]['dir'] / 'systems'
 		d.mkdir(parents=True, exist_ok=True)
 		for slug, fn in PAGES.items():
-			if slug == 'statuses' and not st_text(lang):
-				continue
 			(d / f'{slug}.md').write_text(fn(lang))
 			n += 1
 	print(f'{n} system pages written')
