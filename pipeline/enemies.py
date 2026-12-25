@@ -39,9 +39,6 @@ The data, as the client reads it (re1999-data at the pinned commits):
 A boss page is one name of the global client: monsters of several templates under one name are
 variants on that page. Parts named <stem> α to θ (Converged Mind) share one page titled by the stem.
 check_clients() compares every field read here between the two clients for the stages both have.
-
-Data layer for later modes: a boss is a list of appearances (place, stage, mode, level, HP,
-monster ids); appearances() is the only reader of the stage tables.
 """
 import collections
 import functools
