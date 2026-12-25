@@ -267,7 +267,7 @@ def psychubes(slug, lang):
 	out = []
 	for p in psychube.REC.values():
 		if slug in p['recommended']:
-			n = psychube.name(p, lang) if p['inGlobal'] else t['unofficial'].format(n=psychube.name(p, lang))
+			n = psychube.name(p, lang) if p['inGlobal'] else L[lang]['unofficial'].format(n=psychube.name(p, lang))
 			if (DOCS / t['dir'] / 'psychubes' / f'{p["slug"]}.md').exists():
 				n = f'[{n}](/{t["dir"]}psychubes/{p["slug"]}/)'
 			out.append((_rec_order(slug).get(p['id'], 99), n))
