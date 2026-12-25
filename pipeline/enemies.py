@@ -325,12 +325,12 @@ def bosses():
 		if m:
 			stem = {lang: PART.match(text(key, lang)).group(1).strip(' ·・') for lang in ('en', 'zh-tw', 'ja', 'ko')}
 			stem['zh-cn'] = PART.match(client('cn').name(rows[0]['monster'])).group(1).strip(' ·・')
-			slug = slugify(stem['en'])
+			slug = g.slugify(stem['en'])
 			p = pages.setdefault(slug, {'keys': [], 'stem': stem, 'apps': [], 'global': True})
 			p['keys'].append(key)
 			p['apps'] += rows
 		else:
-			pages[slugify(en)] = {'keys': [key], 'stem': None, 'apps': rows, 'global': True}
+			pages[g.slugify(en)] = {'keys': [key], 'stem': None, 'apps': rows, 'global': True}
 	# Parts appear together: every stage that has one part has all of them.
 	for slug, p in pages.items():
 		if p['stem']:
@@ -341,11 +341,6 @@ def bosses():
 				if ks != set(p['keys']):
 					raise SystemExit(f'{slug}: battle {w[0]} wave {w[1]} has the parts {sorted(ks)}, not all of {p["keys"]}')
 	return pages
-
-
-def slugify(s):
-	s = s.lower().replace("'", '').replace('’', '')
-	return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
 
 
 def boss_of(mid):

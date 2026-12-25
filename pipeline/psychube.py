@@ -142,10 +142,6 @@ L = {
 }
 
 
-def slugify(name):
-	return re.sub(r'[^a-z0-9]+', '-', name.lower().replace("'", '').replace('’', '')).strip('-')
-
-
 def _attr_name(attr_type, lang):
 	"""Official stat name: global client by language, mainland text for zh-CN."""
 	row = next(r for r in g.cn('character_attribute') if r['attrType'] == attr_type)
@@ -191,7 +187,7 @@ def records():
 		if ge:
 			for lang in ('en', 'ja', 'ko', 'zh-TW'):
 				text[lang] = [g.text(gl_skills[e['id']][lv]['baseDesc'], lang) for lv in range(1, 6)]
-		slug = slugify(names['en'])  # the global client's English name where it has one
+		slug = g.slugify(names['en'])  # the global client's English name where it has one
 		out[slug] = {
 			'id': e['id'], 'slug': slug, 'stars': rare + 1, 'inGlobal': bool(ge), 'names': names, 'skill': skill,
 			'tags': [tags[int(t)] for t in e['tag'].split('#') if t],

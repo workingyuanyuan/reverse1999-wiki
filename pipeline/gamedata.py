@@ -48,6 +48,10 @@ def clean(s):
 	return re.sub(r'<[^>]+>', '', s or '').strip()
 
 
+def slugify(name):
+	return re.sub(r'[^a-z0-9]+', '-', name.lower().replace("'", '').replace('’', '')).strip('-')
+
+
 def text(key, lang):
 	return clean(_lang(LANG_FILE[lang]).get(key, ''))
 
