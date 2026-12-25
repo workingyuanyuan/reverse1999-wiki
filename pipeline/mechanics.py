@@ -83,11 +83,6 @@ def note(d, lang):
 	return t['src_title'].format(title=s['title'], platform=s['platform'], creator=creator, date=s['published'])
 
 
-def version_of(source, fact=None):
-	v = (fact or {}).get('version') or SOURCES[source]['version']
-	return '1.0' if v == '公测' else v
-
-
 def validate(facts, names, fill):
 	for i, f in enumerate(facts):
 		where = f'fact {i} ({f.get("page")})'
@@ -115,7 +110,7 @@ def validate(facts, names, fill):
 						die(f'{where}: a disagreement names both creators; the {lang} text lacks {name}')
 		if set(f.get('text', {})) != set(LANGS):
 			die(f'{where}: text not in en, zh-tw, ja and ko')
-		v = version_of(f['source'], f)
+		v = f.get('version') or SOURCES[f['source']]['version']
 		for lang, x in f['text'].items():
 			fill(x, lang)  # stops on a name it does not know
 			if v not in x:
