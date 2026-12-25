@@ -324,7 +324,6 @@ def insight_data():
 
 
 CN_LUA = g.CN_JSON.replace('/data/json/', '/data/lua/modules/logic/')
-NO_COST = {1, 31, 71, 121}  # first level of each Insight stage, reached by Insight (HeroRecoveryHelper.NO_COST_UPLEVE_DIC)
 
 
 def level_costs():
@@ -341,11 +340,9 @@ def level_costs():
 				if hi > top:
 					break
 				tot = {5: 0, 3: 0}
-				for lv in range(lo + 1, hi + 1):
-					parts = list(_parts(tab[(rare, lv)]))
-					if lv in NO_COST or lv == lo + 1:
-						continue
-					for k, i, n in parts:
+				# The first level of each stage is reached by Insight (HeroRecoveryHelper.NO_COST_UPLEVE_DIC).
+				for lv in range(lo + 2, hi + 1):
+					for k, i, n in _parts(tab[(rare, lv)]):
 						if k != '2' or i not in tot:
 							sys.exit(f'level {lv}: unexpected cost {k}#{i}')
 						tot[i] += n
