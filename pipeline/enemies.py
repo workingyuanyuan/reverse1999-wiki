@@ -51,6 +51,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gamedata as g  # noqa: E402
 import enemy_modes as em  # noqa: E402
+from profile import LIMIT, fit, q  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
@@ -691,7 +692,6 @@ L = {
 		desc_bww='{only}에만 등장하는 보스 {n}명으로, {m} {a}~{b}회차에 처음 등장한다.', both_ww='{l}·{u}',
 		cav_bww='같은 보스라도 회차마다 영감이 다를 수 있다.'),
 }
-LIMIT = {'en': 110, 'zh-tw': 70, 'zh-cn': 70, 'ja': 70, 'ko': 70}
 FILES = 'episode.json, battle.json, monster_group.json, monster.json, monster_skill_template.json, monster_template.json, monster_instance.json, monster_sub.json, monster_level.json, monster_job.json, fight_monster_unique_index.json, skill.json, skill_effect.json, skill_eff_desc.json, const.json, language_coder.json'
 SIMPLIFIED_TITLES = {'bosses-story': '主线首领 I', 'bosses-story-2': '主线首领 II', 'bosses-resource': '资源关卡首领', 'resource-stages': '资源关卡敌人', 'lineup': '{code} 敌人'}
 _CONV = None  # the zh-tw -> zh-cn converter of scripts/to-zh-cn.py, set by write_zh_cn()
@@ -721,23 +721,11 @@ def num(n, lang):
 	return lab(lang)['num'].format(n)
 
 
-def q(s):
-	return s.replace('\\', '\\\\').replace('"', '\\"')
-
-
 def join_and(items, lang):
 	"""`A, B and C` in a page language."""
 	t = lab(lang)
 	items = list(items)
 	return items[0] if len(items) == 1 else t['sep'].join(items[:-1]) + t['and_'] + items[-1]
-
-
-def fit(lang, options, **kw):
-	for o in options:
-		s = o.format(**kw)
-		if len(s) <= LIMIT[lang]:
-			return s
-	return options[-1].format(**kw)
 
 
 def afflatus(career, lang):
