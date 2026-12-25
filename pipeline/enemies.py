@@ -515,7 +515,6 @@ L = {
 		cav_story1='Many bosses are met in more than one chapter, or in both Story and Hard Mode, at different levels and HP.',
 		cav_res='A boss met in several stages of one kind has a stronger form in the later stages.',
 		cav_lineup='A Hard Mode stage carries the code of the Story Mode stage it follows, with its own enemies, levels and HP.',
-		cav_nocount='A boss without a count is in the wave\'s list of bosses but not on the Enemy info screen.',
 		gl_aff='global client: {a}', difforder='The global client lists wave {w} in the order {x}.', diffaff='In the global client, {name} in {stage} has the Afflatus {a}.', diff='Edition differences', difflevel='The global client gives {stage} {what}.',
 		src_cn='re1999-data, mainland client {cn}: {f}', src_gl='re1999-data-global, global client {gl}: {f} and the text in each language',
 		src_lua='re1999-data, mainland client {cn}: CharacterDataConfig.lua (the HP of an enemy)',
@@ -565,7 +564,6 @@ L = {
 		cav_story1='許多首領出現在不只一章，或同時出現在故事模式與厄險模式，等級與生命各不相同。',
 		cav_res='在同一種資源關卡的多個關卡出現的首領，後面的關卡較強。',
 		cav_lineup='厄險模式關卡沿用其前置故事模式關卡的代號，敵人、等級與生命各自不同。',
-		cav_nocount='沒有數量的首領列在該波的首領名單中，但不在敵方資訊畫面上。',
 		gl_aff='國際版用戶端：{a}', difforder='國際版用戶端的第 {w} 波依序為{x}。', diffaff='國際版用戶端中，{stage}的{name}的靈感為{a}。', diff='版本差異', difflevel='國際版用戶端的 {stage} 為{what}。',
 		src_cn='re1999-data，中國大陸版用戶端 {cn}：{f}', src_gl='re1999-data-global，國際版用戶端 {gl}：{f}與各語言的文字',
 		src_lua='re1999-data，中國大陸版用戶端 {cn}：CharacterDataConfig.lua（敵人的生命）',
@@ -615,7 +613,6 @@ L = {
 		cav_story1='多くのボスは複数の章や、ストーリーとデンジャラスの両方に登場し、レベルとHPはそれぞれ違う。',
 		cav_res='同じ種類の資源ステージの複数のステージに登場するボスは、後のステージほど強い。',
 		cav_lineup='デンジャラスのステージは、前のストーリーのステージのコードを持ち、敵・レベル・HPはそれぞれ違う。',
-		cav_nocount='数のないボスは、そのウェーブのボス一覧にあるが、敵情報画面には表示されない。',
 		gl_aff='グローバル版クライアント：{a}', difforder='グローバル版クライアントでは、ウェーブ{w}の並びは{x}。', diffaff='グローバル版クライアントでは、{stage}の{name}の本源は{a}。', diff='版による違い', difflevel='グローバル版クライアントでは {stage} は{what}。',
 		src_cn='re1999-data、中国本土版クライアント {cn}：{f}', src_gl='re1999-data-global、グローバル版クライアント {gl}：{f}と各言語のテキスト',
 		src_lua='re1999-data、中国本土版クライアント {cn}：CharacterDataConfig.lua（敵のHP）',
@@ -665,7 +662,6 @@ L = {
 		cav_story1='많은 보스가 여러 챕터에, 또는 스토리 모드와 하드 모드 모두에 등장하며, 레벨과 HP는 각각 다르다.',
 		cav_res='같은 종류의 자원 스테이지 여러 곳에 나오는 보스는 뒤의 스테이지일수록 강하다.',
 		cav_lineup='하드 모드 스테이지는 앞선 스토리 모드 스테이지의 코드를 쓰며, 적과 레벨, HP는 각각 다르다.',
-		cav_nocount='수가 없는 보스는 그 웨이브의 보스 목록에 있지만 적군 정보 화면에는 나오지 않는다.',
 		gl_aff='글로벌 클라이언트: {a}', difforder='글로벌 클라이언트에서 웨이브 {w}의 순서는 {x}이다.', diffaff='글로벌 클라이언트에서 {stage}의 {name} 영감은 {a}이다.', diff='서비스별 차이', difflevel='글로벌 클라이언트에서 {stage}{neun} {what}이다.',
 		src_cn='re1999-data, 중국 본토 클라이언트 {cn}: {f}', src_gl='re1999-data-global, 글로벌 클라이언트 {gl}: {f} 및 각 언어의 텍스트',
 		src_lua='re1999-data, 중국 본토 클라이언트 {cn}: CharacterDataConfig.lua(적의 HP)',
@@ -1297,9 +1293,7 @@ def lineup_page(cid, lang):
 		n = len({a['episode'] for a in apps if a['place'][0] == 'resource'})
 		desc = t['desc_reslineup'].format(k=len(RESOURCE), n=n, b=len(bosses_here))
 		names = []
-	caveat = t['cav_nocount'] if nocount_any else t['cav_lineup']
-	if not cid:
-		caveat = t['cav_nocount'] if nocount_any else t['cav_res']
+	caveat = t['nocount'].format(info=word('info', lang)) if nocount_any else t['cav_lineup' if cid else 'cav_res']
 	aliases = [titles[x] for x in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')] + names
 	# The table of contents lists the modes or kinds only: a stage heading each would put the answer past
 	# the first 5,000 characters of the HTML (Starlight prints the list twice, ahead of the article).
