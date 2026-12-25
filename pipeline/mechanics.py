@@ -75,19 +75,12 @@ def doc(source, fact):
 def note(d, lang):
 	"""The footnote's text and the `sources` title of a document."""
 	s, t = d['video'], bc.T[lang]
-	creator = bc.creator(s.get('creator') or SOURCES_BY_URL[s['url']]['creator'], lang)
+	creator = bc.creator(s['creator'], lang)
 	if d['comment'] == 'reply':
 		return REPLY[lang].format(creator=creator, title=s['title'], platform=s['platform'], date=d['date'])
 	if d['comment']:
 		return COMMENT[lang].format(creator=creator, title=s['title'], platform=s['platform'], date=s['published'])
 	return t['src_title'].format(title=s['title'], platform=s['platform'], creator=creator, date=s['published'])
-
-
-SOURCES_BY_URL = {}
-for _s in SOURCES.values():
-	SOURCES_BY_URL[_s['url']] = _s
-	if _s.get('mirror'):
-		SOURCES_BY_URL[_s['mirror']['url']] = _s
 
 
 def version_of(source, fact=None):
