@@ -1,7 +1,7 @@
 ---
 title: "겨울 프로필"
 description: "글로벌 클라이언트에서 겨울의 의상은 3벌, 음성은 34개다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(3.9 버전), 한국어 텍스트"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1113(3.9 버전), 한국어 텍스트"
 caveat: "텍스트는 글로벌 클라이언트 3.9 버전의 것이다. 중국 본토 클라이언트는 두 버전 앞서 있다."
 lastVerified: 2026-11-24
 aliases:
@@ -10,12 +10,12 @@ aliases:
   - "冬 档案"
   - "ズィマー プロフィール"
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: character_data.json, character_voice.json, skin.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: 같은 테이블의 간체 중국어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: character_data.json, character_voice.json, skin.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 영어, 일본어, 한국어, 번체 중국어 텍스트. 텍스트의 권리는 Bluepoch에 있다"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1457: 같은 테이블의 간체 중국어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json
 ---
 ## 표지
 
@@ -127,15 +127,15 @@ sources:
 
 > 이곳에 시가 한 소절 있다.
 
-꿈속에서도 그의 생각은 늘 비슷한 것들에 머물렀다. 시와 글 몇 편, 풍경 한 자락, 박새 한 마리.
+꿈속에서도 그의 생각은 늘 비슷한 것들에 머물렀다. 시와 글 몇 편, 산수 한 자락, 박새 한 마리.
 
 그러자 그에 화답하듯 박새가 산수 속에서 날아 나와, 시와 글을 짊어진 어깨 위에 내려앉았다.
 
-벗이여, 벗...이여. 자네도 여기서 쉬어 가는가? 시인이 물었다. 자네의 날개는 나보다 힘이... 좋군. 가 본 곳도 나보다... 훨씬 많겠지.
+벗이여, 벗...이여. 자네도 여기서 쉬어 가는가? 문인이 물었다. 자네의 날개는 나보다 힘이... 좋군. 가 본 곳도 나보다... 훨씬 많겠지.
 
-박새는 지저귀며 자랑스레 날개를 파였다.
+박새는 지저귀며 자랑스레 날개를 파닥였다.
 
-이곳에... 발길을 멈추는 이는 드물지. 모자를 쓴 이들은 저마다 수도의 대경전, 상트페테르부르크의 겨울 궁전으로 달려가니... 그들의 연회와 춤도 자네의 가벼 지저귐만은... 못하다네.
+이곳에... 발길을 멈추는 이는 드물지. 관모를 쓴 이들은 저마다 수도의 대경전, 상트페테르부르크의 겨울 궁전으로 달려가니... 그들의 연회와 춤도 자네의 가벼운 지저귐만은... 못하다네.
 
 박새가 고개를 돌리고 눈을 깜박이자, 구성진 노랫가락이 골짜기에 울려 퍼졌다. 그 선율은 시베리아의 설원을 날아 넘고, 촉 땅의 산천을 가로지른 적이 있었다.
 

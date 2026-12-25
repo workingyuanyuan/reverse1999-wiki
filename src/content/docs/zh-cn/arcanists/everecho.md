@@ -1,7 +1,7 @@
 ---
 title: "回声谣"
 description: "回声谣是 6 星岩灵感术具神秘学家，能治疗全队并以往日幽影提高队伍伤害。"
-appliesTo: "重返未来：1999，国际版客户端 111.0.1077（3.9 版）与中国大陆版客户端 113.0.1422（4.1 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（3.9 版）与中国大陆版客户端 113.0.1457（4.1 版）"
 caveat: "她的治疗咒语明日所期盼必须消耗来自光的生息交感能量卡的久违的光才能施放；没有层数时，术具会切回往日所寻求。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2026-09-01 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/0e/Everecho.png/revision/latest?cb=20260901220128
 sources:
-  - title: "re1999-data-global，国际版客户端 111.0.1077：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
-  - title: "re1999-data-global，国际版客户端 111.0.1077：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/7308a19ec644c60fd539034c9815cfaa23237dda/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1422：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/ab87bfc0e9855eca7075599a1adb667584afdd99/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1113：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1457：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Everecho，修订版 102002"
     url: https://reverse1999.fandom.com/wiki/Everecho?oldid=102002
   - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）"
@@ -129,7 +129,7 @@ sources:
 
 **塑造 3**：**于回忆中重逢**【空躯干】现实防御降低至15%，精神防御降低至15%，暴击防御降低至15%
 
-**塑造 4**：**先觉**使己方全体回复的生命提升至自身【余念】的35%；**明日所期盼**使己方全体获得的生命提升至回声谣攻击\*240%
+**塑造 4**：**先觉**使己方全体回复的生命提升至自身【余念】的35%；**明日所期盼**使己方全体回复的生命提升至回声谣攻击\*240%
 
 **塑造 5**：【往日幽影】基于回声谣攻击的创伤加成系数提升至1.2%，每持有1层，额外获得的创伤加成提升至2%；卡组中2张【混沌交感能量Ⅱ】获得混沌交感能量提升至3
 

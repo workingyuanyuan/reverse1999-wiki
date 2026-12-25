@@ -1,7 +1,7 @@
 ---
 title: "ロペラ"
 description: "ロペラは★6の獣本源のサポーターで、リアルダメージを与え、燃焼を付与し、味方にバレットを配る。"
-appliesTo: "リバース：1999、グローバル版クライアント 111.0.1080（バージョン 3.9）と中国本土版クライアント 113.0.1455（バージョン 4.1）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1113（バージョン 3.9）と中国本土版クライアント 113.0.1457（バージョン 4.1）"
 caveat: "ダブル持ち札はロペラの前の味方にのみスペルバレット、後ろの味方にのみ儀式バレットを与え、どちらも自身の燃焼バレットから変換する。"
 lastVerified: 2026-11-22
 aliases:
@@ -14,20 +14,20 @@ art:
   - title: "画像ファイル、2024-11-04 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/b/be/Lopera.png/revision/latest?cb=20241104102111
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：キャラクター、スキル、狂想のテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/e489b59dc9a0cb3446de577d133656726b322fc9/data/json
-  - title: "re1999-data-global、グローバル版クライアント 111.0.1080：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/e489b59dc9a0cb3446de577d133656726b322fc9/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：キャラクター、スキル、狂想のテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1457：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/36d5ec1c98a6b0ad0bf790fdd82488d8b20fcef8/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Lopera、版 87281"
     url: https://reverse1999.fandom.com/wiki/Lopera?oldid=87281
   - title: "【重返未来1999】全民「溢出暴转爆」时代来临？洛佩拉0塑造全面评测！丨机制解析 角色定位 适配队友 心相＆共鸣（Bilibili、春风满马、2024-10-10）"

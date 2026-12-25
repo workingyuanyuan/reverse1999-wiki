@@ -220,3 +220,12 @@ Left as they were: rank, Portrait and cap details that a reader does not need fo
 Prose ledger: read by Claude Sonnet through `PROSE_READER`, 189 units with 1 flagged (ja Evelyn, the ceiling at Portrait 0), accepted because the reader's own reason says it passes. `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in the unattended runs.
 
 Second-model check of the changed claims: see the pull request.
+## 2026-12-25: upstream watch, unattended run (mainland 113.0.1457, global 112.0.1113)
+
+Written by Claude Opus 5.6 in the unattended upstream stage. `records/sources.json` pins mainland 36d5ec1 and global 9a9d30e, the commits of the report (set by hand: `fetch_data.py --update` needs `gh`, which has no token in the sandbox).
+
+- Kits (`kit_text.py write`, zh-cn only; the other languages came out unchanged): the mainland text now names what 状态优先 ranks targets by for Brume (逃票乘客), Corvus (高温焊合), Igor (重点锁定) and Lopera (the most 燃烧, which adds 燃烧 to her status list); Everecho's Portrait 4 says 回复 instead of 获得. No number changed. No edition note was added: the other languages already state these priorities in the status text (Brume, Corvus, Igor) or in the mechanics (Lopera). `appliesTo` and the source links of the five pages moved to the new builds in every language; `lastVerified` stays at the date `scaffold.py` sets.
+- Profiles (`profile.py write` on all 138): the report does not cover profile text, but the global update rewrote the Korean story of one garment each of A Knight, An-an Lee, Balloon Party and Зима. Those four pages are written in every language; the other 134 changed only in build and commit and were put back.
+- Aisling's Portrait 1 text changed on the mainland too; she has no page yet.
+- `upstream/held.json` is emptied: its five garments lines are no longer reported, because the pins already hold that data. The garment pages are still not rewritten: `garments.py check` fails on 12 counts, which needs a change to the script.
+- Checked by script against the cached tables: `scaffold.py check` (20 pages), `check_profile.py`, `check_pairs.py`, no problem. No independent reader: every changed sentence is the game's own text. Prose ledger: no unread unit. `upstream.py` with the Story Compendium note left out (it needs `gh`): 0 differences.
