@@ -771,13 +771,11 @@ def resonance(lang):
 	if req[:vals['max24']] != d[('4', 'req')] or main56[:vals['max24']] != main24:
 		sys.exit('Resonance: levels 1 to 10 differ between rarities')
 	words = {k: g.text(v, key) for k, v in RES_KEYS.items()}
-	pre = '' if lang == 'en' else f'{lang}/'
-	link = lambda a: f'[{s.name(a, lang)}](/{pre}arcanists/{a["slug"]}/)'  # noqa: E731
 	rs = sorted(reasoning_arcanists(), key=lambda x: s.name(x[0], lang).lower())
 	if [a['slug'] for a, rank in rs if rank] != ['nautika']:
 		sys.exit('Reasoning: the Insight exception is no longer Nautika alone; rewrite the lead')
-	words['rlist'] = t['sep'].join(link(a) for a, _ in rs[:-1]) + t['andw'] + link(rs[-1][0])
-	words['nautika'] = link(next(a for a, rank in rs if rank))
+	words['rlist'] = t['sep'].join(link(a, lang) for a, _ in rs[:-1]) + t['andw'] + link(rs[-1][0], lang)
+	words['nautika'] = link(next(a for a, rank in rs if rank), lang)
 	body = [f'## {FIRST["resonance"][lang]}', '', t['lead'].format(**words), '', f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 	body += [f'| {a} | {b.format(**vals)} |' for a, b in t['rows']]
 	body += ['', f'## {t["levels"]}', '', '| ' + ' | '.join(t['levcols']) + ' |', '| --- | --- | --- | --- |']
