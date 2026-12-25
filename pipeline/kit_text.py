@@ -264,19 +264,7 @@ def sections(slug, lang):
 
 def rewrite(slug, lang):
 	path = DOCS / f'{pf.DIR[lang]}arcanists/{slug}.md'
-	text = path.read_text()
-	head, sep, body = text.partition('\n---\n')
-	names = f'\n## {SEC[lang]["names"]}\n'
-	# The kit starts after the profile table (the first table of the body) and its paragraph.
-	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
-	end = body.find(names)
-	if not m or end < 0:
-		raise SystemExit(f'{path.relative_to(ROOT)}: no profile table or names heading')
-	new = body[:m.end()] + '\n' + sections(slug, lang) + '\n' + body[end:]
-	if new != body:
-		path.write_text(head + sep + new)
-		return True
-	return False
+	return sc.replace_section(path, SEC[lang]['names'], sections(slug, lang))
 
 
 def main(argv):

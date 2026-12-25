@@ -464,6 +464,20 @@ def skeleton(slug, lang):
 	return '\n'.join(fm + body)
 
 
+def replace_section(path, names_heading, section):
+	"""Put a section between the profile table (the first table of the body) and the names heading of a
+	page (kit_text.py, psychube.py); whether the page changed."""
+	head, sep, body = path.read_text().partition('\n---\n')
+	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
+	end = body.find(f'\n## {names_heading}\n')
+	if not m or end < 0:
+		raise SystemExit(f'{path.relative_to(ROOT)}: no profile table or names heading')
+	new = body[:m.end()] + (f'\n{section}\n' if section else '') + body[end:]
+	if new != body:
+		path.write_text(head + sep + new)
+	return new != body
+
+
 GENERATED = ('profile', 'stats', 'materials', 'names')
 
 

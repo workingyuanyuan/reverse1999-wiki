@@ -304,18 +304,7 @@ def rewrite_effect(slug, lang):
 	"""Put the effect section in a page, between the profile table and the names heading."""
 	d = {'en': '', 'zh-cn': 'zh-cn/'}.get(lang, f'{lang}/')
 	path = s.DOCS / d / 'psychubes' / f'{slug}.md'
-	text = path.read_text()
-	head, sep, body = text.partition('\n---\n')
-	m = re.search(r'^\|.*\|\n(?!\|)', body, re.M)
-	end = body.find(f'\n## {NAMES_HEAD[lang]}\n')
-	if not m or end < 0:
-		raise SystemExit(f'{path.relative_to(s.ROOT)}: no profile table or names heading')
-	sec = effect(slug, lang)
-	new = body[:m.end()] + ('\n' + sec + '\n' if sec else '') + body[end:]
-	if new != body:
-		path.write_text(head + sep + new)
-		return True
-	return False
+	return s.replace_section(path, NAMES_HEAD[lang], effect(slug, lang))
 
 
 def source_numbers(p):
