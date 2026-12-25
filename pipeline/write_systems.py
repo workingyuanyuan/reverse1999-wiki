@@ -757,7 +757,8 @@ def resonance(lang):
 	t, l, key = RT2[lang], s.L[lang], GLK[lang]
 	R = resonance_data()
 	d = R['d']
-	stat = lambda c: _stat(CUBE[c], lang)  # noqa: E731
+	import psychube
+	stat = lambda c: psychube._attr_name(CUBE[c], lang)  # noqa: E731
 	item = lambda i: g.gl_text('item', i, 'name', key)  # noqa: E731
 	sharp = g.gl_text('currency', 3, 'name', key)
 	pname = lambda p: g.text(p['gl'], key) if p['gl'] else p['cn']  # noqa: E731
@@ -842,11 +843,6 @@ def resonance(lang):
 		'heromo': CN_LUA + 'character/model/HeroMo.lua', 'chess': CN_LUA + 'character/view/CharacterTalentChessView.lua',
 		'enum': CN_LUA + 'character/defines/CharacterEnum.lua'}[u]) for x, u in t['src']]
 	return fm(t['title'], t['desc'], l['applies_gl'], t['caveat'], RES_ALIASES, srcs) + '\n'.join(body) + '\n'
-
-
-def _stat(attr, lang):
-	import psychube
-	return psychube._attr_name(attr, lang)
 
 
 PAGES = {'releases': releases, 'birthdays': birthdays, 'insight': insight, 'statuses': statuses, 'resonance': resonance,
