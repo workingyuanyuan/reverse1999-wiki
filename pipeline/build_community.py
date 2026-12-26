@@ -56,6 +56,7 @@ KINDS = ('gain', 'team', 'build', 'reason', 'tip', 'tier')
 TOPIC_PAGES = ('tier-list', 'teams')  # subjects of a source that are not an arcanist
 TEAM_KINDS = ('team', 'build', 'reason', 'tip')  # the kinds a source of the teams page holds
 GAIN_ROWS = 12
+DESC_MAX = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}  # as maxDescription in src/lib/site.mjs, which the build checks
 # The guide pages are listed on one index page per Afflatus, as the arcanists are
 # (pipeline/write_indexes.py): one list of every guide passes the 5,000 characters a fetch returns.
 AFFLATUS = ('Star', 'Mineral', 'Beast', 'Plant', 'Spirit', 'Intellect')
@@ -113,7 +114,7 @@ T = {
         idx_caveat='Every recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
         aff_title='{a} arcanist guides', aff_desc='Player guides: advice on {n} {a} arcanist{s} from {v} guide video{vs} on {platforms}.',
         range='Versions {a} to {b}',
-        title='{name} guide', desc='The strength and play of {name} were evaluated by {creators} in version {v}.',
+        creators_n='{n} creators', title='{name} guide', desc='The strength and play of {name} were evaluated by {creators} in version {v}.',
         caveat='Every figure and rating is the creator\'s own, under the conditions in its row, for the game version and server the creator played.',
         role='Role and rating', skills='Incantations and Insight', portray='Portrait', psychube='Psychubes', resonance='Resonance',
         euphoria='Euphoria', teams='Teams', play='Card play',
@@ -135,7 +136,7 @@ T = {
         src_title='{title}（{platform}，{creator}，{date}）',
         idx_caveat='每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。',
         aff_title='{a}靈感角色攻略', aff_desc='{platforms} 上 {v} 部攻略影片對 {n} 名{a}靈感角色的建議。', range='{a} 至 {b} 版',
-        title='{name}攻略', desc='{name}的強度與玩法，由{creators}在 {v} 版評測。',
+        creators_n=' {n} 位創作者', title='{name}攻略', desc='{name}的強度與玩法，由{creators}在 {v} 版評測。',
         caveat='每項數字與評價都是創作者在該列條件下、於其所玩版本與伺服器的看法。',
         role='定位與評價', skills='咒語與洞悉', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='配隊', play='出牌',
@@ -158,7 +159,7 @@ T = {
         idx_caveat='どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。',
         aff_title='{a}本源キャラクター攻略', aff_desc='{platforms}の攻略動画 {v} 本による{a}本源のキャラクター {n} 人への助言。',
         range='バージョン {a}〜{b}',
-        title='{name}攻略', desc='{name}の強さと使い方は、バージョン {v} で{creators}が評価した。',
+        creators_n='投稿者 {n} 人', title='{name}攻略', desc='{name}の強さと使い方は、バージョン {v} で{creators}が評価した。',
         caveat='どの数値と評価も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて示したものである。',
         role='役割と評価', skills='スペルと洞察', portray='塑造', psychube='心相', resonance='共鳴',
         euphoria='狂想', teams='編成', play='カードの使い方',
@@ -180,7 +181,7 @@ T = {
         src_title='{title} ({platform}, {creator}, {date})',
         idx_caveat='모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다.',
         aff_title='{a} 영감 캐릭터 공략', aff_desc='{platforms} 공략 영상 {v}편이 {a} 영감 캐릭터 {n}명에게 준 조언.', range='{a}~{b} 버전',
-        title='{name} 공략', desc='{name}의 성능과 운용은 {v} 버전에서 {creators}의 평가를 받았다.',
+        creators_n='제작자 {n}명', title='{name} 공략', desc='{name}의 성능과 운용은 {v} 버전에서 {creators}의 평가를 받았다.',
         caveat='모든 수치와 평가는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 낸 것이다.',
         role='역할과 평가', skills='주문과 통찰', portray='형상', psychube='의지', resonance='공명',
         euphoria='광상', teams='파티', play='카드 운용',
@@ -503,6 +504,14 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
+        def described(key, names_, srcs, **kw):
+            """A description that names the creators, or counts them where the names would pass its limit."""
+            text = t[key].format(creators=names_, **kw)
+            if len(text) <= DESC_MAX[lang]:
+                return text
+            n = len({x for s in srcs for x in [s['creator'], *s.get('with', [])]})
+            return t[key].format(creators=t['creators_n'].format(n=n), **kw).replace('： ', '：')
+
         def front(title, desc, appl, caveat, srcs, aliases, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
@@ -590,7 +599,7 @@ def main():
             # a list of the parts says what the page covers, which the prose rubric refuses.
             by = list(dict.fromkeys(who(s) for s in srcs))
             by = ' and '.join(filter(None, [', '.join(by[:-1]), by[-1]])) if lang == 'en' else t['sep'].join(by)
-            desc = t['desc'].format(name=name, creators=by, v=srcs[0]['version'])
+            desc = described('desc', by, srcs, name=name, v=srcs[0]['version'])
             fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), key_sources(lang) if plays else ())
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
@@ -610,7 +619,7 @@ def main():
             cond_rows = [[f"[{who(s)}]({s['url']})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
             body = [f"## {t['tiers']}", '', table([t['arcanist'], *heads], rows),
                     f"## {t['conditions']}", '', table([t['creator'], t['cond'], t['scale']], cond_rows)]
-            desc = t['tier_desc'].format(v=tier_srcs[0]['version'], creators=t['sep'].join(dict.fromkeys(who(s) for s in tier_srcs)), n=len(rated))
+            desc = described('tier_desc', t['sep'].join(dict.fromkeys(who(s) for s in tier_srcs)), tier_srcs, v=tier_srcs[0]['version'], n=len(rated))
             scales = t['sep'].join(t['tier_scale'].format(who=who(s), k=len(s['scale']), a=s['scale'][0], b=s['scale'][-1]) for s in tier_srcs)
             # One list: its own caveat (what its tiers weigh); several: each keeps its scale.
             caveat = tier_srcs[0]['caveat'][lang] if len(tier_srcs) == 1 else t['tier_caveat'].format(scales=scales)
