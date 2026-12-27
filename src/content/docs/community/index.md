@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Reverse: 1999 player guides: advice on 86 arcanists from 100 guide videos on Bilibili and YouTube."
+description: "Reverse: 1999 player guides: advice on 86 arcanists from 104 guide videos on Bilibili and YouTube."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -9,12 +9,20 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "Versions 1.0 to 4.2, CN server; 100 guides by 绝不是dd, 春风满马, 雪霁霁_, 问就是操作解决, 暴雨科算日记, 麒麟Kt, 叫我棉被 (Bilibili and YouTube, published 2023-05-31 to 2026-12-11; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Versions 1.0 to 4.2, CN server; 104 guides by 绝不是dd, 问就是操作解决, 春风满马, 雪霁霁_, 暴雨科算日记, 麒麟Kt, 叫我棉被 (Bilibili and YouTube, published 2023-05-31 to 2026-12-24; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！ (Bilibili, 绝不是dd, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1FSCLzME5d/
+  - title: "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1ZTCszdEvP/
+  - title: "【重返未来1999】焦点闪回第八期（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1gUyFz1Evn/
+  - title: "【重返未来1999】鬃毛邮报神话的遗闻（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1MXmXzeEwT/
+  - title: "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-24)"
+    url: https://www.bilibili.com/video/BV1LESpzAEoN/
   - title: "【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-07-11)"
     url: https://www.bilibili.com/video/BV158411D7Qf/
   - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)"
@@ -260,6 +268,7 @@ sources:
 ## Arcanists
 
 - [Tier list](/community/tier-list/)
+- [Teams](/community/teams/)
 - [Star arcanist guides](/community/star/)
 - [Mineral arcanist guides](/community/mineral/)
 - [Beast arcanist guides](/community/beast/)
@@ -272,6 +281,10 @@ sources:
 | Creator | Guide | Published | Server | Version | Arcanist |
 | --- | --- | --- | --- | --- | --- |
 | 绝不是dd | [重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！](https://www.bilibili.com/video/BV1FSCLzME5d/) | 2026-12-10 | CN server | Version 4.2 | [Tier list](/community/tier-list/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报时代遗留物（摆完挂机）](https://www.bilibili.com/video/BV1ZTCszdEvP/) | 2026-12-11 | CN server | Version 4.2 | [Teams](/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】焦点闪回第八期（摆完挂机）](https://www.bilibili.com/video/BV1gUyFz1Evn/) | 2026-12-12 | CN server | Version 4.2 | [Teams](/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报神话的遗闻（摆完挂机）](https://www.bilibili.com/video/BV1MXmXzeEwT/) | 2026-12-17 | CN server | Version 4.2 | [Teams](/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机）](https://www.bilibili.com/video/BV1LESpzAEoN/) | 2026-12-24 | CN server | Version 4.2 | [Teams](/community/teams/) |
 | 春风满马 | [【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV158411D7Qf/) | 2023-07-11 | CN server | Version 1.1 | [Druvis III](/community/druvis-iii/) |
 | 春风满马 | [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学](https://www.bilibili.com/video/BV1WX4y1n7ZY/) | 2023-07-24 | CN server | Version 1.1 | [Lilya](/community/lilya/) |
 | 春风满马 | [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV1Yh4y1R7aN/) | 2023-06-12 | CN server | Version 1.0 | [A Knight](/community/a-knight/) |

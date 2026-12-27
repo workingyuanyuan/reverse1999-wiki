@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "리버스: 1999 플레이어 공략: Bilibili, YouTube 공략 영상 100편이 캐릭터 86명에게 준 조언."
+description: "리버스: 1999 플레이어 공략: Bilibili, YouTube 공략 영상 104편이 캐릭터 86명에게 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,12 +9,20 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "1.0~4.2 버전, 중국 서버; 绝不是dd, 春风满马, 雪霁霁_, 问就是操作解决, 暴雨科算日记, 麒麟Kt, 叫我棉被의 공략 100건(Bilibili, YouTube, 2023-05-31~2026-12-11 게시, 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26 확인)"
-lastVerified: 2026-12-26
+appliesTo: "1.0~4.2 버전, 중국 서버; 绝不是dd, 问就是操作解决, 春风满马, 雪霁霁_, 暴雨科算日记, 麒麟Kt, 叫我棉被의 공략 104건(Bilibili, YouTube, 2023-05-31~2026-12-24 게시, 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27 확인)"
+lastVerified: 2026-12-27
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！ (Bilibili, 绝不是dd, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1FSCLzME5d/
+  - title: "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1ZTCszdEvP/
+  - title: "【重返未来1999】焦点闪回第八期（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1gUyFz1Evn/
+  - title: "【重返未来1999】鬃毛邮报神话的遗闻（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1MXmXzeEwT/
+  - title: "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-24)"
+    url: https://www.bilibili.com/video/BV1LESpzAEoN/
   - title: "【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-07-11)"
     url: https://www.bilibili.com/video/BV158411D7Qf/
   - title: "【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-07-24)"
@@ -260,6 +268,7 @@ sources:
 ## 캐릭터
 
 - [티어표](/ko/community/tier-list/)
+- [파티](/ko/community/teams/)
 - [천체 영감 캐릭터 공략](/ko/community/star/)
 - [암석 영감 캐릭터 공략](/ko/community/mineral/)
 - [야수 영감 캐릭터 공략](/ko/community/beast/)
@@ -272,6 +281,10 @@ sources:
 | 제작자 | 공략(중국어) | 게시일 | 서버 | 게임 버전 | 캐릭터 |
 | --- | --- | --- | --- | --- | --- |
 | 绝不是dd | [重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！](https://www.bilibili.com/video/BV1FSCLzME5d/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [티어표](/ko/community/tier-list/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报时代遗留物（摆完挂机）](https://www.bilibili.com/video/BV1ZTCszdEvP/) | 2026-12-11 | 중국 서버 | 4.2 버전 | [파티](/ko/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】焦点闪回第八期（摆完挂机）](https://www.bilibili.com/video/BV1gUyFz1Evn/) | 2026-12-12 | 중국 서버 | 4.2 버전 | [파티](/ko/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报神话的遗闻（摆完挂机）](https://www.bilibili.com/video/BV1MXmXzeEwT/) | 2026-12-17 | 중국 서버 | 4.2 버전 | [파티](/ko/community/teams/) |
+| 问就是操作解决 | [【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机）](https://www.bilibili.com/video/BV1LESpzAEoN/) | 2026-12-24 | 중국 서버 | 4.2 버전 | [파티](/ko/community/teams/) |
 | 春风满马 | [【重返未来1999】体系之神？槲寄生0塑造全面评测丨定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV158411D7Qf/) | 2023-07-11 | 중국 서버 | 1.1 버전 | [드루비스](/ko/community/druvis-iii/) |
 | 春风满马 | [【重返未来1999】洞悉摆设？红弩箭0塑造全面评测丨定位 技能 组合搭配 操作教学](https://www.bilibili.com/video/BV1WX4y1n7ZY/) | 2023-07-24 | 중국 서버 | 1.1 버전 | [릴리아](/ko/community/lilya/) |
 | 春风满马 | [【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境](https://www.bilibili.com/video/BV1Yh4y1R7aN/) | 2023-06-12 | 중국 서버 | 1.0 버전 | [A 나이트](/ko/community/a-knight/) |

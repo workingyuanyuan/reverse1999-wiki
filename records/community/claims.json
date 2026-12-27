@@ -74571,6 +74571,1032 @@
     "ja": "心相は何がよいかと聞かれ、投稿者は専用の{psy:流浪即兴曲}と答えている。",
     "ko": "어떤 의지를 쓰느냐는 질문에 제작자는 전용 의지인 {psy:流浪即兴曲}라고 답했다."
    }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "team",
+   "at": 22,
+   "key": "薪血队",
+   "label": {
+    "en": "Mane's Bulletin, 时代遗留物: Bloodtithe team",
+    "zh-tw": "鬃毛郵報・時代遺留物：薪血隊",
+    "ja": "たてがみ手配書・时代遗留物：血の薪編成",
+    "ko": "갈기의 게시판 时代遗留物: 신혈 파티"
+   },
+   "members": [
+    [
+     "诺谛卡"
+    ],
+    [
+     "小瑞安侬"
+    ],
+    [
+     "塞梅尔维斯"
+    ],
+    [
+     "野树莓"
+    ]
+   ],
+   "note": {
+    "en": "Tuning: First Melody.",
+    "zh-tw": "律的調校：最初的刻度。",
+    "ja": "調律：はじまりの刻み。",
+    "ko": "튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "build",
+   "at": 22,
+   "team": "薪血队",
+   "arcanist": "诺谛卡",
+   "psychubes": [
+    "心音墓志铭"
+   ]
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "build",
+   "at": 22,
+   "team": "薪血队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "build",
+   "at": 22,
+   "team": "薪血队",
+   "arcanist": "塞梅尔维斯",
+   "psychubes": [
+    "第三次信任"
+   ]
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "build",
+   "at": 22,
+   "team": "薪血队",
+   "arcanist": "野树莓",
+   "psychubes": [
+    "流浪即兴曲"
+   ]
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "reason",
+   "at": 10,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "It is the only team the creator recommends for this target on Auto Combat.",
+    "zh-tw": "這個目標要掛機，創作者只推薦這一套。",
+    "ja": "このターゲットをオートバトルで攻略する編成として、投稿者がすすめるのはこれだけだ。",
+    "ko": "이 대상을 자동 전투로 돌릴 때 제작자가 추천하는 파티는 이것뿐이다."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "tip",
+   "at": 16,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Put the main damage dealer in slot 1: of the buffs the target gives the team, the leftmost arcanist gets Ultimate Might.",
+    "zh-tw": "主力輸出最好放 1 號位：敵方會給我方施加增益，只有最左側的角色拿到儀式威力。",
+    "ja": "メインアタッカーは1番の位置に置くのがよい。敵が味方に付ける強化のうち、アルティメット威力を得るのは左端のキャラクターだけだからだ。",
+    "ko": "메인 딜러는 1번 자리가 가장 좋다. 적이 아군에게 거는 버프 가운데 최종 술식 위력은 맨 왼쪽 캐릭터만 받기 때문이다."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "reason",
+   "at": 28,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "The stage raises Healing Done by 40% but takes 10% of current HP after an attack (once per arcanist per round), which by the creator's account helps only a Bloodtithe team.",
+    "zh-tw": "關卡效果讓治療率提高 40%，但攻擊後會失去當前生命的 10%（每名角色每回合最多一次）；創作者認為這只對薪血隊有利。",
+    "ja": "ステージの効果で回復率が40%上がる代わりに、攻撃後に現在HPの10%を失う（1人につき1ターン1回まで）。これが有利に働くのは血の薪編成だけだと投稿者はみる。",
+    "ko": "스테이지 효과로 치료율이 40% 오르는 대신 공격 후 현재 HP의 10%를 잃는데(캐릭터마다 턴당 최대 1회), 제작자는 이것이 신혈 파티에만 유리하다고 본다."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "tip",
+   "at": 38,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Without {arc:小瑞安侬}, use {arc:爱丝琳}.",
+    "zh-tw": "沒有{arc:小瑞安侬}的話，改用{arc:爱丝琳}。",
+    "ja": "{arc:小瑞安侬}がいなければ{arc:爱丝琳}を使う。",
+    "ko": "{arc:小瑞安侬}이 없으면 {arc:爱丝琳}을 쓴다."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "tip",
+   "at": 45,
+   "topic": "team:薪血队",
+   "text": {
+    "en": "Without {arc:诺谛卡}, borrow one at full Portrait through Assist.",
+    "zh-tw": "沒有{arc:诺谛卡}的話，用協助借一個滿塑造的即可。",
+    "ja": "{arc:诺谛卡}がいなければ、サポートで塑造が最大の{arc:诺谛卡}を借りればよい。",
+    "ko": "{arc:诺谛卡}가 없으면 협력으로 형상이 최대인 {arc:诺谛卡}를 빌리면 된다."
+   }
+  },
+  {
+   "source": "caozuo-manes-era-relic",
+   "kind": "reason",
+   "at": 52,
+   "topic": "teams",
+   "text": {
+    "en": "Every other team would have to win here by raw strength, so the creator does not recommend one.",
+    "zh-tw": "其他體系在這裡都得靠練度硬打，創作者因此不推薦。",
+    "ja": "ほかの編成はどれも育成度による力押しになるため、投稿者はすすめない。",
+    "ko": "다른 파티는 모두 육성 수준으로 밀어붙여야 하므로 제작자는 추천하지 않는다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "team",
+   "at": 90,
+   "key": "I 术具队",
+   "label": {
+    "en": "Focused Flashback, Psych Trauma I: Conduit team",
+    "zh-tw": "焦點閃回・心理創傷 I：術具隊",
+    "ja": "焦点回想・トラウマⅠ：術具編成",
+    "ko": "포커스 플래시백 심리 피해 I: 마도구 파티"
+   },
+   "members": [
+    [
+     "回声谣"
+    ],
+    [
+     "赫多涅"
+    ],
+    [
+     "珐琅眼"
+    ],
+    [
+     "双生舞伶"
+    ]
+   ],
+   "note": {
+    "en": "Stage skill: Energy Escalation. Tuning: Atonal Sequence.",
+    "zh-tw": "關卡技能：交感遞升。律的調校：無調性序列。",
+    "ja": "ステージのスキル：エネルギー増幅。調律：無調性の音列。",
+    "ko": "스테이지 스킬: 교감 상승. 튜닝: 무조성 시퀀스."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 90,
+   "team": "I 术具队",
+   "arcanist": "回声谣",
+   "psychubes": [
+    "光之外的梦"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 90,
+   "team": "I 术具队",
+   "arcanist": "赫多涅",
+   "psychubes": [
+    "宣告以弦鸣"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 90,
+   "team": "I 术具队",
+   "arcanist": "珐琅眼",
+   "psychubes": [
+    "圣歌应缄默"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 90,
+   "team": "I 术具队",
+   "arcanist": "双生舞伶",
+   "psychubes": [
+    "艺术原子能"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "reason",
+   "at": 12,
+   "topic": "team:I 术具队",
+   "text": {
+    "en": "It is the creator's pick for Auto Combat on the first stage; in the video, with all four at Portrait 0, it wins in 5 rounds.",
+    "zh-tw": "第一關要掛機，創作者推薦這一套；影片中四人皆為 0 塑造，5 回合通關。",
+    "ja": "最初のステージのオートバトルで投稿者がすすめる編成。動画では4人とも塑造0で、5ターンで勝利する。",
+    "ko": "첫 스테이지의 자동 전투에 제작자가 추천하는 파티로, 영상에서는 네 명 모두 형상 0으로 5턴 만에 이긴다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 80,
+   "topic": "team:I 术具队",
+   "text": {
+    "en": "Keep the four in this order.",
+    "zh-tw": "四人照這個站位擺。",
+    "ja": "4人はこの並び順のままにする。",
+    "ko": "네 명은 이 순서대로 배치한다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 96,
+   "topic": "team:I 术具队",
+   "text": {
+    "en": "On entering battle, drag the second Conduit incantation, Forged in Glory of {arc:赫多涅}, to third place, then turn on Auto Combat.",
+    "zh-tw": "進場後先把第二個術具咒語（{arc:赫多涅}的以榮光鑄就）拖到第三個的位置，再開自動戰鬥。",
+    "ja": "戦闘が始まったら、2番目の術具スペル（{arc:赫多涅}の栄光が鍛えしもの）を3番目へドラッグしてから、オートバトルをオンにする。",
+    "ko": "전투에 들어가면 두 번째 마도구 주문({arc:赫多涅}의 영광의 제련)을 세 번째로 끌어다 놓은 뒤 자동 전투를 켠다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "team",
+   "at": 38,
+   "key": "I 薪血队",
+   "label": {
+    "en": "Focused Flashback, Psych Trauma I: Bloodtithe team",
+    "zh-tw": "焦點閃回・心理創傷 I：薪血隊",
+    "ja": "焦点回想・トラウマⅠ：血の薪編成",
+    "ko": "포커스 플래시백 심리 피해 I: 신혈 파티"
+   },
+   "members": [
+    [
+     "诺谛卡"
+    ],
+    [
+     "爱丝琳"
+    ],
+    [
+     "野树莓"
+    ],
+    [
+     "塞梅尔维斯"
+    ]
+   ],
+   "note": {
+    "en": "Stage skill: Paid in Blood. Tuning: First Melody.",
+    "zh-tw": "關卡技能：靈血交易。律的調校：最初的刻度。",
+    "ja": "ステージのスキル：霊と血の取引。調律：はじまりの刻み。",
+    "ko": "스테이지 스킬: 영혼과 피의 거래. 튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 38,
+   "team": "I 薪血队",
+   "arcanist": "诺谛卡",
+   "psychubes": [
+    "心音墓志铭"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 38,
+   "team": "I 薪血队",
+   "arcanist": "野树莓",
+   "psychubes": [
+    "流浪即兴曲"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 38,
+   "team": "I 薪血队",
+   "arcanist": "塞梅尔维斯",
+   "psychubes": [
+    "第三次信任"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 33,
+   "topic": "team:I 薪血队",
+   "text": {
+    "en": "An alternative for players without the Conduit team, but not very stable on Auto Combat.",
+    "zh-tw": "沒有術具隊時的替代選擇，但掛機不是特別穩定。",
+    "ja": "術具編成がない場合の代わりになるが、オートバトルではあまり安定しない。",
+    "ko": "마도구 파티가 없을 때의 대안이지만, 자동 전투로는 그다지 안정적이지 않다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 44,
+   "topic": "team:I 薪血队",
+   "text": {
+    "en": "The creator estimates that their team with {arc:野树莓} at Portrait 2 and {arc:塞梅尔维斯} at Portrait 3 can win in 6 rounds on Auto Combat. They consider Portrait 1 enough for {arc:塞梅尔维斯}.",
+    "zh-tw": "創作者估計，按影片中的練度（{arc:野树莓}塑造 2、{arc:塞梅尔维斯}塑造 3），這隊能掛機 6 回合通關。創作者認為{arc:塞梅尔维斯}有塑造 1 就夠。",
+    "ja": "投稿者の見立てでは、動画の育成状況（{arc:野树莓}は塑造2、{arc:塞梅尔维斯}は塑造3）ならオートバトルで6ターンで勝てる。{arc:塞梅尔维斯}は塑造1で足りるという。",
+    "ko": "제작자는 영상 속 육성 상태({arc:野树莓} 형상 2, {arc:塞梅尔维斯} 형상 3)라면 자동 전투로 6턴 만에 이길 수 있다고 본다. {arc:塞梅尔维斯}는 형상 1이면 충분하다는 의견이다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 54,
+   "topic": "team:I 薪血队",
+   "text": {
+    "en": "Higher Portraits on either the main damage dealer or the supports make 6 rounds on Auto Combat easier; otherwise the damage may fall short.",
+    "zh-tw": "主力輸出或輔助至少有一邊塑造高一些，掛機 6 回合才比較容易，不然可能差傷害。",
+    "ja": "メインアタッカーかサポートのどちらかの塑造が高めなら、オートバトルでの6ターン攻略は楽になる。そうでなければ火力が足りないことがある。",
+    "ko": "메인 딜러나 서포터 중 한쪽의 형상이 조금 높아야 자동 전투 6턴이 쉬워지며, 그렇지 않으면 피해가 모자랄 수 있다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "team",
+   "at": 444,
+   "key": "II 木启示队",
+   "label": {
+    "en": "Focused Flashback, Psych Trauma II: Plant Inspiration team",
+    "zh-tw": "焦點閃回・心理創傷 II：木啟示隊",
+    "ja": "焦点回想・トラウマⅡ：木の啓示編成",
+    "ko": "포커스 플래시백 심리 피해 II: 나무 계시 파티"
+   },
+   "members": [
+    [
+     "鹭鸶剪"
+    ],
+    [
+     "牙仙"
+    ],
+    [
+     "小瑞安侬"
+    ],
+    [
+     "库珀花环"
+    ]
+   ],
+   "note": {
+    "en": "Stage skill: Light Syntony. Tuning: First Melody.",
+    "zh-tw": "關卡技能：微光同頻。律的調校：最初的刻度。",
+    "ja": "ステージのスキル：微光の共鳴。調律：はじまりの刻み。",
+    "ko": "스테이지 스킬: 빛의 동빈. 튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 444,
+   "team": "II 木启示队",
+   "arcanist": "鹭鸶剪",
+   "psychubes": [
+    "天地一悠游"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 444,
+   "team": "II 木启示队",
+   "arcanist": "牙仙",
+   "psychubes": [
+    "离别变奏曲"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 444,
+   "team": "II 木启示队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 444,
+   "team": "II 木启示队",
+   "arcanist": "库珀花环",
+   "psychubes": [
+    "春日轻步至"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "reason",
+   "at": 390,
+   "topic": "team:II 木启示队",
+   "text": {
+    "en": "It is the creator's pick for Auto Combat on the second stage.",
+    "zh-tw": "第二關要掛機，創作者推薦這一套。",
+    "ja": "2番目のステージのオートバトルで投稿者がすすめる編成だ。",
+    "ko": "두 번째 스테이지의 자동 전투에 제작자가 추천하는 파티다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 414,
+   "topic": "team:II 木启示队",
+   "text": {
+    "en": "With {arc:牙仙} and {arc:库珀花环} both at Portrait 2, the creator's build wins in 6 rounds on Auto Combat.",
+    "zh-tw": "{arc:牙仙}與{arc:库珀花环}都是塑造 2，創作者以這個配置掛機 6 回合通關。",
+    "ja": "{arc:牙仙}と{arc:库珀花环}がともに塑造2の投稿者の構成では、オートバトルで6ターンで勝てる。",
+    "ko": "{arc:牙仙}와 {arc:库珀花环}이 모두 형상 2인 제작자의 구성은 자동 전투로 6턴 만에 이긴다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 423,
+   "topic": "team:II 木启示队",
+   "text": {
+    "en": "Below that build, make up for it with higher Portraits elsewhere, for example on {arc:鹭鸶剪}, or play by hand.",
+    "zh-tw": "低於這個配置時，靠其他角色較高的塑造補上，例如{arc:鹭鸶剪}，或改為手動操作。",
+    "ja": "この構成に届かないときは、{arc:鹭鸶剪}などほかのキャラクターの高い塑造で補うか、手動で操作する。",
+    "ko": "이 구성에 못 미치면 {arc:鹭鸶剪} 등 다른 캐릭터의 높은 형상으로 메우거나 수동으로 조작한다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 437,
+   "topic": "team:II 木启示队",
+   "text": {
+    "en": "If that is not enough either, borrow a {arc:鹭鸶剪} with high Portraits through Assist.",
+    "zh-tw": "還是補不上的話，用協助借一個高塑造的{arc:鹭鸶剪}。",
+    "ja": "それでも補えなければ、サポートで塑造の高い{arc:鹭鸶剪}を借りる。",
+    "ko": "그래도 메울 수 없으면 협력으로 형상이 높은 {arc:鹭鸶剪}을 빌린다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "team",
+   "at": 843,
+   "key": "II 电能队",
+   "label": {
+    "en": "Focused Flashback, Psych Trauma II: Dynamo team",
+    "zh-tw": "焦點閃回・心理創傷 II：電能隊",
+    "ja": "焦点回想・トラウマⅡ：電力編成",
+    "ko": "포커스 플래시백 심리 피해 II: 전력 파티"
+   },
+   "members": [
+    [
+     "哑谜"
+    ],
+    [
+     "乌尔里希"
+    ],
+    [
+     "露西"
+    ],
+    [
+     "卡戎"
+    ]
+   ],
+   "note": {
+    "en": "Stage skill: Break Amplification. Tuning: First Melody.",
+    "zh-tw": "關卡技能：破勢增幅。律的調校：最初的刻度。",
+    "ja": "ステージのスキル：崩し増幅。調律：はじまりの刻み。",
+    "ko": "스테이지 스킬: 제압 증폭. 튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 820,
+   "team": "II 电能队",
+   "arcanist": "哑谜",
+   "psychubes": [
+    "第三次信任"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 820,
+   "team": "II 电能队",
+   "arcanist": "乌尔里希",
+   "psychubes": [
+    "秒针栖息地"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 820,
+   "team": "II 电能队",
+   "arcanist": "露西",
+   "psychubes": [
+    "行进的步音"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 820,
+   "team": "II 电能队",
+   "arcanist": "卡戎",
+   "psychubes": [
+    "向种子呢喃"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "reason",
+   "at": 824,
+   "topic": "team:II 电能队",
+   "text": {
+    "en": "It needs fewer Portraits than the Plant Inspiration team; in the video it wins in 6 rounds on Auto Combat.",
+    "zh-tw": "對塑造的需求沒有木啟示隊那麼高；影片中掛機 6 回合通關。",
+    "ja": "木の啓示編成ほど塑造を必要としない。動画ではオートバトルで6ターンで勝利する。",
+    "ko": "나무 계시 파티만큼 형상이 필요하지 않으며, 영상에서는 자동 전투로 6턴 만에 이긴다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 828,
+   "topic": "team:II 电能队",
+   "text": {
+    "en": "It still has some problems on Auto Combat; if the damage falls short, the creator recommends playing by hand.",
+    "zh-tw": "掛機仍有一些問題；差傷害的話，創作者推薦手動。",
+    "ja": "オートバトルにはまだ多少の問題があり、火力が足りなければ投稿者は手動をすすめる。",
+    "ko": "자동 전투에는 여전히 약간의 문제가 있어, 피해가 모자라면 제작자는 수동을 추천한다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "team",
+   "at": 1143,
+   "key": "III 洞知队",
+   "label": {
+    "en": "Focused Flashback, Psych Trauma III: Pursuit team",
+    "zh-tw": "焦點閃回・心理創傷 III：洞知隊",
+    "ja": "焦点回想・トラウマⅢ：洞見編成",
+    "ko": "포커스 플래시백 심리 피해 III: 간파 파티"
+   },
+   "members": [
+    [
+     "狩勋女巫红弩箭"
+    ],
+    [
+     "佩施塔"
+    ],
+    [
+     "37"
+    ],
+    [
+     "鬃毛沙砾"
+    ]
+   ],
+   "note": {
+    "en": "Stage skill: Pursuit Unfolding. Tuning: First Melody.",
+    "zh-tw": "關卡技能：洞知遞生。律的調校：最初的刻度。",
+    "ja": "ステージのスキル：洞見の連鎖。調律：はじまりの刻み。",
+    "ko": "스테이지 스킬: 간파의 순환. 튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 1161,
+   "team": "III 洞知队",
+   "arcanist": "狩勋女巫红弩箭",
+   "psychubes": [
+    "立于风暴脊"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 1166,
+   "team": "III 洞知队",
+   "arcanist": "佩施塔",
+   "psychubes": [
+    "春日轻步至"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "build",
+   "at": 1172,
+   "team": "III 洞知队",
+   "arcanist": "鬃毛沙砾",
+   "psychubes": [
+    "脑室即囚室"
+   ]
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 1148,
+   "topic": "team:III 洞知队",
+   "text": {
+    "en": "{arc:37} is borrowed through Assist and at Portrait 1, only because the creator found no Portrait 0 one to borrow.",
+    "zh-tw": "{arc:37}是用協助借來的，會是塑造 1 只因創作者借不到 0 塑造的。",
+    "ja": "{arc:37}はサポートで借りたもので、塑造1なのは塑造0を借りられなかったからにすぎない。",
+    "ko": "{arc:37}은 협력으로 빌린 캐릭터이며, 형상 1인 것은 제작자가 형상 0을 빌리지 못했기 때문일 뿐이다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 1173,
+   "topic": "team:III 洞知队",
+   "text": {
+    "en": "{arc:鬃毛沙砾} can use any Psychube, but he needs his second Epiphany.",
+    "zh-tw": "{arc:鬃毛沙砾}可以帶任何心相，但要開閃念 2。",
+    "ja": "{arc:鬃毛沙砾}の心相は何でもよいが、瞬想 2 を開いておく必要がある。",
+    "ko": "{arc:鬃毛沙砾}는 어떤 의지를 장착해도 되지만 발상 2를 열어야 한다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 1184,
+   "topic": "team:III 洞知队",
+   "text": {
+    "en": "Without him, make up for it with the builds of the others; with a well-built {arc:狩勋女巫红弩箭}, it hardly matters whether he is there.",
+    "zh-tw": "沒有他的話，最好用其他角色的練度補上；{arc:狩勋女巫红弩箭}練度高時，帶不帶他都無所謂。",
+    "ja": "彼がいない場合は、ほかのキャラクターの育成で補うとよい。{arc:狩勋女巫红弩箭}がよく育っていれば、彼の有無は問わない。",
+    "ko": "그가 없으면 다른 캐릭터의 육성으로 메우는 것이 좋다. {arc:狩勋女巫红弩箭}가 잘 육성돼 있으면 그가 있든 없든 상관없다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 1217,
+   "topic": "team:III 洞知队",
+   "text": {
+    "en": "This one is semi-automatic: start on Auto Combat, turn it off during round 3, play round 4 by hand, then turn it on again. In the video it wins in 5 rounds.",
+    "zh-tw": "這套是半自動：開局先開自動戰鬥，第 3 回合時取消，第 4 回合手動出牌，之後再開自動。影片中 5 回合通關。",
+    "ja": "この編成は半自動だ。開始時にオートバトルをオンにし、3ターン目のうちに解除、4ターン目は手動でカードを使い、その後またオンにする。動画では5ターンで勝利する。",
+    "ko": "이 파티는 반자동이다. 시작할 때 자동 전투를 켜고 3턴 중에 끈 뒤, 4턴은 수동으로 카드를 쓰고 다시 자동을 켠다. 영상에서는 5턴 만에 이긴다."
+   }
+  },
+  {
+   "source": "caozuo-focused-flashback-8",
+   "kind": "tip",
+   "at": 1369,
+   "topic": "team:III 洞知队",
+   "text": {
+    "en": "If {arc:鬃毛沙砾} is on the team, start round 4 without entering Full Pursuit. Cast his Spirit Medium, redrawing with the Tuning if it is not in hand; add a healing card if survival is weak, then any cards.",
+    "zh-tw": "帶{arc:鬃毛沙砾}時，第 4 回合先不要進入弱點洞穿：打出{arc:鬃毛沙砾}的通靈之媒，手上沒有就用律的調校刷新；生存弱的話再出治療牌，其餘的牌隨意。",
+    "ja": "{arc:鬃毛沙砾}を編成した場合、4ターン目は、先に炯眼開眼へ入らない。{arc:鬃毛沙砾}の霊媒の鼓を使い、手札になければ調律で引き直す。生存が不安なら回復カードも使い、残りは何でもよい。",
+    "ko": "{arc:鬃毛沙砾}를 편성했다면 4턴에는 먼저 약점 간파에 들어가지 않는다. {arc:鬃毛沙砾}의 영혼의 매개체를 쓰고, 패에 없으면 튜닝으로 다시 뽑는다. 생존이 약하면 치료 카드도 쓰고 나머지는 아무 카드나 쓴다."
+   }
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "team",
+   "at": 11,
+   "key": "洞知队",
+   "label": {
+    "en": "Mane's Bulletin, 神话的遗闻: Pursuit team",
+    "zh-tw": "鬃毛郵報・神話的遺聞：洞知隊",
+    "ja": "たてがみ手配書・神话的遗闻：洞見編成",
+    "ko": "갈기의 게시판 神话的遗闻: 간파 파티"
+   },
+   "members": [
+    [
+     "狩勋女巫红弩箭"
+    ],
+    [
+     "37"
+    ],
+    [
+     "佩施塔"
+    ],
+    [
+     "小瑞安侬"
+    ]
+   ],
+   "note": {
+    "en": "Tuning: Unfinished Tune.",
+    "zh-tw": "律的調校：未盡的調律。",
+    "ja": "調律：未完成の調律。",
+    "ko": "튜닝: 끝없는 튜닝."
+   }
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "build",
+   "at": 11,
+   "team": "洞知队",
+   "arcanist": "狩勋女巫红弩箭",
+   "psychubes": [
+    "立于风暴脊"
+   ]
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "build",
+   "at": 11,
+   "team": "洞知队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "reason",
+   "at": 17,
+   "topic": "team:洞知队",
+   "text": {
+    "en": "It is the creator's first recommendation for this target on Auto Combat.",
+    "zh-tw": "這個目標要掛機，創作者最推薦這一套。",
+    "ja": "このターゲットのオートバトルで、投稿者が最もすすめる編成だ。",
+    "ko": "이 대상을 자동 전투로 돌릴 때 제작자가 가장 추천하는 파티다."
+   }
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "tip",
+   "at": 40,
+   "topic": "team:洞知队",
+   "text": {
+    "en": "Borrow a {arc:狩勋女巫红弩箭} at full Portrait through Assist to clear faster.",
+    "zh-tw": "用協助借一個滿塑造的{arc:狩勋女巫红弩箭}，打得更快。",
+    "ja": "サポートで塑造が最大の{arc:狩勋女巫红弩箭}を借りると、より速く攻略できる。",
+    "ko": "협력으로 형상이 최대인 {arc:狩勋女巫红弩箭}를 빌리면 더 빨리 끝난다."
+   }
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "reason",
+   "at": 9,
+   "topic": "teams",
+   "text": {
+    "en": "The creator regards the target as essentially a training dummy, but one that partly resists arcanists who deal Mental DMG.",
+    "zh-tw": "創作者認為這個目標本質上是木樁，但對造成精神創傷的角色有一定抵抗。",
+    "ja": "投稿者はこのターゲットを実質的に木人とみなすが、メンタルダメージを与えるキャラクターにはある程度の耐性があるとする。",
+    "ko": "제작자는 이 대상을 사실상 허수아비로 보지만, 정신 피해를 주는 캐릭터에게는 어느 정도 저항이 있다고 한다."
+   }
+  },
+  {
+   "source": "caozuo-manes-myth",
+   "kind": "tip",
+   "at": 28,
+   "topic": "teams",
+   "text": {
+    "en": "A Plant Inspiration team or a Dynamo team also reaches the basic reward score on Auto Combat.",
+    "zh-tw": "木啟示隊或電能隊掛機，拿基礎的獎勵分也沒有問題。",
+    "ja": "木の啓示編成や電力編成でも、オートバトルで基本の報酬スコアには問題なく届く。",
+    "ko": "나무 계시 파티나 전력 파티로도 자동 전투로 기본 보상 점수는 문제없이 얻는다."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "team",
+   "at": 12,
+   "key": "薪血队",
+   "label": {
+    "en": "Mane's Bulletin, 生命的饥馑: Bloodtithe team",
+    "zh-tw": "鬃毛郵報・生命的饑饉：薪血隊",
+    "ja": "たてがみ手配書・生命的饥馑：血の薪編成",
+    "ko": "갈기의 게시판 生命的饥馑: 신혈 파티"
+   },
+   "members": [
+    [
+     "诺谛卡"
+    ],
+    [
+     "小瑞安侬"
+    ],
+    [
+     "爱丝琳"
+    ],
+    [
+     "野树莓"
+    ]
+   ],
+   "note": {
+    "en": "Tuning: First Melody.",
+    "zh-tw": "律的調校：最初的刻度。",
+    "ja": "調律：はじまりの刻み。",
+    "ko": "튜닝: 최초의 눈금."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 12,
+   "team": "薪血队",
+   "arcanist": "诺谛卡",
+   "psychubes": [
+    "心音墓志铭"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 12,
+   "team": "薪血队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 12,
+   "team": "薪血队",
+   "arcanist": "爱丝琳",
+   "psychubes": [
+    "惶然的贝壳"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 12,
+   "team": "薪血队",
+   "arcanist": "野树莓",
+   "psychubes": [
+    "流浪即兴曲"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "team",
+   "at": 21,
+   "key": "术具队",
+   "label": {
+    "en": "Mane's Bulletin, 生命的饥馑: Conduit team",
+    "zh-tw": "鬃毛郵報・生命的饑饉：術具隊",
+    "ja": "たてがみ手配書・生命的饥馑：術具編成",
+    "ko": "갈기의 게시판 生命的饥馑: 마도구 파티"
+   },
+   "members": [
+    [
+     "回声谣"
+    ],
+    [
+     "赫多涅"
+    ],
+    [
+     "双生舞伶"
+    ],
+    [
+     "小瑞安侬"
+    ]
+   ],
+   "note": {
+    "en": "Tuning: Atonal Sequence.",
+    "zh-tw": "律的調校：無調性序列。",
+    "ja": "調律：無調性の音列。",
+    "ko": "튜닝: 무조성 시퀀스."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 21,
+   "team": "术具队",
+   "arcanist": "回声谣",
+   "psychubes": [
+    "光之外的梦"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 21,
+   "team": "术具队",
+   "arcanist": "赫多涅",
+   "psychubes": [
+    "圣歌应缄默"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 21,
+   "team": "术具队",
+   "arcanist": "双生舞伶",
+   "psychubes": [
+    "艺术原子能"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 21,
+   "team": "术具队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "team",
+   "at": 39,
+   "key": "洞知队",
+   "label": {
+    "en": "Mane's Bulletin, 生命的饥馑: Pursuit team",
+    "zh-tw": "鬃毛郵報・生命的饑饉：洞知隊",
+    "ja": "たてがみ手配書・生命的饥馑：洞見編成",
+    "ko": "갈기의 게시판 生命的饥馑: 간파 파티"
+   },
+   "members": [
+    [
+     "狩勋女巫红弩箭"
+    ],
+    [
+     "37"
+    ],
+    [
+     "佩施塔"
+    ],
+    [
+     "小瑞安侬"
+    ]
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 39,
+   "team": "洞知队",
+   "arcanist": "狩勋女巫红弩箭",
+   "psychubes": [
+    "立于风暴脊"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "build",
+   "at": 39,
+   "team": "洞知队",
+   "arcanist": "小瑞安侬",
+   "psychubes": [
+    "昨日雨声轻"
+   ]
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "tip",
+   "at": 10,
+   "topic": "teams",
+   "text": {
+    "en": "The creator recommends the Bloodtithe team or the Conduit team for Auto Combat; choose by the arcanists you have.",
+    "zh-tw": "掛機推薦薪血隊或術具隊，依自己的陣容選擇即可。",
+    "ja": "オートバトルには血の薪編成か術具編成をすすめる。手持ちに合わせて選べばよい。",
+    "ko": "자동 전투에는 신혈 파티나 마도구 파티를 추천하며, 보유한 캐릭터에 맞춰 고르면 된다."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "tip",
+   "at": 21,
+   "topic": "teams",
+   "text": {
+    "en": "Against this target, each point of Moxie an ally holds reduces their DMG Bonus by 5% when they attack.",
+    "zh-tw": "留意有激情的角色：在這個目標中，每有 1 點激情，攻擊時的創傷加成就降低 5%。",
+    "ja": "モキシーを持つキャラクターに注意する。このターゲットでは、モキシー1につき攻撃時のダメージボーナスが5%下がる。",
+    "ko": "열정을 가진 캐릭터에 주의한다. 이 대상에서는 열정 1점마다 공격할 때 피해 보너스가 5% 낮아진다."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "tip",
+   "at": 39,
+   "topic": "teams",
+   "text": {
+    "en": "If your teams are not strong enough, borrow a strong arcanist through Assist.",
+    "zh-tw": "強度不夠的話，用協助借一個強力角色。",
+    "ja": "戦力が足りなければ、サポートで強力なキャラクターを借りる。",
+    "ko": "전력이 부족하면 협력으로 강력한 캐릭터를 빌린다."
+   }
+  },
+  {
+   "source": "caozuo-manes-famine",
+   "kind": "reason",
+   "at": 31,
+   "topic": "team:洞知队",
+   "text": {
+    "en": "With well-built arcanists it can be used directly, and the full reward score is no problem.",
+    "zh-tw": "練度比較高的話也可以直接選它，拿滿獎勵分沒有問題。",
+    "ja": "育成が進んでいればこの編成でもよく、報酬スコアの満額は問題なく取れる。",
+    "ko": "육성이 잘돼 있으면 이 파티를 바로 써도 되며, 보상 점수를 전부 얻는 데 문제가 없다."
+   }
   }
  ]
 }
