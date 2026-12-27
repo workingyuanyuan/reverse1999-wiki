@@ -114,7 +114,7 @@ sources:
 
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
 | --- | --- |
-| Tip | The creator tells Bloodtithe players to unlock her Euphoria outright. Others can consider it for how well she keeps a team alive, as a general survival pick; beyond that it is not advised. |
+| Tip | The creator tells Bloodtithe players to unlock her Euphoria outright. Others can consider it for how well she keeps a team alive, as a general survival pick. |
 | Reason | By the creator's rough figure, given for reference only, her Euphoria is an overall gain of about 40% to 50%. |
 
 ## Teams

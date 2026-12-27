@@ -286,3 +286,6 @@ Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, 
 Prose review: read by Claude Sonnet through `PROSE_READER`. The title of the new page and its other names are masked as names on every page, so 2,474 units came up in the first run, most of them older sentences. Sixteen flagged units were accepted with a reason each: five generated lines of the Teams page, and 11 older sentences on arcanist pages whose text did not change. A flagged tip that repeated a team's note was removed.
 
 `to-zh-cn.py` was run as on 2026-12-26.
+## 2026-12-27: attended source review
+
+GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's ranking conditions, damage split, Portrait descriptions and Centurion's Epiphany requirement. Gemini 4 Neon and GPT-6.2 Sol reviewed the two character guides (27 claims) against the game records, captions, pinned charts and creator replies. The on-screen caption at 1:58 reads 5塑提升29%. The automatic transcript's apparent extra condition is unsupported.
