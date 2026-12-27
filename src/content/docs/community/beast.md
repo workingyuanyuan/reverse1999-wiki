@@ -1,13 +1,13 @@
 ---
 title: "Beast arcanist guides"
-description: "Player guides: advice on 18 Beast arcanists from 21 guide videos on Bilibili and YouTube."
+description: "Player guides: advice on 18 Beast arcanists from 22 guide videos on Bilibili and YouTube."
 aliases:
   - "獸靈感角色攻略"
   - "獣本源キャラクター攻略"
   - "야수 영감 캐릭터 공략"
   - "兽灵感角色攻略"
-appliesTo: "Versions 1.1 to 4.1, CN server; 21 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_ (Bilibili and YouTube, published 2023-06-20 to 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24)"
-lastVerified: 2026-12-24
+appliesTo: "Versions 1.1 to 4.1, CN server; 22 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_, 暴雨科算日记 (Bilibili and YouTube, published 2023-06-20 to 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-18)"
@@ -64,6 +64,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Nny1zaE8s/
   - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队 (Bilibili, 雪霁霁_, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
+  - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法 (Bilibili, 暴雨科算日记, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1B7yUzcE6W/
 ---
 
 - [Centurion guide](/community/centurion/)
@@ -110,3 +112,4 @@ sources:
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
 | 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
 | 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
+| 暴雨科算日记 | [【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法](https://www.bilibili.com/video/BV1B7yUzcE6W/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |

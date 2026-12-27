@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Reverse: 1999 player guides: advice on 86 arcanists from 98 guide videos on Bilibili and YouTube."
+description: "Reverse: 1999 player guides: advice on 86 arcanists from 100 guide videos on Bilibili and YouTube."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "Versions 1.0 to 4.2, CN server; 98 guides by 绝不是dd, 春风满马, 雪霁霁_, 问就是操作解决, 暴雨科算日记, 麒麟Kt, 叫我棉被 (Bilibili and YouTube, published 2023-05-31 to 2026-12-11; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Versions 1.0 to 4.2, CN server; 100 guides by 绝不是dd, 春风满马, 雪霁霁_, 问就是操作解决, 暴雨科算日记, 麒麟Kt, 叫我棉被 (Bilibili and YouTube, published 2023-05-31 to 2026-12-11; read 2026-12-01, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！ (Bilibili, 绝不是dd, 2026-12-10)"
@@ -149,6 +149,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GHCLzxEPx/
   - title: "【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析 (Bilibili, 麒麟Kt, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
+  - title: "【重返未来1999】野树莓狂想增幅篇 (Bilibili, 问就是操作解决, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1vfCLzcEEq/
   - title: "【重返未來1999】薪血+子彈！體系專拐更有輸出實力！瑪麗安娜0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放 (YouTube, 春风满马, 2025-06-27)"
     url: https://www.youtube.com/watch?v=CJhReycKVE0
   - title: "【重返未来1999】薪血+子弹！体系专拐更有输出实力！玛丽安娜0塑造全面评测丨机制详解 体系分析 配队思路 心相选择 共鸣摆放 (Bilibili, 春风满马, 2025-06-26)"
@@ -231,6 +233,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Nny1zaE8s/
   - title: "【1999】伊芙琳测评 | 她值得抽吗？一个视频教你玩懂位移队 (Bilibili, 雪霁霁_, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
+  - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法 (Bilibili, 暴雨科算日记, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1B7yUzcE6W/
   - title: "【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 | 技能講解 配隊實戰 心相共鳴 玩法要點 (YouTube, 春风满马, 2026-12-12)"
     url: https://www.youtube.com/watch?v=c6mQ_AmqBNA
   - title: "【重返未来1999】薪血大补强！不能近战的法师不是好老师  爱丝琳0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点 (Bilibili, 春风满马, 2026-12-10)"
@@ -331,6 +335,7 @@ sources:
 | 春风满马 | [【重返未来1999】战猎刺三位一体！辅控C十项全能！卡珊德拉0塑造全面评测丨机制详解 加点建议 配队思路 心相选择 觉察摆放](https://www.bilibili.com/video/BV1JoeXzXEJ5/) | 2025-08-28 | CN server | Version S01 | [Kassandra](/community/kassandra/) |
 | 雪霁霁_ | [【1999】狂想改命成功！野树莓最新测评（雪霁献唱版）](https://www.bilibili.com/video/BV1GHCLzxEPx/) | 2026-12-10 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
 | 麒麟Kt | [【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析](https://www.bilibili.com/video/BV1CwC6zLEQD/) | 2026-12-10 | CN server | Version 4.2 | [Rubuska](/community/rubuska/), [Aisling](/community/aisling/) |
+| 问就是操作解决 | [【重返未来1999】野树莓狂想增幅篇](https://www.bilibili.com/video/BV1vfCLzcEEq/) | 2026-12-10 | CN server | Version 4.2 | [Rubuska](/community/rubuska/) |
 | 春风满马 | [【重返未來1999】薪血+子彈！體系專拐更有輸出實力！瑪麗安娜0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=CJhReycKVE0) ([Bilibili](https://www.bilibili.com/video/BV1uEKdzgEHx/)) | 2025-06-26 | CN server | Version 3.0 | [Sentinel](/community/sentinel/) |
 | 春风满马 | [【重返未來1999】護盾、免控永不斷檔？餘輝隊最強生存降臨！瑪爾紗0塑造評測丨機制解析 體系分析 配隊思維 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=0dJBO313sr0) ([Bilibili](https://www.bilibili.com/video/BV1MWmMBdE6p/)) | 2025-12-11 | CN server | Version 3.3 | [Marsha](/community/marsha/) |
 | 春风满马 | [【重返未來1999】超級快充上線！電能專輔降臨！卡戎0塑造全面評測丨機制詳解 體系分析 配隊思路 心相選擇 共鳴擺放](https://www.youtube.com/watch?v=NhZJ3YVnBA0) ([Bilibili](https://www.bilibili.com/video/BV15AgcziEnV/)) | 2025-07-17 | CN server | Version 3.0 | [Charon](/community/charon/) |
@@ -357,6 +362,7 @@ sources:
 | 叫我棉被 | [【1999】伊芙琳攻略 位移体系全新主C 何移位组合再升级？！技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV1RxyUzREyk/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
 | 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
 | 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
+| 暴雨科算日记 | [【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法](https://www.bilibili.com/video/BV1B7yUzcE6W/) | 2026-11-26 | CN server | Version 4.1 | [Evelyn](/community/evelyn/) |
 | 春风满马 | [【重返未來1999】薪血大補強！不能近戰的法師不是好老師  愛絲琳0塑造評測 ／ 技能講解 配隊實戰 心相共鳴 玩法要點](https://www.youtube.com/watch?v=c6mQ_AmqBNA) ([Bilibili](https://www.bilibili.com/video/BV1KXC5zjE9M/)) | 2026-12-10 | CN server | Version 4.2 | [Aisling](/community/aisling/) |
 | 叫我棉被 | [【1999】爱丝琳攻略 薪血体系强力新拐 诺谛卡输出再创新高 技能机制/心相共鸣/配队养成](https://www.bilibili.com/video/BV188C7zZEDL/) | 2026-12-10 | CN server | Version 4.2 | [Aisling](/community/aisling/) |
 | 雪霁霁_ | [【1999】挽狂澜于既倒 爱丝琳救了薪血！薪血超强售后爱丝琳 角色测评](https://www.bilibili.com/video/BV1pyCLz6Eg1/) | 2026-12-10 | CN server | Version 4.2 | [Aisling](/community/aisling/) |
