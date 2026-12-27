@@ -289,3 +289,7 @@ Prose review: read by Claude Sonnet through `PROSE_READER`. The title of the new
 ## 2026-12-27: attended source review
 
 GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's ranking conditions, damage split, Portrait descriptions and Centurion's Epiphany requirement. Gemini 4 Neon and GPT-6.2 Sol reviewed the two character guides (27 claims) against the game records, captions, pinned charts and creator replies. The on-screen caption at 1:58 reads 5塑提升29%. The automatic transcript's apparent extra condition is unsupported.
+
+## 2026-12-27: Teams source review
+
+GPT-6.3 Astra compared the four videos with captions, creator comments, preview frames and short equipment and tooltip clips. Gemini 4 Neon and GPT-6.2 Sol identified Shamane's unrestricted Psychube in Focused Flashback part 4 at 0:33. His second Epiphany is required for this setup. Sol checked all 75 claims, including the ten lineups and 34 Psychube rows. Clarified the Moxie effect, the creator's estimate for Bloodtithe and the fourth-round action when Shamane is present.

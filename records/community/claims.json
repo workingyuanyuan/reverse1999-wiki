@@ -74904,10 +74904,10 @@
    "at": 44,
    "topic": "team:I 薪血队",
    "text": {
-    "en": "The creator's build, with {arc:野树莓} at Portrait 2 and {arc:塞梅尔维斯} at Portrait 3, can win in 6 rounds on Auto Combat; by the creator's account, Portrait 1 is enough for {arc:塞梅尔维斯}.",
-    "zh-tw": "創作者的練度能掛機 6 回合通關：{arc:野树莓}塑造 2、{arc:塞梅尔维斯}塑造 3；創作者認為{arc:塞梅尔维斯}有塑造 1 就夠。",
-    "ja": "投稿者の育成状況（{arc:野树莓}は塑造2、{arc:塞梅尔维斯}は塑造3）なら、オートバトルで6ターンで勝てる。{arc:塞梅尔维斯}は塑造1で足りるという。",
-    "ko": "제작자의 육성 상태({arc:野树莓} 형상 2, {arc:塞梅尔维斯} 형상 3)라면 자동 전투로 6턴 만에 이길 수 있다. 제작자는 {arc:塞梅尔维斯}는 형상 1이면 충분하다고 본다."
+    "en": "The creator estimates that their team with {arc:野树莓} at Portrait 2 and {arc:塞梅尔维斯} at Portrait 3 can win in 6 rounds on Auto Combat. They consider Portrait 1 enough for {arc:塞梅尔维斯}.",
+    "zh-tw": "創作者估計，按影片中的練度（{arc:野树莓}塑造 2、{arc:塞梅尔维斯}塑造 3），這隊能掛機 6 回合通關。創作者認為{arc:塞梅尔维斯}有塑造 1 就夠。",
+    "ja": "投稿者の見立てでは、動画の育成状況（{arc:野树莓}は塑造2、{arc:塞梅尔维斯}は塑造3）ならオートバトルで6ターンで勝てる。{arc:塞梅尔维斯}は塑造1で足りるという。",
+    "ko": "제작자는 영상 속 육성 상태({arc:野树莓} 형상 2, {arc:塞梅尔维斯} 형상 3)라면 자동 전투로 6턴 만에 이길 수 있다고 본다. {arc:塞梅尔维斯}는 형상 1이면 충분하다는 의견이다."
    }
   },
   {
@@ -75218,10 +75218,10 @@
    "at": 1173,
    "topic": "team:III 洞知队",
    "text": {
-    "en": "Any Portrait of {arc:鬃毛沙砾} will do, but he needs his second Epiphany.",
-    "zh-tw": "{arc:鬃毛沙砾}塑造多少都可以，但要開閃念 2。",
-    "ja": "{arc:鬃毛沙砾}の塑造はいくつでもよいが、瞬想 2 を開いておく必要がある。",
-    "ko": "{arc:鬃毛沙砾}는 형상이 몇이든 괜찮지만 발상 2를 열어야 한다."
+    "en": "{arc:鬃毛沙砾} can use any Psychube, but he needs his second Epiphany.",
+    "zh-tw": "{arc:鬃毛沙砾}可以帶任何心相，但要開閃念 2。",
+    "ja": "{arc:鬃毛沙砾}の心相は何でもよいが、瞬想 2 を開いておく必要がある。",
+    "ko": "{arc:鬃毛沙砾}는 어떤 의지를 장착해도 되지만 발상 2를 열어야 한다."
    }
   },
   {
@@ -75254,10 +75254,10 @@
    "at": 1369,
    "topic": "team:III 洞知队",
    "text": {
-    "en": "In round 4, do not enter Full Pursuit first. Cast Spirit Medium of {arc:鬃毛沙砾}, redrawing with the Tuning if it is not in hand; add a healing card if survival is weak, then any cards.",
-    "zh-tw": "第 4 回合先不要進入弱點洞穿：打出{arc:鬃毛沙砾}的通靈之媒，手上沒有就用律的調校刷新；生存弱的話再出治療牌，其餘的牌隨意。",
-    "ja": "4ターン目は、先に炯眼開眼へ入らない。{arc:鬃毛沙砾}の霊媒の鼓を使い、手札になければ調律で引き直す。生存が不安なら回復カードも使い、残りは何でもよい。",
-    "ko": "4턴에는 먼저 약점 간파에 들어가지 않는다. {arc:鬃毛沙砾}의 영혼의 매개체를 쓰고, 패에 없으면 튜닝으로 다시 뽑는다. 생존이 약하면 치료 카드도 쓰고 나머지는 아무 카드나 쓴다."
+    "en": "If {arc:鬃毛沙砾} is on the team, start round 4 without entering Full Pursuit. Cast his Spirit Medium, redrawing with the Tuning if it is not in hand; add a healing card if survival is weak, then any cards.",
+    "zh-tw": "帶{arc:鬃毛沙砾}時，第 4 回合先不要進入弱點洞穿：打出{arc:鬃毛沙砾}的通靈之媒，手上沒有就用律的調校刷新；生存弱的話再出治療牌，其餘的牌隨意。",
+    "ja": "{arc:鬃毛沙砾}を編成した場合、4ターン目は、先に炯眼開眼へ入らない。{arc:鬃毛沙砾}の霊媒の鼓を使い、手札になければ調律で引き直す。生存が不安なら回復カードも使い、残りは何でもよい。",
+    "ko": "{arc:鬃毛沙砾}를 편성했다면 4턴에는 먼저 약점 간파에 들어가지 않는다. {arc:鬃毛沙砾}의 영혼의 매개체를 쓰고, 패에 없으면 튜닝으로 다시 뽑는다. 생존이 약하면 치료 카드도 쓰고 나머지는 아무 카드나 쓴다."
    }
   },
   {
@@ -75568,7 +75568,7 @@
    "at": 21,
    "topic": "teams",
    "text": {
-    "en": "Mind arcanists who hold Moxie: on this target, each point of Moxie lowers their DMG Bonus by 5% when they attack.",
+    "en": "Against this target, each point of Moxie an ally holds reduces their DMG Bonus by 5% when they attack.",
     "zh-tw": "留意有激情的角色：在這個目標中，每有 1 點激情，攻擊時的創傷加成就降低 5%。",
     "ja": "モキシーを持つキャラクターに注意する。このターゲットでは、モキシー1につき攻撃時のダメージボーナスが5%下がる。",
     "ko": "열정을 가진 캐릭터에 주의한다. 이 대상에서는 열정 1점마다 공격할 때 피해 보너스가 5% 낮아진다."

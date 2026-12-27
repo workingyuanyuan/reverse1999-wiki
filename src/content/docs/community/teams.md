@@ -28,7 +28,7 @@ sources:
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1LESpzAEoN/) |
 | --- | --- |
 | Tip | The creator recommends the Bloodtithe team or the Conduit team for Auto Combat; choose by the arcanists you have. |
-| Tip | Mind arcanists who hold Moxie: on this target, each point of Moxie lowers their DMG Bonus by 5% when they attack. |
+| Tip | Against this target, each point of Moxie an ally holds reduces their DMG Bonus by 5% when they attack. |
 | Tip | If your teams are not strong enough, borrow a strong arcanist through Assist. |
 
 ### Mane's Bulletin, 生命的饥馑: Bloodtithe team
@@ -101,7 +101,7 @@ sources:
 | Members | [Nautika](/arcanists/nautika/) + Aisling + [Rubuska](/arcanists/rubuska/) + [Semmelweis](/arcanists/semmelweis/) |
 | Note | Stage skill: Paid in Blood. Tuning: First Melody. |
 | Tip | An alternative for players without the Conduit team, but not very stable on Auto Combat. |
-| Tip | The creator's build, with Rubuska at Portrait 2 and Semmelweis at Portrait 3, can win in 6 rounds on Auto Combat; by the creator's account, Portrait 1 is enough for Semmelweis. |
+| Tip | The creator estimates that their team with Rubuska at Portrait 2 and Semmelweis at Portrait 3 can win in 6 rounds on Auto Combat. They consider Portrait 1 enough for Semmelweis. |
 | Tip | Higher Portraits on either the main damage dealer or the supports make 6 rounds on Auto Combat easier; otherwise the damage may fall short. |
 
 | Arcanist | Psychube (问就是操作解决) |
@@ -168,10 +168,10 @@ sources:
 | Members | [Huntsworn Lilya](/arcanists/huntsworn-lilya/) + [Perchta](/arcanists/perchta/) + [37](/arcanists/37/) + [Shamane](/arcanists/shamane/) |
 | Note | Stage skill: Pursuit Unfolding. Tuning: First Melody. |
 | Tip | 37 is borrowed through Assist and at Portrait 1, only because the creator found no Portrait 0 one to borrow. |
-| Tip | Any Portrait of Shamane will do, but he needs his second Epiphany. |
+| Tip | Shamane can use any Psychube, but he needs his second Epiphany. |
 | Tip | Without him, make up for it with the builds of the others; with a well-built Huntsworn Lilya, it hardly matters whether he is there. |
 | Tip | This one is semi-automatic: start on Auto Combat, turn it off during round 3, play round 4 by hand, then turn it on again. In the video it wins in 5 rounds. |
-| Tip | In round 4, do not enter Full Pursuit first. Cast Spirit Medium of Shamane, redrawing with the Tuning if it is not in hand; add a healing card if survival is weak, then any cards. |
+| Tip | If Shamane is on the team, start round 4 without entering Full Pursuit. Cast his Spirit Medium, redrawing with the Tuning if it is not in hand; add a healing card if survival is weak, then any cards. |
 
 | Arcanist | Psychube (问就是操作解决) |
 | --- | --- |
