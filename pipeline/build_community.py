@@ -507,10 +507,12 @@ def main():
         def described(key, names_, srcs, **kw):
             """A description that names the creators, or counts them where the names would pass its limit."""
             text = t[key].format(creators=names_, **kw)
-            if len(text) <= DESC_MAX[lang]:
+            # Match JavaScript String.length in check-dist.mjs, including emoji in names.
+            if len(text.encode('utf-16-le')) // 2 <= DESC_MAX[lang]:
                 return text
             n = len({x for s in srcs for x in [s['creator'], *s.get('with', [])]})
-            return t[key].format(creators=t['creators_n'].format(n=n), **kw).replace('： ', '：')
+            count = '1 creator' if lang == 'en' and n == 1 else t['creators_n'].format(n=n)
+            return t[key].format(creators=count, **kw).replace('： ', '：')
 
         def front(title, desc, appl, caveat, srcs, aliases, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
