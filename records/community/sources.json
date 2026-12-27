@@ -1,5 +1,5 @@
 {
-  "_about": "One record per guide video of the community section (社群攻略): creator (the Bilibili channel), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy that was read and the one the pages link first; its publication date as YouTube gives it), reading date, the game version the creator played, the server (`cn`: the mainland China server), the video's length in seconds (`seconds`, where given: a claim's `at` falls inside it), and the subject: the arcanist the guide is about, `tier-list` for a version tier list, or `teams` for a team video about no single arcanist (several teams, one team's play, a full stage run); a guide about two arcanists is two records, one per subject, with the same address. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs and what each tier means, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, ja and ko. Version: the version number among the video's Bilibili tags (公测 for 1.0); where the tags name none, the version whose mainland period on the Fandom wiki's page of that version (Version 1.1 to Version 3.8, Version S01, Version S02) holds the publication time. No transcript, frame or picture is kept.",
+  "_about": "One record per guide video of the community section (社群攻略): creator (the Bilibili channel), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy that was read and the one the pages link first; its publication date as YouTube gives it), reading date, the game version the creator played, the server (`cn`: the mainland China server), the video's length in seconds (`seconds`, where given: a claim's `at` falls inside it), and the subject: the arcanist the guide is about, `tier-list` for a version tier list, or `teams` for a team video about no single arcanist (several teams, one team's play, a full stage run); a guide about two arcanists is two records, one per subject, with the same address. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs and what each tier means, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, ja and ko. Version: the version number among the video's Bilibili tags (公测 for 1.0); where the tags name none, the version whose mainland period on the Fandom wiki's page of that version (Version 1.1 to Version 3.8, Version S01, Version S02) holds the publication time. No transcript, frame or picture is kept. A video in several parts has `parts`, the length of each in seconds; its `seconds` and the `at` of its claims count on through the parts.",
   "sources": [
     {
       "id": "chunfeng-sotheby",
@@ -1531,6 +1531,64 @@
       "version": "4.2",
       "server": "cn",
       "subject": "rubuska"
+    },
+    {
+      "id": "caozuo-manes-era-relic",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机）",
+      "url": "https://www.bilibili.com/video/BV1ZTCszdEvP/",
+      "published": "2026-12-11",
+      "read": "2026-12-27",
+      "seconds": 62,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "teams"
+    },
+    {
+      "id": "caozuo-focused-flashback-8",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】焦点闪回第八期（摆完挂机）",
+      "url": "https://www.bilibili.com/video/BV1gUyFz1Evn/",
+      "published": "2026-12-12",
+      "read": "2026-12-27",
+      "seconds": 1468,
+      "parts": [
+        384,
+        433,
+        323,
+        328
+      ],
+      "version": "4.2",
+      "server": "cn",
+      "subject": "teams"
+    },
+    {
+      "id": "caozuo-manes-myth",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】鬃毛邮报神话的遗闻（摆完挂机）",
+      "url": "https://www.bilibili.com/video/BV1MXmXzeEwT/",
+      "published": "2026-12-17",
+      "read": "2026-12-27",
+      "seconds": 56,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "teams"
+    },
+    {
+      "id": "caozuo-manes-famine",
+      "creator": "问就是操作解决",
+      "platform": "Bilibili",
+      "title": "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机）",
+      "url": "https://www.bilibili.com/video/BV1LESpzAEoN/",
+      "published": "2026-12-24",
+      "read": "2026-12-27",
+      "seconds": 67,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "teams"
     }
   ]
 }

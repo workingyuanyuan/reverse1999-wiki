@@ -267,3 +267,22 @@ Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, 
 Prose review: read by Claude Sonnet through `PROSE_READER` while all four guides were on the pages, so the ledger also holds units of the two held guides. Eight units were flagged: one table condition of a held guide was reworded in four languages, and four generated page descriptions were accepted with their reason (two of them, ko Aisling and ko Evelyn, are of the pages with the held guides).
 
 `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-27: community guides, unattended run (version 4.2, team videos)
+
+Written by Claude Opus 5.6 in the unattended community stage: four guides by 问就是操作解决, all of version 4.2, 75 claims, 10 teams. They open the section's Teams page.
+
+- `caozuo-manes-era-relic` (BV1ZTCszdEvP, 62 s): 11 claims.
+- `caozuo-focused-flashback-8` (BV1gUyFz1Evn, 1468 s): 40 claims. The video has four parts: `parts` in `sources.json` gives their lengths, and `at` counts on through them.
+- `caozuo-manes-myth` (BV1MXmXzeEwT, 56 s): 7 claims.
+- `caozuo-manes-famine` (BV1LESpzAEoN, 67 s): 17 claims.
+
+Read from the captions, contact sheets and larger frames; the videos have no pinned comment and no creator replies. Psychubes come from their names on screen or from their pictures matched with the site's art. Not identified, so left out: Aisling's in the Focused Flashback team, 37's, and Perchta's in the myth and famine teams. Stage skill and Tuning names in each language come from the global client's language files. The three Mane's Bulletin targets are not in those files, so en, ja and ko keep the Simplified Chinese name.
+
+Two more candidates were read and left for the next run, because a run takes four guides at most: BV1sdC5zVEtA (麒麟Kt) and BV1ony2znEFc (喆溯哉).
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, captions, art and claims): all 75 claims in the four languages. Corrected after it: Semmelweis's Portrait in the video against the one the creator calls enough, the time of the Conduit builds, "within 6 turns" in ja and ko, 37 as an arcanist borrowed through Assist, and conditions missing from some claims. It then read the changed claims again and found no problem. One Japanese sentence was reworded after that for `check_prose.py`, with the same meaning; only the prose reader read it.
+
+Prose review: read by Claude Sonnet through `PROSE_READER`. The title of the new page and its other names are masked as names on every page, so 2,474 units came up in the first run, most of them older sentences. Sixteen flagged units were accepted with a reason each: five generated lines of the Teams page, and 11 older sentences on arcanist pages whose text did not change. A flagged tip that repeated a team's note was removed.
+
+`to-zh-cn.py` was run as on 2026-12-26.
