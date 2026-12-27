@@ -67,8 +67,8 @@ sources:
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
 | --- | --- |
-| Reason | With every member at Portrait 0, the Shift team is first on the creator's list for 10 rounds of manual play against a single target, which assumes Afflatus advantage, fully amplified Psychubes and Resonance 10 with a Pattern. Its damage varies a lot, and the list takes one of the better runs. |
-| Reason | On Auto Combat over 15 rounds the team at Portrait 0 is fourth, but the least consistent of all the teams the creator tested. |
+| Reason | With every member at Portrait 0, the Shift team is first by the creator's composite score for 10 rounds of manual play against a single target, which assumes Afflatus advantage for the main damage dealer, fully amplified Psychubes and Resonance 10 with a Pattern. Its damage varies a lot, and the list takes one of the better runs. |
+| Reason | In 暴雨科算日记’s 15-round single-target Auto Combat ranking, the team placed fourth and had the most variable damage. Each team ran five times without Afflatus advantage, at Portrait 0 with fully amplified Psychubes and Resonance 10 with a Pattern. |
 
 ## Incantations and Insight
 
@@ -96,7 +96,7 @@ sources:
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
 | --- | --- |
-| Reason | Her own damage is about 60% from incantations and 40% from her Ultimate; for the whole team, with Centurion and Shamane, the two come out about even. |
+| Reason | About 60% of her damage comes from incantations and 40% from her Ultimate. With Euphoria J warmed up, the combined damage of Evelyn, Shamane and Centurion is 50.8% Ultimates and 49.2% incantations. |
 
 ## Portrait
 
@@ -132,11 +132,11 @@ sources:
 
 | Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/)) | Conditions |
 | --- | --- | --- |
-| Portrait 1 | 37% | — |
-| Portrait 2 | 9.6% | — |
-| Portrait 3 | 5.8% | — |
-| Portrait 4 | 4.9% | — |
-| Portrait 5 | 29% | — |
+| Portrait 1 | First incantation enhanced | — |
+| Portrait 2 | Ultimate enhanced | — |
+| Portrait 3 | First incantation enhanced | — |
+| Portrait 4 | Ultimate enhanced | — |
+| Portrait 5 | First incantation enhanced | — |
 
 |  | 暴雨科算日记 |
 | --- | --- |
@@ -277,7 +277,7 @@ sources:
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Narcissus](/arcanists/narcissus/) or [Perchta](/arcanists/perchta/) |
 | Note | Centurion and Shamane with their second Epiphany, J with Euphoria. |
-| Tip | Evelyn must stand in slot 1 with Centurion and Shamane right behind her, and J last. |
+| Tip | Evelyn must occupy slot 1. The first three slots go to her, Centurion and Shamane, with J last. |
 | Reason | Team damage by survival pick, once set up: 39.15 million with J, 38.92 million with Narcissus kept at 60% Ultimate Might, 36.03 million with her at 30%, 33.51 million with Perchta. |
 
 | Arcanist | Psychube (暴雨科算日记) | Note |
@@ -320,7 +320,7 @@ sources:
 
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1B7yUzcE6W/) |
 | --- | --- |
-| Tip | As the team's source of Nexus Points, Centurion should cast her Ultimate often, for 鸿运, but only with 6 Nexus Points. |
+| Tip | With Centurion at Epiphany 2, level 4, 暴雨科算日记 recommends using her Ultimate often and waiting for 6 Nexus Points each time to give all allies 3 stacks of Hot Hand. |
 | Reason | The Ultimate of Shamane gains nothing when no Nexus Points lie on the field, so cast that of Centurion first or wait until many are out; in round 1 he should hold his unless she can cast hers too. |
 | Tip | When unsure what to play, use the single-target attack of Shamane, which gets his Ultimate up more often. |
 | Tip | When you need the Mass Attack of Centurion, merging it to rank 2 first yields one more Nexus Point; do it only if enough will be left to pay for the reshuffle next round. |

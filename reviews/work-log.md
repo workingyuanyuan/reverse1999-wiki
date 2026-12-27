@@ -267,3 +267,7 @@ Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, 
 Prose review: read by Claude Sonnet through `PROSE_READER` while all four guides were on the pages, so the ledger also holds units of the two held guides. Eight units were flagged: one table condition of a held guide was reworded in four languages, and four generated page descriptions were accepted with their reason (two of them, ko Aisling and ko Evelyn, are of the pages with the held guides).
 
 `to-zh-cn.py` was run on a root holding only `zh-tw/community`, as in earlier unattended runs, because the game-data cache is missing; the zh-cn community pages were copied back.
+
+## 2026-12-27: attended source review
+
+GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's ranking conditions, damage split, Portrait descriptions and Centurion's Epiphany requirement. Gemini 4 Neon and GPT-6.2 Sol reviewed the two character guides (27 claims) against the game records, captions, pinned charts and creator replies. The on-screen caption at 1:58 reads 5塑提升29%. The automatic transcript's apparent extra condition is unsupported.

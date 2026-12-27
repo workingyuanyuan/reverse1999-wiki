@@ -122,15 +122,6 @@
    "reason": "限時活動 UTTU 的關卡攻略（4.1 版）；活動攻略不在 AGENTS.md 社群攻略的收錄種類內，且版本舊於已有來源的 4.2 版"
   },
   {
-   "id": "BV1fvymzfEoh",
-   "published": "2026-11-26",
-   "decided": "2026-12-26 07:00",
-   "creator": "元气少年老约翰",
-   "title": "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？",
-   "reason": "等 build_community.py 改寫：頁面描述列出全部作者，加第 6 位後英文 111 字（上限 110），pnpm verify 不過",
-   "held": true
-  },
-  {
    "id": "BV1JkkzzKEoE",
    "published": "2026-12-03",
    "decided": "2026-12-24 06:36",
@@ -177,15 +168,6 @@
    "creator": "问就是操作解决",
    "title": "【重返未来1999】野树莓，伽菈波那狂想前瞻解析",
    "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
-  },
-  {
-   "id": "BV17GCLzaEAG",
-   "published": "2026-12-10",
-   "decided": "2026-12-26 07:00",
-   "creator": "元气少年老约翰",
-   "title": "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？",
-   "reason": "等 build_community.py 改寫：頁面描述列出全部作者，加第 7 位後英文 118 字（上限 110）、日文 73 字（上限 70），pnpm verify 不過",
-   "held": true
   },
   {
    "id": "BV1KzC7zQE5U",
