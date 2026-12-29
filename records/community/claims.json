@@ -76649,6 +76649,318 @@
     "ja": "その戦闘では、与ダメージの97.52%を{arc:诺谛卡}が、回復の71.44%を{arc:野树莓}が占めた。",
     "ko": "그 전투에서 {arc:诺谛卡}가 피해의 97.52%, {arc:野树莓}가 치료의 71.44%를 차지했다."
    }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 9,
+   "topic": "role",
+   "text": {
+    "en": "With everyone at Portrait 0 and a single target only, the creator puts her damage with the Euphoria level with {arc:双生舞伶}; with even Portrait 1 she beats {arc:双生舞伶} at Portrait 0.",
+    "zh-tw": "全 0 塑造、純對單的環境下，創作者認為狂想後的她傷害持平{arc:双生舞伶}；只要有 1 塑造，就能優於 0 塑造的{arc:双生舞伶}。",
+    "ja": "全員塑造0で単体のみの環境なら、狂想後の彼女の火力は{arc:双生舞伶}と並ぶと投稿者はみる。塑造1があるだけで、塑造0の{arc:双生舞伶}を上回る。",
+    "ko": "전원 형상 0에 단일 대상만 상대하는 환경이라면 광상 후 그녀의 피해는 {arc:双生舞伶}와 대등하다고 제작자는 본다. 형상 1만 있어도 형상 0의 {arc:双生舞伶}보다 낫다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 18,
+   "topic": "role",
+   "text": {
+    "en": "She has next to nothing against groups: her first incantation and her Ultimate are single-target, and her second, the only one that hits several enemies, is hardly used in practice. The creator therefore calls her half a substitute for {arc:双生舞伶}, half a lesser version of them.",
+    "zh-tw": "她幾乎沒有對群能力：一技能與大招都是單體，唯一能對群的二技能實戰中也基本不用。創作者因此把她算作{arc:双生舞伶}的半平替、半下位角色。",
+    "ja": "集団戦の能力はほぼない。1つ目のスペルとアルティメットは単体攻撃で、唯一複数に当たる2つ目のスペルも実戦ではほとんど使わない。そのため投稿者は、{arc:双生舞伶}の半ば代用、半ば下位のキャラとみなす。",
+    "ko": "다수를 상대하는 능력은 거의 없다. 첫 번째 주문과 최종 술식은 단일 공격이고, 유일하게 여럿을 때리는 두 번째 주문도 실전에서는 거의 쓰지 않는다. 그래서 제작자는 그녀를 {arc:双生舞伶}의 절반은 대체, 절반은 하위 캐릭터로 본다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 40,
+   "topic": "euphoria",
+   "text": {
+    "en": "The creator recommends her Euphoria only to players who lack {arc:双生舞伶} and do want to play a Conduit team. Those who have {arc:双生舞伶}, or do not play Conduit, have no need for it.",
+    "zh-tw": "創作者只推薦沒有{arc:双生舞伶}、又確實想玩術具隊的玩家開啟她的狂想；已有{arc:双生舞伶}，或不玩術具隊，都沒必要開。",
+    "ja": "投稿者が狂想をすすめるのは、{arc:双生舞伶}を持たず、術具編成をぜひ使いたい人だけ。{arc:双生舞伶}がいる人や術具編成を使わない人には必要ない。",
+    "ko": "제작자는 {arc:双生舞伶}가 없으면서 마도구 파티를 꼭 쓰고 싶은 사람에게만 그녀의 광상을 추천한다. {arc:双生舞伶}가 있거나 마도구 파티를 쓰지 않는다면 열 필요가 없다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 50,
+   "topic": "teams",
+   "text": {
+    "en": "She cannot go into teams of other kinds and depends heavily on Conduit teammates.",
+    "zh-tw": "她沒辦法單走，進不了其他隊伍，而且很吃術具隊友。",
+    "ja": "ほかの系統の編成には入れず、術具の味方への依存度も高い。",
+    "ko": "다른 계열의 파티에는 들어갈 수 없고, 마도구 동료에게 크게 의존한다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "team",
+   "at": 58,
+   "key": "术具队",
+   "label": {
+    "en": "Conduit team",
+    "zh-tw": "術具隊",
+    "ja": "術具編成",
+    "ko": "마도구 파티"
+   },
+   "members": [
+    [
+     "回声谣"
+    ],
+    [
+     "赫多涅"
+    ],
+    [
+     "珐琅眼"
+    ],
+    [
+     "伽菈波那"
+    ]
+   ],
+   "note": {
+    "en": "Stand in this order. {arc:伽菈波那} with her new Euphoria.",
+    "zh-tw": "依此順序站位；{arc:伽菈波那}為新狂想。",
+    "ja": "この順に並べる。{arc:伽菈波那}は新しい狂想。",
+    "ko": "이 순서대로 배치한다. {arc:伽菈波那}는 새 광상."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "reason",
+   "at": 64,
+   "topic": "team:术具队",
+   "text": {
+    "en": "{arc:珐琅眼} cannot be swapped for {arc:小瑞安侬} here, as is possible with {arc:双生舞伶}: her Critical Rate is lower than theirs, and she needs the 40% Critical Rate that {arc:珐琅眼} gives.",
+    "zh-tw": "{arc:珐琅眼}不能像{arc:双生舞伶}的隊伍那樣換成{arc:小瑞安侬}：她的暴擊率沒有{arc:双生舞伶}那麼高，很需要{arc:珐琅眼}給的 40% 暴擊率。",
+    "ja": "{arc:双生舞伶}の編成と違い、{arc:珐琅眼}を{arc:小瑞安侬}に替えることはできない。彼女のクリティカル率は{arc:双生舞伶}ほど高くなく、{arc:珐琅眼}が与える40%が欠かせないからだ。",
+    "ko": "{arc:双生舞伶}의 파티와 달리 {arc:珐琅眼}를 {arc:小瑞安侬}으로 바꿀 수 없다. 그녀의 치명타율은 {arc:双生舞伶}만큼 높지 않아 {arc:珐琅眼}가 주는 40%가 꼭 필요하기 때문이다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322824654289,
+   "topic": "team:术具队",
+   "text": {
+    "en": "Asked who replaces {arc:赫多涅}, the creator names {arc:小瑞安侬}, or waiting for a rerun to get {arc:赫多涅}.",
+    "zh-tw": "被問到沒有{arc:赫多涅}時用誰代替，創作者回答{arc:小瑞安侬}，或是等復刻時補一個{arc:赫多涅}。",
+    "ja": "{arc:赫多涅}の代わりを問われ、投稿者は{arc:小瑞安侬}を挙げ、または復刻時に{arc:赫多涅}を手に入れるのもよいと答えている。",
+    "ko": "{arc:赫多涅}를 누구로 대신하느냐는 질문에 제작자는 {arc:小瑞安侬}을 꼽거나, 복각 때 {arc:赫多涅}를 얻으라고 답했다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 139,
+   "team": "术具队",
+   "arcanist": "伽菈波那",
+   "psychubes": [
+    "圣歌应缄默"
+   ],
+   "note": {
+    "en": "{arc:珐琅眼}'s own Psychube, as a stopgap.",
+    "zh-tw": "{arc:珐琅眼}的專屬心相，將就使用。",
+    "ja": "{arc:珐琅眼}の専用心相を間に合わせで使う。",
+    "ko": "{arc:珐琅眼}의 전용 의지를 아쉬운 대로 쓴다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 144,
+   "team": "术具队",
+   "arcanist": "珐琅眼",
+   "psychubes": [
+    "碑文已逝"
+   ]
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 149,
+   "team": "术具队",
+   "arcanist": "赫多涅",
+   "psychubes": [
+    "宣告以弦鸣"
+   ],
+   "note": {
+    "en": "Her own Psychube.",
+    "zh-tw": "帶自己的專屬心相。",
+    "ja": "自分の専用心相。",
+    "ko": "자신의 전용 의지."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "build",
+   "at": 151,
+   "team": "术具队",
+   "arcanist": "回声谣",
+   "psychubes": [
+    "光之外的梦"
+   ],
+   "note": {
+    "en": "Her own Psychube.",
+    "zh-tw": "帶自己的專屬心相。",
+    "ja": "自分の専用心相。",
+    "ko": "자신의 전용 의지."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 107,
+   "topic": "portray",
+   "text": {
+    "en": "The creator sees no need to add Portraits, as she is quite strong at Portrait 0. For those who still want to, 1, 3 and 5 are worth considering; 2 and 4 are not recommended, though stopping there is no loss and needs no further Portraits.",
+    "zh-tw": "創作者認為沒必要補塑造，0 塑造的強度就挺不錯。真的想補，可以考慮 1、3、5；2、4 不推薦，但真的停在這兩個塑造也不算虧，不用專門往上補。",
+    "ja": "塑造0でも十分強いので、上げる必要はないと投稿者はみる。それでも上げたいなら1、3、5が候補。2と4はすすめないが、そこで止まっていても損ではなく、無理に先へ進める必要はない。",
+    "ko": "형상 0도 꽤 강하므로 올릴 필요가 없다고 제작자는 본다. 그래도 올리고 싶다면 1, 3, 5를 고려할 만하다. 2와 4는 추천하지 않지만, 거기서 멈춰 있어도 손해는 아니니 굳이 더 올릴 필요는 없다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "gain",
+   "at": 112,
+   "item": {
+    "portray": 1
+   },
+   "value": {
+    "en": "about 20%",
+    "zh-tw": "約 20%",
+    "ja": "約20%",
+    "ko": "약 20%"
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "gain",
+   "at": 112,
+   "item": {
+    "portray": 3
+   },
+   "value": {
+    "en": "about 20%",
+    "zh-tw": "約 20%",
+    "ja": "約20%",
+    "ko": "약 20%"
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "gain",
+   "at": 114,
+   "item": {
+    "portray": 5
+   },
+   "value": {
+    "en": "at least 15%",
+    "zh-tw": "至少 15%",
+    "ja": "15%以上",
+    "ko": "최소 15%"
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 138,
+   "topic": "psychube",
+   "text": {
+    "en": "No Psychube suits her especially well; the creator makes do with {psy:圣歌应缄默}, which belongs to {arc:珐琅眼}.",
+    "zh-tw": "沒有特別適合她的心相，創作者說可以將就用{arc:珐琅眼}的{psy:圣歌应缄默}。",
+    "ja": "特に合う心相はなく、投稿者は{arc:珐琅眼}の{psy:圣歌应缄默}で間に合わせるという。",
+    "ko": "딱 맞는 의지는 없으며, 제작자는 {arc:珐琅眼}의 {psy:圣歌应缄默}로 아쉬운 대로 버틴다고 한다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 154,
+   "topic": "resonance",
+   "text": {
+    "en": "Put Resonance mainly into ATK, with a little Critical Rate.",
+    "zh-tw": "共鳴以攻擊為主，再稍微帶一點暴擊。",
+    "ja": "共鳴は攻撃力を中心にし、クリティカル率を少しだけ加える。",
+    "ko": "공명은 공격 위주로 하고 치명타율을 조금만 더한다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 160,
+   "topic": "resonance",
+   "text": {
+    "en": "The creator does not recommend a Resonance Pattern. If you do want one, take Elucidation; Genuinity can stay if already unlocked, since her Incantation damage is also a fair share of the total. At Portrait 5, Genuinity becomes the best.",
+    "zh-tw": "創作者不推薦調頻；真的想調就選洞徹。之前開過赤誠的也不用改，因為她的術法傷害佔比也不低；到 5 塑造時，最優調頻會變成赤誠。",
+    "ja": "共鳴の変調はすすめないという。どうしてもなら通暁を選ぶ。誠実をすでに開けているなら、スペルダメージの割合も低くないので変えなくてよい。塑造5では誠実が最適になる。",
+    "ko": "공명 변조는 추천하지 않는다고 한다. 꼭 하고 싶다면 이해를 고른다. 정성을 이미 열었다면 주문 피해의 비중도 낮지 않으니 바꾸지 않아도 된다. 형상 5에서는 정성이 최적이 된다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322824208705,
+   "topic": "play",
+   "text": {
+    "en": "In the creator's rotation chart the team spends 8 energy in round 1, 12 or 14 in round 2 and 18 in round 3, then repeats a cycle of 12, 12 and 18. Rounds 3 and 6 are the ones with the Ultimates of {arc:赫多涅} and {arc:珐琅眼}; {arc:伽菈波那} comes last in every round, with her first incantation.",
+    "zh-tw": "創作者的出牌軸圖：第 1 回合共用 8 點能量，第 2 回合 12 或 14 點，第 3 回合 18 點；之後以 12、12、18 點循環。{arc:赫多涅}與{arc:珐琅眼}的大招都放在第 3、6 回合；{arc:伽菈波那}每回合都排在最後，出一技能。",
+    "ja": "投稿者の行動表では、使うエネルギーは1ターン目が8、2ターン目が12か14、3ターン目が18で、その後は12・12・18を繰り返す。{arc:赫多涅}と{arc:珐琅眼}のアルティメットは3、6ターン目に使い、{arc:伽菈波那}は毎ターン最後に1つ目のスペルを使う。",
+    "ko": "제작자의 운용표에서 쓰는 에너지는 1턴 8, 2턴 12 또는 14, 3턴 18이며, 이후 12·12·18을 반복한다. {arc:赫多涅}와 {arc:珐琅眼}의 최종 술식은 3턴과 6턴에 쓰고, {arc:伽菈波那}는 매 턴 마지막에 첫 번째 주문을 쓴다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322824208705,
+   "topic": "play",
+   "text": {
+    "en": "The same chart makes one card with the Tuning in round 2, one in round 3, one in either round 4 or 5, and one in round 6.",
+    "zh-tw": "同一張圖裡，律的調校在第 2、3、6 回合各印一張牌，第 4、5 回合則任選一回合印一張。",
+    "ja": "同じ表では、調律でカードを作るのは2、3、6ターン目に1枚ずつと、4・5ターン目のどちらかで1枚。",
+    "ko": "같은 운용표에서 튜닝으로 카드를 만드는 것은 2, 3, 6턴에 1장씩, 그리고 4턴과 5턴 중 한 번 1장이다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 127,
+   "topic": "play",
+   "text": {
+    "en": "Auto Combat is fine for those who find the rotation a bother: with everyone at Portrait 0 and a single target only, the creator says that in theory she is about 10% above {arc:双生舞伶} when both are on auto.",
+    "zh-tw": "嫌麻煩的話可以直接開自動：全 0 塑造、純對單時，創作者認為理論上她的自動能比{arc:双生舞伶}的自動高約 10%。",
+    "ja": "手順が面倒ならオートでもよい。全員塑造0で単体のみなら、理論上、オートの彼女はオートの{arc:双生舞伶}より約10%高いと投稿者はいう。",
+    "ko": "순서가 번거롭다면 자동 전투도 괜찮다. 전원 형상 0에 단일 대상만 상대한다면, 이론상 자동 전투에서 그녀가 {arc:双生舞伶}보다 약 10% 높다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "at": 133,
+   "topic": "play",
+   "text": {
+    "en": "For the Tuning, take the one made for Conduit teams, Atonal Sequence.",
+    "zh-tw": "律的調校帶術具專用的無調性序列。",
+    "ja": "調律は術具専用の無調性の音列を選ぶ。",
+    "ko": "튜닝은 마도구 전용인 무조성 시퀀스를 챙긴다."
+   }
+  },
+  {
+   "source": "yuehan-kaalaa-baunaa-euphoria",
+   "kind": "tip",
+   "reply": 322824289745,
+   "topic": "play",
+   "text": {
+    "en": "In a reply the creator calls Tunings other than the Conduit one practically useless for Conduit teams, even on Auto Combat.",
+    "zh-tw": "創作者在回覆中說，術具專用以外的調律對術具隊來說基本沒用，開自動也一樣。",
+    "ja": "投稿者は返信で、術具専用以外の調律は術具編成にはほとんど役に立たず、オートでも同じだと述べている。",
+    "ko": "제작자는 답글에서 마도구 전용 외의 튜닝은 자동 전투에서조차 마도구 파티에 거의 쓸모가 없다고 했다."
+   }
   }
  ]
 }

@@ -1,13 +1,13 @@
 ---
 title: "암석 영감 캐릭터 공략"
-description: "Bilibili, YouTube 공략 영상 26편이 암석 영감 캐릭터 20명에게 준 조언."
+description: "Bilibili, YouTube 공략 영상 27편이 암석 영감 캐릭터 20명에게 준 조언."
 aliases:
   - "Mineral arcanist guides"
   - "岩靈感角色攻略"
   - "岩本源キャラクター攻略"
   - "岩灵感角色攻略"
-appliesTo: "1.1~4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 问就是操作解决, 麒麟Kt, 暴雨科算日记의 공략 26건(Bilibili, YouTube, 2023-07-06~2026-12-15 게시, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29 확인)"
-lastVerified: 2026-12-29
+appliesTo: "1.1~4.2 버전, 중국 서버; 春风满马, 雪霁霁_, 问就是操作解决, 元气少年老约翰, 麒麟Kt, 暴雨科算日记의 공략 27건(Bilibili, YouTube, 2023-07-06~2026-12-15 게시, 2026-12-02, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29, 2026-12-30 확인)"
+lastVerified: 2026-12-30
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【重返未来1999】开服废物？温妮0塑造全面评测丨共鸣 技能 组合搭配 操作教学 (Bilibili, 春风满马, 2023-09-02)"
@@ -24,6 +24,8 @@ sources:
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
+  - title: "【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎么出牌？ (Bilibili, 元气少年老约翰, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV17tCWzWETJ/
   - title: "【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-01-11)"
     url: https://www.bilibili.com/video/BV1FQ4y1L7d6/
   - title: "【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣 (Bilibili, 春风满马, 2024-05-17)"
@@ -103,6 +105,7 @@ sources:
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/) |
 | 问就是操作解决 | [【重返未来1999】伽菈波那狂想增幅篇（二狂流变）](https://www.bilibili.com/video/BV1NBCLzyEA6/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴](https://www.youtube.com/watch?v=afrg5-vvA-U)([Bilibili](https://www.bilibili.com/video/BV1EuC4zPEkp/)) | 2026-12-11 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/), [루부스카](/ko/community/rubuska/) |
+| 元气少年老约翰 | [【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎么出牌？](https://www.bilibili.com/video/BV17tCWzWETJ/) | 2026-12-11 | 중국 서버 | 4.2 버전 | [갈라보나](/ko/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | 중국 서버 | 1.6 버전 | [곡랑](/ko/community/jiu-niangzi/) |
 | 春风满马 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | 중국 서버 | 1.9 버전 | [제멜바이스](/ko/community/semmelweis/) |
 | 春风满马 | [【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造](https://www.bilibili.com/video/BV16GBvYKEv4/) | 2024-11-22 | 중국 서버 | 2.3 버전 | [슬라우치 햇](/ko/community/brimley/) |

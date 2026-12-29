@@ -316,3 +316,23 @@ Not confirmed: what the gains of about 20% and 30% at Aisling's Portraits 1 and 
 Prose review: read by Claude Sonnet through `PROSE_READER`. The first run read 211 units and flagged two, which were reworded; the later runs read the changed units (62, then 8) and flagged none. Nothing was accepted.
 
 `to-zh-cn.py` was run as on 2026-12-26.
+
+## 2026-12-30: community guides, unattended run (version 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage: one guide, 23 claims.
+
+- `yuehan-kaalaa-baunaa-euphoria` (元气少年老约翰, BV17tCWzWETJ, 172 s, version 4.2): 23 claims, two of them from the rotation chart in the pinned comment and two from the creator's replies.
+
+Only one guide was taken because the Japanese section index holds no more. With two of this run's guides on it, in any combination, the readability-style extractor of `check-dist.mjs` keeps neither its headings nor its answer; with any one alone it does. The limit is the number of links in the index's source table, which `build_community.py` writes and an unattended run may not change. Held in `seen.json` until that table is lighter: 元气少年老约翰 on Rubuska's Euphoria (BV1xCCJzoEJd, and its YouTube upload N0VMStc8I68), the creator's three Focused Flashback videos of version 4.2 (YouTube BFDks8-xcuw, 4kH2A0CkvcM, HLiszm-dyMk), 喆溯哉's Evelyn team (BV1ony2znEFc, version 4.1), and the YouTube upload of the guide taken (WYmgnt5Yvrg). fSD1pko0frY and nxOiPoHlYlE stay held for the same reason. No claims were written for the held guides. The loudness curves of the first four Bilibili and YouTube pairs of this run (the guide taken, Rubuska's Euphoria, Focused Flashback 1 and 2) match throughout with no shift in time.
+
+Fifteen candidates. Seven were declined, judged from their titles: five previews of arcanists or Euphorias, one version prediction, one video of pull advice.
+
+Read from the captions, speech recognition, contact sheets and larger frames, the creator's comments and the chart. Pull advice and the Resonance code were not recorded.
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the video, captions, comments, chart and claims): all claims, 22 at the time, in the four languages. It found two dropped conditions, both applied: stopping at Portrait 2 or 4 is no loss, and the 10% on Auto Combat is "in theory". One claim was split in two. It read the changed claims again and found no error; the last one was reworded after that on its advice, and only the prose reader read that wording.
+
+Not confirmed: the rotation chart has no names. Hedone's and Coppelia's cards were identified by their colours and by elimination; Kaalaa Baunaa's card matches the one the video names.
+
+Prose review: read by Claude Sonnet through `PROSE_READER`, 71 units, then 4. Four units were flagged, the generated description of Kaalaa Baunaa's guide page in four languages, and accepted with a reason, as on the other guide pages.
+
+`to-zh-cn.py` was run as on 2026-12-26.

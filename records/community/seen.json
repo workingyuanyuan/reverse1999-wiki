@@ -82,6 +82,14 @@
    "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收；伊芙琳的0塑造评测已收錄"
   },
   {
+   "id": "yt:MLRcfGuUfeU",
+   "published": "2026-11-21",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】伊芙琳前瞻：抽佩施塔還是伊芙琳？位移隊值得投資嗎",
+   "reason": "角色前瞻與抽取建議，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
    "id": "BV1MLymzCEyg",
    "published": "2026-11-26",
    "decided": "2026-12-24 06:36",
@@ -122,6 +130,15 @@
    "reason": "限時活動 UTTU 的關卡攻略（4.1 版）；活動攻略不在 AGENTS.md 社群攻略的收錄種類內，且版本舊於已有來源的 4.2 版"
   },
   {
+   "id": "BV1ony2znEFc",
+   "published": "2026-11-26",
+   "decided": "2026-12-30 07:31",
+   "creator": "喆溯哉",
+   "title": "这就是常驻C最后的下场……【0塑伊芙淋交点闪回3t连打】",
+   "reason": "4.1 版伊芙琳隊實戰，尚未寫成條目；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
    "id": "yt:fSD1pko0frY",
    "published": "2026-11-26",
    "decided": "2026-12-29 10:21",
@@ -145,6 +162,22 @@
    "creator": "问就是操作解决",
    "title": "【重返未来1999】UTTU大灰狼来敲门攻略（摆完挂机）",
    "reason": "限時活動 UTTU 的關卡攻略（4.1 版）；活動攻略不在 AGENTS.md 社群攻略的收錄種類內，且版本舊於已有來源的 4.2 版"
+  },
+  {
+   "id": "yt:FnBvcKbI1o4",
+   "published": "2026-12-04",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】4.2預測：薪血喜提補強？毒隊等來奶媽？",
+   "reason": "版本預測，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV1NVCAzVE17",
+   "published": "2026-12-05",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】爱丝琳前瞻：真能拯救薪血队？换塞梅还是换小瑞？",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   },
   {
    "id": "BV1gMkYzNEp4",
@@ -171,12 +204,36 @@
    "reason": "卡池抽取建議，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
   },
   {
+   "id": "yt:aoKj81ji894",
+   "published": "2026-12-06",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】愛絲琳前瞻：真能拯救薪血隊？換塞梅還是換小瑞？",
+   "reason": "與 BV1NVCAzVE17 同題的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
    "id": "BV1eakSzXEqg",
    "published": "2026-12-07",
    "decided": "2026-12-24 06:36",
    "creator": "问就是操作解决",
    "title": "【重返未来1999】野树莓，伽菈波那狂想前瞻解析",
    "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "yt:2PBG-kqc21A",
+   "published": "2026-12-07",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】野樹莓狂想前瞻：有望超大杯？全隊燒血+淨化+免控",
+   "reason": "狂想前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "yt:SdhBkS4R0lI",
+   "published": "2026-12-07",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】伽菈波那狂想前瞻：有大C潛質！術具沒舞伶就選她？",
+   "reason": "狂想前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   },
   {
    "id": "BV1KzC7zQE5U",
@@ -193,6 +250,24 @@
    "creator": "银翼哆啦",
    "title": "重返未来 4.2上 六大最强T0阵容配队攻略",
    "reason": "畫面只有各隊角色立繪，沒有心相、共鳴、站位或實戰；強度梯度依上一版影片的彈幕評分，觀眾留言不是來源"
+  },
+  {
+   "id": "BV1xCCJzoEJd",
+   "published": "2026-12-10",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】野树莓狂想评测：重生之薪血超强奶妈！要补塑造吗？能进哪些队？",
+   "reason": "野樹莓狂想評測，可收；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
+   "id": "yt:N0VMStc8I68",
+   "published": "2026-12-10",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】野樹莓狂想評測：重生之薪血超強奶媽！要補塑造嗎？",
+   "reason": "BV1xCCJzoEJd 的 YouTube 上傳，與它一起收；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
   },
   {
    "id": "yt:lXpv82dtD1s",
@@ -212,12 +287,48 @@
    "held": true
   },
   {
+   "id": "yt:WYmgnt5Yvrg",
+   "published": "2026-12-11",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】伽菈波那狂想評測：有舞伶還開狂想嗎？要抽塑造嗎？",
+   "reason": "yuehan-kaalaa-baunaa-euphoria（BV17tCWzWETJ）的 YouTube 上傳；加上 mirror 會多出連結，等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
    "id": "yt:t0iB_Wiomg8",
    "published": "2026-12-11",
    "decided": "2026-12-21 07:01",
    "creator": "春风满马",
    "title": "雙重補強！薪血隊的春天？愛絲琳前瞻分析 技能解析 定位預測",
    "reason": "BV1gMkYzNEp4 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "yt:4kH2A0CkvcM",
+   "published": "2026-12-12",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】木啓不好用？試試電能和洞知！4.2焦點閃回第二關",
+   "reason": "配隊影片，可收（B 站原片 BV1krCfzhEWF）；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
+   "id": "yt:BFDks8-xcuw",
+   "published": "2026-12-12",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】不止薪血！4.2焦點閃回第一關攻略！",
+   "reason": "配隊影片，可收（B 站原片 BV1JbyFzbERN）；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
+   "id": "yt:HLiszm-dyMk",
+   "published": "2026-12-12",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】露西：我要通解三關！4.2焦點閃回第三關攻略！",
+   "reason": "配隊影片，尚未細讀（B 站上同題的影片是 BV1Q8yAzsEYU）；等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
+   "held": true
   },
   {
    "id": "yt:c6mQ_AmqBNA",
@@ -266,6 +377,14 @@
    "creator": "问就是操作解决",
    "title": "【重返未来1999】金纺锭抽取推荐（湖的礼遇）",
    "reason": "抽取建議，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
+  },
+  {
+   "id": "yt:VjqnKlBZKv8",
+   "published": "2026-12-24",
+   "decided": "2026-12-30 07:31",
+   "creator": "元气少年老约翰",
+   "title": "【1999】看完再抽不踩坑！金紡錠選取建議+4.2全卡池規劃",
+   "reason": "抽取建議，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   },
   {
    "id": "BV1EkSjzpEwQ",

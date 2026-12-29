@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《重返未来：1999》玩家攻略：Bilibili、YouTube 上 108 部攻略影片对 86 名角色的建议。"
+description: "《重返未来：1999》玩家攻略：Bilibili、YouTube 上 109 部攻略影片对 86 名角色的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "重返未來攻略"
   - "重返未来攻略"
   - "1999攻略"
-appliesTo: "1.0 至 4.2 版，国服；绝不是dd、麒麟Kt、问就是操作解决、春风满马、雪霁霁_、暴雨科算日记、叫我棉被、元气少年老约翰的 108 份攻略（Bilibili、YouTube，2023-05-31 至 2026-12-24 发布，2026-12-01、2026-12-02、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29 读取）"
-lastVerified: 2026-12-29
+appliesTo: "1.0 至 4.2 版，国服；绝不是dd、麒麟Kt、问就是操作解决、春风满马、雪霁霁_、元气少年老约翰、暴雨科算日记、叫我棉被的 109 份攻略（Bilibili、YouTube，2023-05-31 至 2026-12-24 发布，2026-12-01、2026-12-02、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29、2026-12-30 读取）"
+lastVerified: 2026-12-30
 caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
   - title: "重返未来4.2版本强度榜，爱丝琳登场，薪血史诗级大增强，伽菈波那/野树莓两大人气角色迎来狂想！（Bilibili，绝不是dd，2026-12-10）"
@@ -65,6 +65,8 @@ sources:
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣（Bilibili，春风满马，2026-12-11）"
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
+  - title: "【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎幺出牌？（Bilibili，元气少年老约翰，2026-12-11）"
+    url: https://www.bilibili.com/video/BV17tCWzWETJ/
   - title: "【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣（Bilibili，春风满马，2023-09-07）"
     url: https://www.bilibili.com/video/BV1Wh4y1P7vH/
   - title: "【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议（Bilibili，春风满马，2023-11-30）"
@@ -313,6 +315,7 @@ sources:
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | 国服 | 4.2 版 | [伽菈波那](/zh-cn/community/kaalaa-baunaa/) |
 | 问就是操作解决 | [【重返未来1999】伽菈波那狂想增幅篇（二狂流变）](https://www.bilibili.com/video/BV1NBCLzyEA6/) | 2026-12-10 | 国服 | 4.2 版 | [伽菈波那](/zh-cn/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣](https://www.youtube.com/watch?v=afrg5-vvA-U)（[Bilibili](https://www.bilibili.com/video/BV1EuC4zPEkp/)） | 2026-12-11 | 国服 | 4.2 版 | [伽菈波那](/zh-cn/community/kaalaa-baunaa/)、[野树莓](/zh-cn/community/rubuska/) |
+| 元气少年老约翰 | [【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎幺出牌？](https://www.bilibili.com/video/BV17tCWzWETJ/) | 2026-12-11 | 国服 | 4.2 版 | [伽菈波那](/zh-cn/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】兽系柏林？鬃毛沙砾0塑造全面评测丨新心相评测 技能解析 组合搭配 共鸣](https://www.bilibili.com/video/BV1Wh4y1P7vH/) | 2023-09-07 | 国服 | 1.3 版 | [鬃毛沙砾](/zh-cn/community/shamane/) |
 | 春风满马 | [【重返未来1999】放弃燃烧？可燃点0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1pb4y1M7Mp/) | 2023-11-30 | 国服 | 1.5 版 | [可燃点](/zh-cn/community/spathodea/) |
 | 春风满马 | [【重返未来1999】灵光专用？爱兹拉0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1qb4y1V7Uh/) | 2023-12-22 | 国服 | 1.5 版 | [爱兹拉](/zh-cn/community/ezra/) |

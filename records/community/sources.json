@@ -1641,6 +1641,19 @@
       "version": "4.2",
       "server": "cn",
       "subject": "teams"
+    },
+    {
+      "id": "yuehan-kaalaa-baunaa-euphoria",
+      "creator": "元气少年老约翰",
+      "platform": "Bilibili",
+      "title": "【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎么出牌？",
+      "url": "https://www.bilibili.com/video/BV17tCWzWETJ/",
+      "published": "2026-12-11",
+      "read": "2026-12-30",
+      "seconds": 172,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "kaalaa-baunaa"
     }
   ]
 }
