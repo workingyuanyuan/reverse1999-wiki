@@ -15,6 +15,14 @@ art:
   - title: "이미지 파일, 2023-10-09 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/05/Regulus.png/revision/latest?cb=20231009023458
 sources:
+  - title: "공식 영상 · 대만 공식 사이트 캐릭터 소개"
+    url: https://re1999.movergames.com/
+  - title: "공식 영상 · 대만 공식 사이트 영상 모음"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "공식 영상 · Bluepoch 일본 레굴루스 PV 및 인터뷰 공개 공지"
+    url: https://prtimes.jp/main/html/rd/p/000000013.000123449.html
+  - title: "공식 영상 · Bluepoch 일본 성우 공동 출연 방송 공지"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 캐릭터, 스킬, 광상 테이블"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, 글로벌 클라이언트 111.0.1077: 영어 텍스트"
@@ -52,6 +60,7 @@ sources:
 | 글로벌 출시 | 2023-10-26 |
 | 의상 | [열혈팬](/ko/garments/store/), [출발! 내일로](/ko/garments/store/), [最强音](/ko/garments/events/) |
 | 프로필 | [표지, 물품, 문화, 의상, 음성](/ko/arcanists/regulus/profile/) |
+| 공식 영상 | [캐릭터 소개 (대만)](https://www.youtube.com/watch?v=bw5b7aEf11Y) · [캐릭터 PV (대만)](https://www.youtube.com/watch?v=sD5AkVfoOcQ) · [캐릭터 PV (일본)](https://www.youtube.com/watch?v=C94Dpi23q-o) · [성우 인터뷰 (일본)](https://www.youtube.com/watch?v=zDgSEvOk71w) · [성우 공동 출연 방송 (일본)](https://www.youtube.com/watch?v=dtoDLXZnzJE) (재생 미확인) |
 
 ## 능력치
 

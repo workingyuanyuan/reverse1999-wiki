@@ -293,3 +293,9 @@ GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's rankin
 ## 2026-12-27: Teams source review
 
 GPT-6.3 Astra compared the four videos with captions, creator comments, preview frames and short equipment and tooltip clips. Gemini 4 Neon and GPT-6.2 Sol identified Shamane's unrestricted Psychube in Focused Flashback part 4 at 0:33. His second Epiphany is required for this setup. Sol checked all 75 claims, including the ten lineups and 34 Psychube rows. Clarified the Moxie effect, the creator's estimate for Bloodtithe and the fourth-round action when Shamane is present.
+
+## 2026-12-29: Official videos on Regulus and Sonetto (#30)
+
+Codex checked the Taiwan homepage and video gallery and Bluepoch's Japanese releases 13 and 2 against the vidIQ listings for @1999reverse and @reverse1999_jp. The six individual uploads give Regulus four links and Sonetto two. The Japanese cast program links both pages to one more upload. Region identifies the publisher. Playback, audio and timestamps were not checked. No video was downloaded.
+
+The five tests in `python3 -I tests/test_official_videos.py` passed after the build. In Chromium, the Afflatus indexes led to all three pages (Regulus, Sonetto and APPLe) in each language. At 390 and 1440 px the tables fit, HTML matched the Markdown links and APPLe had no video row. The ten source pages differ only in the new row and citations. The existing 20 differences reported by `scaffold.py check` on the eight source pages before Simplified conversion remain (client versions, pinned sources and Regulus's garments).

@@ -15,6 +15,14 @@ art:
   - title: "Image file, uploaded 2023-10-09"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/05/Regulus.png/revision/latest?cb=20231009023458
 sources:
+  - title: "Official videos · Taiwan character showcases"
+    url: https://re1999.movergames.com/
+  - title: "Official videos · Taiwan video gallery"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "Official videos · Bluepoch Japan, Regulus trailer and interview"
+    url: https://prtimes.jp/main/html/rd/p/000000013.000123449.html
+  - title: "Official videos · Bluepoch Japan, cast program"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global, global client 111.0.1077: character, skill and Euphoria tables"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
@@ -52,6 +60,7 @@ sources:
 | Global release | 2023-10-26 |
 | Garments | [The Fierce Fan](/garments/store/), [Take Off! To the Future](/garments/store/), [最强音](/garments/events/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/regulus/profile/) |
+| Official videos | [Character showcase (Taiwan)](https://www.youtube.com/watch?v=bw5b7aEf11Y) · [Character trailer (Taiwan)](https://www.youtube.com/watch?v=sD5AkVfoOcQ) · [Character trailer (Japan)](https://www.youtube.com/watch?v=C94Dpi23q-o) · [Voice actor interview (Japan)](https://www.youtube.com/watch?v=zDgSEvOk71w) · [Joint cast program (Japan)](https://www.youtube.com/watch?v=dtoDLXZnzJE) (Playback not tested) |
 
 ## Stats
 
