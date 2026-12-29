@@ -1,13 +1,13 @@
 ---
 title: "영혼 영감 캐릭터 공략"
-description: "Bilibili, YouTube 공략 영상 14편이 영혼 영감 캐릭터 8명에게 준 조언."
+description: "Bilibili, YouTube 공략 영상 15편이 영혼 영감 캐릭터 8명에게 준 조언."
 aliases:
   - "Spirit arcanist guides"
   - "靈靈感角色攻略"
   - "霊本源キャラクター攻略"
   - "灵灵感角色攻略"
-appliesTo: "1.0~4.2 버전, 중국 서버; 春风满马, 叫我棉被, 雪霁霁_, 问就是操作解决, 麒麟Kt, 暴雨科算日记의 공략 14건(Bilibili, YouTube, 2023-06-12~2026-12-11 게시, 2026-12-02, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25 확인)"
-lastVerified: 2026-12-25
+appliesTo: "1.0~4.2 버전, 중국 서버; 春风满马, 叫我棉被, 雪霁霁_, 问就是操作解决, 麒麟Kt, 暴雨科算日记, 元气少年老约翰의 공략 15건(Bilibili, YouTube, 2023-06-12~2026-12-11 게시, 2026-12-02, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-29 확인)"
+lastVerified: 2026-12-29
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【重返未来1999】拒绝刮痧！未锈铠低塑造全面评测丨循环教学 定位 技能 组合搭配 实战环境 (Bilibili, 春风满马, 2023-06-12)"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣 (Bilibili, 暴雨科算日记, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1djC7zqEoV/
+  - title: "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？ (Bilibili, 元气少年老约翰, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV17GCLzaEAG/
   - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解 (YouTube, 雪霁霁_, 2026-12-11)"
     url: https://www.youtube.com/watch?v=Woy87_0-JzU
   - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解 (Bilibili, 雪霁霁_, 2026-12-11)"
@@ -72,4 +74,5 @@ sources:
 | 问就是操作解决 | [【重返未来1999】爱丝琳角色测评解析](https://www.bilibili.com/video/BV1wyCLz6EyV/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 麒麟Kt | [【1999角色解析】爱丝琳+狂想野树莓薪血队测评 I 配队/出牌轴/共鸣心相/技能详解/实战解析](https://www.bilibili.com/video/BV1CwC6zLEQD/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 暴雨科算日记 | [【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣](https://www.bilibili.com/video/BV1djC7zqEoV/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
+| 元气少年老约翰 | [【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？](https://www.bilibili.com/video/BV17GCLzaEAG/) | 2026-12-10 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |
 | 雪霁霁_ | [【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解](https://www.youtube.com/watch?v=Woy87_0-JzU)([Bilibili](https://www.bilibili.com/video/BV1EbCxzhEgS/)) | 2026-12-11 | 중국 서버 | 4.2 버전 | [애슐링](/ko/community/aisling/) |

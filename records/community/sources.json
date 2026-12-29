@@ -1589,6 +1589,58 @@
       "version": "4.2",
       "server": "cn",
       "subject": "teams"
+    },
+    {
+      "id": "yuehan-aisling",
+      "creator": "元气少年老约翰",
+      "platform": "Bilibili",
+      "title": "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？",
+      "url": "https://www.bilibili.com/video/BV17GCLzaEAG/",
+      "published": "2026-12-10",
+      "read": "2026-12-29",
+      "seconds": 337,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "aisling"
+    },
+    {
+      "id": "yuehan-evelyn",
+      "creator": "元气少年老约翰",
+      "platform": "Bilibili",
+      "title": "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？",
+      "url": "https://www.bilibili.com/video/BV1fvymzfEoh/",
+      "published": "2026-11-26",
+      "read": "2026-12-29",
+      "seconds": 335,
+      "version": "4.1",
+      "server": "cn",
+      "subject": "evelyn"
+    },
+    {
+      "id": "baoyu-rubuska-euphoria",
+      "creator": "暴雨科算日记",
+      "platform": "Bilibili",
+      "title": "【野树莓狂想测评】薪血加强！1塑还推荐抽吗？ 塑造分析/配队/心相/共鸣",
+      "url": "https://www.bilibili.com/video/BV1KzUTz6EoP/",
+      "published": "2026-12-15",
+      "read": "2026-12-29",
+      "seconds": 229,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "rubuska"
+    },
+    {
+      "id": "qilin-manes-era-relic",
+      "creator": "麒麟Kt",
+      "platform": "Bilibili",
+      "title": "【18连大燃爆】爱丝琳薪血队初见1.33亿时代遗留物全局",
+      "url": "https://www.bilibili.com/video/BV1sdC5zVEtA/",
+      "published": "2026-12-10",
+      "read": "2026-12-29",
+      "seconds": 1053,
+      "version": "4.2",
+      "server": "cn",
+      "subject": "teams"
     }
   ]
 }

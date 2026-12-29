@@ -122,6 +122,15 @@
    "reason": "限時活動 UTTU 的關卡攻略（4.1 版）；活動攻略不在 AGENTS.md 社群攻略的收錄種類內，且版本舊於已有來源的 4.2 版"
   },
   {
+   "id": "yt:fSD1pko0frY",
+   "published": "2026-11-26",
+   "decided": "2026-12-29 10:21",
+   "creator": "元气少年老约翰",
+   "title": "【1999】伊芙琳評測：值得抽嗎？位移強嗎？帶百夫長和鬃毛嗎",
+   "reason": "yuehan-evelyn（BV1fvymzfEoh）的 YouTube 上傳；等 build_community.py 減少社群攻略首頁來源表的連結：加上 mirror 後，日文首頁過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
    "id": "BV1JkkzzKEoE",
    "published": "2026-12-03",
    "decided": "2026-12-24 06:36",
@@ -194,6 +203,15 @@
    "reason": "BV1FEy8zUEda 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   },
   {
+   "id": "yt:nxOiPoHlYlE",
+   "published": "2026-12-10",
+   "decided": "2026-12-29 10:21",
+   "creator": "元气少年老约翰",
+   "title": "【1999】愛絲琳評測：助力薪血重回T0！抽0塑夠嗎？",
+   "reason": "yuehan-aisling（BV17GCLzaEAG）的 YouTube 上傳；等 build_community.py 減少社群攻略首頁來源表的連結：加上 mirror 後，日文首頁過不了 check-dist.mjs 的擷取檢查",
+   "held": true
+  },
+  {
    "id": "yt:t0iB_Wiomg8",
    "published": "2026-12-11",
    "decided": "2026-12-21 07:01",
@@ -248,6 +266,38 @@
    "creator": "问就是操作解决",
    "title": "【重返未来1999】金纺锭抽取推荐（湖的礼遇）",
    "reason": "抽取建議，AGENTS.md 社群攻略決定：前瞻與抽取建議不收"
+  },
+  {
+   "id": "BV1EkSjzpEwQ",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 09:46",
+   "creator": "春风满马",
+   "title": "【重返未来1999】时隔2年的毒队生存！你想要的她都有！诺格青枝前瞻分析 技能解析",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV1RMSjz1ES6",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 09:46",
+   "creator": "元气少年老约翰",
+   "title": "【1999】诺格青枝前瞻：毒队有救了？抽青枝还是爱丝琳？能去别的队伍吗？",
+   "reason": "角色前瞻與抽取建議，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "BV1piSjz4Ej6",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 09:46",
+   "creator": "问就是操作解决",
+   "title": "【重返未来1999】诺格青枝技能前瞻",
+   "reason": "角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
+  },
+  {
+   "id": "yt:qGlvdggiQhg",
+   "published": "2026-12-28",
+   "decided": "2026-12-29 10:21",
+   "creator": "元气少年老约翰",
+   "title": "【1999】諾格青枝前瞻：毒隊有救了？抽青枝還是愛絲琳？",
+   "reason": "BV1RMSjz1ES6 的 YouTube 上傳；角色前瞻與抽取建議，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
   }
  ]
 }

@@ -1,6 +1,6 @@
 ---
 title: "配队"
-description: "Bilibili 攻略创作者的配队：4 部攻略影片中的 10 支队伍。"
+description: "Bilibili 攻略创作者的配队：5 部攻略影片中的 11 支队伍。"
 aliases:
   - "Teams"
   - "編成"
@@ -9,8 +9,8 @@ aliases:
   - "Reverse 1999 teams"
   - "重返未來配隊"
   - "重返未来配队"
-appliesTo: "4.2 版，国服；问就是操作解决的 4 份攻略（Bilibili，2026-12-11 至 2026-12-24 发布，2026-12-27 读取）"
-lastVerified: 2026-12-27
+appliesTo: "4.2 版，国服；问就是操作解决、麒麟Kt的 5 份攻略（Bilibili，2026-12-10 至 2026-12-24 发布，2026-12-27、2026-12-29 读取）"
+lastVerified: 2026-12-29
 caveat: "每支队伍都是创作者在其所玩版本与服务器上的配法。"
 sources:
   - title: "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机）（Bilibili，问就是操作解决，2026-12-24）"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gUyFz1Evn/
   - title: "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机）（Bilibili，问就是操作解决，2026-12-11）"
     url: https://www.bilibili.com/video/BV1ZTCszdEvP/
+  - title: "【18连大燃爆】爱丝琳薪血队初见1.33亿时代遗留物全局（Bilibili，麒麟Kt，2026-12-10）"
+    url: https://www.bilibili.com/video/BV1sdC5zVEtA/
 ---
 
 ## 问就是操作解决，2026-12-24
@@ -203,3 +205,21 @@ sources:
 | 小瑞安侬 | 昨日雨声轻 |
 | 塞梅尔维斯 | 第三次信任 |
 | 野树莓 | 流浪即兴曲 |
+
+## 麒麟Kt，2026-12-10
+
+### 鬃毛邮报・时代遗留物：薪血队
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1sdC5zVEtA/) |
+| --- | --- |
+| 成员 | [诺谛卡](/zh-cn/arcanists/nautika/) + 爱丝琳 + [小瑞安侬](/zh-cn/arcanists/rhiannon/) + [野树莓](/zh-cn/arcanists/rubuska/) |
+| 备注 | 爱丝琳为 5 塑造。律的调校：最初的刻度。 |
+| 理由 | 创作者用 5 塑爱丝琳打满 15 回合，以 133,022,450 分刷新个人纪录。 |
+| 理由 | 该场战斗中，诺谛卡占全队致伤的 97.52%，野树莓占医治的 71.44%。 |
+
+| 角色 | 心相（麒麟Kt） | 备注 |
+| --- | --- | --- |
+| 诺谛卡 | 心音墓志铭 | — |
+| 爱丝琳 | — | 专属心相食梦者之梦。 |
+| 小瑞安侬 | 昨日雨声轻 | — |
+| 野树莓 | 流浪即兴曲 | — |

@@ -1,13 +1,13 @@
 ---
 title: "獣本源キャラクター攻略"
-description: "Bilibili、YouTubeの攻略動画 22 本による獣本源のキャラクター 18 人への助言。"
+description: "Bilibili、YouTubeの攻略動画 23 本による獣本源のキャラクター 18 人への助言。"
 aliases:
   - "Beast arcanist guides"
   - "獸靈感角色攻略"
   - "야수 영감 캐릭터 공략"
   - "兽灵感角色攻略"
-appliesTo: "バージョン 1.1〜4.1、中国サーバー；春风满马、叫我棉被、问就是操作解决、雪霁霁_、暴雨科算日记の攻略 22 件（Bilibili、YouTube、2023-06-20〜2026-11-26 投稿、2026-12-02、2026-12-23、2026-12-24、2026-12-26 確認）"
-lastVerified: 2026-12-26
+appliesTo: "バージョン 1.1〜4.1、中国サーバー；春风满马、叫我棉被、问就是操作解决、雪霁霁_、暴雨科算日记、元气少年老约翰の攻略 23 件（Bilibili、YouTube、2023-06-20〜2026-11-26 投稿、2026-12-02、2026-12-23、2026-12-24、2026-12-26、2026-12-29 確認）"
+lastVerified: 2026-12-29
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "【重返未来1999】不留大招？百夫长0塑造全面评测丨共鸣 技能 组合搭配 操作教学（Bilibili、春风满马、2023-09-18）"
@@ -66,6 +66,8 @@ sources:
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
   - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法（Bilibili、暴雨科算日记、2026-11-26）"
     url: https://www.bilibili.com/video/BV1B7yUzcE6W/
+  - title: "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？（Bilibili、元气少年老约翰、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1fvymzfEoh/
 ---
 
 - [ケントゥリオン攻略](/ja/community/centurion/)
@@ -113,3 +115,4 @@ sources:
 | 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
 | 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
 | 暴雨科算日记 | [【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法](https://www.bilibili.com/video/BV1B7yUzcE6W/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
+| 元气少年老约翰 | [【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？](https://www.bilibili.com/video/BV1fvymzfEoh/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |

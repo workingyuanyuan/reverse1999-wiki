@@ -293,3 +293,26 @@ GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's rankin
 ## 2026-12-27: Teams source review
 
 GPT-6.3 Astra compared the four videos with captions, creator comments, preview frames and short equipment and tooltip clips. Gemini 4 Neon and GPT-6.2 Sol identified Shamane's unrestricted Psychube in Focused Flashback part 4 at 0:33. His second Epiphany is required for this setup. Sol checked all 75 claims, including the ten lineups and 34 Psychube rows. Clarified the Moxie effect, the creator's estimate for Bloodtithe and the fourth-round action when Shamane is present.
+
+## 2026-12-29: community guides, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage: four guides, 72 claims.
+
+- `yuehan-aisling` (元气少年老约翰, BV17GCLzaEAG, 337 s, version 4.2): 26 claims, two of them from the rotation chart in the pinned comment.
+- `yuehan-evelyn` (元气少年老约翰, BV1fvymzfEoh, 335 s, version 4.1): 17 claims.
+- `baoyu-rubuska-euphoria` (暴雨科算日记, BV1KzUTz6EoP, 229 s, version 4.2): 22 claims.
+- `qilin-manes-era-relic` (麒麟Kt, BV1sdC5zVEtA, 1053 s, version 4.2): 7 claims, one team on the Teams page.
+
+The first two are the guides held on 2026-12-26 for the length of the page description, which `build_community.py` now shortens. Their claims were written anew. Both are also on the creator's YouTube channel (fSD1pko0frY, nxOiPoHlYlE), where the loudness curves match the Bilibili videos throughout, with no shift in time. They are held in `seen.json`, not recorded as `mirror`: with their links added to the source table, `check-dist.mjs` finds that a readability-style extractor keeps neither the headings nor the answer of the Japanese section index. They can be recorded once `build_community.py` makes that table lighter in links. The next guides may reach the same limit without them. 元气少年老约翰 joined the creators in `watch.json`, with that channel. A YouTube search found no upload of the other two guides.
+
+Eight candidates. Three previews of 诺格青枝 were declined in `seen.json`, judged from their titles (for BV1piSjz4Ej6 also the tags and description), with the YouTube upload of one of them. BV1ony2znEFc (喆溯哉, a version 4.1 team) was read and left for the next run, because a run takes four guides at most.
+
+Read from the captions, contact sheets and larger frames, the creators' comments and their pictures. Pull advice was not recorded.
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, captions, comments, charts and claims): all 72 claims in the four languages. Its corrections were applied, among them Max HP in Rubuska's table (what she gives the target, not her own), Aisling's Portrait 5 in the team video, and conditions missing from some claims. It then read the changed claims again and found two more points, both applied: Liang Yue's follow-up attack team was missing from Evelyn's ranking (confirmed on the frame at 0:12), and Rubuska's table assumes her Euphoria. It did not read those last two wordings; the prose reader did.
+
+Not confirmed: what the gains of about 20% and 30% at Aisling's Portraits 1 and 2 are measured against. Portraits of the other three members of 麒麟Kt's team could not be confirmed, so they are left out. Semmelweis's cards in the rotation chart were identified by their art and by elimination.
+
+Prose review: read by Claude Sonnet through `PROSE_READER`. The first run read 211 units and flagged two, which were reworded; the later runs read the changed units (62, then 8) and flagged none. Nothing was accepted.
+
+`to-zh-cn.py` was run as on 2026-12-26.
