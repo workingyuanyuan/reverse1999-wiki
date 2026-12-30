@@ -56,6 +56,7 @@ KINDS = ('gain', 'team', 'build', 'reason', 'tip', 'tier')
 TOPIC_PAGES = ('tier-list', 'teams')  # subjects of a source that are not an arcanist
 TEAM_KINDS = ('team', 'build', 'reason', 'tip')  # the kinds a source of the teams page holds
 GAIN_ROWS = 12
+SOURCE_ROWS = 32
 DESC_MAX = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}  # as maxDescription in src/lib/site.mjs, which the build checks
 # The guide pages are listed on one index page per Afflatus, as the arcanists are
 # (pipeline/write_indexes.py): one list of every guide passes the 5,000 characters a fetch returns.
@@ -665,11 +666,14 @@ def main():
                 video = paren(video, f"[{s['platform']}]({s['url']})")
             return video
 
-        def source_rows(srcs):
-            return [[who(v[0]), video_cell(v[0]), v[0]['published'], t[v[0]['server']], VERSION_WORD[lang].format(v=v[0]['version']),
+        def source_tables(srcs):
+            # Readability can select one long tbody instead of the article. Split after
+            # grouping by video so its mirrors and all its subjects stay on one row.
+            head = [t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']]
+            rows = [[who(v[0]), video_cell(v[0]), v[0]['published'], t[v[0]['server']], VERSION_WORD[lang].format(v=v[0]['version']),
                      t['sep'].join(subj_link(s['subject']) for s in v)] for v in videos(srcs)]
+            return [table(head, rows[i:i + SOURCE_ROWS]) for i in range(0, len(rows), SOURCE_ROWS)]
 
-        rows = source_rows(srcs)
         # ---- one index page per Afflatus: its guide pages, then their sources
         aff_titles = {}
         for aff in AFFLATUS:
@@ -679,9 +683,8 @@ def main():
             a = SITE_L[lang]['afflatus'][aff]
             aff_titles[aff] = t['aff_title'].format(a=a)
             asrcs = sorted({s['id']: s for x in mine for s in subj_srcs[x]}.values(), key=lambda s: (names.order.index(s['subject']), s['published']))
-            arows = source_rows(asrcs)
             abody = [f"- [{t['title'].format(name=names.arcs[x][lang])}](/{p}community/{x}/)" for x in mine] + ['']
-            abody += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], arows)]
+            abody += [f"## {t['sources']}", '', *source_tables(asrcs)]
             n = len(mine)
             adesc = t['aff_desc'].format(a=a, n=n, s='' if n == 1 else 's', v=len(videos(asrcs)), vs='' if len(videos(asrcs)) == 1 else 's', platforms=platforms(asrcs))
             # The Simplified Chinese title, which scripts/to-zh-cn.py writes, is an alias of every language.
@@ -690,7 +693,7 @@ def main():
         # The topic pages lead the list of the arcanists' pages: a tier list rates arcanists, a team is of arcanists.
         body = [f"## {t['arcanists']}", '', *[f"- [{topic_title[x]}](/{p}community/{x}/)" for x in topics],
                 *[f"- [{aff_titles[a]}](/{p}community/{a.lower()}/)" for a in AFFLATUS if a in aff_titles], '']
-        body += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
+        body += [f"## {t['sources']}", '', *source_tables(srcs)]
         n = len(subjects)
         desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(videos(srcs)), vs='' if len(videos(srcs)) == 1 else 's', platforms=platforms(srcs))
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
