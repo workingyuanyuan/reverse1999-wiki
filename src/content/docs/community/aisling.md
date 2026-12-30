@@ -182,7 +182,7 @@ sources:
 |  | 暴雨科算日记 |
 | --- | --- |
 | Reason | The longer Continuous Action of Portrait 1 is practically useless, as the team already keeps 5 AP at Portrait 0. |
-| Reason | Portrait 5 lets two marks stand at once, so 45% DMG Bonus on an ally and 45% less DMG Taken Reduction on an enemy apply together, which the creator counts as 45% more DMG Bonus. It also cuts her card plays from five in four rounds to one in four after three opening cards. |
+| Reason | At Portrait 5, two marks can coexist, giving the marked ally 45% DMG Bonus and reducing the marked enemy's DMG Taken Reduction by 45%. In the creator's rotation, after three opening incantations, Aisling goes from five card plays every four rounds to one. |
 | Tip | Key Portraits of her teammates: 1, 2 and 5 for Nautika, 1 and 5 for Sentinel and Rubuska, none for Semmelweis. |
 
 | Item | Gain ([元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE)) | Conditions |

@@ -73487,10 +73487,10 @@
    "at": 236,
    "topic": "portray",
    "text": {
-    "en": "Portrait 5 lets two marks stand at once, so 45% DMG Bonus on an ally and 45% less DMG Taken Reduction on an enemy apply together, which the creator counts as 45% more DMG Bonus. It also cuts her card plays from five in four rounds to one in four after three opening cards.",
-    "zh-tw": "5 塑造讓兩個共食並存，隊友的 45% 創傷加成與敵人降低的 45% 受創減免同時生效，創作者算作多 45% 創傷加成；開局出三張小技能後，她的牌權從四回合五張降到四回合一張。",
-    "ja": "塑造5では共食が2つ同時に残り、味方のダメージボーナス45%と敵のダメージ軽減45%低下が同時に効くので、投稿者はダメージボーナスが45%増えると数える。序盤に3枚使った後は、4ターンで5枚だった手番が4ターンで1枚に減る。",
-    "ko": "형상 5는 共食 두 개를 동시에 유지해 아군의 피해 보너스 45%와 적의 피해 감면 45% 감소가 함께 적용되며, 제작자는 이를 피해 보너스 45% 증가로 본다. 초반에 세 장을 쓴 뒤로는 4턴에 다섯 장이던 카드 사용이 4턴에 한 장으로 준다."
+    "en": "At Portrait 5, two marks can coexist, giving the marked ally 45% DMG Bonus and reducing the marked enemy's DMG Taken Reduction by 45%. In the creator's rotation, after three opening incantations, Aisling goes from five card plays every four rounds to one.",
+    "zh-tw": "5 塑造可讓兩個共食並存，使被標記的隊友獲得 45% 創傷加成、被標記的敵人降低 45% 受創減免。照創作者的打法，愛絲琳開局出三張小技能後，每四回合從出五張牌降為一張。",
+    "ja": "塑造5では共食を2つ同時に維持でき、共食が付いた味方のダメージボーナスが45%上がり、共食が付いた敵のダメージ軽減が45%下がる。投稿者の手順では、開幕にスペルを3枚使った後、アシュリンが使うカードは4ターンに5枚から1枚に減る。",
+    "ko": "형상 5에서는 共食을 두 개까지 동시에 유지할 수 있어, 표식이 걸린 아군의 피해 보너스가 45% 오르고 표식이 걸린 적의 피해 감면이 45% 내려간다. 제작자의 운용에서는 초반에 주문 세 장을 쓴 뒤 애슐링이 쓰는 카드가 4턴에 다섯 장에서 한 장으로 줄어든다."
    }
   },
   {
@@ -75674,8 +75674,8 @@
    "cond": {
     "en": "two 共食 marks can coexist; with one on each side, the marked ally gains 45% DMG Bonus and the marked enemy loses 45% DMG Taken Reduction",
     "zh-tw": "可同時掛兩個共食；若分別標記隊友與敵人，被標記的隊友獲得 45% 創傷加成，被標記的敵人降低 45% 受創減免",
-    "ja": "共食を同時に2つ付けられる。味方と敵に1つずつ付けると、その味方のダメージボーナスが45%上がり、その敵の被ダメージ軽減が45%下がる",
-    "ko": "共食을 동시에 2개 걸 수 있다. 아군과 적에게 하나씩 걸면 해당 아군의 피해 보너스가 45% 오르고 해당 적의 받는 피해 감소가 45% 내려간다"
+    "ja": "共食を同時に2つ付けられる。味方と敵に1つずつ付けると、その味方のダメージボーナスが45%上がり、その敵のダメージ軽減が45%下がる",
+    "ko": "共食을 동시에 2개 걸 수 있다. 아군과 적에게 하나씩 걸면 해당 아군의 피해 보너스가 45% 오르고 해당 적의 피해 감면이 45% 내려간다"
    }
   },
   {
