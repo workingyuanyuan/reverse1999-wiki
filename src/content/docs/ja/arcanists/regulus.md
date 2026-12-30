@@ -15,6 +15,14 @@ art:
   - title: "画像ファイル、2023-10-09 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/05/Regulus.png/revision/latest?cb=20231009023458
 sources:
+  - title: "公式動画 · 台湾公式サイトのキャラクター紹介"
+    url: https://re1999.movergames.com/
+  - title: "公式動画 · 台湾公式サイトの動画一覧"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "公式動画 · Bluepoch 日本公式のレグルスPV・インタビュー公開告知"
+    url: https://prtimes.jp/main/html/rd/p/000000013.000123449.html
+  - title: "公式動画 · Bluepoch 日本公式の声優共演番組告知"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：キャラクター、スキル、狂想のテーブル"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global、グローバル版クライアント 111.0.1077：英語テキスト"
@@ -52,6 +60,7 @@ sources:
 | グローバル版の実装 | 2023-10-26 |
 | コスチューム | [ファナティック](/ja/garments/store/)、[明日への出航！](/ja/garments/store/)、[最强音](/ja/garments/events/) |
 | プロフィール | [表紙、単品、文化、コスチューム、ボイス](/ja/arcanists/regulus/profile/) |
+| 公式動画 | [キャラクター紹介（台湾）](https://www.youtube.com/watch?v=bw5b7aEf11Y) · [キャラクターPV（台湾）](https://www.youtube.com/watch?v=sD5AkVfoOcQ) · [キャラクターPV（日本）](https://www.youtube.com/watch?v=C94Dpi23q-o) · [声優インタビュー（日本）](https://www.youtube.com/watch?v=zDgSEvOk71w) · [声優共演番組（日本）](https://www.youtube.com/watch?v=dtoDLXZnzJE) (再生テスト未実施) |
 
 ## ステータス
 

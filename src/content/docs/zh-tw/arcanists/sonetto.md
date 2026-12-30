@@ -15,6 +15,12 @@ art:
   - title: "圖片檔，2023-10-25 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/88/Sonetto.png/revision/latest?cb=20231025060113
 sources:
+  - title: "官方影片 · 繁中官網角色展示"
+    url: https://re1999.movergames.com/
+  - title: "官方影片 · 繁中官網影片庫"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "官方影片 · Bluepoch 日區聲優共演節目公告"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global，國際版用戶端 111.0.1077：角色與技能資料表"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
@@ -48,6 +54,7 @@ sources:
 | 國際版上線 | 2023-10-26 |
 | 衣著 | [巡禮頌](/zh-tw/garments/events/)、[重疊的詞句](/zh-tw/garments/events/)、[诗的礼赞](/zh-tw/garments/events/) |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/sonetto/profile/) |
+| 官方影片 | [角色展示（繁中區）](https://www.youtube.com/watch?v=e4qgG8IJ_dM) · [人物 PV（繁中區）](https://www.youtube.com/watch?v=XxCNsmgG3Xw) · [聲優共演節目（日區）](https://www.youtube.com/watch?v=dtoDLXZnzJE) (播放未核) |
 
 ## 屬性
 

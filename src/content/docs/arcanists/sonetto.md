@@ -15,6 +15,12 @@ art:
   - title: "Image file, uploaded 2023-10-25"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/88/Sonetto.png/revision/latest?cb=20231025060113
 sources:
+  - title: "Official videos · Taiwan character showcases"
+    url: https://re1999.movergames.com/
+  - title: "Official videos · Taiwan video gallery"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "Official videos · Bluepoch Japan, cast program"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global, global client 111.0.1077: character and skill tables"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global, global client 111.0.1077: English text"
@@ -48,6 +54,7 @@ sources:
 | Global release | 2023-10-26 |
 | Garments | [Parade Anthem](/garments/events/), [Emotion in Tranquility](/garments/events/), [诗的礼赞](/garments/events/) |
 | Profile | [Cover, items, stories, garments and voice lines](/arcanists/sonetto/profile/) |
+| Official videos | [Character showcase (Taiwan)](https://www.youtube.com/watch?v=e4qgG8IJ_dM) · [Character trailer (Taiwan)](https://www.youtube.com/watch?v=XxCNsmgG3Xw) · [Joint cast program (Japan)](https://www.youtube.com/watch?v=dtoDLXZnzJE) (Playback not tested) |
 
 ## Stats
 
