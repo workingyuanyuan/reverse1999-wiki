@@ -12,7 +12,7 @@ caveat: "每项数字与评价都是创作者在该列条件下、于其所玩�
 sources:
   - title: "【重返未来1999】波泽蒂角色测评解析（Bilibili，问就是操作解决，2026-12-11）"
     url: https://www.bilibili.com/video/BV1wfCWzAEDp/
-  - title: "【1999新五星】没诺蒂卡值得练吗？强度怎幺样？波泽蒂机制讲解+配队解析（Bilibili，雪霁霁_，2026-12-10）"
+  - title: "【1999新五星】没诺蒂卡值得练吗？强度怎么样？波泽蒂机制讲解+配队解析（Bilibili，雪霁霁_，2026-12-10）"
     url: https://www.bilibili.com/video/BV1sZCjzSEvr/
   - title: "re1999-data-global，国际版客户端 112.0.1112：key_binding.json（默认按键）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json

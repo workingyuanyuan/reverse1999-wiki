@@ -48,7 +48,8 @@ KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\
 def conv(s):
     for a, b in VOC:
         s = s.replace(a, b)
-    return cc.convert(s)
+    # tw2s turns the 么 of a source title that is already Simplified (怎么) into 幺.
+    return cc.convert(s.replace('么', '\ue000')).replace('\ue000', '么')
 
 
 def page(src, rel):

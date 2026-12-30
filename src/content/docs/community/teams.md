@@ -1,6 +1,6 @@
 ---
 title: "Teams"
-description: "Bilibili guide creators' teams: 10 teams from 4 guide videos."
+description: "Bilibili guide creators' teams: 11 teams from 5 guide videos."
 aliases:
   - "配隊"
   - "編成"
@@ -9,8 +9,8 @@ aliases:
   - "Reverse 1999 teams"
   - "重返未來配隊"
   - "重返未来配队"
-appliesTo: "Version 4.2, CN server; 4 guides by 问就是操作解决 (Bilibili, published 2026-12-11 to 2026-12-24; read 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 4.2, CN server; 5 guides by 问就是操作解决, 麒麟Kt (Bilibili, published 2026-12-10 to 2026-12-24; read 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every team is the creator's own, for the game version and server the creator played."
 sources:
   - title: "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-24)"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gUyFz1Evn/
   - title: "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-11)"
     url: https://www.bilibili.com/video/BV1ZTCszdEvP/
+  - title: "【18连大燃爆】爱丝琳薪血队初见1.33亿时代遗留物全局 (Bilibili, 麒麟Kt, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1sdC5zVEtA/
 ---
 
 ## 问就是操作解决, 2026-12-24
@@ -203,3 +205,21 @@ sources:
 | Rhiannon | The Soft Rain of Yesterday |
 | Semmelweis | The Third Commitment |
 | Rubuska | The Wandering Improviser |
+
+## 麒麟Kt, 2026-12-10
+
+### Mane's Bulletin, 时代遗留物: Bloodtithe team
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1sdC5zVEtA/) |
+| --- | --- |
+| Members | [Nautika](/arcanists/nautika/) + Aisling + [Rhiannon](/arcanists/rhiannon/) + [Rubuska](/arcanists/rubuska/) |
+| Note | Aisling at Portrait 5. Tuning: First Melody. |
+| Reason | With Aisling at Portrait 5, the creator's run of all 15 rounds ended on a personal record of 133,022,450 points. |
+| Reason | Nautika dealt 97.52% of the damage in that run, and Rubuska did 71.44% of the healing. |
+
+| Arcanist | Psychube (麒麟Kt) | Note |
+| --- | --- | --- |
+| Nautika | Embrace the Past | — |
+| Aisling | — | Her own Psychube, The Dream-Eater's Dream. |
+| Rhiannon | The Soft Rain of Yesterday | — |
+| Rubuska | The Wandering Improviser | — |

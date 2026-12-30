@@ -1,6 +1,6 @@
 ---
 title: "파티"
-description: "Bilibili 공략 제작자의 파티: 공략 영상 4편의 파티 10개."
+description: "Bilibili 공략 제작자의 파티: 공략 영상 5편의 파티 11개."
 aliases:
   - "Teams"
   - "配隊"
@@ -9,8 +9,8 @@ aliases:
   - "Reverse 1999 teams"
   - "重返未來配隊"
   - "重返未来配队"
-appliesTo: "4.2 버전, 중국 서버; 问就是操作解决의 공략 4건(Bilibili, 2026-12-11~2026-12-24 게시, 2026-12-27 확인)"
-lastVerified: 2026-12-27
+appliesTo: "4.2 버전, 중국 서버; 问就是操作解决, 麒麟Kt의 공략 5건(Bilibili, 2026-12-10~2026-12-24 게시, 2026-12-27, 2026-12-29 확인)"
+lastVerified: 2026-12-29
 caveat: "모든 파티는 제작자가 자신이 플레이한 버전과 서버에서 짠 구성이다."
 sources:
   - title: "【重返未来1999】鬃毛邮报生命的饥馑（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-24)"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1gUyFz1Evn/
   - title: "【重返未来1999】鬃毛邮报时代遗留物（摆完挂机） (Bilibili, 问就是操作解决, 2026-12-11)"
     url: https://www.bilibili.com/video/BV1ZTCszdEvP/
+  - title: "【18连大燃爆】爱丝琳薪血队初见1.33亿时代遗留物全局 (Bilibili, 麒麟Kt, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1sdC5zVEtA/
 ---
 
 ## 问就是操作解决, 2026-12-24
@@ -203,3 +205,21 @@ sources:
 | 리아논 | 어제의 가벼운 빗소리 |
 | 제멜바이스 | 세 번째 신뢰 |
 | 루부스카 | 방랑 즉흥곡 |
+
+## 麒麟Kt, 2026-12-10
+
+### 갈기의 게시판 时代遗留物: 신혈 파티
+
+|  | [麒麟Kt](https://www.bilibili.com/video/BV1sdC5zVEtA/) |
+| --- | --- |
+| 멤버 | [노티카](/ko/arcanists/nautika/) + 애슐링 + [리아논](/ko/arcanists/rhiannon/) + [루부스카](/ko/arcanists/rubuska/) |
+| 비고 | 애슐링은 형상 5. 튜닝: 최초의 눈금. |
+| 이유 | 제작자는 형상 5 애슐링을 넣고 15턴을 모두 치러 133,022,450점의 개인 기록을 세웠다. |
+| 이유 | 그 전투에서 노티카가 피해의 97.52%, 루부스카가 치료의 71.44%를 차지했다. |
+
+| 캐릭터 | 의지(麒麟Kt) | 비고 |
+| --- | --- | --- |
+| 노티카 | 마음의 묘비명 | — |
+| 애슐링 | — | 전용 의지 食梦者之梦. |
+| 리아논 | 어제의 가벼운 빗소리 | — |
+| 루부스카 | 방랑 즉흥곡 | — |

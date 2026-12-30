@@ -1,13 +1,13 @@
 ---
 title: "Aisling guide"
-description: "The strength and play of Aisling were evaluated by 雪霁霁_, 春风满马, 叫我棉被, 问就是操作解决, 麒麟Kt and 暴雨科算日记 in version 4.2."
+description: "The strength and play of Aisling were evaluated by 7 creators in version 4.2."
 aliases:
   - "愛絲琳攻略"
   - "アシュリン攻略"
   - "애슐링 공략"
   - "爱丝琳攻略"
-appliesTo: "Version 4.2, CN server; 7 guides by 雪霁霁_, 春风满马, 叫我棉被, 问就是操作解决, 麒麟Kt, 暴雨科算日记 (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 4.2, CN server; 8 guides by 雪霁霁_, 春风满马, 叫我棉被, 问就是操作解决, 麒麟Kt, 暴雨科算日记, 元气少年老约翰 (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【1999】薪血出牌大变样！分享最简单好懂的手法教学 爱丝琳实战全程循环教学+出牌机制讲解 (YouTube, 雪霁霁_, 2026-12-11)"
@@ -28,6 +28,10 @@ sources:
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣 (Bilibili, 暴雨科算日记, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1djC7zqEoV/
+  - title: "【1999】愛絲琳評測：助力薪血重回T0！抽0塑夠嗎？ (YouTube, 元气少年老约翰, 2026-12-10)"
+    url: https://www.youtube.com/watch?v=nxOiPoHlYlE
+  - title: "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？ (Bilibili, 元气少年老约翰, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV17GCLzaEAG/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json
   - title: "re1999-data-global, global client 112.0.1112: fight_technique.json (Battle Technique tutorial)"
@@ -86,6 +90,13 @@ sources:
 | Reason | With all of its members at Portrait 0, this team is first on the creator's list for 10 rounds of manual play against a single target. |
 | Reason | On Auto Combat over 15 rounds the team at Portrait 0 goes from 58 points (35th) to 119 (14th) when she replaces Rhiannon and Rubuska has Euphoria. |
 | Tip | The creator sees her as a worthwhile reinforcement for a Bloodtithe team, with or without Auto Combat. |
+
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
+| --- | --- |
+| Reason | With her and Rubuska's Euphoria, the creator sees the Bloodtithe team's damage double and puts it back in T0; of the two, she contributes more. |
+| Reason | Under low to medium pressure the creator rates the team level with 洞知 and Lingering Glow teams; under high pressure it pulls clearly ahead, because heavier hits bring in Bloodtithe faster and raise the damage of Nautika's Ultimate. |
+| Reason | Without her the creator sees no need to play Bloodtithe in this version: its damage falls too far behind 洞知, Lingering Glow and Conduit teams. |
+| Tip | Bloodtithe is not among the creator's first picks for Auto Combat, which go to 洞知 and Conduit teams and to Paper Heron's Plant Inspiration team. A Bloodtithe team already used on Auto Combat does get stronger with her: with some luck, about two thirds of its manual strength. |
 
 ## Incantations and Insight
 
@@ -171,8 +182,17 @@ sources:
 |  | 暴雨科算日记 |
 | --- | --- |
 | Reason | The longer Continuous Action of Portrait 1 is practically useless, as the team already keeps 5 AP at Portrait 0. |
-| Reason | Portrait 5 lets two marks stand at once, so 45% DMG Bonus on an ally and 45% less DMG Taken Reduction on an enemy apply together, which the creator counts as 45% more DMG Bonus. It also cuts her card plays from five in four rounds to one in four after three opening cards. |
+| Reason | At Portrait 5, two marks can coexist, giving the marked ally 45% DMG Bonus and reducing the marked enemy's DMG Taken Reduction by 45%. In the creator's rotation, after three opening incantations, Aisling goes from five card plays every four rounds to one. |
 | Tip | Key Portraits of her teammates: 1, 2 and 5 for Nautika, 1 and 5 for Sentinel and Rubuska, none for Semmelweis. |
+
+| Item | Gain ([元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE)) | Conditions |
+| --- | --- | --- |
+| Portrait 5 | largest gain of all | two 共食 marks can coexist; with one on each side, the marked ally gains 45% DMG Bonus and the marked enemy loses 45% DMG Taken Reduction |
+
+|  | 元气少年老约翰 |
+| --- | --- |
+| Tip | For those who really want her Portraits, the creator would consider 1, 2 and 5. Portrait 5 also lets her stand by at ease. |
+| Reason | The longer Continuous Action of Portrait 1 matters little, since moving the 共食 mark back and forth between enemy and ally already keeps the extra AP permanent. Its gain lies mainly in the stronger buffs. |
 
 ## Psychubes
 
@@ -196,6 +216,10 @@ sources:
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
 | Tip | Her own Psychube (The Dream-Eater's Dream) is the first choice, but Amplification adds only 4.3%, so in this team it comes last: Embrace the Past, The Wandering Improviser, The Third Commitment, then hers. |
+
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
+| --- | --- |
+| Tip | The only Psychube the creator recommends is her own, The Dream-Eater's Dream. Amplifying it is not advised: its base stats are already high, the gain is small, and in this team it ranks behind the own Psychubes of Nautika and Rubuska. |
 
 ## Resonance
 
@@ -225,6 +249,10 @@ sources:
 |  | [暴雨科算日记](https://www.bilibili.com/video/BV1djC7zqEoV/) |
 | --- | --- |
 | Tip | The Resonance Pattern is Equanimity. |
+
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
+| --- | --- |
+| Tip | The creator puts everything into HP, with Equanimity as the Resonance Pattern; Semmelweis uses the same set-up. Bozzetto and Nautika also share one, with Stupefaction. |
 
 ## Teams
 
@@ -329,6 +357,30 @@ sources:
 | Rubuska | The Wandering Improviser | — |
 | Semmelweis | The Third Commitment | — |
 
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
+| --- | --- |
+| Reason | She can join teams outside Bloodtithe but competes poorly there: her core buff, the stronger HP-based attacks from her Ultimate, works only for Bloodtithe teams, and her ordinary buffs are middling. |
+
+### Bloodtithe team
+
+|  | 元气少年老约翰 |
+| --- | --- |
+| Members | [Nautika](/arcanists/nautika/) or Bozzetto + Aisling + [Semmelweis](/arcanists/semmelweis/) or [Rhiannon](/arcanists/rhiannon/) or [Sentinel](/arcanists/sentinel/) or [Flutterpage](/arcanists/flutterpage/) or [Ulrich](/arcanists/ulrich/) or [Shamane](/arcanists/shamane/) + [Rubuska](/arcanists/rubuska/) or [Narcissus](/arcanists/narcissus/) or [Fatutu](/arcanists/fatutu/) |
+| Note | Rubuska and Ulrich with Euphoria, Shamane with his second Epiphany. After the first two, the third slot is in order of preference. |
+| Reason | With Aisling and Rubuska in the team, Bozzetto at full Portrait is worth about 0.8 of Nautika at Portrait 0, roughly the level of the Ultimate teams of Igor, Ms. Stranger and Recoleta. Without Aisling she is not worth considering. |
+| Tip | By the numbers, take Rhiannon with Afflatus advantage and either her or Semmelweis without it. By feel, the creator advises Semmelweis in every case, as the team plays more smoothly with her. |
+| Reason | Sentinel also benefits from Aisling's HP-based attack buff and turns the surplus Critical Rate into Critical DMG, but her own strength leaves her behind Rhiannon and Semmelweis. |
+
+| Arcanist | Psychube (元气少年老约翰) | Note |
+| --- | --- | --- |
+| Nautika | — | Her own Psychube. |
+| Bozzetto | — | Sentinel's own Psychube. |
+| Aisling | — | Her own Psychube. |
+| Semmelweis | The Third Commitment | — |
+| Rhiannon | — | Her own Psychube. |
+| Sentinel | Cracks in the Shell or Melodies Old and New | — |
+| Rubuska | — | Her own Psychube. |
+
 ## Card play
 
 |  | [雪霁霁_](https://www.youtube.com/watch?v=Woy87_0-JzU) |
@@ -386,3 +438,7 @@ sources:
 | --- | --- |
 | Reason | The creator puts the weaker Auto Combat result mainly down to her not switching the mark back and forth. |
 | Tip | With Rubuska at Portrait 0 and Euphoria level 4, a 3-round loop puts both of Nautika's Ultimates inside the 2-round buff of her Ultimate: Nautika saves in the first round, Rubuska casts hers on Nautika before Nautika's in the second, and Nautika casts again in the third. |
+
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
+| --- | --- |
+| Tip | The creator picks a Tuning with a reshuffle and sees no special demands on positions. |

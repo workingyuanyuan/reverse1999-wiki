@@ -1,15 +1,17 @@
 ---
 title: "Rubuska guide"
-description: "The strength and play of Rubuska were evaluated by 春风满马, 雪霁霁_, 麒麟Kt and 问就是操作解决 in version 4.2."
+description: "The strength and play of Rubuska were evaluated by 暴雨科算日记, 春风满马, 雪霁霁_, 麒麟Kt and 问就是操作解决 in version 4.2."
 aliases:
   - "野樹莓攻略"
   - "ルブシカ攻略"
   - "루부스카 공략"
   - "野树莓攻略"
-appliesTo: "Version 4.2, CN server; 4 guides by 春风满马, 雪霁霁_, 麒麟Kt, 问就是操作解决 (Bilibili and YouTube, published 2026-12-10 to 2026-12-11; read 2026-12-21, 2026-12-22, 2026-12-25, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 4.2, CN server; 5 guides by 暴雨科算日记, 春风满马, 雪霁霁_, 麒麟Kt, 问就是操作解决 (Bilibili and YouTube, published 2026-12-10 to 2026-12-15; read 2026-12-21, 2026-12-22, 2026-12-25, 2026-12-26, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【野树莓狂想测评】薪血加强！1塑还推荐抽吗？ 塑造分析/配队/心相/共鸣 (Bilibili, 暴雨科算日记, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV1KzUTz6EoP/
   - title: "【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴 (YouTube, 春风满马, 2026-12-13)"
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
@@ -43,6 +45,11 @@ sources:
 - Casting a card and moving one spend 1 AP each, and the round starts by itself when the last AP is spent ([Controls](/systems/controls/)).
 
 ## Role and rating
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/) |
+| --- | --- |
+| Reason | By the creator's table, with Euphoria she gives one target 60% DMG Bonus. At Portrait 0 and Resonance 10 the target also gets about 4,800 Max HP and 22% each of Incantation Might, Ultimate Might and Critical DMG; at Portrait 5 and Resonance 15, about 8,300 Max HP and 83% each. |
+| Tip | Outside Bloodtithe teams the creator would bring her only where survival pressure is not too high: she lacks the 30% damage reduction of others, and outside her own side's turn can rely only on the raised Max HP and three heals when allies are hit. |
 
 |  | [春风满马](https://www.youtube.com/watch?v=afrg5-vvA-U) |
 | --- | --- |
@@ -83,17 +90,40 @@ sources:
 
 ## Portrait
 
+| Item | Gain ([暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/)) | Conditions |
+| --- | --- | --- |
+| Portrait 1 | 14.1% | Bloodtithe team damage per round, over the previous Portrait |
+| Portrait 2 | 9.1% | Bloodtithe team damage per round, over the previous Portrait |
+| Portrait 3 | 0.2% | Bloodtithe team damage per round, over the previous Portrait |
+| Portrait 4 | 0.9% | Bloodtithe team damage per round, over the previous Portrait |
+| Portrait 5 | 35.5% | Bloodtithe team damage per round, over the previous Portrait |
+
+|  | 暴雨科算日记 |
+| --- | --- |
+| Tip | On the creator's scale for Portraits, 1 falls under "not really recommended" and 5 under "fairly recommended"; 5 doubles the buffs of Shadow Cloak. |
+| Reason | Euphoria makes Portrait 1 less important: 2 rounds of Shadow Feast at Portrait 0 already cover Nautika's burst, unless high pressure leaves Nautika with Bloodtithe that cannot all be spent. |
+| Reason | The 3 rounds of Portrait 1 do help in some cases: on Auto Combat, which cannot line the rotation up, or with arcanists who deal damage as the round starts, such as Anjo Nala's Ultimate and Beryl's follow-up attacks. |
+
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
 | --- | --- |
 | Tip | Her Euphoria grants part of what Portrait 1 gives, and Portrait 1 still raises damage normally; with both, the effect lasts 3 rounds. |
 
 ## Psychubes
 
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/) |
+| --- | --- |
+| Tip | In Bloodtithe and Ultimate teams, The Wandering Improviser: Nautika and Ultimate damage dealers want its Ultimate Might, up to 24% at full Amplification. Elsewhere The Dream-Eater's Dream; at full Portrait Embrace the Past is worth a look too. |
+| Reason | What counts is HP: the more she has, the stronger her buffs. |
+
 |  | [问就是操作解决](https://www.bilibili.com/video/BV1vfCLzcEEq/) |
 | --- | --- |
 | Tip | Asked which Psychube to give her, the creator answers: her own, The Wandering Improviser. |
 
 ## Resonance
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/) |
+| --- | --- |
+| Tip | The creator uses Overindulgence as the Resonance Pattern. |
 
 |  | [雪霁霁_](https://www.bilibili.com/video/BV1GHCLzxEPx/) |
 | --- | --- |
@@ -105,6 +135,13 @@ sources:
 | Tip | The Resonance Pattern the creator lists for her is Overindulgence. |
 
 ## Euphoria
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/) |
+| --- | --- |
+| Tip | For a Bloodtithe team the creator calls her Euphoria a must. Players short of a general survival arcanist can consider it too. |
+| Reason | Her Euphoria raises the Bloodtithe team's total damage by 44.8% in the creator's calculation. |
+| Reason | With it, the team of Nautika and Semmelweis (both with Euphoria), Aisling and Rubuska is 1st in the creator's 10-round manual single-target ranking and 14th on Auto Combat. The manual list assumes an easy rotation, Portrait 0, Resonance 10 with a Pattern, fully amplified Psychubes and Afflatus advantage for the main damage dealer. |
+| Reason | The creator stresses the extra round on her Ultimate's effect, which lengthens Nautika's damage window. Moxie storage for all allies also eases the team's cycle, and Bloodtithe Ultimates no longer count toward the hand limit. |
 
 |  | [麒麟Kt](https://www.bilibili.com/video/BV1CwC6zLEQD/) |
 | --- | --- |
@@ -118,6 +155,32 @@ sources:
 | Reason | By the creator's rough figure, given for reference only, her Euphoria is an overall gain of about 40% to 50%. |
 
 ## Teams
+
+|  | [暴雨科算日记](https://www.bilibili.com/video/BV1KzUTz6EoP/) |
+| --- | --- |
+| Tip | When choosing teammates, the creator looks first for arcanists who gain from both Ultimate Might and Incantation Might. |
+| Tip | With Recoleta or Igor as main damage dealer, or with Liang Yue, she can stand in with Euphoria for a missing Narcissus. |
+
+### Bloodtithe team
+
+|  | 暴雨科算日记 |
+| --- | --- |
+| Members | [Nautika](/arcanists/nautika/) + Aisling + [Rubuska](/arcanists/rubuska/) + [Semmelweis](/arcanists/semmelweis/) or [Sentinel](/arcanists/sentinel/) or [Rhiannon](/arcanists/rhiannon/) |
+| Note | Semmelweis with Euphoria, or Sentinel or Rhiannon at high Portraits. |
+
+### Ultimate team
+
+|  | 暴雨科算日记 |
+| --- | --- |
+| Members | [Ms. Stranger](/arcanists/ms-stranger/) + [Rhiannon](/arcanists/rhiannon/) + [Recoleta](/arcanists/recoleta/) or [Moldir](/arcanists/moldir/) + [Rubuska](/arcanists/rubuska/) |
+| Note | Recoleta at Portrait 1 with Euphoria is the better pick; Moldir and Rubuska with Euphoria. |
+
+### Shift team
+
+|  | 暴雨科算日记 |
+| --- | --- |
+| Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [Rubuska](/arcanists/rubuska/) |
+| Note | Centurion, Shamane and Rubuska with Euphoria. |
 
 ### Bloodtithe team
 

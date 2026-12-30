@@ -294,8 +294,54 @@ GPT-6.3 Astra removed two unused prose acceptances and corrected Evelyn's rankin
 
 GPT-6.3 Astra compared the four videos with captions, creator comments, preview frames and short equipment and tooltip clips. Gemini 4 Neon and GPT-6.2 Sol identified Shamane's unrestricted Psychube in Focused Flashback part 4 at 0:33. His second Epiphany is required for this setup. Sol checked all 75 claims, including the ten lineups and 34 Psychube rows. Clarified the Moxie effect, the creator's estimate for Bloodtithe and the fourth-round action when Shamane is present.
 
+## 2026-12-29: community guides, unattended run (versions 4.1 and 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage: four guides, 72 claims.
+
+- `yuehan-aisling` (元气少年老约翰, BV17GCLzaEAG, 337 s, version 4.2): 26 claims, two of them from the rotation chart in the pinned comment.
+- `yuehan-evelyn` (元气少年老约翰, BV1fvymzfEoh, 335 s, version 4.1): 17 claims.
+- `baoyu-rubuska-euphoria` (暴雨科算日记, BV1KzUTz6EoP, 229 s, version 4.2): 22 claims.
+- `qilin-manes-era-relic` (麒麟Kt, BV1sdC5zVEtA, 1053 s, version 4.2): 7 claims, one team on the Teams page.
+
+The first two are the guides held on 2026-12-26 for the length of the page description, which `build_community.py` now shortens. Their claims were written anew. Both are also on the creator's YouTube channel (fSD1pko0frY, nxOiPoHlYlE), where the loudness curves match the Bilibili videos throughout, with no shift in time. They are held in `seen.json`, not recorded as `mirror`: with their links added to the source table, `check-dist.mjs` finds that a readability-style extractor keeps neither the headings nor the answer of the Japanese section index. They can be recorded once `build_community.py` makes that table lighter in links. The next guides may reach the same limit without them. 元气少年老约翰 joined the creators in `watch.json`, with that channel. A YouTube search found no upload of the other two guides.
+
+Eight candidates. Three previews of 诺格青枝 were declined in `seen.json`, judged from their titles (for BV1piSjz4Ej6 also the tags and description), with the YouTube upload of one of them. BV1ony2znEFc (喆溯哉, a version 4.1 team) was read and left for the next run, because a run takes four guides at most.
+
+Read from the captions, contact sheets and larger frames, the creators' comments and their pictures. Pull advice was not recorded.
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the videos, captions, comments, charts and claims): all 72 claims in the four languages. Its corrections were applied, among them Max HP in Rubuska's table (what she gives the target, not her own), Aisling's Portrait 5 in the team video, and conditions missing from some claims. It then read the changed claims again and found two more points, both applied: Liang Yue's follow-up attack team was missing from Evelyn's ranking (confirmed on the frame at 0:12), and Rubuska's table assumes her Euphoria. It did not read those last two wordings; the prose reader did.
+
+Not confirmed: what the gains of about 20% and 30% at Aisling's Portraits 1 and 2 are measured against. Portraits of the other three members of 麒麟Kt's team could not be confirmed, so they are left out. Semmelweis's cards in the rotation chart were identified by their art and by elimination.
+
+Prose review: read by Claude Sonnet through `PROSE_READER`. The first run read 211 units and flagged two, which were reworded; the later runs read the changed units (62, then 8) and flagged none. Nothing was accepted.
+
+`to-zh-cn.py` was run as on 2026-12-26.
+
+## 2026-12-30: community guides, unattended run (version 4.2)
+
+Written by Claude Opus 5.6 in the unattended community stage: one guide, 23 claims.
+
+- `yuehan-kaalaa-baunaa-euphoria` (元气少年老约翰, BV17tCWzWETJ, 172 s, version 4.2): 23 claims, two of them from the rotation chart in the pinned comment and two from the creator's replies.
+
+Only one guide was taken because the Japanese section index holds no more. With two of this run's guides on it, in any combination, the readability-style extractor of `check-dist.mjs` keeps neither its headings nor its answer; with any one alone it does. The limit is the number of links in the index's source table, which `build_community.py` writes and an unattended run may not change. Held in `seen.json` until that table is lighter: 元气少年老约翰 on Rubuska's Euphoria (BV1xCCJzoEJd, and its YouTube upload N0VMStc8I68), the creator's three Focused Flashback videos of version 4.2 (YouTube BFDks8-xcuw, 4kH2A0CkvcM, HLiszm-dyMk), 喆溯哉's Evelyn team (BV1ony2znEFc, version 4.1), and the YouTube upload of the guide taken (WYmgnt5Yvrg). fSD1pko0frY and nxOiPoHlYlE stay held for the same reason. No claims were written for the held guides. The loudness curves of the first four Bilibili and YouTube pairs of this run (the guide taken, Rubuska's Euphoria, Focused Flashback 1 and 2) match throughout with no shift in time.
+
+Fifteen candidates. Seven were declined, judged from their titles: five previews of arcanists or Euphorias, one version prediction, one video of pull advice.
+
+Read from the captions, speech recognition, contact sheets and larger frames, the creator's comments and the chart. Pull advice and the Resonance code were not recorded.
+
+Checked by Claude Sonnet (one subagent that wrote none of it, given the video, captions, comments, chart and claims): all claims, 22 at the time, in the four languages. It found two dropped conditions, both applied: stopping at Portrait 2 or 4 is no loss, and the 10% on Auto Combat is "in theory". One claim was split in two. It read the changed claims again and found no error; the last one was reworded after that on its advice, and only the prose reader read that wording.
+
+Not confirmed: the rotation chart has no names. Hedone's and Coppelia's cards were identified by their colours and by elimination; Kaalaa Baunaa's card matches the one the video names.
+
+Prose review: read by Claude Sonnet through `PROSE_READER`, 71 units, then 4. Four units were flagged, the generated description of Kaalaa Baunaa's guide page in four languages, and accepted with a reason, as on the other guide pages.
+
+`to-zh-cn.py` was run as on 2026-12-26.
 ## 2026-12-29: Official videos on Regulus and Sonetto (#30)
 
 Codex checked the Taiwan homepage and video gallery and Bluepoch's Japanese releases 13 and 2 against the vidIQ listings for @1999reverse and @reverse1999_jp. The six individual uploads give Regulus four links and Sonetto two. The Japanese cast program links both pages to one more upload. Region identifies the publisher. Playback, audio and timestamps were not checked. No video was downloaded.
 
 The five tests in `python3 -I tests/test_official_videos.py` passed after the build. In Chromium, the Afflatus indexes led to all three pages (Regulus, Sonetto and APPLe) in each language. At 390 and 1440 px the tables fit, HTML matched the Markdown links and APPLe had no video row. The ten source pages differ only in the new row and citations. The existing 20 differences reported by `scaffold.py check` on the eight source pages before Simplified conversion remain (client versions, pinned sources and Regulus's garments).
+
+## 2026-12-30: review of the community batch before merging
+
+Claude Opus 5.6 corrected the batch from its records, the client text and two reviews by GPT-6.2 Sol. No video was opened again. Removed: percentages without a baseline, two rotation rows, the Hedone and Coppélia sentence, rerun advice and an unreleased buff. Direct advice now reads as the creator's play. Aisling's Portrait 5 rows (`baoyu-aisling` 236 s, `yuehan-aisling` 239 s) keep the ally's DMG Bonus and the enemy's DMG Taken Reduction apart. The three YouTube uploads of 元气少年老约翰 are recorded as `mirror`, since the lighter source table leaves room for them; the loudness check of 2026-12-29 above covers the Evelyn and Aisling uploads, the entry of 2026-12-30 the Kaalaa Baunaa one. `to-zh-cn.py` keeps 么, which occurs only in Simplified source titles.
