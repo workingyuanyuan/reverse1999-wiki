@@ -28,6 +28,8 @@ sources:
     url: https://www.bilibili.com/video/BV1CwC6zLEQD/
   - title: "【爱丝琳测评】大补强！薪血重回王座！到底踢谁？1塑不重要？配队/塑造/心相/共鸣 (Bilibili, 暴雨科算日记, 2026-12-10)"
     url: https://www.bilibili.com/video/BV1djC7zqEoV/
+  - title: "【1999】愛絲琳評測：助力薪血重回T0！抽0塑夠嗎？ (YouTube, 元气少年老约翰, 2026-12-10)"
+    url: https://www.youtube.com/watch?v=nxOiPoHlYlE
   - title: "【1999】爱丝琳评测：助力薪血重回T0！0塑够用吗？泛用性高吗？ (Bilibili, 元气少年老约翰, 2026-12-10)"
     url: https://www.bilibili.com/video/BV17GCLzaEAG/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
@@ -89,12 +91,12 @@ sources:
 | Reason | On Auto Combat over 15 rounds the team at Portrait 0 goes from 58 points (35th) to 119 (14th) when she replaces Rhiannon and Rubuska has Euphoria. |
 | Tip | The creator sees her as a worthwhile reinforcement for a Bloodtithe team, with or without Auto Combat. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
 | --- | --- |
 | Reason | With her and Rubuska's Euphoria, the creator sees the Bloodtithe team's damage double and puts it back in T0; of the two, she contributes more. |
-| Reason | Under low to medium pressure the creator rates the team level with Pursuit and Lingering Glow teams; under high pressure it pulls clearly ahead, because heavier hits bring in Bloodtithe faster and raise the damage of Nautika's Ultimate. |
-| Reason | Without her the creator sees no need to play Bloodtithe in this version: its damage falls too far behind Pursuit, Lingering Glow and Conduit teams. |
-| Tip | Bloodtithe is not among the creator's first picks for Auto Combat, which go to Pursuit and Conduit teams and to Paper Heron's Plant Inspiration team, due to be strengthened in the version after 4.2. A Bloodtithe team already used on Auto Combat does get stronger with her: with some luck, about two thirds of its manual strength. |
+| Reason | Under low to medium pressure the creator rates the team level with 洞知 and Lingering Glow teams; under high pressure it pulls clearly ahead, because heavier hits bring in Bloodtithe faster and raise the damage of Nautika's Ultimate. |
+| Reason | Without her the creator sees no need to play Bloodtithe in this version: its damage falls too far behind 洞知, Lingering Glow and Conduit teams. |
+| Tip | Bloodtithe is not among the creator's first picks for Auto Combat, which go to 洞知 and Conduit teams and to Paper Heron's Plant Inspiration team. A Bloodtithe team already used on Auto Combat does get stronger with her: with some luck, about two thirds of its manual strength. |
 
 ## Incantations and Insight
 
@@ -183,11 +185,9 @@ sources:
 | Reason | Portrait 5 lets two marks stand at once, so 45% DMG Bonus on an ally and 45% less DMG Taken Reduction on an enemy apply together, which the creator counts as 45% more DMG Bonus. It also cuts her card plays from five in four rounds to one in four after three opening cards. |
 | Tip | Key Portraits of her teammates: 1, 2 and 5 for Nautika, 1 and 5 for Sentinel and Rubuska, none for Semmelweis. |
 
-| Item | Gain ([元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/)) | Conditions |
+| Item | Gain ([元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE)) | Conditions |
 | --- | --- | --- |
-| Portrait 1 | about 20% | — |
-| Portrait 2 | about 30% | — |
-| Portrait 5 | largest gain of all | two 共食 marks at once: DMG buff from 45% to 90% in total |
+| Portrait 5 | largest gain of all | two 共食 marks can coexist; with one on each side, the marked ally gains 45% DMG Bonus and the marked enemy loses 45% DMG Taken Reduction |
 
 |  | 元气少年老约翰 |
 | --- | --- |
@@ -217,7 +217,7 @@ sources:
 | --- | --- |
 | Tip | Her own Psychube (The Dream-Eater's Dream) is the first choice, but Amplification adds only 4.3%, so in this team it comes last: Embrace the Past, The Wandering Improviser, The Third Commitment, then hers. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
 | --- | --- |
 | Tip | The only Psychube the creator recommends is her own, The Dream-Eater's Dream. Amplifying it is not advised: its base stats are already high, the gain is small, and in this team it ranks behind the own Psychubes of Nautika and Rubuska. |
 
@@ -250,7 +250,7 @@ sources:
 | --- | --- |
 | Tip | The Resonance Pattern is Equanimity. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
 | --- | --- |
 | Tip | The creator puts everything into HP, with Equanimity as the Resonance Pattern; Semmelweis uses the same set-up. Bozzetto and Nautika also share one, with Stupefaction. |
 
@@ -357,7 +357,7 @@ sources:
 | Rubuska | The Wandering Improviser | — |
 | Semmelweis | The Third Commitment | — |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
 | --- | --- |
 | Reason | She can join teams outside Bloodtithe but competes poorly there: her core buff, the stronger HP-based attacks from her Ultimate, works only for Bloodtithe teams, and her ordinary buffs are middling. |
 
@@ -439,8 +439,6 @@ sources:
 | Reason | The creator puts the weaker Auto Combat result mainly down to her not switching the mark back and forth. |
 | Tip | With Rubuska at Portrait 0 and Euphoria level 4, a 3-round loop puts both of Nautika's Ultimates inside the 2-round buff of her Ultimate: Nautika saves in the first round, Rubuska casts hers on Nautika before Nautika's in the second, and Nautika casts again in the third. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV17GCLzaEAG/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=nxOiPoHlYlE) |
 | --- | --- |
-| Tip | Bring a Tuning with a reshuffle. The team has no special demands on positions. |
-| Tip | In the creator's chart for a team with Nautika, Semmelweis and Rubuska, her second incantation goes on Nautika in round 1, Semmelweis in round 2, herself in round 3 and Nautika in round 4. Ultimates: Semmelweis in round 2, hers in round 3, Rubuska, Semmelweis and Nautika in that order in round 4, Nautika again in round 5. |
-| Tip | The same chart then repeats rounds 6 to 10. Her second incantation goes on Nautika in rounds 6, 8 and 10. Ultimates: Rubuska's (on Nautika), then Semmelweis's, in round 7; hers first and Nautika's last in round 8; Rubuska, Semmelweis, Nautika in round 9; Nautika in round 10. |
+| Tip | The creator picks a Tuning with a reshuffle and sees no special demands on positions. |

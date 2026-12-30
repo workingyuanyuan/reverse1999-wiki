@@ -10,7 +10,7 @@ appliesTo: "3.7 版，国服；春风满马的 1 份攻略（Bilibili，2026-04-
 lastVerified: 2026-12-02
 caveat: "每项数字与评价都是创作者在该列条件下、于其所玩版本与服务器的看法。"
 sources:
-  - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
     url: https://www.bilibili.com/video/BV1yA9hBFEXp/
   - title: "re1999-data-global，国际版客户端 112.0.1112：key_binding.json（默认按键）"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json/key_binding.json

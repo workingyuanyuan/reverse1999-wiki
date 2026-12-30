@@ -24,6 +24,8 @@ sources:
     url: https://www.youtube.com/watch?v=afrg5-vvA-U
   - title: "【重返未来1999】这是狂想？明明是重做！野树莓&伽菈波那「狂想」增幅解析！角色简评 增幅效果 开启建议 心相共鸣 (Bilibili, 春风满马, 2026-12-11)"
     url: https://www.bilibili.com/video/BV1EuC4zPEkp/
+  - title: "【1999】伽菈波那狂想評測：有舞伶還開狂想嗎？要抽塑造嗎？ (YouTube, 元气少年老约翰, 2026-12-11)"
+    url: https://www.youtube.com/watch?v=WYmgnt5Yvrg
   - title: "【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎么出牌？ (Bilibili, 元气少年老约翰, 2026-12-11)"
     url: https://www.bilibili.com/video/BV17tCWzWETJ/
   - title: "【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议 (Bilibili, 春风满马, 2024-01-11)"
@@ -105,7 +107,7 @@ sources:
 | 雪霁霁_ | [【1999新狂想】高塑能替代舞伶吗？没舞伶要抽吗？全新术具实战教学测评](https://www.bilibili.com/video/BV1wyC7zEEXX/) | 2026-12-10 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
 | 问就是操作解决 | [【重返未来1999】伽菈波那狂想增幅篇（二狂流变）](https://www.bilibili.com/video/BV1NBCLzyEA6/) | 2026-12-10 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未來1999】這是狂想？明明是重做！野樹莓&伽菈波那「狂想」增幅解析！角色簡評 增幅效果 開啓建議 心相共鳴](https://www.youtube.com/watch?v=afrg5-vvA-U) ([Bilibili](https://www.bilibili.com/video/BV1EuC4zPEkp/)) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/), [Rubuska](/community/rubuska/) |
-| 元气少年老约翰 | [【1999】伽菈波那狂想评测：有舞伶还开狂想吗？要抽塑造吗？术具队怎么出牌？](https://www.bilibili.com/video/BV17tCWzWETJ/) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
+| 元气少年老约翰 | [【1999】伽菈波那狂想評測：有舞伶還開狂想嗎？要抽塑造嗎？](https://www.youtube.com/watch?v=WYmgnt5Yvrg) ([Bilibili](https://www.bilibili.com/video/BV17tCWzWETJ/)) | 2026-12-11 | CN server | Version 4.2 | [Kaalaa Baunaa](/community/kaalaa-baunaa/) |
 | 春风满马 | [【重返未来1999】强度限定！曲娘0塑造全面评测丨机制详解 技能解析 循环建议](https://www.bilibili.com/video/BV1FQ4y1L7d6/) | 2024-01-11 | CN server | Version 1.6 | [Jiu Niangzi](/community/jiu-niangzi/) |
 | 春风满马 | [【重返未来1999】烧血术阵吸血鬼？——塞梅尔维斯角色评测丨 操作细节解析 机制解读 出牌思路 配队＆心相＆共鸣](https://www.bilibili.com/video/BV15b421B7Nc/) | 2024-05-17 | CN server | Version 1.9 | [Semmelweis](/community/semmelweis/) |
 | 春风满马 | [【重返未来1999】以动制动，人人都是追击C！宽檐帽0塑全面评测 丨 技能解析 同乘玩法 推荐配队 心相&共鸣&塑造](https://www.bilibili.com/video/BV16GBvYKEv4/) | 2024-11-22 | CN server | Version 2.3 | [Brimley](/community/brimley/) |

@@ -15,6 +15,14 @@ art:
   - title: "圖片檔，2023-10-09 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/0/05/Regulus.png/revision/latest?cb=20231009023458
 sources:
+  - title: "官方影片 · 繁中官網角色展示"
+    url: https://re1999.movergames.com/
+  - title: "官方影片 · 繁中官網影片庫"
+    url: https://re1999.movergames.com/video.html?type=video
+  - title: "官方影片 · Bluepoch 日區星銻 PV 與訪談公告"
+    url: https://prtimes.jp/main/html/rd/p/000000013.000123449.html
+  - title: "官方影片 · Bluepoch 日區聲優共演節目公告"
+    url: https://prtimes.jp/main/html/rd/p/000000002.000123449.html
   - title: "re1999-data-global，國際版用戶端 111.0.1077：角色、技能與狂想資料表"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/7308a19ec644c60fd539034c9815cfaa23237dda/data/json
   - title: "re1999-data-global，國際版用戶端 111.0.1077：英文文字"
@@ -52,6 +60,7 @@ sources:
 | 國際版上線 | 2023-10-26 |
 | 衣著 | [狂熱分子](/zh-tw/garments/store/)、[啟航！向明日](/zh-tw/garments/store/)、[最强音](/zh-tw/garments/events/) |
 | 檔案 | [封面、單品、文化、衣著與語音](/zh-tw/arcanists/regulus/profile/) |
+| 官方影片 | [角色展示（繁中區）](https://www.youtube.com/watch?v=bw5b7aEf11Y) · [人物 PV（繁中區）](https://www.youtube.com/watch?v=sD5AkVfoOcQ) · [人物 PV（日區）](https://www.youtube.com/watch?v=C94Dpi23q-o) · [聲演訪談（日區）](https://www.youtube.com/watch?v=zDgSEvOk71w) · [聲優共演節目（日區）](https://www.youtube.com/watch?v=dtoDLXZnzJE) (播放未核) |
 
 ## 屬性
 

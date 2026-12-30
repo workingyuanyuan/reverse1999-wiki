@@ -66,6 +66,8 @@ sources:
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
   - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法（Bilibili、暴雨科算日记、2026-11-26）"
     url: https://www.bilibili.com/video/BV1B7yUzcE6W/
+  - title: "【1999】伊芙琳評測：值得抽嗎？位移強嗎？帶百夫長和鬃毛嗎（YouTube、元气少年老约翰、2026-11-26）"
+    url: https://www.youtube.com/watch?v=fSD1pko0frY
   - title: "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？（Bilibili、元气少年老约翰、2026-11-26）"
     url: https://www.bilibili.com/video/BV1fvymzfEoh/
 ---
@@ -115,4 +117,4 @@ sources:
 | 问就是操作解决 | [【重返未来1999】伊芙琳角色测评](https://www.bilibili.com/video/BV1Nny1zaE8s/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
 | 雪霁霁_ | [【1999】伊芙琳测评 ／ 她值得抽吗？一个视频教你玩懂位移队](https://www.bilibili.com/video/BV1m8yyziEoK/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
 | 暴雨科算日记 | [【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法](https://www.bilibili.com/video/BV1B7yUzcE6W/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
-| 元气少年老约翰 | [【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？](https://www.bilibili.com/video/BV1fvymzfEoh/) | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |
+| 元气少年老约翰 | [【1999】伊芙琳評測：值得抽嗎？位移強嗎？帶百夫長和鬃毛嗎](https://www.youtube.com/watch?v=fSD1pko0frY)（[Bilibili](https://www.bilibili.com/video/BV1fvymzfEoh/)） | 2026-11-26 | 中国サーバー | バージョン 4.1 | [エヴリン](/ja/community/evelyn/) |

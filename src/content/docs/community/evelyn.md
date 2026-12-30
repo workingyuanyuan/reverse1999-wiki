@@ -5,7 +5,7 @@ aliases:
   - "伊芙琳攻略"
   - "エヴリン攻略"
   - "에블린 공략"
-appliesTo: "Version 4.1, CN server; 6 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_, 暴雨科算日记, 元气少年老约翰 (Bilibili, published 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29)"
+appliesTo: "Version 4.1, CN server; 6 guides by 春风满马, 叫我棉被, 问就是操作解决, 雪霁霁_, 暴雨科算日记, 元气少年老约翰 (Bilibili and YouTube, published 2026-11-26; read 2026-12-02, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every figure and rating is the creator's own, under the conditions in its row, for the game version and server the creator played."
 sources:
@@ -19,6 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV1m8yyziEoK/
   - title: "【伊芙琳测评】高倍率位移输出！0塑数值优异！配队/塑造提升/共鸣/心相/手法 (Bilibili, 暴雨科算日记, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1B7yUzcE6W/
+  - title: "【1999】伊芙琳評測：值得抽嗎？位移強嗎？帶百夫長和鬃毛嗎 (YouTube, 元气少年老约翰, 2026-11-26)"
+    url: https://www.youtube.com/watch?v=fSD1pko0frY
   - title: "【1999】伊芙琳评测：值得抽吗？位移强吗？必须带百夫长和鬃毛吗？ (Bilibili, 元气少年老约翰, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1fvymzfEoh/
   - title: "re1999-data-global, global client 112.0.1112: key_binding.json (default keys)"
@@ -72,10 +74,10 @@ sources:
 | Reason | With every member at Portrait 0, the Shift team is first by the creator's composite score for 10 rounds of manual play against a single target, which assumes Afflatus advantage for the main damage dealer, fully amplified Psychubes and Resonance 10 with a Pattern. Its damage varies a lot, and the list takes one of the better runs. |
 | Reason | In 暴雨科算日记’s 15-round single-target Auto Combat ranking, the team placed fourth and had the most variable damage. Each team ran five times without Afflatus advantage, at Portrait 0 with fully amplified Psychubes and Resonance 10 with a Pattern. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
 | Tip | The creator puts the Shift team in the middle of T0: Lingering Glow and Lucy's Dynamo team are ahead of it, the Conduit team of The Twins and the follow-up attack teams of Liang Yue and Windsong behind. |
-| Tip | Auto Combat is not recommended: the team asks for a lot of on-the-spot decisions that it handles poorly, and its strength drops sharply. For Auto Combat the creator prefers Pursuit and Conduit teams. |
+| Tip | Auto Combat is not recommended: the team asks for a lot of on-the-spot decisions that it handles poorly, and its strength drops sharply. For Auto Combat the creator prefers 洞知 and Conduit teams. |
 
 ## Incantations and Insight
 
@@ -150,7 +152,7 @@ sources:
 | Reason | Her key Portraits are 1 and 5: both greatly raise her first incantation and add one more rank 3 copy of it after her Ultimate, and Portrait 1 also speeds up her start. |
 | Reason | The higher the Portraits, the less the pure Shift team stands out: only hers add much, while those of Centurion, Shamane and the survival slot add almost nothing. At Portrait 5 the creator would pair her with Lorentz Butterfly at Portrait 5. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
 | Tip | The creator sees no need to raise her Portraits. For those who want to, 1 and 5 come first, then 2. |
 | Reason | Portraits 1 and 5 do much the same: each raises her first incantation and adds to the rewritten rank 3 cards from her Ultimate. Portrait 2 strengthens the Ultimate, which is about 40% of her damage against 60% for the first incantation (rewritten cards included), so it comes after them. |
@@ -180,7 +182,7 @@ sources:
 | --- | --- |
 | Tip | An Edible Puzzle is the first choice, and the creator rather recommends amplifying it, for 7%; Never-Ending Q&A can fill in. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
 | Tip | The creator recommends only her own Psychube, An Edible Puzzle; without it, Never-Ending Q&A or Across the Acheron can fill in. Amplifying it is not really advised, as few others can use it, though anyone who plays Shift has to raise it. |
 
@@ -208,7 +210,7 @@ sources:
 | --- | --- |
 | Tip | The creator recommends Aspirational as the Resonance Pattern. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
 | Tip | Stack mainly Critical Rate and Critical DMG. She needs at least 42.5% Critical Rate from Resonance to reach 100%, and level 10 without a Pattern gives only 41%, so raise the level or turn on a Pattern; the creator recommends Aspirational. |
 
@@ -309,7 +311,7 @@ sources:
 
 ### Shift team
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
 | Members | Evelyn + [Centurion](/arcanists/centurion/) + [Shamane](/arcanists/shamane/) + [J](/arcanists/j/) or [Perchta](/arcanists/perchta/) or [Enigma](/arcanists/enigma/) or [Marsha](/arcanists/marsha/) or [Kiperina](/arcanists/kiperina/) |
 | Note | Centurion and Shamane with their second Epiphany, J with Euphoria. Any survival arcanist will do in the last slot. |
@@ -362,9 +364,9 @@ sources:
 | Tip | When you need the Mass Attack of Centurion, merging it to rank 2 first yields one more Nexus Point; do it only if enough will be left to pay for the reshuffle next round. |
 | Tip | In the rearrangement after her Ultimate, send the others to where the most Nexus Points lie and place her further back. She is then moved up to slot 1 step by step and back again by the Ultimate of Shamane, so she crosses the points twice; placed in slot 1 at once, she crosses them only once and may miss some. |
 
-|  | [元气少年老约翰](https://www.bilibili.com/video/BV1fvymzfEoh/) |
+|  | [元气少年老约翰](https://www.youtube.com/watch?v=fSD1pko0frY) |
 | --- | --- |
-| Tip | There is no fixed rotation, but there is a rule for bringing her from slot 4 to slot 1: check the ally in front of her. A Shift arcanist there steps back and pushes her forward; if it is not one, she advances with her own card. Repeat for each slot. |
-| Tip | Start her in slot 1 for the higher Nexus Point cap from Shamane; the others can stand anywhere. Before he casts his Ultimate, bring her back to slot 1 so that she gets its full step back. |
-| Tip | Bring a Tuning with a reshuffle, to refresh the incantations of the three Shift arcanists. |
-| Tip | Do not play her rewritten cards loosely: hold as many as possible, then play them together for a burst once there are 6 to 8. |
+| Tip | The creator follows no fixed rotation but a rule for bringing her from slot 4 to slot 1, applied slot by slot: a Shift arcanist right in front of her steps back and pushes her forward; behind any other ally she advances with her own card. |
+| Tip | The creator starts her in slot 1 for the higher Nexus Point cap from Shamane, with the others anywhere, and brings her back to slot 1 before he casts his Ultimate, so that she gets its full step back. |
+| Tip | The creator picks a Tuning with a reshuffle, to refresh the incantations of the three Shift arcanists. |
+| Tip | The creator holds as many of her rewritten cards as possible and plays them together for a burst once there are 6 to 8. |

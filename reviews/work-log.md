@@ -336,3 +336,8 @@ Not confirmed: the rotation chart has no names. Hedone's and Coppelia's cards we
 Prose review: read by Claude Sonnet through `PROSE_READER`, 71 units, then 4. Four units were flagged, the generated description of Kaalaa Baunaa's guide page in four languages, and accepted with a reason, as on the other guide pages.
 
 `to-zh-cn.py` was run as on 2026-12-26.
+## 2026-12-29: Official videos on Regulus and Sonetto (#30)
+
+Codex checked the Taiwan homepage and video gallery and Bluepoch's Japanese releases 13 and 2 against the vidIQ listings for @1999reverse and @reverse1999_jp. The six individual uploads give Regulus four links and Sonetto two. The Japanese cast program links both pages to one more upload. Region identifies the publisher. Playback, audio and timestamps were not checked. No video was downloaded.
+
+The five tests in `python3 -I tests/test_official_videos.py` passed after the build. In Chromium, the Afflatus indexes led to all three pages (Regulus, Sonetto and APPLe) in each language. At 390 and 1440 px the tables fit, HTML matched the Markdown links and APPLe had no video row. The ten source pages differ only in the new row and citations. The existing 20 differences reported by `scaffold.py check` on the eight source pages before Simplified conversion remain (client versions, pinned sources and Regulus's garments).

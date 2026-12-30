@@ -139,15 +139,6 @@
    "held": true
   },
   {
-   "id": "yt:fSD1pko0frY",
-   "published": "2026-11-26",
-   "decided": "2026-12-29 10:21",
-   "creator": "元气少年老约翰",
-   "title": "【1999】伊芙琳評測：值得抽嗎？位移強嗎？帶百夫長和鬃毛嗎",
-   "reason": "yuehan-evelyn（BV1fvymzfEoh）的 YouTube 上傳；等 build_community.py 減少社群攻略首頁來源表的連結：加上 mirror 後，日文首頁過不了 check-dist.mjs 的擷取檢查",
-   "held": true
-  },
-  {
    "id": "BV1JkkzzKEoE",
    "published": "2026-12-03",
    "decided": "2026-12-24 06:36",
@@ -276,24 +267,6 @@
    "creator": "春风满马",
    "title": "最有機制的一集！位移主C伊芙琳技能分析 角色前瞻",
    "reason": "BV1FEy8zUEda 的 YouTube 上傳；角色前瞻，AGENTS.md 社群攻略決定：前瞻、版本與抽取建議不收"
-  },
-  {
-   "id": "yt:nxOiPoHlYlE",
-   "published": "2026-12-10",
-   "decided": "2026-12-29 10:21",
-   "creator": "元气少年老约翰",
-   "title": "【1999】愛絲琳評測：助力薪血重回T0！抽0塑夠嗎？",
-   "reason": "yuehan-aisling（BV17GCLzaEAG）的 YouTube 上傳；等 build_community.py 減少社群攻略首頁來源表的連結：加上 mirror 後，日文首頁過不了 check-dist.mjs 的擷取檢查",
-   "held": true
-  },
-  {
-   "id": "yt:WYmgnt5Yvrg",
-   "published": "2026-12-11",
-   "decided": "2026-12-30 07:31",
-   "creator": "元气少年老约翰",
-   "title": "【1999】伽菈波那狂想評測：有舞伶還開狂想嗎？要抽塑造嗎？",
-   "reason": "yuehan-kaalaa-baunaa-euphoria（BV17tCWzWETJ）的 YouTube 上傳；加上 mirror 會多出連結，等 build_community.py 減少社群攻略首頁來源表的連結：收了 yuehan-kaalaa-baunaa-euphoria 之後，日文首頁再加一部就過不了 check-dist.mjs 的擷取檢查",
-   "held": true
   },
   {
    "id": "yt:t0iB_Wiomg8",

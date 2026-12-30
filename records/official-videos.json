@@ -1,0 +1,18 @@
+{
+	"_about": "Regions identify publishers. Checked dates cover publisher links and channel listings only. Playback, audio and timestamps are unverified.",
+	"sources": {
+		"showcases": {"region": "tw", "url": "https://re1999.movergames.com/"},
+		"trailers": {"region": "tw", "url": "https://re1999.movergames.com/video.html?type=video"},
+		"regulus": {"region": "jp", "url": "https://prtimes.jp/main/html/rd/p/000000013.000123449.html"},
+		"program": {"region": "jp", "url": "https://prtimes.jp/main/html/rd/p/000000002.000123449.html"}
+	},
+	"videos": [
+		{"characters": ["regulus"], "kind": "showcase", "platform": "youtube", "id": "bw5b7aEf11Y", "sources": ["showcases"], "checked": "2026-12-29"},
+		{"characters": ["regulus"], "kind": "pv", "platform": "youtube", "id": "sD5AkVfoOcQ", "sources": ["trailers"], "checked": "2026-12-29"},
+		{"characters": ["regulus"], "kind": "pv", "platform": "youtube", "id": "C94Dpi23q-o", "sources": ["regulus"], "checked": "2026-12-29"},
+		{"characters": ["regulus"], "kind": "interview", "platform": "youtube", "id": "zDgSEvOk71w", "sources": ["regulus"], "checked": "2026-12-29"},
+		{"characters": ["sonetto"], "kind": "showcase", "platform": "youtube", "id": "e4qgG8IJ_dM", "sources": ["showcases"], "checked": "2026-12-29"},
+		{"characters": ["sonetto"], "kind": "pv", "platform": "youtube", "id": "XxCNsmgG3Xw", "sources": ["trailers"], "checked": "2026-12-29"},
+		{"characters": ["regulus", "sonetto"], "kind": "show", "platform": "youtube", "id": "dtoDLXZnzJE", "sources": ["program"], "checked": "2026-12-29"}
+	]
+}

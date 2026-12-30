@@ -2,6 +2,7 @@
 
   python3 -I pipeline/scaffold.py write <lang> <slug> ...    new page files (never overwrites)
   python3 -I pipeline/scaffold.py check <page.md> ...        exit 1 on a difference
+  python3 -I pipeline/scaffold.py videos                     update just the official video rows and citations (then to-zh-cn)
   python3 -I pipeline/scaffold.py profile <page.md> ...      rewrite the profile table from the records
 
 <lang> is en, zh-tw, ja or ko (zh-cn is written by scripts/to-zh-cn.py).
@@ -25,8 +26,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'pipeline'))  # gamedata and write_systems, read for the Resonance set
+import official_videos  # noqa: E402
+
 DOCS = ROOT / 'src' / 'content' / 'docs'
 REC = {a['slug']: a for a in json.loads((ROOT / 'records' / 'arcanists.json').read_text())['arcanists']}
+VIDEOS = official_videos.by_character(json.loads((ROOT / 'records' / 'official-videos.json').read_text()), REC)
 REL = json.loads((ROOT / 'records' / 'releases.json').read_text())['arcanists']
 ART = json.loads((ROOT / 'records' / 'art.json').read_text()) if (ROOT / 'records' / 'art.json').exists() else {}
 PINS = json.loads((ROOT / 'records' / 'sources.json').read_text())
@@ -401,7 +405,8 @@ def blocks(slug, lang):
 			f'https://reverse1999.fandom.com/wiki/{rel["page"].replace(" ", "_")}?oldid={rel["revid"]}'))
 	if not gl:
 		src.append(t['official'])
-	out['sources'] = 'sources:\n' + '\n'.join(f'  - title: "{s}"\n    url: {u}' for s, u in src)
+	video_row, video_notes = official_videos.render(VIDEOS.get(slug), lang)
+	out['sources'] = 'sources:' + video_notes + '\n' + '\n'.join(f'  - title: "{s}"\n    url: {u}' for s, u in src)
 	if slug in ART:
 		f = ART[slug]
 		out['art'] = (f'art:\n  - title: "{t["art"][0].format(f=f["file"])}"\n    url: {f["page"]}\n'
@@ -414,6 +419,8 @@ def blocks(slug, lang):
 		psychubes(slug, lang), mainland, glob, garments(slug, lang), profile_link(slug, lang))
 	out['profile'] = '\n'.join([f'| {t["head"][0]} | {t["head"][1]} |', '| --- | --- |']
 		+ [f'| {k} | {v} |' for k, v in zip(t['rows'], vals) if v is not None])
+	if video_row:
+		out['profile'] += '\n' + video_row
 	if mats := materials(slug, lang):
 		out['materials'] = mats
 	out['stats'] = stats(slug, lang)
@@ -518,6 +525,16 @@ def main(argv):
 			p.write_text(skeleton(slug, lang))
 			print(f'wrote {p.relative_to(ROOT)}')
 		return 0
+	if argv == ['videos']:
+		# Refresh these links without changing anything tied to the page's client build.
+		for lang, t in L.items():
+			for path in (DOCS / t['dir'] / 'arcanists').glob('*.md'):
+				text = path.read_text()
+				new = official_videos.update(text, VIDEOS.get(path.stem), lang)
+				if new != text:
+					path.write_text(new)
+					print(f'videos rewritten: {path.relative_to(ROOT)}')
+		return 0
 	if len(argv) >= 2 and argv[0] == 'profile':
 		# Rewrite the profile table of finished pages from the records; the rest of the page stays.
 		for arg in argv[1:]:
@@ -527,6 +544,7 @@ def main(argv):
 			head = f'| {L[lang]["head"][0]} | {L[lang]["head"][1]} |\n| --- | --- |\n'
 			text = path.read_text()
 			new = re.sub(re.escape(head) + r'(?:\|.*\|\n)+', lambda _: blocks(slug, lang)['profile'] + '\n', text, count=1)
+			new = official_videos.update(new, VIDEOS.get(slug), lang)
 			if new != text:
 				path.write_text(new)
 				print(f'profile rewritten: {path.relative_to(ROOT)}')
