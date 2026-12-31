@@ -1,7 +1,7 @@
 ---
 title: "瑪爾紗"
 description: "瑪爾紗是 6 星獸靈感神秘學家，造成現實創傷，為全隊上護盾並燃燒敵人（餘輝）。"
-appliesTo: "重返未來：1999，國際版用戶端 112.0.1112（4.0 版）與中國大陸版用戶端 113.0.1455（4.2 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1113（4.0 版）與中國大陸版用戶端 113.0.1458（4.2 版）"
 caveat: "戰地急救在隊友受擊時施放的緘默的負重固定為 1 階，也沒有暴擊率加成；只有她自己施放時才會加上暴擊率並移除減益。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "圖片檔，2026-03-05 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/cb/Marsha.png/revision/latest?cb=20260305202625
 sources:
-  - title: "re1999-data-global，國際版用戶端 112.0.1112：角色與技能資料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global，國際版用戶端 112.0.1112：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：SkillConfig.lua（各等級與洞悉的屬性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中國大陸版用戶端 113.0.1455：HeroMo.lua（屬性畫面的基礎數值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，國際版用戶端 112.0.1113：角色與技能資料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，國際版用戶端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1458：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1458：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_level.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1458：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_rank.json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1458：SkillConfig.lua（各等級與洞悉的屬性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中國大陸版用戶端 113.0.1458：HeroMo.lua（屬性畫面的基礎數值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Marsha，修訂版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "歐米嘉·風焰在〈回声谣机制测试〉的回覆（NGA，2026-06-19）"

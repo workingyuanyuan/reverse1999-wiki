@@ -345,3 +345,14 @@ The five tests in `python3 -I tests/test_official_videos.py` passed after the bu
 ## 2026-12-30: review of the community batch before merging
 
 Claude Opus 5.6 corrected the batch from its records, the client text and two reviews by GPT-6.2 Sol. No video was opened again. Removed: percentages without a baseline, two rotation rows, the Hedone and Coppélia sentence, rerun advice and an unreleased buff. Direct advice now reads as the creator's play. Aisling's Portrait 5 rows (`baoyu-aisling` 236 s, `yuehan-aisling` 239 s) keep the ally's DMG Bonus and the enemy's DMG Taken Reduction apart. The three YouTube uploads of 元气少年老约翰 are recorded as `mirror`, since the lighter source table leaves room for them; the loudness check of 2026-12-29 above covers the Evelyn and Aisling uploads, the entry of 2026-12-30 the Kaalaa Baunaa one. `to-zh-cn.py` keeps 么, which occurs only in Simplified source titles.
+
+## 2027-01-01: upstream watch, unattended run (mainland 113.0.1458)
+
+Written by Claude Opus 5.6 in the unattended upstream stage. `records/sources.json` pins mainland fda5122, the commit of the report (set by hand); global stays at 9a9d30e. The mainland head moved to 727123e (113.0.1459) during the run: of the files this site reads only `meta.json` differs, so the pin was left.
+
+- Marsha (`kit_text.py write`, zh-cn only): the status 修行 is reworded (+20% for 提升20%, 攻击时 for 造成伤害时). No number changed, and the other fields of its rows in `skill_buff.json` are the same, so no edition note was added.
+- Brave New World: the mainland recommendation list no longer names Ògail (her `equipRec` is now empty). The page never listed her, so its table stays.
+- Both pages: `appliesTo` and the client source links moved to the new builds in every language; `lastVerified` stays at the date the scripts set.
+- `records/arcanists.json`: Ògail is marked online, with the tags 治疗, 中毒, 辅助 and 净化.
+- Not done: the new Psychube 柔软的誓言 (A Sapling's Resolve, 1583) needs names in `UNOFFICIAL` of `pipeline/psychube.py`, as 1453, 1454, 1581 and 1582 do. It is in `upstream/held.json`, although the new pin already keeps `upstream.py` from reporting it; keep the entry until the page exists. The client now holds Ògail's kit; she has no page, nor have Aisling, Bozzetto and Evelyn, and the report did not name her.
+- Checked by script: `scaffold.py check` (4 Marsha pages) no problem; `psychube.py check` (4 pages) flags only the numbers of the mechanics section and its footnote, no generated block; `check_profile.py`, `check_pairs.py` and `pnpm verify` pass. No independent reader: the one changed sentence is the game's own text. Prose ledger: no unread unit. `upstream.py` without the Story Compendium note (it needs `gh`): 0 differences.

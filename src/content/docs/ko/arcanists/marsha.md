@@ -1,7 +1,7 @@
 ---
 title: "마샤"
 description: "마샤는 현실 피해를 주고 팀에 보호막을 걸며 적을 불태우는 6성 야수 영감 여광 마도학자다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(4.0 버전)와 중국 본토 클라이언트 113.0.1455(4.2 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1113(4.0 버전)와 중국 본토 클라이언트 113.0.1458(4.2 버전)"
 caveat: "아군이 공격받을 때 전장 응급치료로 쓰는 침묵의 무게는 언제나 1단계이며 치명타율 보너스가 붙지 않는다. 치명타율 보너스와 디버프 해제는 마샤가 직접 쓸 때만 적용된다."
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "이미지 파일, 2026-03-05 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/cb/Marsha.png/revision/latest?cb=20260305202625
 sources:
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 캐릭터와 스킬 테이블"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: SkillConfig.lua(레벨과 통찰별 능력치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: HeroMo.lua(능력치 화면의 기본 수치)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 캐릭터와 스킬 테이블"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1458: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1458: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_level.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1458: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_rank.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1458: SkillConfig.lua(레벨과 통찰별 능력치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1458: HeroMo.lua(능력치 화면의 기본 수치)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Marsha, 판 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "欧米嘉·风焰가 「回声谣机制测试」에 단 답글(NGA, 2026-06-19)"

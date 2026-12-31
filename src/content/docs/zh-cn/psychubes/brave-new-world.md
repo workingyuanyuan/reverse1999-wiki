@@ -1,7 +1,7 @@
 ---
 title: "美丽新世界"
 description: "美丽新世界是 6 星攻击心相，提升术法威力。"
-appliesTo: "重返未来：1999，国际版客户端 112.0.1112（4.0 版）与中国大陆版客户端 113.0.1455（4.2 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（4.0 版）与中国大陆版客户端 113.0.1458（4.2 版）"
 caveat: "加成只作用于记忆者施放至终的仪式后的下一个咒语，之后的咒语没有。"
 lastVerified: 2026-11-23
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "图片档，2023-11-07 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global，国际版客户端 112.0.1112：equip.json 与 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1458：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：equip.json 与 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
   - title: "春风满马在〈【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议〉下的留言（Bilibili，2023-08-07）"
     url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---
