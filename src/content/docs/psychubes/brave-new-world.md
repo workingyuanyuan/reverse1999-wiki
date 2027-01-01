@@ -1,7 +1,7 @@
 ---
 title: "Brave New World"
 description: "Brave New World is a 6-star ATK Psychube that raises Incantation Might."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1458 (version 4.2)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1459 (version 4.2)"
 caveat: "The bonus applies only to the next incantation the carrier casts after its Ultimate, not to later ones."
 lastVerified: 2026-11-23
 aliases:
@@ -15,8 +15,8 @@ art:
   - title: "Image file, uploaded 2023-11-07"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data, mainland client 113.0.1458: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json
+  - title: "re1999-data, mainland client 113.0.1459: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json
   - title: "re1999-data-global, global client 112.0.1113: equip.json and equip_skill.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
   - title: "re1999-data-global, global client 112.0.1113: English text"

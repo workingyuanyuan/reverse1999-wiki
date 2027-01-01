@@ -1,7 +1,7 @@
 ---
 title: "美麗新世界"
 description: "美麗新世界是 6 星攻擊心相，提升術法威力。"
-appliesTo: "重返未來：1999，國際版用戶端 112.0.1113（4.0 版）與中國大陸版用戶端 113.0.1458（4.2 版）"
+appliesTo: "重返未來：1999，國際版用戶端 112.0.1113（4.0 版）與中國大陸版用戶端 113.0.1459（4.2 版）"
 caveat: "加成只作用於記憶者施放至終的儀式後的下一個咒語，之後的咒語沒有。"
 lastVerified: 2026-11-23
 aliases:
@@ -15,8 +15,8 @@ art:
   - title: "圖片檔，2023-11-07 上傳"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data，中國大陸版用戶端 113.0.1458：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json
+  - title: "re1999-data，中國大陸版用戶端 113.0.1459：equip.json、equip_skill.json、equip_strengthen.json、equip_break_attr.json、character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json
   - title: "re1999-data-global，國際版用戶端 112.0.1113：equip.json 與 equip_skill.json"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
   - title: "re1999-data-global，國際版用戶端 112.0.1113：英文文字"

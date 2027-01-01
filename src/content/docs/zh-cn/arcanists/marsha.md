@@ -1,7 +1,7 @@
 ---
 title: "玛尔纱"
 description: "玛尔纱是 6 星兽灵感神秘学家，造成现实创伤，为全队上护盾并燃烧敌人（余辉）。"
-appliesTo: "重返未来：1999，国际版客户端 112.0.1113（4.0 版）与中国大陆版客户端 113.0.1458（4.2 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（4.0 版）与中国大陆版客户端 113.0.1459（4.2 版）"
 caveat: "战地急救在队友受击时施放的缄默的负重固定为 1 阶，也没有暴击率加成；只有她自己施放时才会加上暴击率并移除减益。"
 lastVerified: 2026-11-22
 aliases:
@@ -19,16 +19,16 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
   - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1458：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1458：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1458：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1458：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1458：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Marsha，修订版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "欧米嘉·风焰在〈回声谣机制测试〉的回复（NGA，2026-06-19）"

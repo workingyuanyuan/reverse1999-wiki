@@ -1,7 +1,7 @@
 ---
 title: "Marsha"
 description: "Marsha is a 6-star Beast arcanist who deals Reality DMG, shields the team and burns enemies (Lingering Glow)."
-appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1458 (version 4.2)"
+appliesTo: "Reverse: 1999, global client 112.0.1113 (version 4.0) and mainland China client 113.0.1459 (version 4.2)"
 caveat: "The Burden Unspoken that Frontline Care casts when an ally is hit is always rank 1 and gets no Critical Rate bonus; only her own cast adds it and removes debuffs."
 lastVerified: 2026-11-22
 aliases:
@@ -19,16 +19,16 @@ sources:
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
   - title: "re1999-data-global, global client 112.0.1113: English text"
     url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
-  - title: "re1999-data, mainland client 113.0.1458: character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character.json
-  - title: "re1999-data, mainland client 113.0.1458: character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_level.json
-  - title: "re1999-data, mainland client 113.0.1458: character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/json/character_rank.json
-  - title: "re1999-data, mainland client 113.0.1458: SkillConfig.lua (stats by level and Insight)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data, mainland client 113.0.1458: HeroMo.lua (base stats on the stats screen)"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/fda5122587e70fa28d4f92e3e563b86313056fa0/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data, mainland client 113.0.1459: character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character.json
+  - title: "re1999-data, mainland client 113.0.1459: character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_level.json
+  - title: "re1999-data, mainland client 113.0.1459: character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_rank.json
+  - title: "re1999-data, mainland client 113.0.1459: SkillConfig.lua (stats by level and Insight)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data, mainland client 113.0.1459: HeroMo.lua (base stats on the stats screen)"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom), Marsha, revision 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "欧米嘉·风焰's reply in 回声谣机制测试 (NGA, 2026-06-19)"

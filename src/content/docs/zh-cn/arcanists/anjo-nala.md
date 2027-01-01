@@ -44,7 +44,7 @@ sources:
     url: https://www.bilibili.com/video/BV1gkUUYJEuY/
   - title: "【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春风满马，2025-02-06）"
     url: https://www.bilibili.com/video/BV1nBNEetExA/
-  - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
     url: https://www.bilibili.com/video/BV1yA9hBFEXp/
 ---
 
@@ -229,7 +229,7 @@ sources:
 [^5]: [欧米嘉·风焰在〈天使娜娜机制测试(缔约暴击创伤算法存疑/群体追击术法威力已修正)〉的回复（NGA，2024-09-19）](https://bbs.nga.cn/read.php?pid=783990658)
 [^6]: [【重返未来1999】追击大核，乘风起飞！纸信圈儿0塑造全面评测丨机制解析 出牌思路 体系讲解 配队用法 心相＆共鸣（Bilibili，春风满马，2024-11-21）](https://www.bilibili.com/video/BV1gkUUYJEuY/)
 [^7]: [【重返未来1999】仪式主C的崛起？还是昙花一现？0塑造菲林士多评测｜技能解析 强度分析 配队组合 心相共鸣（Bilibili，春风满马，2025-02-06）](https://www.bilibili.com/video/BV1nBNEetExA/)
-[^8]: [【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^8]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
 
 ## 版本差异
 
