@@ -1,7 +1,7 @@
 ---
 title: "玛尔纱"
 description: "玛尔纱是 6 星兽灵感神秘学家，造成现实创伤，为全队上护盾并燃烧敌人（余辉）。"
-appliesTo: "重返未来：1999，国际版客户端 112.0.1112（4.0 版）与中国大陆版客户端 113.0.1455（4.2 版）"
+appliesTo: "重返未来：1999，国际版客户端 112.0.1113（4.0 版）与中国大陆版客户端 113.0.1459（4.2 版）"
 caveat: "战地急救在队友受击时施放的缄默的负重固定为 1 阶，也没有暴击率加成；只有她自己施放时才会加上暴击率并移除减益。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "图片档，2026-03-05 上传"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/cb/Marsha.png/revision/latest?cb=20260305202625
 sources:
-  - title: "re1999-data-global，国际版客户端 112.0.1112：角色与技能资料表"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global，国际版客户端 112.0.1112：英文文字"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：SkillConfig.lua（各等级与洞悉的属性）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data，中国大陆版客户端 113.0.1455：HeroMo.lua（属性画面的基础数值）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global，国际版客户端 112.0.1113：角色与技能资料表"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global，国际版客户端 112.0.1113：英文文字"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_level.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_rank.json
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：SkillConfig.lua（各等级与洞悉的属性）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data，中国大陆版客户端 113.0.1459：HeroMo.lua（属性画面的基础数值）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)，Marsha，修订版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "欧米嘉·风焰在〈回声谣机制测试〉的回复（NGA，2026-06-19）"
@@ -138,7 +138,7 @@ sources:
 - **燃烧**：受到治疗效果降低15%（效果不叠加)；回合结束时受到基于携带者攻击\*4%的本源创伤（效果可叠加，最多可叠加30层，多层燃烧仅视为1个【状态异常】，生效后扣除一半层数)
 - **苦痛代偿**：暴击率提升2.5%，暴击创伤提升2.5%（效果可叠加，上限20层，不可驱散）
 - **战地急救**：任意己方受到攻击后，玛尔纱消耗1层【战地急救】释放1次1阶【缄默的负重】（上限2层）
-- **修行**：暴击率提升20%，造成伤害时溢出暴击率的50%转化为暴击创伤；每层术法威力提升1%，暴击创伤提升2.5%（每层独立计算持续时间，不可驱散）
+- **修行**：暴击率+20%，攻击时溢出暴击率的50%转化为暴击创伤；每层术法威力+1%，暴击创伤+2.5%（每层独立计算持续时间，不可驱散）
 - **光晕**：受到治疗效果降低25%（效果不叠加)；回合结束时受到基于初始来源攻击\*4%的本源创伤（效果可叠加，最多可叠加30层，多层光晕仅视为1个【状态异常】，生效后扣除一半层数)
 - **余辉**：任意敌方被赋予【燃烧】【光晕】将积累【余辉】，怪物数量越少，积累的【余辉】越多；与【薪血】【洞知眼】无法同时存在
 - **白昼祷词**：己方【余辉】角色数量在1/2/3名及以上时，使【余辉】增加时额外增加3/5/8%；

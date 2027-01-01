@@ -60,7 +60,7 @@ sources:
     url: https://bbs.nga.cn/read.php?pid=812985435
   - title: "【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili，春风满马，2025-04-12）"
     url: https://www.bilibili.com/video/BV1dwdoYPEJ2/
-  - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
     url: https://www.bilibili.com/video/BV1yA9hBFEXp/
   - title: "次时代体系队的基石——术具队能量盒机制（NGA，欧米嘉·风焰，2026-05-04）"
     url: https://bbs.nga.cn/read.php?tid=46704868
@@ -218,7 +218,7 @@ sources:
 [^11]: [【重返未来1999】苏芙比救星！毒爆队伍核心到来——蓝手帕0塑造全面评测丨机制详解 技能解析 出牌思路 心相＆共鸣（Bilibili，春风满马，2024-08-08）](https://www.bilibili.com/video/BV1BE421w7Z4/)
 [^12]: [欧米嘉·风焰在〈梁月机制测试〉的回复（NGA，2025-03-10）](https://bbs.nga.cn/read.php?pid=812985435)
 [^13]: [【重返未来1999】仪式体系新成员！五星辅助天花板！ 命名日角色测评｜技能解析 配队组合  心相共鸣（Bilibili，春风满马，2025-04-12）](https://www.bilibili.com/video/BV1dwdoYPEJ2/)
-[^14]: [【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^14]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
 [^15]: [次时代体系队的基石——术具队能量盒机制（NGA，欧米嘉·风焰，2026-05-04）](https://bbs.nga.cn/read.php?tid=46704868)
 [^16]: [欧米嘉·风焰在〈次时代体系队的基石——术具队能量盒机制〉的回复（NGA，2026-05-13）](https://bbs.nga.cn/read.php?pid=867932254)
 [^17]: [风焰的手提箱：三周年版伤害/治疗/护盾/壁障计算公式（NGA，欧米嘉·风焰，2026-05-26）](https://bbs.nga.cn/read.php?tid=46855976)

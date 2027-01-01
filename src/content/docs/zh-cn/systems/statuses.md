@@ -42,7 +42,7 @@ sources:
     url: https://www.bilibili.com/video/BV1LkXPYLER2/
   - title: "【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）"
     url: https://www.bilibili.com/video/BV1zFE1zRE5m/
-  - title: "【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
+  - title: "【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）"
     url: https://www.bilibili.com/video/BV1yA9hBFEXp/
   - title: "【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）"
     url: https://www.bilibili.com/video/BV1Y6Ev6qE1r/
@@ -178,6 +178,6 @@ sources:
 [^9]: [【重返未来1999】全新体系！全新机制！一起来组乐队吧！芭卡洛儿0塑造全面评测 | 启示机制 即兴咒语 技能解析 出牌思路 配队组合 心相共鸣（Bilibili，春风满马，2024-12-12）](https://www.bilibili.com/video/BV1Y4qbYBEQH/)
 [^10]: [【重返未来1999】超忆症撞上启示队！阿莱夫0塑角色测评｜技能解析 配队组合 出牌手法 心相共鸣（Bilibili，春风满马，2025-03-20）](https://www.bilibili.com/video/BV1LkXPYLER2/)
 [^11]: [【重返未来1999】二周年限定！薪血队大核到来！——诺谛卡0塑造全面评测丨机制详解 技能解析 适配队友 出牌思路 心相＆共鸣（Bilibili，春风满马，2025-05-15）](https://www.bilibili.com/video/BV1zFE1zRE5m/)
-[^12]: [【重返未来1999】全新术具体系怎幺玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
+[^12]: [【重返未来1999】全新术具体系怎么玩？ 珐琅眼0塑造评测丨术具机制解析 配队建议 心相选择 共鸣摆放（Bilibili，春风满马，2026-04-30）](https://www.bilibili.com/video/BV1yA9hBFEXp/)
 [^13]: [【重返未来1999】术具补强 未来已至！回声谣0塑造评测 | 技能讲解 心相共鸣 配队推荐 出牌要点（Bilibili，春风满马，2026-06-11）](https://www.bilibili.com/video/BV1Y6Ev6qE1r/)
 [^14]: [【重返未来1999】助力余辉再度登顶！德雷克0塑造评测 | 技能讲解 配队实战 心相共鸣 玩法要点（Bilibili，春风满马，2026-10-15）](https://www.bilibili.com/video/BV117JC6EEAr/)

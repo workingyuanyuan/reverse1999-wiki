@@ -1,1 +1,3 @@
-{}
+{
+	"psychubes: new Psychube a-saplings-resolve": "its Traditional Chinese, Japanese and Korean names must be added to UNOFFICIAL in pipeline/psychube.py (id 1583, 柔软的誓言, A Sapling's Resolve) before psychube.py can write its pages; pipeline/ is outside the paths of an unattended run. The same holds for 1453, 1454, 1581 and 1582, and 1453 also shares its slug with the global Night After Night"
+}

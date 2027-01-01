@@ -1,6 +1,6 @@
 {
 	"build": {
-		"cn": "113.0.1457",
+		"cn": "113.0.1459",
 		"gl": "112.0.1113"
 	},
 	"arcanists": [
@@ -25690,10 +25690,13 @@
 			"afflatus": "Plant",
 			"damage": "Mental",
 			"tagsZh": [
-				"输出"
+				"治疗",
+				"中毒",
+				"辅助",
+				"净化"
 			],
 			"inGlobal": false,
-			"online": false,
+			"online": true,
 			"birthday": "10/28",
 			"euphoria": false,
 			"euphoriaGlobal": false,

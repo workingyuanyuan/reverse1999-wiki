@@ -1,7 +1,7 @@
 ---
 title: "멋진 신세계"
 description: "멋진 신세계는 마법 위력을 올리는 6성 공격 의지다."
-appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1112(4.0 버전)와 중국 본토 클라이언트 113.0.1455(4.2 버전)"
+appliesTo: "리버스: 1999, 글로벌 클라이언트 112.0.1113(4.0 버전)와 중국 본토 클라이언트 113.0.1459(4.2 버전)"
 caveat: "효과는 최종 술식 뒤 기억자가 시전하는 바로 다음 주문에만 적용되고, 그 뒤의 주문에는 적용되지 않는다."
 lastVerified: 2026-11-23
 aliases:
@@ -15,12 +15,12 @@ art:
   - title: "이미지 파일, 2023-11-07 업로드"
     url: https://static.wikia.nocookie.net/reverse1999/images/8/85/Brave_New_World_Psychube.png/revision/latest?cb=20231107224247
 sources:
-  - title: "re1999-data, 중국 본토 클라이언트 113.0.1455: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: equip.json과 equip_skill.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1112: 영어 텍스트"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
+  - title: "re1999-data, 중국 본토 클라이언트 113.0.1459: equip.json, equip_skill.json, equip_strengthen.json, equip_break_attr.json, character_recommend.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/tree/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: equip.json과 equip_skill.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global, 글로벌 클라이언트 112.0.1113: 영어 텍스트"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
   - title: "春风满马가 「【重返未来1999】新手别碰？星锑0塑造全面评测丨共鸣 技能 组合搭配 培养建议」에 남긴 댓글(Bilibili, 2023-08-07)"
     url: https://www.bilibili.com/video/BV1Dp4y137pw/#reply184357958816
 ---

@@ -1,7 +1,7 @@
 ---
 title: "マルシャ"
 description: "マルシャは★6の獣本源の神秘学家で、リアルダメージを与え、チームにシールドを張り、敵を燃やす（残光）。"
-appliesTo: "リバース：1999、グローバル版クライアント 112.0.1112（バージョン 4.0）と中国本土版クライアント 113.0.1455（バージョン 4.2）"
+appliesTo: "リバース：1999、グローバル版クライアント 112.0.1113（バージョン 4.0）と中国本土版クライアント 113.0.1459（バージョン 4.2）"
 caveat: "味方が攻撃されたときに戦地救護が使う沈黙の重荷は常にランク1で、クリティカル率のボーナスを持たない。それを加え、デバフを解除するのは自身で使ったときだけである。"
 lastVerified: 2026-11-22
 aliases:
@@ -15,20 +15,20 @@ art:
   - title: "画像ファイル、2026-03-05 アップロード"
     url: https://static.wikia.nocookie.net/reverse1999/images/c/cb/Marsha.png/revision/latest?cb=20260305202625
 sources:
-  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：キャラクターとスキルのテーブル"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/f62368e408c79bc76cfcb35af3209aa4caed9380/data/json
-  - title: "re1999-data-global、グローバル版クライアント 112.0.1112：英語テキスト"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/f62368e408c79bc76cfcb35af3209aa4caed9380/data/configs/language/language_en.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_level.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_level.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：character_rank.json"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/json/character_rank.json
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：SkillConfig.lua（レベルと洞察ごとのステータス）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/config/SkillConfig.lua
-  - title: "re1999-data、中国本土版クライアント 113.0.1455：HeroMo.lua（ステータス画面の基礎値）"
-    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/4ebd80c77aa9a039c66af13dfede16aba3404620/data/lua/modules/logic/character/model/HeroMo.lua
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：キャラクターとスキルのテーブル"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/tree/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/json
+  - title: "re1999-data-global、グローバル版クライアント 112.0.1113：英語テキスト"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data-global/blob/9a9d30e817bda221a7b0a2f67279e41799c8e0c1/data/configs/language/language_en.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1459：character.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1459：character_level.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_level.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1459：character_rank.json"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/json/character_rank.json
+  - title: "re1999-data、中国本土版クライアント 113.0.1459：SkillConfig.lua（レベルと洞察ごとのステータス）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/config/SkillConfig.lua
+  - title: "re1999-data、中国本土版クライアント 113.0.1459：HeroMo.lua（ステータス画面の基礎値）"
+    url: https://github.com/St-Pavlov-Foundation/re1999-data/blob/727123e933766bfc7a6cbd4c2b4e51fdbd96c25b/data/lua/modules/logic/character/model/HeroMo.lua
   - title: "Reverse: 1999 Wiki (Fandom)、Marsha、版 89026"
     url: https://reverse1999.fandom.com/wiki/Marsha?oldid=89026
   - title: "欧米嘉·风焰による「回声谣机制测试」での返信（NGA、2026-06-19）"
